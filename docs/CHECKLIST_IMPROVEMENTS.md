@@ -70,3 +70,5 @@ Los informes y propuestas históricos que existan en `reports/ai-review/` se con
 - [x] **TASK-3 parcial — lote 03** 40 numerales japoneses/chinos (40–59) corregidos con auditoría y estado `needs_review`; CI y regeneración de datos correctos.
 
 - [x] **TASK-3 parcial — lote 04** 40 numerales japoneses/chinos (60–79) corregidos con auditoría y estado `needs_review`; CI y regeneración de datos correctos.
+
+- [x] **TASK-3 parcial — lote 05** 40 numerales japoneses/chinos (80–99) corregidos con auditoría y estado `needs_review`; CI y regeneración de datos correctos.
