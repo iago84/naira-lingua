@@ -17,7 +17,10 @@ def build(repo_dir: str | Path) -> dict:
         terms = common.read_jsonl(lang_dir / "terms.jsonl")
         lesson_dir = lang_dir / "lessons"
         lesson_files = sorted(lesson_dir.glob("*.json")) if lesson_dir.exists() else []
-        lessons = {}\n        for path in lesson_files:\n            lesson = common.read_json(path, default={})\n            lessons[lesson.get("id", path.stem)] = lesson
+        lessons = {}
+        for path in lesson_files:
+            lesson = common.read_json(path, default={})
+            lessons[lesson.get("id", path.stem)] = lesson
         languages[lang] = {
             "terms": {row["concept"]: row for row in terms},
             "lessons": lessons,
