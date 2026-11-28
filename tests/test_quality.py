@@ -57,3 +57,8 @@ def test_run_reports_and_gates_on_threshold(tmp_path):
     corpus = tmp_path / "corpus"
     assert quality.run(corpus, fail_on=None) == 0
     assert quality.run(corpus, fail_on=0) == 1
+
+
+def test_flags_placeholder_and_punctuation_only_terms():
+    assert "placeholder" in quality.issues(_term("fr", "??"))
+    assert "placeholder" in quality.issues(_term("fr", "!!!"))
