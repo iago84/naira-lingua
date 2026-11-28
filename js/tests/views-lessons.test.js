@@ -80,3 +80,17 @@ test("renderLesson omite la transliteración si está desactivada", () => {
   assert.doesNotMatch(html, /konnichiwa/);
   assert.doesNotMatch(html, /sayōnara/);
 });
+
+test("renderLesson presenta objetivos antes de la práctica", () => {
+  const lesson = {
+    ...LESSON,
+    objectives: { es: ["Saludar", "Despedirse"] },
+    explanation: { es: "Practica expresiones cotidianas." },
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /Objetivos/);
+  assert.match(html, /Saludar/);
+  assert.ok(html.indexOf("Objetivos") < html.indexOf("Diálogo"));
+  assert.match(html, /data-lesson-stage="practice"/);
+  assert.match(html, /lessonCompletion/);
+});
