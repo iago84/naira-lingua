@@ -1,58 +1,69 @@
-# Linguistic review queue
+# Cola de revisión lingüística
 
-## Purpose
+## Propósito
 
-The transliteration audit is a diagnostic queue, not a pronunciation certification system. A flagged row is not automatically wrong. In particular, `auto_imported` and `needs_review` mean that a human has not verified the reading yet.
+La auditoría de transliteraciones es una cola diagnóstica de solo lectura, no un
+sistema de certificación de pronunciación. Una fila señalada no es
+automáticamente incorrecta. En particular, `auto_imported` y `needs_review`
+indican que una lectura todavía no ha sido verificada por una persona.
 
-The export command is read-only. It never rewrites `corpus/languages/*/terms.jsonl`, replaces a verified reading, or changes review state.
+El exportador nunca reescribe `corpus/languages/*/terms.jsonl`, sustituye una
+lectura verificada ni cambia el estado editorial.
 
-## Export the review queue
+El procedimiento general de revisión está documentado en
+[STATIC_EDITORIAL_WORKFLOW.md](STATIC_EDITORIAL_WORKFLOW.md).
 
-Run from the repository root:
+## Exportar la cola de revisión
+
+Ejecutar desde la raíz del repositorio:
 
 ```bash
-# Full corpus, CSV for LibreOffice / Excel
 python -m tools.translit_audit corpus --format csv --output reports/transliteration-review.csv
-
-# Full corpus, structured JSON for scripts and dashboards
 python -m tools.translit_audit corpus --format json --output reports/transliteration-review.json
-
-# Focus the first review batch on Japanese and Mandarin
 python -m tools.translit_audit corpus --langs ja,zh --format csv --output reports/transliteration-review-ja-zh.csv
-
-# Print more examples per language without writing a file
 python -m tools.translit_audit corpus --langs ja,zh --show 30
 ```
 
-The CSV contains the language, zero-based row index in that language's `terms.jsonl`, concept ID, source term, reading, script, review state, issue, severity and source metadata. The row index is a navigation aid for the exact corpus snapshot used to create the report; regenerate the report after any corpus change.
+El CSV contiene idioma, índice de fila, ID de concepto, término, lectura,
+escritura, estado de revisión, incidencia, gravedad y metadatos de origen. El
+índice sirve para localizar la fila en el snapshot exacto utilizado al generar
+el informe; vuelve a generar el informe después de cualquier cambio del corpus.
 
-JSON contains the same records plus a summary and `schema_version`. Both formats are UTF-8 and preserve native scripts and diacritics.
+JSON contiene los mismos registros más un resumen y `schema_version`. Ambos
+formatos son UTF-8 y preservan escrituras nativas y diacríticos.
 
-## Issue categories
+## Categorías de incidencias
 
-| Issue | Meaning | Action |
+| Incidencia | Significado | Acción |
 |---|---|---|
-| `missing-reading` | A non-Latin term has no romanized reading | Add a conventional reading, then obtain human review |
-| `same-as-source` | Reading duplicates the source script | Check whether this is a genuine transliteration omission |
-| `script-mismatch` | Corpus script metadata differs from the expected script | Verify metadata; do not alter the term just to silence the warning |
-| `unverified-reading-needs-human-review` | Reading is machine-imported or pending | Review against a trusted dictionary / native speaker |
+| `missing-reading` | Un término no latino carece de lectura romanizada | Añadir lectura convencional y solicitar revisión |
+| `same-as-source` | La lectura duplica la escritura original | Comprobar si falta realmente la transliteración |
+| `script-mismatch` | Los metadatos no coinciden con la escritura esperada | Verificar metadatos sin alterar el término |
+| `unverified-reading-needs-human-review` | Registro importado o pendiente | Contrastar con diccionario fiable o hablante competente |
 
-`blocking` is reserved for missing, identical or mismatched data. `human-review` is a curation reminder, not proof of an error.
+`blocking` se reserva para datos ausentes, idénticos o incompatibles.
+`human-review` es un recordatorio de curación, no una prueba de error.
 
-## Review protocol
+## Protocolo
 
-1. Work from a freshly generated export and keep its source commit recorded.
-2. Review one language and a manageable batch at a time. Start with Japanese, then Mandarin.
-3. Check the original script, reading convention, context and part of speech. For Japanese, check particles, long vowels and kanji readings. For Mandarin, check lexical tones and context; tone sandhi belongs to spoken realization and should not be improvised as a spelling change.
-4. Verify against a reputable dictionary and, for uncertain or high-impact entries, a native speaker.
-5. Change only the reviewed corpus row. Preserve its concept ID, source, license and unrelated metadata.
-6. Set `review: "verified"` and record the reviewer according to the corpus contribution policy only after the reading is actually checked. Never promote a machine-generated reading merely to clear the queue.
-7. Re-run validators, audit, build and tests. Regenerate the export after edits.
+1. Generar el informe y registrar el commit de origen.
+2. Revisar un idioma y un lote manejable cada vez. Empezar por japonés y chino.
+3. Comprobar escritura, convención de lectura, contexto y categoría gramatical.
+4. En japonés, revisar partículas, vocales largas y lecturas de kanji. En
+   mandarín, comprobar tonos léxicos y contexto; el sandhi tonal pertenece a la
+   realización oral y no debe improvisarse como cambio ortográfico.
+5. Contrastar con diccionarios fiables y solicitar revisión humana para
+   ambigüedades o entradas de alto impacto.
+6. Modificar solo la fila revisada, preservando ID, fuente, licencia y metadatos
+   no relacionados.
+7. Marcar `verified` únicamente después de la comprobación correspondiente.
+8. Ejecutar validadores, auditoría, build y pruebas; regenerar el informe.
 
-## Safety and scope
+## Seguridad y alcance
 
-- Do not bulk-apply pykakasi or pypinyin output over verified readings.
-- Do not treat all pending records as incorrect.
-- Do not conflate Urdu written in an Arabic-derived script with Arabic.
-- The current export is a review queue; it does not contain audio recordings or guarantee TTS accuracy.
-- A future reviewer UI should propose diffs and require explicit human approval before writing corpus data.
+- No aplicar masivamente salidas automáticas de romanización sobre lecturas verificadas.
+- No tratar todos los registros pendientes como incorrectos.
+- No confundir urdu escrito en alfabeto derivado del árabe con árabe.
+- La cola no contiene grabaciones ni garantiza la precisión de TTS.
+- Las propuestas editoriales se incorporan como datos estáticos y requieren
+  revisión; build y runtime no dependen de servicios de inferencia.
