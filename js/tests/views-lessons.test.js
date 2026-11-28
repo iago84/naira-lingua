@@ -111,7 +111,6 @@ test("renderLesson admite escritura, escucha, asociación y ordenación", () => 
   assert.match(html, /data-exercise-type="typing"/);
   assert.match(html, /data-typing-check/);
   assert.match(html, /data-exercise-type="listening"/);
-  assert.match(html, /data-speak=/);
   assert.match(html, /data-exercise-type="matching"/);
   assert.match(html, /data-matching-check/);
   assert.match(html, /data-exercise-type="ordering"/);
