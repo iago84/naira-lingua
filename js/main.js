@@ -1,4 +1,4 @@
-import{availableLangs,normalizeLang,t as tRaw}from"./i18n.js";import{langLabel,isRtl}from"./langs.js";import{createStore,defaultStorage}from"./store.js";import{createDataSource}from"./data.js";import{parseHash,toHash}from"./router.js";import{buildPair,filterByDomain,domainsOf}from"./pairs.js";import{renderHome}from"./views/home.js";import{renderPick}from"./views/pick.js";import{mountStudy}from"./views/study.js";import{mountQuiz}from"./views/quiz.js";import{renderLessonList,renderLesson}from"./views/lessons.js";import{renderAlphabetList,renderAlphabet,mountAlphabet}from"./views/alphabet.js";import{mountDictionary}from"./views/dictionary.js";import{mountProgress}from"./views/progress.js";import{page}from"./views/common.js";import{esc}from"./util.js";import{speakText}from"./services/tts.js";
+import{availableLangs,normalizeLang,t as tRaw}from"./i18n.js";import{langLabel,isRtl}from"./langs.js";import{createStore,defaultStorage}from"./store.js";import{createDataSource}from"./data.js";import{parseHash,toHash}from"./router.js";import{buildPair,filterByDomain,domainsOf}from"./pairs.js";import{renderHome}from"./views/home.js";import{renderPick}from"./views/pick.js";import{mountStudy}from"./views/study.js";import{mountQuiz}from"./views/quiz.js";import{renderLessonList,renderLesson}from"./views/lessons.js";import{renderAlphabetList,renderAlphabet,mountAlphabet}from"./views/alphabet.js";import{mountDictionary}from"./views/dictionary.js";import{mountProgress}from"./views/progress.js";import{page}from"./views/common.js";import{esc}from"./util.js";import{speakText,stopSpeaking,availableVoices,waitForVoices,setPreferredVoice,preferredVoiceURI,preferredRate,setPreferredRate}from"./services/tts.js";
 const store=createStore(defaultStorage()),data=createDataSource("."),NAV=["home","pick","study","quiz","lessons","alphabet","dictionary","progress"],MODES=new Set(["study","quiz","lessons","dictionary","progress"]);let uiLang=normalizeLang(store.getState().ui.lang||navigator.language),manifest=null,concepts=null,alphabets=null;const termsCache=new Map(),lessonsCache=new Map(),t=k=>tRaw(uiLang,k);
 async function getManifest(){if(!manifest)manifest=await data.loadManifest();return manifest;}async function getConcepts(){if(!concepts)concepts=await data.loadConcepts();return concepts;}async function getTerms(l){if(!termsCache.has(l))termsCache.set(l,await data.loadTerms(l));return termsCache.get(l);}async function getLessons(l){if(!lessonsCache.has(l))lessonsCache.set(l,await data.loadLessons(l).catch(()=>[]));return lessonsCache.get(l);}async function getAlphabets(){if(!alphabets)alphabets=await data.loadAlphabets().catch(()=>({}));return alphabets;}
 function pair(){const s=store.getState(),langs=manifest?.languages??[],src=s.lastPair?.src&&langs.includes(s.lastPair.src)?s.lastPair.src:langs[0];let tgt=s.lastPair?.tgt&&langs.includes(s.lastPair.tgt)?s.lastPair.tgt:langs.find(x=>x!==src);if(tgt===src)tgt=langs.find(x=>x!==src)??tgt;return{src,tgt};}
@@ -8,7 +8,32 @@ function paintToggle(){const b=document.getElementById("translitToggle");if(!b)r
 function preferredIndex(rows){const out=new Map();for(const row of rows){const old=out.get(row.concept);if(!old||(row.review==="verified"&&old.review!=="verified"))out.set(row.concept,row);}return out;}
 function err(m){return page(t("common.error"),`<p class="muted">${esc(m)}</p>`);}
 function wireAudio(root){root.querySelectorAll("[data-speak]").forEach(b=>b.addEventListener("click",()=>speakText(b.dataset.speak,b.dataset.lang)));}
-async function render(){const app=document.getElementById("app"),r=parseHash(location.hash),translit=store.showTranslit();document.documentElement.lang=uiLang;document.documentElement.dir=isRtl(uiLang)?"rtl":"ltr";try{if(r.name==="home"){nav("home");app.innerHTML=renderHome({t});return;}await getManifest();const langs=manifest.languages;
+let ttsControlsReady=false,ttsLanguages=[];
+function refreshTtsVoices(){
+ const lang=document.getElementById("ttsLang")?.value,select=document.getElementById("ttsVoice"),status=document.getElementById("ttsVoiceStatus");
+ if(!lang||!select)return;
+ const voices=availableVoices(lang),saved=preferredVoiceURI(lang);
+ select.innerHTML='<option value="">Voz predeterminada del dispositivo</option>'+voices.map(v=>'<option value="'+esc(v.voiceURI)+'">'+esc(v.name+' · '+v.lang+(v.default?' · predeterminada':''))+'</option>').join("");
+ select.value=voices.some(v=>v.voiceURI===saved)?saved:"";
+ if(status)status.textContent=voices.length?voices.length+" voz/ voces disponibles para "+lang:"No hay voces instaladas para este idioma. Se usará la voz predeterminada del dispositivo.";
+}
+async function initTtsControls(langs){
+ const langSelect=document.getElementById("ttsLang"),voiceSelect=document.getElementById("ttsVoice"),rate=document.getElementById("ttsRate"),rateValue=document.getElementById("ttsRateValue"),preview=document.getElementById("ttsPreview");
+ if(!langSelect||!voiceSelect)return;
+ ttsLanguages=langs||[];
+ if(!langSelect.options.length)langSelect.innerHTML=ttsLanguages.map(l=>'<option value="'+esc(l)+'">'+esc(langLabel(l))+'</option>').join("");
+ const selected=pair().tgt;if(ttsLanguages.includes(selected))langSelect.value=selected;
+ if(!ttsControlsReady){
+  rate.value=String(preferredRate());rateValue.textContent=Number(rate.value).toFixed(2)+"×";
+  langSelect.addEventListener("change",()=>{refreshTtsVoices();});
+  voiceSelect.addEventListener("change",()=>setPreferredVoice(langSelect.value,voiceSelect.value));
+  rate.addEventListener("input",()=>{rateValue.textContent=Number(rate.value).toFixed(2)+"×";setPreferredRate(rate.value);});
+  preview.addEventListener("click",async()=>{const l=langSelect.value,rows=await getTerms(l).catch(()=>[]),sample=rows[0]?.term||({es:"Hola, ¿cómo estás?",en:"Hello, how are you?",fr:"Bonjour, comment allez-vous?",ja:"こんにちは",zh:"你好",hi:"नमस्ते",ur:"السلام علیکم",ar:"مرحباً"}[l]||"Hello");speakText(sample,l);});
+  ttsControlsReady=true;
+ }
+ await waitForVoices();refreshTtsVoices();
+}
+async function render(){const app=document.getElementById("app"),r=parseHash(location.hash),translit=store.showTranslit();document.documentElement.lang=uiLang;document.documentElement.dir=isRtl(uiLang)?"rtl":"ltr";try{if(r.name==="home"){nav("home");app.innerHTML=renderHome({t});return;}await getManifest();const langs=manifest.languages;initTtsControls(langs);
 if(r.name==="pick"){nav("pick");const{src,tgt}=pair(),ps=buildPair(await getConcepts(),await getTerms(src),await getTerms(tgt));app.innerHTML=renderPick({t,langs,src,tgt,mode:"study",domains:domainsOf(ps),domain:r.query.domain||""});wirePick(app);return;}
 if(r.name==="lessons"){nav("lessons");const{src,tgt}=pair(),lessons=await getLessons(tgt);if(r.param){const found=lessons.find(x=>x.id===r.param);if(!found){app.innerHTML=err("No se encontró la lección.");return;}const srcRows=await getTerms(src),tgtRows=await getTerms(tgt),srcIdx=preferredIndex(srcRows),tgtIdx=preferredIndex(tgtRows),lesson=structuredClone(found);lesson.dialogue=(lesson.dialogue||[]).map(line=>({...line,[src]:srcIdx.get(line.concept)?.term||"",sourceTranslit:srcIdx.get(line.concept)?.translit||""}));lesson.tables=(lesson.tables||[]).map(tb=>({...tb,title:src+" · "+tgt,columns:[src,tgt],rows:(lesson.concepts||[]).map(id=>[srcIdx.get(id)?.term||"",tgtIdx.get(id)?.term||""])}));lesson.exercises=(lesson.exercises||[]).map(ex=>({...ex,items:(ex.items||[]).map(item=>({...item,prompt:srcIdx.get(item.concept)?.term||item.prompt,promptTranslit:srcIdx.get(item.concept)?.translit||""}))}));app.innerHTML=renderLesson({t,lesson,uiLang,srcLang:src,translit});wireAudio(app);return;}app.innerHTML=renderLessonList({t,lessons,uiLang});return;}
 if(r.name==="alphabet"){nav("alphabet");const a=await getAlphabets();if(r.param){app.innerHTML=renderAlphabet({t,lang:r.param,alphabet:a[r.param],uiLang});mountAlphabet(app);}else app.innerHTML=renderAlphabetList({t,alphabets:a,uiLang});return;}
