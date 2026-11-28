@@ -1,0 +1,243 @@
+# NAIRA LINGUA 2.0 Implementation Plan
+
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+
+**Goal:** Deliver a fully static, quality-controlled 12-language learning corpus with reliable lessons, flashcards, SRS and writing-system practice.
+
+**Architecture:** Keep the existing vanilla JS/Python/JSON architecture. Treat `corpus/` as the source of truth and `data/` as deterministic compiled output; remove the active LM Studio review path and replace it with static editorial/review metadata and deterministic validators. Work incrementally so each subsystem can be tested independently.
+
+**Tech Stack:** Vanilla JavaScript ES Modules, Node built-in test runner, Python 3, pytest, JSON/JSONL, browser APIs (SpeechSynthesis, localStorage, service worker).
+
+**Spec:** `docs/superpowers/specs/2026-11-28-naira-lingua-static-learning-design.md`
+
+## Global Constraints
+
+- Preserve the 12 language codes: `de, en, es, fr, gl, hi, it, ja, pt, sw, ur, zh`.
+- Preserve stable concept IDs and the any-to-any language-pair architecture.
+- Do not require backend, external model endpoint, LM Studio or network service for runtime/build.
+- Preserve native script separately from transliteration, IPA and browser TTS.
+- Never overwrite verified corpus content with an unreviewed proposal.
+- Keep vanilla JS + ES Modules, Python and JSON; avoid framework migration.
+- Keep progress local-first and migrate storage explicitly if its schema changes.
+- No merge to `main` and no deployment without explicit owner approval.
+
+## Review Focus
+
+- Unicode-equivalent but byte-different answers (NFC/NFD): test normalization without stripping meaningful marks.
+- Similar-looking but semantically distinct terms and duplicated distractors: test concept and option uniqueness.
+- Urdu RTL text mixed with Latin transliteration: test logical text preservation and direction metadata.
+- Chinese tone marks and Japanese long-vowel/voicing distinctions: test that comparison does not erase phonemic distinctions.
+- Stale saved lesson/card progress after content revision: test content-version handling and safe migration.
+
+---
+
+## Workstream A — Static corpus and editorial quality
+
+### Task 1: Remove the active external-model review dependency
+
+**Files:**
+- Modify: `README.md`
+- Modify: `docs/AI_LINGUISTIC_REVIEW.md`
+- Modify: `docs/LINGUISTIC_REVIEW.md`
+- Modify: `docs/CHECKLIST_IMPROVEMENTS.md`
+- Remove or archive after reference search: `tools/ai_content_review.py`, `schemas/ai-review-proposal.schema.json` and related tests if present
+- Test: `tests/test_ai_content_review.py` (if present)
+
+**Interfaces:**
+- Produces: repository documentation and build workflow that make static corpus review the only supported workflow.
+- Preserve `tools/translit_audit.py` as a deterministic, read-only audit; it is not an AI service.
+
+- [ ] Search all tracked files for LM Studio, `NAIRA_LLM_`, `ai_content_review` and endpoint references.
+- [ ] Add/adjust tests proving the ordinary build, validation and static app do not import or call an external model.
+- [ ] Run the targeted tests and confirm they fail if a runtime/build dependency is introduced.
+- [ ] Remove active endpoint instructions and either remove the unused reviewer or clearly archive it outside supported commands; remove orphaned schema/tests only after checking references.
+- [ ] Update README and docs with the static editorial lifecycle: draft → needs_review → verified; proposals do not self-certify.
+- [ ] Run `python -m tools.check_all .`, `python -m pytest tests -q` and `node --test js/tests/*.test.js`.
+
+### Task 2: Formalize linguistic metadata and static quality validation
+
+**Files:**
+- Modify: `tools/validate.py`, `tools/quality.py`, `tools/translit_audit.py`
+- Modify: `schemas/multilingual-content.schema.json`
+- Modify: corpus rows only after schema and migration tests pass
+- Create: focused fixtures under `tests/fixtures/linguistic-quality/`
+- Test: `tests/test_validate.py`, `tests/test_quality.py`, `tests/test_translit_audit.py`
+
+**Interfaces:**
+- Define a reusable validation contract for term records; retain existing fields `concept`, `term`, `script`, `translit`, `ipa`, `review`.
+- Any new provenance fields must be optional initially and have documented allowed values.
+
+- [ ] Add failing tests for empty/placeholders, duplicate concept rows, invalid script metadata, missing readings for non-Latin scripts and unknown review states.
+- [ ] Add failing tests ensuring Latin-script terms do not require redundant transliteration and punctuation equality is not treated as a transliteration error.
+- [ ] Implement deterministic validators without fuzzy translation guesses.
+- [ ] Add explicit language/script policies for ja, zh, hi and ur; Chinese tone marks and Urdu RTL metadata must survive validation.
+- [ ] Generate a report of all existing corpus violations before modifying data.
+- [ ] Correct only confirmed, reviewable issues; preserve original values in provenance/audit records.
+- [ ] Rebuild and compare per-language datasets plus `data/multilingual-content.json`.
+
+### Task 3: Audit and complete static translations for 12 languages
+
+**Files:**
+- Modify: `corpus/concepts.jsonl` only when canonical concept ambiguity is confirmed
+- Modify: `corpus/languages/<lang>/terms.jsonl`
+- Modify: `docs/LINGUISTIC_REVIEW.md`
+- Create: `reports/static-review/` review batches and summary
+- Test: `tests/test_validate.py`, `tests/test_quality.py`
+
+**Interfaces:**
+- Input: stable concept IDs and existing per-language term records.
+- Output: complete, explicit static term records; no runtime translation function.
+- Do not accept changes solely because a literal or sibling-language translation looks similar.
+
+- [ ] Inventory missing, placeholder, duplicate and unverified terms by language and concept.
+- [ ] Build prioritized review batches; address high-frequency/core vocabulary and known Japanese/Chinese issues first.
+- [ ] Produce static translations and transliterations with separate fields; mark uncertain idioms/variants `needs_review`.
+- [ ] Add accepted alternatives only where linguistically valid and scoped to the relevant answer mode.
+- [ ] Review Galician vs Portuguese distinctly; review Urdu script separately from Arabic.
+- [ ] Validate every changed batch and record counts, IDs, and unresolved items.
+- [ ] Rebuild datasets and assert 12 languages and stable concept IDs remain intact.
+
+---
+
+## Workstream B — Lessons and pedagogical progression
+
+### Task 4: Define and validate a lesson curriculum contract
+
+**Files:**
+- Modify: `tools/validate_lessons.py`, `tools/build_lessons.py`
+- Modify: `docs/LESSON_EXERCISES.md`
+- Create: `schemas/lesson.schema.json` (if schema validation is not already available)
+- Test: `tests/test_validate_lessons.py`, new `tests/test_lesson_curriculum.py`
+
+**Interfaces:**
+- Lesson records retain `id`, `lang`, `unit`, `lesson`, `title`, `dialogue`, `tables`; optional pedagogy fields include objectives, explanation, prerequisites, vocabulary/concept references and exercises.
+- Exercise types remain `choice`, `typing`, `listening`, `matching`, `ordering`.
+
+- [ ] Add failing tests for missing prerequisites, unknown concept references, duplicate distractors, answer not in options and ambiguous/empty exercise keys.
+- [ ] Add tests for source/target/UI language separation and fallback when a target translation is missing.
+- [ ] Implement curriculum validation and explicit level/order metadata without breaking current lesson IDs.
+- [ ] Check all 240 existing lessons and produce a gap report before authoring.
+- [ ] Define a coherent sequence from beginner foundations to applied dialogue; prevent use of unintroduced grammar.
+- [ ] Run lesson validation and full tests.
+
+### Task 5: Prepare and review lesson content across all languages
+
+**Files:**
+- Modify: `corpus/languages/<lang>/lessons/*.json`
+- Modify: `tools/build_lessons.py` only for deterministic structure, not to fabricate missing translations
+- Test: `tests/test_validate_lessons.py`, new fixtures under `tests/fixtures/lessons/`
+
+**Interfaces:**
+- Lesson concept references resolve through stable IDs and selected language pair.
+- Localized titles/objectives/explanations are static corpus fields.
+- Dialogues and exercise answer keys must be linguistically reviewed; machine-generated scaffolding is not proof of correctness.
+
+- [ ] Audit every lesson for objectives, explanation, dialogue, vocabulary, exercises, feedback and level.
+- [ ] Prepare lesson content in staged batches, preserving current IDs unless the content version changes.
+- [ ] Localize lesson metadata statically for all 12 languages.
+- [ ] Add balanced exercise types and curated answer alternatives; avoid duplicate distractors and misleading listening prompts.
+- [ ] Check Japanese politeness/particles, Chinese tones/characters, Hindi Devanagari and Urdu Nastaliq/RTL in relevant lesson examples.
+- [ ] Validate all lesson files, rebuild datasets and report incomplete or uncertain lessons.
+
+---
+
+## Workstream C — Flashcards and spaced repetition
+
+### Task 6: Correct flashcard direction, reveal flow and language presentation
+
+**Files:**
+- Modify: `js/pairs.js`
+- Modify: `js/views/study.js`
+- Modify: `js/main.js` (study route and direction settings, only where needed)
+- Modify: `js/i18n.js`
+- Test: create `js/tests/study.test.js`; extend `js/tests/pairs.test.js`
+
+**Interfaces:**
+- Keep `buildPair(concepts, srcTerms, tgtTerms)` and its stable concept identity.
+- Add a pure card-direction selector that returns prompt and answer records without mutating source pairs.
+- Study state must distinguish `direction`, `revealed`, `showTransliteration` and `showPronunciation`.
+
+- [ ] Add failing tests for A→B and B→A prompt/answer selection.
+- [ ] Add tests proving target answer, transliteration and IPA are hidden before reveal.
+- [ ] Add tests for missing transliteration and for native-script answer priority in ja/zh/hi/ur.
+- [ ] Implement explicit reveal control; clicking audio or selecting a hint must not reveal the answer accidentally.
+- [ ] Add independent controls for native term, transliteration and pronunciation guidance.
+- [ ] Localize every new control label in all 12 UI languages.
+- [ ] Run Node tests and manual keyboard/touch checks.
+
+### Task 7: Improve answer checking, SRS semantics and persistence
+
+**Files:**
+- Modify: `js/store.js`
+- Modify: `js/views/study.js`
+- Create: `js/core/answer-normalization.js` (or extend an existing core utility if the codebase pattern favors it)
+- Test: `js/tests/srs.test.js`, new `js/tests/answer-normalization.test.js`, `js/tests/store.test.js`
+
+**Interfaces:**
+- Answer normalizer accepts `(value, language, policy)` and returns normalized text; it must not remove meaningful tone marks, vowel length or diacritics.
+- SRS rating API retains deterministic time injection for tests and stores due date, interval, ease, repetitions, last grade and content version.
+
+- [ ] Add failing tests for NFC/NFD equivalence, whitespace trimming and case handling where appropriate.
+- [ ] Add negative tests proving Chinese tone distinctions, Japanese long vowels and meaningful diacritics are not erased.
+- [ ] Add tests for explicit accepted alternatives; no generic fuzzy matching.
+- [ ] Define four user-facing grades and map them consistently to the existing internal SRS scale.
+- [ ] Add content-version handling so changed cards do not restore stale answers or silently reset schedules.
+- [ ] Test persistence, reload, due-card selection, failed recall and schedule evolution with fixed timestamps.
+- [ ] Verify backward compatibility or add a versioned migration for the existing `naira-lingua:progress:v1` namespace.
+
+---
+
+## Workstream D — Writing systems, QA and release readiness
+
+### Task 8: Complete guided writing-system practice
+
+**Files:**
+- Modify: `corpus/alphabets/<lang>.json`
+- Modify: `tools/validate_alphabets.py`
+- Modify: `js/views/alphabet.js`
+- Modify: `js/core/reading.js`
+- Test: `tests/test_validate_alphabets.py`, `js/tests/views-alphabet.test.js`
+
+**Interfaces:**
+- Keep alphabet catalogues as static content and preserve existing character/glyph IDs where present.
+- Add explicit writing-system type, script direction, learning order, reading and examples.
+- Chinese data describes characters and Pinyin, not an alphabet.
+
+- [ ] Add failing tests for duplicate glyphs, missing readings, invalid direction and invalid section ordering.
+- [ ] Complete Japanese kana coverage including dakuten, handakuten, yōon, sokuon and long vowels.
+- [ ] Expand Mandarin Pinyin initials, finals and four tones plus neutral tone where relevant.
+- [ ] Validate Devanagari vowels, consonants and matras; validate Urdu Nastaliq metadata, RTL and contextual forms.
+- [ ] Add identify, matching and no-hint recall practice in addition to reveal/next.
+- [ ] Test keyboard/touch operation and accessible labels.
+
+### Task 9: Full regression, accessibility and offline audit
+
+**Files:**
+- Modify: `docs/CHECKLIST_IMPROVEMENTS.md`
+- Modify: relevant UI/CSS/service-worker files only for verified defects
+- Test: existing JS/Python suites plus focused browser smoke tests
+
+- [ ] Run `node --test js/tests/*.test.js`.
+- [ ] Run `python -m pytest tests -q`.
+- [ ] Run `python -m tools.check_all .`.
+- [ ] Run a clean corpus build and confirm generated files are reproducible.
+- [ ] Smoke-test all 12 languages, both study directions, lessons, dictionary, alphabets and progress restoration.
+- [ ] Audit widths 320, 390, 768, 1024 and 1440 CSS px.
+- [ ] Audit keyboard navigation, focus, accessible names, contrast, RTL rendering and browser TTS fallback.
+- [ ] Test install/offline cache and refresh behavior after dataset version changes.
+- [ ] Record exact command outputs, counts, known limitations and remaining human linguistic review.
+- [ ] Keep changes on the feature branch; request explicit approval before PR merge or deployment.
+
+## Execution order and gates
+
+1. Tasks 1–3 establish the static editorial contract and content quality.
+2. Tasks 4–5 establish lesson data and pedagogical completeness.
+3. Tasks 6–7 implement and verify flashcards and SRS.
+4. Task 8 completes writing-system learning.
+5. Task 9 is the release gate.
+
+Each task uses TDD: add a focused failing test, run it to confirm the expected failure, implement the smallest change, rerun the test, then run the relevant full suite. Corpus edits are reviewed in small batches; no batch is accepted solely on automated checks.
+
+## Scope notes
+
+The corpus review and lesson authoring cover 12 languages and are a substantial editorial workload. Completion is measured by per-language/per-lesson audit reports, not by an arbitrary assertion that all translations are native-perfect. Any unresolved ambiguity remains visible as `needs_review`. No source corpus bulk rewrite is performed as part of this planning commit.
