@@ -105,3 +105,15 @@ def test_multilingual_schema_requires_script_and_non_latin_reading():
     assert {item["if"]["properties"]["lang"]["const"] for item in conditions} == {
         "ja", "zh", "hi", "ur"
     }
+
+
+def test_hindi_and_urdu_term_script_policies_are_explicit():
+    rows = [
+        {"concept": "c:hi", "lang": "hi", "term": "नमस्ते", "script": "devanagari",
+         "translit": "namaste", "source": "manual", "license": "CC-BY-SA-4.0",
+         "review": "needs_review"},
+        {"concept": "c:ur", "lang": "ur", "term": "سلام", "script": "arabic",
+         "translit": "salaam", "source": "manual", "license": "CC-BY-SA-4.0",
+         "review": "needs_review"},
+    ]
+    assert validate.validate_terms(rows, concept_ids={"c:hi", "c:ur"}) == []
