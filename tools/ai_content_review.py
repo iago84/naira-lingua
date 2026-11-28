@@ -2,8 +2,10 @@
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import os
+import subprocess
 import sys
 import urllib.error
 import urllib.request
@@ -189,6 +191,13 @@ def run(repo_dir: str | Path, *, kinds: set[str], langs: set[str] | None = None,
                 completed.add(json.loads(line).get("id"))
     todo = [item for item in items if item["id"] not in completed]
     counts = {"correct": 0, "minor_issue": 0, "major_issue": 0, "uncertain": 0}
+    try:
+        source_revision = subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=repo, capture_output=True,
+            text=True, timeout=5, check=True
+        ).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        source_revision = None
     with output_path.open("a", encoding="utf-8", newline="\n") as stream:
         for content_type in sorted({item["content_type"] for item in todo}):
             typed = [item for item in todo if item["content_type"] == content_type]
@@ -206,6 +215,8 @@ def run(repo_dir: str | Path, *, kinds: set[str], langs: set[str] | None = None,
                     review["reference_snapshot"] = original["reference"]
                     review["reviewer"] = "ai-assisted"
                     review["model"] = model
+                    review["reviewed_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+                    review["source_revision"] = source_revision
                     review["review_status"] = "proposal_only"
                     review["corpus_modified"] = False
                     stream.write(json.dumps(review, ensure_ascii=False) + "\n")
