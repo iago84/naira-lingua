@@ -37,3 +37,19 @@ test("lanza error si el recurso no existe", async () => {
   const ds = createDataSource(".", f);
   await assert.rejects(() => ds.loadTerms("xx"), /HTTP 404/);
 });
+
+test("carga y cachea el paquete unificado multilingüe", async () => {
+  const f = fakeFetch({
+    "./data/multilingual-content.json": {
+      schema_version: 1,
+      languages: ["es", "ja"],
+      translations: { "c:hello": { es: { term: "hola" }, ja: { term: "こんにちは" } } },
+    },
+  });
+  const ds = createDataSource(".", f);
+  const first = await ds.loadMultilingualContent();
+  const second = await ds.loadMultilingualContent();
+  assert.deepEqual(first, second);
+  assert.equal(first.translations["c:hello"].ja.term, "こんにちは");
+  assert.equal(f.calls.length, 1);
+});

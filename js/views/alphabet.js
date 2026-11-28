@@ -1,12 +1,13 @@
 // js/views/alphabet.js
-// Lecciones de escritura: listado de alfabetos y tabla interactiva por idioma.
-// Cada signo se puede pulsar para verlo en grande (lightbox accesible).
+// Lecciones de escritura: catálogo, referencia y práctica guiada por tarjetas.
 import { esc } from "../util.js";
 import { page } from "./common.js";
 import { toHash } from "../router.js";
 import { langLabel } from "../langs.js";
+import { speakText, isTtsSupported } from "../services/tts.js";
 
 function textFor(map, lang, fallback = "es") {
+  if (typeof map === "string") return map;
   if (!map) return "";
   return map[lang] ?? map[fallback] ?? Object.values(map)[0] ?? "";
 }
@@ -59,6 +60,24 @@ export function renderAlphabet({ t, lang, alphabet, uiLang }) {
   return page(textFor(alphabet.title, uiLang), `
     <a class="muted" href="${toHash("alphabet")}">← ${esc(t("alphabet.back"))}</a>
     <p>${esc(textFor(alphabet.intro, uiLang))}</p>
+    <section class="card alphabet-lesson" aria-labelledby="alphabetLessonTitle" lang="${esc(code)}">
+      <h2 id="alphabetLessonTitle">Lección guiada</h2>
+      <p class="muted">Aprende cada signo, descubre su lectura y practica su reconocimiento.</p>
+      <div id="alphabetStudy" aria-live="polite">
+        <p id="alphabetStudyStatus" class="muted">La práctica utiliza los signos y lecturas de las secciones de esta página.</p>
+        <div class="alphabet-study-card">
+          <div id="alphabetStudyGlyph" class="glyph-big" dir="${dir}">あ</div>
+          <p id="alphabetStudyReading" class="alphabet-study-reading" hidden></p>
+          <p id="alphabetStudySection" class="muted"></p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn" id="alphabetStudyStart">Comenzar práctica</button>
+          <button type="button" class="btn" id="alphabetStudyReveal" disabled>Mostrar lectura</button>
+          <button type="button" class="btn" id="alphabetStudyAudio" disabled aria-label="Escuchar signo">🔊</button>
+          <button type="button" class="btn" id="alphabetStudyNext" disabled>Siguiente</button>
+        </div>
+      </div>
+    </section>
     <p class="muted">${esc(t("alphabet.hint"))}</p>
     ${sections}
     <div id="glyphBox" class="glyph-box script-${script}" hidden>
@@ -67,25 +86,74 @@ export function renderAlphabet({ t, lang, alphabet, uiLang }) {
     </div>`);
 }
 
-export function mountAlphabet(root) {
+export function mountAlphabet(root, alphabet = null) {
   const box = root.querySelector("#glyphBox");
   const big = root.querySelector("#glyphBig");
-  if (!box || !big) return;
-  const onKey = (e) => { if (e.key === "Escape") close(); };
-  function open(ch) {
-    big.textContent = ch;
-    box.hidden = false;
-    document.addEventListener("keydown", onKey);
-    root.querySelector("#glyphClose")?.focus();
+  if (box && big) {
+    const onKey = (e) => { if (e.key === "Escape") close(); };
+    function open(ch) {
+      big.textContent = ch;
+      box.hidden = false;
+      document.addEventListener("keydown", onKey);
+      root.querySelector("#glyphClose")?.focus();
+    }
+    function close() {
+      box.hidden = true;
+      big.textContent = "";
+      document.removeEventListener("keydown", onKey);
+    }
+    root.querySelectorAll("[data-glyph]").forEach((btn) => {
+      btn.addEventListener("click", () => open(btn.dataset.glyph));
+    });
+    box.addEventListener("click", (e) => { if (e.target === box) close(); });
+    root.querySelector("#glyphClose")?.addEventListener("click", close);
   }
-  function close() {
-    box.hidden = true;
-    big.textContent = "";
-    document.removeEventListener("keydown", onKey);
-  }
-  root.querySelectorAll("[data-glyph]").forEach((btn) => {
-    btn.addEventListener("click", () => open(btn.dataset.glyph));
+
+  const study = root.querySelector("#alphabetStudy");
+  if (!study || !alphabet) return;
+  const deck = (alphabet.sections || []).flatMap((section) => {
+    const readingKey = (section.columns || []).find((column) => column.key !== "char")?.key;
+    return (section.items || []).filter((item) => item.char).map((item) => ({
+      glyph: String(item.char),
+      reading: readingKey ? String(item[readingKey] ?? "") : "",
+      note: textFor(item.note, "es"),
+      section: textFor(section.title, "es"),
+    }));
   });
-  box.addEventListener("click", (e) => { if (e.target === box) close(); });
-  root.querySelector("#glyphClose")?.addEventListener("click", close);
+  const start = root.querySelector("#alphabetStudyStart");
+  const reveal = root.querySelector("#alphabetStudyReveal");
+  const audio = root.querySelector("#alphabetStudyAudio");
+  const next = root.querySelector("#alphabetStudyNext");
+  const glyph = root.querySelector("#alphabetStudyGlyph");
+  const reading = root.querySelector("#alphabetStudyReading");
+  const sectionLabel = root.querySelector("#alphabetStudySection");
+  const status = root.querySelector("#alphabetStudyStatus");
+  if (!deck.length || !start || !reveal || !audio || !next || !glyph || !reading) return;
+  let index = 0;
+  let active = false;
+  function paint() {
+    const item = deck[index];
+    glyph.textContent = item.glyph;
+    reading.textContent = item.reading || item.note || "Lectura no disponible";
+    reading.hidden = true;
+    sectionLabel.textContent = item.section;
+    status.textContent = `Signo ${index + 1} de ${deck.length}`;
+    reveal.disabled = !active;
+    audio.disabled = !active || !isTtsSupported();
+    next.disabled = !active;
+  }
+  start.addEventListener("click", () => {
+    active = true;
+    index = 0;
+    start.textContent = "Reiniciar práctica";
+    paint();
+  });
+  reveal.addEventListener("click", () => { reading.hidden = false; });
+  audio.addEventListener("click", () => speakText(deck[index].glyph, alphabet.lang || ""));
+  next.addEventListener("click", () => {
+    index = (index + 1) % deck.length;
+    paint();
+    if (index === 0) status.textContent = `Vuelta completada · ${deck.length} signos. Puedes continuar practicando.`;
+  });
+  paint();
 }

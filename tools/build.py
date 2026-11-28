@@ -2,7 +2,7 @@
 from __future__ import annotations
 import datetime, os, subprocess, sys
 from pathlib import Path
-from . import common
+from . import common, build_multilingual_content
 
 
 def _build_timestamp(repo: Path) -> str:
@@ -58,8 +58,12 @@ def run(repo_dir) -> None:
                 "lessons": lesson_counts, "alphabets": sorted(alphabets)}
     common.write_json(repo / "data" / "manifest.json", manifest)
     common.write_json(repo / "data" / "concepts.json", concepts)
+    unified = build_multilingual_content.build(repo)
+    manifest["multilingual_content"] = "multilingual-content.json"
+    common.write_json(repo / "data" / "manifest.json", manifest)
     print(f"build ok: {len(concepts)} conceptos, idiomas={langs}, "
-          f"alfabetos={len(alphabets)}")
+          f"alfabetos={len(alphabets)}, lecciones={sum(lesson_counts.values())}, "
+          f"paquete multilingüe={unified['output']}")
 
 
 if __name__ == "__main__":

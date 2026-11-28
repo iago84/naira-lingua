@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28",
+  "generated_by": "GPT-6 multilingual semantic review",
+  "corpus_modified": false,
+  "proposals": [
+    {
+      "id": "concept:c:saludos-y-expresiones.seguro-por-supuesto",
+      "content_type": "concept",
+      "verdict": "major_issue",
+      "confidence": 0.99,
+      "source_snapshot": {
+        "id": "c:saludos-y-expresiones.seguro-por-supuesto",
+        "domain": "saludos-y-expresiones",
+        "gloss_es": "seguro / por supuesto"
+      },
+      "proposed_record": null,
+      "rationale": "The Spanish gloss merges at least two senses: seguro as 'certain/sure' and seguro as 'insurance' (and possibly 'safe'), plus por supuesto as 'of course'. This polysemy is already causing machine translations such as Japanese 保険・コース and Chinese 保险/当然. Do not patch each target language independently while the source concept remains ambiguous. Split this into separate canonical concepts, e.g. 'por supuesto / desde luego' (of course), 'estar seguro' (to be sure/certain), and 'seguro' (insurance) only if the latter belongs in the vocabulary curriculum.",
+      "recommended_action": "split_concept",
+      "review_status": "proposal_only"
+    },
+    {
+      "id": "concept:c:saludos-y-expresiones.si-respetuoso",
+      "content_type": "concept",
+      "verdict": "minor_issue",
+      "confidence": 0.96,
+      "source_snapshot": {
+        "id": "c:saludos-y-expresiones.si-respetuoso",
+        "gloss_es": "sí (respetuoso)"
+      },
+      "proposed_record": {
+        "id": "c:saludos-y-expresiones.si-respetuoso",
+        "domain": "saludos-y-expresiones",
+        "gloss_es": "respuesta afirmativa cortés",
+        "gloss_en": "polite affirmative response"
+      },
+      "rationale": "‘Respectful yes’ is not a stable lexical category in many languages. Describe the pragmatic function rather than implying a special honorific word exists everywhere. Preserve this concept ID for now; migrate to a new ID only with an explicit corpus migration.",
+      "recommended_action": "clarify_gloss",
+      "review_status": "proposal_only"
+    },
+    {
+      "id": "concept:c:saludos-y-expresiones.no-respetuoso",
+      "content_type": "concept",
+      "verdict": "minor_issue",
+      "confidence": 0.96,
+      "source_snapshot": {
+        "id": "c:saludos-y-expresiones.no-respetuoso",
+        "gloss_es": "no (respetuoso)"
+      },
+      "proposed_record": {
+        "id": "c:saludos-y-expresiones.no-respetuoso",
+        "domain": "saludos-y-expresiones",
+        "gloss_es": "respuesta negativa cortés",
+        "gloss_en": "polite negative response"
+      },
+      "rationale": "A polite negative is often expressed by a phrase, softener or context-specific construction, not a special form of the word ‘no’. The new gloss lets each language provide a natural response instead of a forced literal equivalent.",
+      "recommended_action": "clarify_gloss",
+      "review_status": "proposal_only"
+    }
+  ]
+}
