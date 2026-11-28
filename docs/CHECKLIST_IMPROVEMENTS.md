@@ -76,3 +76,5 @@ Los informes y propuestas históricos que existan en `reports/ai-review/` se con
 - [x] **TASK-3 parcial — lote 06** Numeral 100 en japonés y chino corregido con auditoría y estado `needs_review`; CI y regeneración de datos correctos.
 
 - [x] **TASK-3 parcial — lote 07** 37 saludos europeos (de/en/fr/gl/it/pt) revisados, auditados y marcados `needs_review`.
+
+- [x] **TASK-3 parcial — lote 08** Tres observaciones de sw/ur registradas sin modificar registros `verified`; propuestas separadas para revisión humana.
