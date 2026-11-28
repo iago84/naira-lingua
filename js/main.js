@@ -12,6 +12,7 @@ let ttsControlsReady=false,ttsLanguages=[];
 function refreshTtsVoices(){
  const lang=document.getElementById("ttsLang")?.value,select=document.getElementById("ttsVoice"),status=document.getElementById("ttsVoiceStatus");
  if(!lang||!select)return;
+ if(!isTtsSupported()){if(status)status.textContent="Este navegador no ofrece síntesis de voz. Prueba con otro navegador o instala voces del sistema.";return;}
  const voices=availableVoices(lang),saved=preferredVoiceURI(lang);
  select.innerHTML='<option value="">Voz predeterminada del dispositivo</option>'+voices.map(v=>'<option value="'+esc(v.voiceURI)+'">'+esc(v.name+' · '+v.lang+(v.default?' · predeterminada':''))+'</option>').join("");
  select.value=voices.some(v=>v.voiceURI===saved)?saved:"";
