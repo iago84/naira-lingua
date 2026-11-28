@@ -33,6 +33,7 @@ Los estados describen la procedencia/revisión registrada en el corpus; `verifie
 | 01 — Saludos y expresiones | 13 ja + 15 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-01-core-greetings.jsonl) · [Resumen](batch-01-core-greetings.md) |
 | 02 — Números 12–39 | 28 ja + 28 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-02-numbers-12-39.jsonl) · [Resumen](batch-02-numbers-12-39.md) |
 | 03 — Números 40–59 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-03-numbers-40-59.jsonl) · [Resumen](batch-03-numbers-40-59.md) |
+| 04 — Números 60–79 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-04-numbers-60-79.jsonl) · [Resumen](batch-04-numbers-60-79.md) |
 
 **Cobertura acumulada de lotes 01–03:** 124 propuestas ja/zh; 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur.
 
