@@ -144,6 +144,18 @@ def _call_model(items: list[dict], *, base_url: str, model: str,
         raise ValueError("LLM response is not the expected JSON reviews object") from exc
     if not isinstance(reviews, list):
         raise ValueError("LLM response 'reviews' must be an array")
+    for review in reviews:
+        if not isinstance(review, dict):
+            raise ValueError("Each review must be a JSON object")
+        if review.get("verdict") not in {"correct", "minor_issue", "major_issue", "uncertain"}:
+            raise ValueError(f"Invalid verdict for {review.get('id')}")
+        confidence = review.get("confidence")
+        if not isinstance(confidence, (int, float)) or not 0 <= confidence <= 1:
+            raise ValueError(f"Invalid confidence for {review.get('id')}")
+        if not isinstance(review.get("issues"), list):
+            raise ValueError(f"Invalid issues list for {review.get('id')}")
+        if review.get("proposed_record") is not None and not isinstance(review["proposed_record"], dict):
+            raise ValueError(f"Invalid proposed_record for {review.get('id')}")
     expected = {item["id"] for item in items}
     actual = {review.get("id") for review in reviews if isinstance(review, dict)}
     if expected != actual:
@@ -178,20 +190,29 @@ def run(repo_dir: str | Path, *, kinds: set[str], langs: set[str] | None = None,
     todo = [item for item in items if item["id"] not in completed]
     counts = {"correct": 0, "minor_issue": 0, "major_issue": 0, "uncertain": 0}
     with output_path.open("a", encoding="utf-8", newline="\n") as stream:
-        for offset in range(0, len(todo), batch_size):
-            batch = todo[offset:offset + batch_size]
-            reviews = _call_model(batch, base_url=base_url, model=model,
-                                  api_key=api_key, timeout=timeout)
-            for review in reviews:
-                review["reviewer"] = "ai-assisted"
-                review["model"] = model
-                review["review_status"] = "proposal_only"
-                review["corpus_modified"] = False
-                stream.write(json.dumps(review, ensure_ascii=False) + "\n")
-                verdict = review.get("verdict")
-                if verdict in counts:
-                    counts[verdict] += 1
-            stream.flush()
+        for content_type in sorted({item["content_type"] for item in todo}):
+            typed = [item for item in todo if item["content_type"] == content_type]
+            effective_batch = batch_size if content_type == "term" else 1
+            for offset in range(0, len(typed), effective_batch):
+                batch = typed[offset:offset + effective_batch]
+                reviews = _call_model(batch, base_url=base_url, model=model,
+                                      api_key=api_key, timeout=timeout)
+                snapshots = {item["id"]: item for item in batch}
+                for review in reviews:
+                    original = snapshots[review["id"]]
+                    review["content_type"] = original["content_type"]
+                    review["lang"] = original["lang"]
+                    review["input_snapshot"] = original["current"]
+                    review["reference_snapshot"] = original["reference"]
+                    review["reviewer"] = "ai-assisted"
+                    review["model"] = model
+                    review["review_status"] = "proposal_only"
+                    review["corpus_modified"] = False
+                    stream.write(json.dumps(review, ensure_ascii=False) + "\n")
+                    verdict = review.get("verdict")
+                    if verdict in counts:
+                        counts[verdict] += 1
+                stream.flush()
     return {
         "selected": len(items),
         "already_reviewed": len(completed),
