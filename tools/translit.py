@@ -2,15 +2,23 @@
 
 Rellena dos campos del schema de términos:
 
-* ``translit`` — romanización legible para quien no lee el alfabeto:
-  rōmaji (Hepburn) para japonés y pinyin con tonos para chino. Los idiomas que
-  ya traen transliteración curada (``hi``, ``ur``) no se tocan.
+* ``translit`` — romanización legible para quien no lee el alfabeto: rōmaji
+  (Hepburn) para japonés, pinyin con tonos para chino, y tablas sin dependencias
+  para cirílico y griego. Los idiomas que ya traen transliteración curada
+  (``hi``, ``ur``) no se tocan.
 * ``script`` — familia de escritura del idioma (``latin``, ``devanagari``,
-  ``arabic``, ``japanese``, ``han``), útil para elegir fuente y dirección.
+  ``arabic``, ``japanese``, ``han``, ``cyrillic``, ``greek``), útil para elegir
+  fuente y dirección.
 
-Es idempotente: sólo rellena ``translit`` vacío en los idiomas que lo necesitan
-y fija ``script`` si falta o difiere. Por defecto **no escribe** (dry-run);
-hay que pasar ``--apply``.
+El **script se toma del alfabeto** (``corpus/alphabets/<lang>.json``): el alta de
+un idioma nuevo no requiere tocar este módulo mientras exista su alfabeto, y los
+scripts romanizables se descubren por sí solos. ``SCRIPT_BY_LANG`` queda sólo
+como respaldo cuando no hay fichero de alfabeto.
+
+Es idempotente: sólo rellena ``translit`` en los scripts con proveedor (donde el
+valor se recalcula siempre, así que reejecutar nunca deja valores obsoletos) y
+fija ``script`` si falta o difiere. Por defecto **no escribe** (dry-run); hay que
+pasar ``--apply``.
 
 Uso::
 
@@ -22,14 +30,31 @@ import sys
 from pathlib import Path
 from . import common
 
+# Respaldo si un idioma no tiene fichero de alfabeto. El alfabeto manda.
 SCRIPT_BY_LANG = {
     "es": "latin", "en": "latin", "fr": "latin", "it": "latin",
     "pt": "latin", "de": "latin", "gl": "latin", "sw": "latin",
     "hi": "devanagari", "ur": "arabic", "ja": "japanese", "zh": "han",
 }
 
-# Idiomas cuya transliteración se genera aquí (el resto ya viene curada).
-GENERATED = ("ja", "zh")
+# Tablas sin dependencias para los scripts romanizables más comunes. Añadir un
+# script nuevo es añadir su tabla aquí (o su proveedor en ``PROVIDERS``).
+CYRILLIC = {
+    "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "yo",
+    "ж": "zh", "з": "z", "и": "i", "й": "y", "к": "k", "л": "l", "м": "m",
+    "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u",
+    "ф": "f", "х": "kh", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "shch",
+    "ъ": "", "ы": "y", "ь": "", "э": "e", "ю": "yu", "я": "ya",
+    "і": "i", "ї": "yi", "є": "ye", "ґ": "g", "ў": "u",
+}
+GREEK = {
+    "α": "a", "β": "v", "γ": "g", "δ": "d", "ε": "e", "ζ": "z", "η": "i",
+    "θ": "th", "ι": "i", "κ": "k", "λ": "l", "μ": "m", "ν": "n", "ξ": "x",
+    "ο": "o", "π": "p", "ρ": "r", "σ": "s", "ς": "s", "τ": "t", "υ": "y",
+    "φ": "f", "χ": "ch", "ψ": "ps", "ω": "o",
+    "ά": "a", "έ": "e", "ή": "i", "ί": "i", "ό": "o", "ύ": "y", "ώ": "o",
+    "ϊ": "i", "ϋ": "y", "ΐ": "i", "ΰ": "y",
+}
 
 _ja = None
 _zh = None
@@ -59,29 +84,56 @@ def pinyin(term: str) -> str:
     return " ".join(lazy(term, style=style))
 
 
-def transliterate(term: str, lang: str) -> str:
-    if lang == "ja":
-        return romaji(term)
-    if lang == "zh":
-        return pinyin(term)
-    return ""
+def table_translit(term: str, table: dict[str, str]) -> str:
+    """Romaniza carácter a carácter con una tabla, preservando mayúsculas."""
+    out = []
+    for ch in term:
+        low = ch.lower()
+        if low in table:
+            val = table[low]
+            out.append(val.capitalize() if ch.isupper() and val else val)
+        else:
+            out.append(ch)
+    return "".join(out)
 
 
-def apply_lang(rows, lang):
+# Script → proveedor de romanización. Sólo estos scripts se recalculan siempre;
+# el resto (devanagari, arabic, latin) llega curado o no necesita translit.
+PROVIDERS = {
+    "japanese": romaji,
+    "han": pinyin,
+    "cyrillic": lambda t: table_translit(t, CYRILLIC),
+    "greek": lambda t: table_translit(t, GREEK),
+}
+
+
+def transliterate(term: str, lang: str, script: str | None = None) -> str:
+    script = script or SCRIPT_BY_LANG.get(lang, "")
+    provider = PROVIDERS.get(script)
+    if not provider:
+        return ""
+    try:
+        return provider(str(term or ""))
+    except Exception:
+        return ""
+
+
+def apply_lang(rows, lang, script=None):
     """Devuelve ``(filas_nuevas, n_cambiadas)`` sin escribir nada.
 
-    En los idiomas generados (``ja``/``zh``) el campo ``translit`` se recalcula
-    siempre desde el término, así que reejecutar nunca deja valores obsoletos.
+    En los scripts con proveedor el campo ``translit`` se recalcula siempre desde
+    el término, así que reejecutar nunca deja valores obsoletos.
     """
+    script = script or SCRIPT_BY_LANG.get(lang)
+    generates = script in PROVIDERS
     changed = 0
     out = []
     for r in rows:
         row = dict(r)
-        script = SCRIPT_BY_LANG.get(lang)
         if script and row.get("script") != script:
             row["script"] = script
-        if lang in GENERATED:
-            value = transliterate(str(row.get("term") or ""), lang)
+        if generates:
+            value = transliterate(str(row.get("term") or ""), lang, script)
             if value and row.get("translit") != value:
                 row["translit"] = value
         if row != r:
@@ -90,22 +142,52 @@ def apply_lang(rows, lang):
     return out, changed
 
 
+def scripts_from_alphabets(repo) -> dict:
+    """Mapa ``lang -> script`` leyendo ``corpus/alphabets/<lang>.json``."""
+    adir = Path(repo) / "corpus" / "alphabets"
+    mapping = {}
+    if adir.exists():
+        for fp in sorted(adir.glob("*.json")):
+            obj = common.read_json(fp, default={}) or {}
+            if obj.get("script"):
+                mapping[fp.stem] = obj["script"]
+    return mapping
+
+
+def coverage(rows, script) -> tuple[int, int]:
+    """``(con_proveedor, sin_translit)`` para un idioma no latino."""
+    if script in ("latin", ""):
+        return 0, 0
+    missing = sum(1 for r in rows if not r.get("translit"))
+    return len(rows) - missing, missing
+
+
 def run(repo_dir, apply: bool = False, langs=None) -> int:
     repo = Path(repo_dir)
     langs_dir = repo / "corpus" / "languages"
+    smap = scripts_from_alphabets(repo)
     langs = langs or sorted(p.name for p in langs_dir.iterdir() if p.is_dir())
     total = 0
+    gaps: list[str] = []
     for lg in langs:
         path = langs_dir / lg / "terms.jsonl"
         rows = common.read_jsonl(path)
         if not rows:
             continue
-        out, changed = apply_lang(rows, lg)
+        script = smap.get(lg) or SCRIPT_BY_LANG.get(lg, "")
+        out, changed = apply_lang(rows, lg, script)
         total += changed
-        print(f"{lg}: {changed} filas ({'escrito' if apply else 'en seco'})")
+        ready, missing = coverage(out, script)
+        print(f"{lg}: {changed} filas ({'escrito' if apply else 'en seco'})"
+              + (f" | translit {ready}/{ready + missing}" if script not in
+                 ("latin", "") else ""))
+        if missing:
+            gaps.append(f"{lg} ({missing} sin translit)")
         if apply and changed:
             common.write_jsonl(path, out)
     print(f"total: {total} filas {'escritas' if apply else 'por escribir'}")
+    if gaps:
+        print("AVISO cobertura de transliteración pendiente:", ", ".join(gaps))
     return 0
 
 
