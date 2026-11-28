@@ -1,96 +1,58 @@
 # NAIRA LINGUA — Improvements checklist
 
-**Branch baseline:** `feat/lingua-core-pronunciation-v2`  
-**Baseline commit:** `a553c9c42cee970add152a74e6825f79b68dde45`  
-**Scope:** linguistic quality, lesson system, alphabet learning, pronunciation, accessibility and release validation.
+**Scope:** linguistic quality, lesson system, writing-system learning, pronunciation, accessibility and release validation.
 
-> This checklist is an implementation backlog, not a claim that the items are already fixed. Corpus edits require review; generated or machine-imported readings must never be marked verified automatically.
+> Este checklist es un backlog de implementación, no una afirmación de que todo esté resuelto. Las ediciones del corpus requieren revisión; ninguna lectura generada o importada se marca como verificada automáticamente.
 
-## P0 — Content integrity and learning correctness
+## Bloque A — Corpus estático y calidad editorial
 
-- [x] **LING-001 (parcial)** AI review queue with language, issue, concept, input snapshot, proposal, model, confidence, rationale and timestamp. Decision/acceptance UI remains pending.
-- [ ] **LING-002** Add a proposal workflow (accept/reject/edit) that writes only after explicit human approval.
-- [ ] **LING-003** Preserve verified corpus rows and source/license metadata; make edits atomic and auditable.
-- [ ] **LING-004** Add placeholder detection for values such as `?`, `??`, empty terms and punctuation-only strings. Do not treat punctuation equality as a transliteration error.
-- [ ] **LING-005** Review Japanese source translations semantically, not only their rōmaji. Initial examples include the concepts `como-estas`, `como-esta-usted` and `bienvenido-a`, whose current Japanese terms appear semantically incorrect or contextually mismatched.
-- [ ] **LING-006** Review Mandarin translations for semantic fit, simplified/traditional script policy, punctuation and tone-marked Hanyu Pinyin.
-- [ ] **LING-007** Add language-specific linguistic checks and regression fixtures; the AI prompt now covers Japanese, Mandarin, Hindi, Urdu, Galician, Portuguese and other corpus languages, but systematic review runs and fixtures remain pending.
-- [x] **LING-008 (AI proposals)** Record source revision, review timestamp, model ID and input snapshots in AI review output. The original transliteration audit exports still need equivalent metadata.
+- [x] **A-001** Eliminar el revisor de modelos externos del flujo soportado y documentar el proceso editorial estático.
+- [x] **A-002** Mantener la auditoría de transliteraciones como herramienta determinista y de solo lectura.
+- [ ] **A-003** Formalizar metadatos editoriales y validación lingüística por idioma.
+- [ ] **A-004** Inventariar términos ausentes, placeholders, duplicados y estados de revisión en los 12 idiomas.
+- [ ] **A-005** Revisar lotes lingüísticos priorizados; no sobrescribir registros verificados sin revisión.
+- [ ] **A-006** Reconstruir datasets y comprobar IDs conceptuales y compatibilidad.
 
-## P1 — Lessons: structure, content and pedagogy\n\n- [x] **CONTENT-001** Add a unified multilingual JSON build containing concepts, all available term translations, lessons and alphabets; preserve per-language JSON files.\n- [x] **CONTENT-002** Add a read-only AI reviewer for concepts, terms, lessons and alphabets, with confidence, explanations, source snapshots, model/revision metadata and resumable JSONL proposals.\n- [ ] **CONTENT-003** Add a controlled proposal acceptance/rejection interface and atomic corpus patching.\n- [ ] **CONTENT-004** Run and reconcile the AI review across all 12 languages; model endpoint and runtime capacity must be configured.\n- [ ] **CONTENT-005** Fill missing localized lesson titles, objectives, explanations and alphabet labels from AI proposals and validate the resulting translations.
+## Bloque B — Lecciones y progresión pedagógica
 
-- [ ] **LESSON-001** Add a dedicated alphabet/writing-system learning lesson for every language with a defined writing system.
-- [x] **LESSON-002 (base)** Structure lessons into objectives, explanation, dialogue/examples, vocabulary tables and practice, with an explicit completion state. Recall and mastery criteria remain pending.
-- [x] **LESSON-003 (motor)** Add renderer and answer validation for choice, typing, listening, matching and ordering. The existing corpus still needs authored exercises of each type and linguistic review before those activities are considered content-complete.
-- [ ] **LESSON-004** Ensure distractors are unique and semantically plausible; avoid duplicate answer terms and ambiguous questions.
-- [ ] **LESSON-005** Validate that lesson concepts exist in both selected languages and show a useful fallback when a translation is missing.
-- [ ] **LESSON-006** Fix lesson language presentation: UI language, source language and target language must be distinct and consistently labelled.
-- [ ] **LESSON-007** Preserve correct source/target direction when switching language pairs; never silently display an unrelated fallback translation.
-- [x] **LESSON-008** Persist answered questions, selected answers, score and completion per lesson and source/target language pair; restore state on revisit.
-- [ ] **LESSON-009** Expand tests for lesson routes, empty lessons, missing translations, RTL content, audio and exercises.
+- [ ] **B-001** Definir y validar contrato curricular, prerrequisitos y referencias de conceptos.
+- [ ] **B-002** Auditar las 240 lecciones existentes antes de ampliar o regenerar contenido.
+- [ ] **B-003** Completar objetivos, explicaciones, diálogos, vocabulario, ejercicios y feedback.
+- [ ] **B-004** Localizar estáticamente metadatos de lección para los 12 idiomas.
+- [ ] **B-005** Validar claves, distractores, alternativas y progresión gramatical.
 
-## P1 — Alphabet / writing-system course
+## Bloque C — Flashcards y repetición espaciada
 
-- [x] **ALPHA-001** Turn the alphabet catalogue into a guided lesson, not only a static reference table.
-- [ ] **ALPHA-002** Add sections, learning order, examples, pronunciation audio and short explanations.
-- [ ] **ALPHA-003** Add full practice mode: current guided flashcard reveal/next flow is implemented; identify-sound quiz, matching pairs and no-hint recall remain pending.
-- [ ] **ALPHA-004** Cover complete basic sets and common combinations: Latin diacritics, Japanese hiragana/katakana (dakuten, handakuten, yōon, sokuon and long vowels), Devanagari, Urdu/Arabic-derived script and Chinese Pinyin initials/finals/tones.
-- [ ] **ALPHA-005** Explain writing-system differences accurately: Chinese uses characters and Pinyin, not an alphabet; Japanese uses kana and kanji.
-- [ ] **ALPHA-006** Support RTL layout and correct shaping for Urdu and Arabic-derived scripts.
-- [ ] **ALPHA-007** Add keyboard/touch navigation, focus management and accessible labels for glyph cards.
-- [ ] **ALPHA-008** Add validator tests for duplicate glyphs, missing readings, invalid sections and script metadata.
+- [ ] **C-001** Corregir dirección A→B y B→A sin mutar los pares fuente.
+- [ ] **C-002** Ocultar respuesta, transliteración e IPA hasta que el usuario solicite revelado o pista.
+- [ ] **C-003** Mantener controles independientes para escritura nativa, transliteración y pronunciación.
+- [ ] **C-004** Normalizar Unicode sin eliminar tonos, vocales largas ni diacríticos significativos.
+- [ ] **C-005** Verificar alternativas aceptadas, cuatro grados de recuerdo y evolución SRS.
+- [ ] **C-006** Versionar contenido y migrar progreso local sin pérdida silenciosa.
 
-## P1 — Pronunciation and TTS
+## Bloque D — Escrituras, QA y preparación de entrega
 
-- [ ] **TTS-001** Keep voice selection per language and persist rate/preferences safely.
-- [ ] **TTS-002** Provide clear fallback and error states when no suitable system voice is installed.
-- [ ] **TTS-003** Test Japanese, Mandarin, Hindi, Urdu and RTL language voice selection on supported browsers.
-- [ ] **TTS-004** Distinguish romanization from pronunciation guidance; never label browser TTS output as verified native pronunciation.
+- [ ] **D-001** Completar práctica guiada de kana, Pinyin/tonos, Devanagari y urdu RTL.
+- [ ] **D-002** Validar orden de aprendizaje, lecturas, ejemplos y metadatos de escritura.
+- [ ] **D-003** Ejecutar suites JS y Python y validación integral.
+- [ ] **D-004** Comprobar build reproducible y sincronización corpus/datasets.
+- [ ] **D-005** Probar los 12 idiomas, ambas direcciones, lecciones, diccionario y restauración del progreso.
+- [ ] **D-006** Auditar responsive, teclado, accesibilidad, RTL, TTS y funcionamiento offline.
 
-## P2 — UX, accessibility and quality
+## Política editorial y de cambios
 
-- [ ] **UX-001** Add lesson and alphabet loading, empty, error and completion states.
-- [ ] **UX-002** Validate mobile layouts at 320, 390, 768, 1024 and 1440 CSS px.
-- [ ] **UX-003** Validate keyboard navigation, focus visibility, semantic headings, contrast and screen-reader labels.
-- [ ] **UX-004** Ensure tables reflow or scroll accessibly on narrow screens.
-- [ ] **UX-005** Add visual regression coverage for lessons and alphabet screens.
+1. El corpus versionado es la fuente de verdad; `data/` es salida compilada.
+2. Los estados editoriales son `draft`, `needs_review` y `verified`.
+3. Una propuesta asistida por IA no equivale a revisión de hablante nativo.
+4. Mantener propuestas históricas separadas de contenido aceptado.
+5. Preservar IDs, atribución, licencia y metadatos no relacionados.
+6. Registrar lotes revisados, conteos, IDs, incidencias y commit de origen.
+7. No fusionar a `main` ni desplegar sin autorización explícita.
 
-## P0 — Verification and release gates
+## Evidencia de ejecución
 
-- [ ] **QA-001** Run `python -m tools.translit_audit corpus --format csv --output reports/transliteration-review.csv`.
-- [ ] **QA-002** Run `python -m tools.translit_audit corpus --format json --output reports/transliteration-review.json`.
-- [ ] **QA-003** Run the Japanese/Chinese CSV export and inspect 30 examples per language.
-- [ ] **QA-004** Run `python -m tools.check_all .`, `python -m pytest tests -q` and `node --test js/tests/*.test.js`.
-- [ ] **QA-005** Rebuild datasets and verify source corpus / compiled data consistency.
-- [x] **QA-006** Verify the latest PR CI run is green before marking this block complete (run 46194273521, JavaScript + Python + corpus validation all passed after the extended exercise changes).
-- [ ] **QA-007** Keep PR draft; no merge or deployment without explicit authorization.
+- [x] **TASK-1 código/documentación** Retirado el revisor externo y sustituido por flujo editorial estático.
+- [ ] **TASK-1 CI** Ejecutar y verificar suites Python, JavaScript y validación de corpus después de los cambios.
+- [ ] **TASK-1 cierre** Revisar referencias residuales y documentar el resultado de CI.
 
-## Baseline findings (2026-11-28)
-
-- Current branch contains 12 language term files with 2,035 rows each (24,420 rows total).
-- Audit logic over the current branch snapshot: 4,005 diagnostic records across all languages; 4,001 are pending human review and 4 are `same-as-source` placeholder-like values. No missing-reading or script-mismatch records were found.
-- Japanese and Chinese together: 4,004 diagnostic records (2,003 Japanese; 2,001 Chinese). These counts are review workload, not a count of confirmed errors.
-- The alphabet catalogue currently has 12 files. Japanese has hiragana, katakana and a small voiced-mark sample; Chinese has Pinyin initials, finals and tones. Both are reference tables rather than a complete guided course.
-- The current lesson renderer displays dialogue, tables and multiple-choice exercises. The lesson generator's authored title/objective/explanation scaffolding is Spanish/English unless a translation engine is supplied.
-- A file named `checklist improvements` was not present in the repository tree on `main` or the current feature branch; this document establishes the tracked checklist going forward.
-
-## Implemented in this branch\n\n- Generated and committed the full CSV/JSON audit reports and the Japanese/Chinese CSV review queue. The audit was executed against the exact branch corpus snapshot; the shell CLI itself could not be launched in the isolated execution container.\n- Added guided alphabet flashcard practice with reveal, next-card and speech controls.\n- Made lesson multiple-choice questions interactive, hiding the correct answer until selection and showing feedback/score.\n- Latest CI run 46191523894 passed JavaScript tests, Python tests and corpus validation.\n\n## Change policy
-
-1. Never modify a corpus row merely to clear an audit warning.
-2. Keep proposed corrections separate from accepted corrections.
-3. Require explicit human approval for each corpus write or an explicitly approved reviewed batch.
-4. Preserve concept IDs, source attribution, licensing and unrelated metadata.
-5. Update this checklist with commit/test evidence as each task is completed.
-\n\n## New implementation notes\n\n- Unified content export: `data/multilingual-content.json`; generated by `tools/build_multilingual_content.py` during the normal build.\n- AI review runner: `python -m tools.ai_content_review . --types terms,lessons,alphabets`. It requires an OpenAI-compatible multilingual model endpoint and never mutates source content.\n- Initial Japanese AI proposals are in `reports/ai-review/initial-ja-proposals.json`; they are proposals only and have not been applied to the corpus.\n
-- Initial GPT-6 proposal batches: `reports/ai-review/initial-ja-proposals.json`, `reports/ai-review/initial-multilingual-proposals.json` (21 suggestions across Galician, German, French, Italian, Portuguese, English, Japanese and Chinese), and `reports/ai-review/initial-concept-proposals.json`.
-- The lesson view now shows learning objectives and a staged learning sequence; exercise answers and completion persist locally per language pair.
-- The AI reviewer is configured to fill missing lesson and alphabet localization maps across all 12 corpus languages, while preserving existing translations.
-
-
-## Implementation update — 2026-11-28
-
-- Added five exercise modes to the lesson renderer: multiple choice, free-text typing, listening with browser speech synthesis when available, pair matching and sequence ordering.
-- Added answer validation, feedback, disabled-after-submit behavior and reuse of the existing per-language-pair lesson progress store.
-- Preserved transliteration rendering for multiple-choice options and exercise prompts.
-- Added responsive styling and rendering regression coverage for all new exercise modes.
-- Scope limitation: existing lesson JSON has not been bulk-converted to the new types. New exercise content must explicitly declare `type` and the documented fields (`answer`/`answers`, `audioText`, `pairs`, `tokens`/`order`). No claim of native-speaker review or corpus translation verification is made.
+Los informes y propuestas históricos que existan en `reports/ai-review/` se conservan como archivo de auditoría; no son fuente de verdad, no se consumen en el build y no forman parte del flujo editorial vigente.
