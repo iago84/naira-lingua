@@ -19,7 +19,7 @@ These are separate concepts:
 The corpus includes Urdu in an Arabic-derived script. It does not yet include Arabic (ar). Do not label Urdu readings as Arabic transliteration.
 
 ## TTS
-The first adapter uses browser Web Speech API. It is free and needs no key, but voice quality and availability depend on browser/OS. Offline speech works only when a local voice is installed. Voice discovery and per-language preferred voice storage are exposed by the adapter.
+The first adapter uses browser Web Speech API. It is free and needs no key, but voice quality and availability depend on browser/OS. Offline speech works only when a local voice is installed. The pronunciation panel lets learners select the language and an installed voice, save a preferred voice per language, adjust speech rate (0.65×–1.2×), and preview the selected language. Preferences are stored locally in the browser. If no matching voice exists, the browser default is used; this fallback is surfaced in the panel. Voice lists refresh when the browser reports newly loaded voices.
 
 Future options include recorded native-speaker audio or a self-hosted Piper service. Remote providers must be opt-in, disclose where text is sent and never expose provider secrets in frontend code.
 
