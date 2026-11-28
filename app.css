@@ -100,3 +100,13 @@ th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
 .lesson-objectives{padding-inline-start:1.4rem;line-height:1.8}
 .lesson-completion{font-weight:700;min-height:1.5em}
 .lesson-stage[data-lesson-stage="objectives"]{padding:14px 18px;border-inline-start:3px solid var(--accent,#64748b);background:var(--surface-2,rgba(127,127,127,.06));border-radius:8px}
+
+
+.lesson-input-label{display:grid;gap:6px;max-width:520px;margin:12px 0}
+.lesson-input-label input,.lesson-match-row select{min-width:0;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.lesson-matching{display:grid;gap:10px;margin:12px 0}
+.lesson-match-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center}
+.lesson-order-list{display:grid;gap:8px;padding-inline-start:2rem;margin:12px 0}
+.lesson-order-list li{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lesson-order-list li span{min-width:90px}
+@media(max-width:480px){.lesson-match-row{grid-template-columns:1fr}.lesson-order-list li{align-items:stretch}}
