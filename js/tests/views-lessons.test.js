@@ -86,6 +86,7 @@ test("renderLesson presenta objetivos antes de la práctica", () => {
     ...LESSON,
     objectives: { es: ["Saludar", "Despedirse"] },
     explanation: { es: "Practica expresiones cotidianas." },
+    exercises: [{ title: { es: "Practica" }, items: [{ prompt: "hola", answer: "bonjour", options: ["bonjour", "salut"] }] }],
   };
   const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
   assert.match(html, /Objetivos/);
