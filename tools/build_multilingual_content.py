@@ -1,6 +1,7 @@
 """Build a unified, language-neutral JSON package for all corpus content."""
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 from . import common
@@ -14,18 +15,12 @@ def build(repo_dir: str | Path) -> dict:
     for lang_dir in sorted(p for p in (corpus / "languages").iterdir() if p.is_dir()):
         lang = lang_dir.name
         terms = common.read_jsonl(lang_dir / "terms.jsonl")
-        lessons = []
         lesson_dir = lang_dir / "lessons"
-        if lesson_dir.exists():
-            lessons = [
-                common.read_json(path, default={})
-                for path in sorted(lesson_dir.glob("*.json"))
-            ]
+        lesson_files = sorted(lesson_dir.glob("*.json")) if lesson_dir.exists() else []
+        lessons = {path.stem: common.read_json(path, default={}) for path in lesson_files}
         languages[lang] = {
             "terms": {row["concept"]: row for row in terms},
-            "lessons": {lesson.get("id", path.stem): lesson
-                        for path, lesson in zip(sorted(lesson_dir.glob("*.json"))
-                                                if lesson_dir.exists() else [], lessons)},
+            "lessons": lessons,
         }
 
     alphabets = {
@@ -64,8 +59,7 @@ def build(repo_dir: str | Path) -> dict:
 
 def main(argv=None) -> int:
     repo = argv[0] if argv else "."
-    print(common.json.dumps(build(repo), ensure_ascii=False, indent=2)
-          if hasattr(common, "json") else build(repo))
+    print(json.dumps(build(repo), ensure_ascii=False, indent=2))
     return 0
 
 
