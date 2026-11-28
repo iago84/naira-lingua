@@ -61,3 +61,8 @@ Los informes y propuestas históricos que existan en `reports/ai-review/` se con
 - [x] **TASK-2** Validación lingüística estática, políticas de escritura, corrección trazable de tres placeholders y regeneración versionada de `data/`.
   - Evidencia CI: [run 46198098647](https://github.com/iago84/naira-lingua/actions/runs/46198098647) y [build-data 46198200123](https://github.com/iago84/naira-lingua/actions/runs/46198200123).
   - Pendiente editorial independiente: revisar las 4.002 incidencias de transliteración sin confundirlas con errores confirmados.
+
+
+- [x] **TASK-3 parcial** Dos lotes de revisión estática preparados: 84 registros ja/zh, con originales y propuestas preservados y todos los nuevos valores en `needs_review`.
+- [x] **Regeneración batch 02** Los datasets japoneses, chinos y multilingüe fueron reconstruidos en la rama de trabajo.
+- [x] **Incidencia de rama** Un archivo de auditoría se creó accidentalmente en `main`; se eliminó mediante commit de reversión `5311804f7f831d2d8fb4dd8854099cdd382789d5`. El archivo ya no existe en `main`; el despliegue correctivo de Pages terminó correctamente. La copia de auditoría está en la rama de implementación.
