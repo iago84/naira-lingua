@@ -85,3 +85,15 @@ def test_unicode_diacritics_are_not_stripped_from_reading_comparison():
     rows = [{"term": "你好", "translit": "nǐ hǎo", "script": "han",
              "review": "verified"}]
     assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh")]
+
+
+def test_canonical_unicode_equivalence_is_detected_without_stripping_marks():
+    rows = [{"term": "が", "translit": "か\\u3099", "script": "japanese",
+             "review": "verified"}]
+    assert "same-as-source" in [issue for _, _, issue in audit_rows(rows, "ja")]
+
+
+def test_mandarin_tone_marks_are_not_removed_during_comparison():
+    rows = [{"term": "你好", "translit": "nǐ hǎo", "script": "han",
+             "review": "verified"}]
+    assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh")]
