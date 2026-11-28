@@ -14,6 +14,8 @@ class AIContentReviewTests(unittest.TestCase):
         prompt = ai_content_review._system_prompt()
         self.assertIn("verdict uncertain", prompt)
         self.assertIn("Do not claim native-speaker verification", prompt)
+        self.assertIn("localize title", prompt)
+        self.assertIn("ambiguous or merged senses", prompt)
 
     def test_collects_pending_terms_and_language_context(self):
         with tempfile.TemporaryDirectory() as tmp:
