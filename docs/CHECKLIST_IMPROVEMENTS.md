@@ -8,10 +8,10 @@
 
 - [x] **A-001** Eliminar el revisor de modelos externos del flujo soportado y documentar el proceso editorial estático.
 - [x] **A-002** Mantener la auditoría de transliteraciones como herramienta determinista y de solo lectura.
-- [ ] **A-003** Formalizar metadatos editoriales y validación lingüística por idioma.
+- [x] **A-003** Formalizar metadatos editoriales y validación lingüística por idioma.
 - [ ] **A-004** Inventariar términos ausentes, placeholders, duplicados y estados de revisión en los 12 idiomas.
 - [ ] **A-005** Revisar lotes lingüísticos priorizados; no sobrescribir registros verificados sin revisión.
-- [ ] **A-006** Reconstruir datasets y comprobar IDs conceptuales y compatibilidad.
+- [x] **A-006** Reconstruir datasets y comprobar IDs conceptuales y compatibilidad.
 
 ## Bloque B — Lecciones y progresión pedagógica
 
@@ -56,3 +56,8 @@
 - [x] **TASK-1 cierre** Revisión de los entrypoints de build, quality gate y runtime; sin dependencia del revisor externo.
 
 Los informes y propuestas históricos que existan en `reports/ai-review/` se conservan como archivo de auditoría; no son fuente de verdad, no se consumen en el build y no forman parte del flujo editorial vigente.
+
+
+- [x] **TASK-2** Validación lingüística estática, políticas de escritura, corrección trazable de tres placeholders y regeneración versionada de `data/`.
+  - Evidencia CI: [run 46198098647](https://github.com/iago84/naira-lingua/actions/runs/46198098647) y [build-data 46198200123](https://github.com/iago84/naira-lingua/actions/runs/46198200123).
+  - Pendiente editorial independiente: revisar las 4.002 incidencias de transliteración sin confundirlas con errores confirmados.
