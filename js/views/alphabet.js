@@ -7,7 +7,7 @@ import { langLabel } from "../langs.js";
 import { speakText, isTtsSupported } from "../services/tts.js";
 
 function textFor(map, lang, fallback = "es") {
-  if (!map) return "";
+  if (typeof map === "string") return map;\n  if (!map) return "";
   return map[lang] ?? map[fallback] ?? Object.values(map)[0] ?? "";
 }
 
