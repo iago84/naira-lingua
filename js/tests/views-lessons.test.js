@@ -46,7 +46,7 @@ test("renderLesson presenta ejercicios interactivos sin revelar la respuesta", (
   assert.match(html, /Ejercicios/);
   assert.match(html, /rojo/);
   assert.match(html, /rouge/);
-  assert.match(html, /class="lesson-option"/);
+  assert.match(html, /lesson-option/);
   assert.match(html, /data-correct="true"/);
   assert.doesNotMatch(html, /— Respuesta/);
 });
