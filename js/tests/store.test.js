@@ -48,3 +48,16 @@ test("resetPair limpia solo ese par", () => {
   assert.equal(s.getPair("es", "fr"), null);
   assert.deepEqual(s.getPair("es", "it").known, ["b"]);
 });
+
+test("persiste progreso de lección por par y restaura respuestas", () => {
+  const storage = memoryStorage();
+  const store = createStore(storage);
+  store.recordLessonAnswer("es", "ja", "ja-u1-l1", "0-0", "こんにちは", true, 2);
+  store.recordLessonAnswer("es", "ja", "ja-u1-l1", "0-1", "おはよう", false, 2);
+  const restored = createStore(storage);
+  const progress = restored.getLessonProgress("es", "ja", "ja-u1-l1");
+  assert.equal(progress.answered, 2);
+  assert.equal(progress.correct, 1);
+  assert.equal(progress.completed, true);
+  assert.equal(progress.answers["0-0"].selected, "こんにちは");
+});
