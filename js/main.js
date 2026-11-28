@@ -30,6 +30,7 @@ async function initTtsControls(langs){
   rate.addEventListener("input",()=>{rateValue.textContent=Number(rate.value).toFixed(2)+"×";setPreferredRate(rate.value);});
   preview.addEventListener("click",async()=>{const l=langSelect.value,rows=await getTerms(l).catch(()=>[]),sample=rows[0]?.term||({es:"Hola, ¿cómo estás?",en:"Hello, how are you?",fr:"Bonjour, comment allez-vous?",ja:"こんにちは",zh:"你好",hi:"नमस्ते",ur:"السلام علیکم",ar:"مرحباً"}[l]||"Hello");speakText(sample,l);});
   ttsControlsReady=true;
+  if("speechSynthesis"in window)window.speechSynthesis.addEventListener("voiceschanged",refreshTtsVoices);
  }
  await waitForVoices();refreshTtsVoices();
 }
