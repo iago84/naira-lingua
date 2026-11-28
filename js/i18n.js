@@ -630,7 +630,7 @@ export const STRINGS = {
     "lessons.tables": "表",
     "lessons.exercises": "練習",
     "lessons.objectives": "学習目標",
-    "lessons.answered": "問回答済み",
+    "lessons.answered": "問に回答",
     "lessons.completed": "レッスン完了！すべての練習を終えました。",
     "lessons.answer": "答え",
     "lessons.empty": "この言語のレッスンはまだありません。",
