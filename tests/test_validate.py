@@ -7,9 +7,9 @@ CONCEPTS = [
 ]
 
 TERMS = [
-    {"concept": "c:x", "lang": "fr", "term": "bonjour", "source": "manual",
+    {"concept": "c:x", "lang": "fr", "term": "bonjour", "script": "latin", "source": "manual",
      "license": "CC-BY-SA-4.0", "review": "verified"},
-    {"concept": "c:zzz", "lang": "fr", "term": "fantasma", "source": "manual",
+    {"concept": "c:zzz", "lang": "fr", "term": "fantasma", "script": "latin", "source": "manual",
      "license": "CC-BY-SA-4.0", "review": "nope"},
 ]
 
@@ -23,7 +23,7 @@ def test_terms_detects_unknown_concept_and_bad_review():
     assert any("review" in e for e in errs)
 
 def test_terms_ok():
-    ok = [{"concept": "c:x", "lang": "fr", "term": "bonjour", "source": "manual",
+    ok = [{"concept": "c:x", "lang": "fr", "term": "bonjour", "script": "latin", "source": "manual",
            "license": "CC-BY-SA-4.0", "review": "verified"}]
     assert validate.validate_terms(ok, concept_ids={"c:x"}) == []
 
