@@ -7,19 +7,19 @@
 
 | Idioma | auto_imported | needs_review | verified | Total |
 |---|---:|---:|---:|---:|
-| Alemán (de) | 2.021 | 14 | 0 | 2.035 |
-| Inglés (en) | 2.025 | 10 | 0 | 2.035 |
+| Alemán (de) | 2.001 | 34 | 0 | 2.035 |
+| Inglés (en) | 2.005 | 30 | 0 | 2.035 |
 | Español (es) | 0 | 0 | 2.035 | 2.035 |
-| Francés (fr) | 2.013 | 13 | 9 | 2.035 |
-| Gallego (gl) | 2.020 | 14 | 1 | 2.035 |
+| Francés (fr) | 1.996 | 30 | 9 | 2.035 |
+| Gallego (gl) | 2.000 | 34 | 1 | 2.035 |
 | Hindi (hi) | 0 | 0 | 2.035 | 2.035 |
-| Italiano (it) | 2.016 | 10 | 9 | 2.035 |
+| Italiano (it) | 1.999 | 27 | 9 | 2.035 |
 | Japonés (ja) | 1.866 | 134 | 35 | 2.035 |
-| Portugués (pt) | 2.022 | 12 | 1 | 2.035 |
+| Portugués (pt) | 2.002 | 32 | 1 | 2.035 |
 | Suajili (sw) | 0 | 940 | 1.095 | 2.035 |
 | Urdu (ur) | 0 | 1 | 2.034 | 2.035 |
 | Chino simplificado (zh) | 1.820 | 180 | 35 | 2.035 |
-| **Total** | **15.803** | **1.328** | **7.289** | **24.420** |
+| **Total** | **15.689** | **1.442** | **7.289** | **24.420** |
 
 Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial. Hindi y urdu tienen origen `legacy_v1` en prácticamente todos sus registros; se revisarán por muestreo antes de afirmar calidad nativa.
 
@@ -38,6 +38,7 @@ Los estados describen la procedencia/revisión registrada en el corpus; `verifie
 | 06 — Número 100 | 1 ja + 1 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-06-number-100.jsonl) · [Resumen](batch-06-number-100.md) |
 | 07 — Saludos europeos | 37 de/en/fr/gl/it/pt | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-07-european-greetings.jsonl) · [Resumen](batch-07-european-greetings.md) |
 | 08 — Saludos heredados | 3 sw/ur | Auditoría de solo lectura; corpus preservado | [Observaciones JSONL](batch-08-legacy-greetings-review.jsonl) · [Resumen](batch-08-legacy-greetings-review.md) |
+| 09 — Números europeos 0–19 | 114 de/en/fr/gl/it/pt | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-09-european-numbers-0-19.jsonl) · [Resumen](batch-09-european-numbers-0-19.md) |
 
 **Cobertura acumulada de lotes 01–03:** 124 propuestas ja/zh; 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur.
 
