@@ -68,12 +68,12 @@
 - Any new provenance fields must be optional initially and have documented allowed values.
 
 - [x] Add failing tests for empty/placeholders, duplicate concept rows, invalid script metadata, missing readings for non-Latin scripts and unknown review states.
-- [ ] Add failing tests ensuring Latin-script terms do not require redundant transliteration and punctuation equality is not treated as a transliteration error.
+- [x] Add failing tests ensuring Latin-script terms do not require redundant transliteration and punctuation equality is not treated as a transliteration error.
 - [x] Implement deterministic validators without fuzzy translation guesses.
 - [x] Add explicit language/script policies for ja, zh, hi and ur; Chinese tone marks and Urdu RTL metadata must survive validation.
 - [x] Generate a report of structural corpus violations before modifying data.
 - [x] Correct only confirmed, reviewable placeholder issues; preserve original values and proposed values in a JSONL audit record, keeping the new terms `needs_review`.
-- [ ] Rebuild and compare per-language datasets plus `data/multilingual-content.json` (build verified in CI; versioned output synchronization pending).
+- [x] Rebuild and synchronize per-language datasets plus `data/multilingual-content.json` through the branch build-data workflow (run `46198200123`, successful).
 
 ### Task 3: Audit and complete static translations for 12 languages
 
