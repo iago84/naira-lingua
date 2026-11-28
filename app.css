@@ -95,3 +95,8 @@ th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
 .lesson-option:disabled{cursor:default;opacity:.9}
 .lesson-answer-feedback{min-height:1.4em;font-weight:600}
 @media(max-width:480px){.lesson-options{display:grid;grid-template-columns:1fr}.lesson-option{text-align:start}}
+
+.lesson-stage{margin:18px 0}
+.lesson-objectives{padding-inline-start:1.4rem;line-height:1.8}
+.lesson-completion{font-weight:700;min-height:1.5em}
+.lesson-stage[data-lesson-stage="objectives"]{padding:14px 18px;border-inline-start:3px solid var(--accent,#64748b);background:var(--surface-2,rgba(127,127,127,.06));border-radius:8px}
