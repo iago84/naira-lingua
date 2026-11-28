@@ -78,3 +78,30 @@ def test_latin_terms_do_not_require_transliteration():
          "review": "verified"},
     ]
     assert validate.validate_terms(rows, concept_ids={"c:x", "c:y"}) == []
+
+
+def test_linguistic_quality_fixture_flags_only_the_known_placeholder():
+    import json
+    from pathlib import Path
+
+    fixture = Path(__file__).parent / "fixtures" / "linguistic-quality" / "terms.jsonl"
+    rows = [json.loads(line) for line in fixture.read_text(encoding="utf-8").splitlines()]
+    concept_ids = {row["concept"] for row in rows}
+    errors = validate.validate_terms(rows, concept_ids=concept_ids)
+    assert len([error for error in errors if "placeholder" in error]) == 1
+    assert not [error for error in errors if "script inválido" in error]
+    assert not [error for error in errors if "lectura/transliteración" in error]
+
+
+def test_multilingual_schema_requires_script_and_non_latin_reading():
+    import json
+    from pathlib import Path
+
+    schema_path = Path(__file__).parents[1] / "schemas" / "multilingual-content.schema.json"
+    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    term_schema = schema["$defs"]["term"]
+    assert "script" in term_schema["required"]
+    conditions = term_schema["allOf"]
+    assert {item["if"]["properties"]["lang"]["const"] for item in conditions} == {
+        "ja", "zh", "hi", "ur"
+    }
