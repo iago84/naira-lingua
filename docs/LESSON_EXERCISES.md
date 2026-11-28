@@ -39,7 +39,7 @@ Each item uses \`prompt\` and either \`answer\` or \`answers\` (accepted alterna
 \`\`\`
 
 ### Listening (\`listening\`)
-Each item uses \`audioText\` (text spoken by browser speech synthesis), optional \`audioLang\`, \`options\` and \`answer\`. \`instruction\` is the learner-facing instruction. This is device/browser TTS, not a recorded native-speaker audio asset.
+Each item uses \`audioText\` (text spoken by browser speech synthesis), optional \`audioLang\`, \`options\` and \`answer\`. \`instruction\` is the learner-facing instruction. This is device/browser TTS, not a recorded native-speaker audio asset. If browser speech synthesis is unavailable, the UI shows the transcript as an accessible fallback so the question remains answerable.
 
 \`\`\`json
 {
