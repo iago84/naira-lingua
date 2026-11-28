@@ -21,7 +21,7 @@
 
 - [ ] **LESSON-001** Add a dedicated alphabet/writing-system learning lesson for every language with a defined writing system.
 - [x] **LESSON-002 (base)** Structure lessons into objectives, explanation, dialogue/examples, vocabulary tables and practice, with an explicit completion state. Recall and mastery criteria remain pending.
-- [ ] **LESSON-003** Add exercise types beyond multiple choice: character/word recognition, matching, ordering, typing and listening where supported.
+- [x] **LESSON-003 (motor)** Add renderer and answer validation for choice, typing, listening, matching and ordering. The existing corpus still needs authored exercises of each type and linguistic review before those activities are considered content-complete.
 - [ ] **LESSON-004** Ensure distractors are unique and semantically plausible; avoid duplicate answer terms and ambiguous questions.
 - [ ] **LESSON-005** Validate that lesson concepts exist in both selected languages and show a useful fallback when a translation is missing.
 - [ ] **LESSON-006** Fix lesson language presentation: UI language, source language and target language must be distinct and consistently labelled.
@@ -85,3 +85,12 @@
 - Initial GPT-6 proposal batches: `reports/ai-review/initial-ja-proposals.json`, `reports/ai-review/initial-multilingual-proposals.json` (21 suggestions across Galician, German, French, Italian, Portuguese, English, Japanese and Chinese), and `reports/ai-review/initial-concept-proposals.json`.
 - The lesson view now shows learning objectives and a staged learning sequence; exercise answers and completion persist locally per language pair.
 - The AI reviewer is configured to fill missing lesson and alphabet localization maps across all 12 corpus languages, while preserving existing translations.
+
+
+## Implementation update — 2026-11-28
+
+- Added five exercise modes to the lesson renderer: multiple choice, free-text typing, listening with browser speech synthesis when available, pair matching and sequence ordering.
+- Added answer validation, feedback, disabled-after-submit behavior and reuse of the existing per-language-pair lesson progress store.
+- Preserved transliteration rendering for multiple-choice options and exercise prompts.
+- Added responsive styling and rendering regression coverage for all new exercise modes.
+- Scope limitation: existing lesson JSON has not been bulk-converted to the new types. New exercise content must explicitly declare `type` and the documented fields (`answer`/`answers`, `audioText`, `pairs`, `tokens`/`order`). No claim of native-speaker review or corpus translation verification is made.
