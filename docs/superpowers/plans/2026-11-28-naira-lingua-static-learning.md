@@ -90,12 +90,12 @@
 - Do not accept changes solely because a literal or sibling-language translation looks similar.
 
 - [ ] Inventory missing, placeholder, duplicate and unverified terms by language and concept.
-- [x] Build prioritized review batches; address high-frequency/core vocabulary and known Japanese/Chinese issues first (batches 01–02: 84 records (28 greetings + 56 numerals)).
+- [x] Build prioritized review batches; address high-frequency/core vocabulary and known Japanese/Chinese issues first (batches 01–03: 124 records (28 greetings + 96 numerals)).
 - [ ] Produce static translations and transliterations with separate fields; mark uncertain idioms/variants `needs_review`.
 - [ ] Add accepted alternatives only where linguistically valid and scoped to the relevant answer mode.
 - [ ] Review Galician vs Portuguese distinctly; review Urdu script separately from Arabic.
-- [x] Validate batches 01–02 and record 84 concept IDs, original values, proposals and unresolved native review.
-- [x] Rebuild datasets and assert 12 languages and stable concept IDs remain intact after batches 01–02.
+- [x] Validate batches 01–03 and record 124 concept IDs, original values, proposals and unresolved native review.
+- [x] Rebuild datasets and assert 12 languages and stable concept IDs remain intact after batches 01–03.
 
 ---
 
@@ -252,3 +252,5 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 
 
 - Batch 02: 56 numeric entries (12–39) in Japanese and Chinese corrected from unrelated import artifacts; all remain `needs_review`.
+
+- Batch 03: 40 more cardinal numerals (40–59) in ja/zh; all proposals remain `needs_review` and the compiled datasets were regenerated.
