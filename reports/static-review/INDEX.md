@@ -14,16 +14,16 @@
 | Gallego (gl) | 2.028 | 6 | 1 | 2.035 |
 | Hindi (hi) | 0 | 0 | 2.035 | 2.035 |
 | Italiano (it) | 2.020 | 6 | 9 | 2.035 |
-| Japonés (ja) | 1.925 | 75 | 35 | 2.035 |
+| Japonés (ja) | 1.905 | 95 | 35 | 2.035 |
 | Portugués (pt) | 2.028 | 6 | 1 | 2.035 |
 | Suajili (sw) | 0 | 940 | 1.095 | 2.035 |
 | Urdu (ur) | 0 | 1 | 2.034 | 2.035 |
-| Chino simplificado (zh) | 1.881 | 119 | 35 | 2.035 |
-| **Total** | **15.960** | **1.171** | **7.289** | **24.420** |
+| Chino simplificado (zh) | 1.861 | 139 | 35 | 2.035 |
+| **Total** | **15.920** | **1.211** | **7.289** | **24.420** |
 
 Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial. Hindi y urdu tienen origen `legacy_v1` en prácticamente todos sus registros; se revisarán por muestreo antes de afirmar calidad nativa.
 
-**Después de los dos primeros lotes:** 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur; 24.420 registros siguen presentes y los IDs de concepto se conservan.
+**Después de los tres primeros lotes:** 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur; 24.420 registros siguen presentes y los IDs de concepto se conservan.
 
 ## Lotes
 
@@ -33,6 +33,8 @@ Los estados describen la procedencia/revisión registrada en el corpus; `verifie
 | 01 — Saludos y expresiones | 13 ja + 15 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-01-core-greetings.jsonl) · [Resumen](batch-01-core-greetings.md) |
 | 02 — Números 12–39 | 28 ja + 28 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-02-numbers-12-39.jsonl) · [Resumen](batch-02-numbers-12-39.md) |
 | 03 — Números 40–59 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-03-numbers-40-59.jsonl) · [Resumen](batch-03-numbers-40-59.md) |
+
+**Cobertura acumulada de lotes 01–03:** 124 propuestas ja/zh; 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur.
 
 ## Prioridades
 
