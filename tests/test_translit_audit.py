@@ -1,14 +1,75 @@
-from tools.translit_audit import audit_rows
+import csv
+import json
+
+from tools.translit_audit import audit_rows, collect_issues, write_report
+
+
 def test_missing_reading_is_reported_for_non_latin():
-    rows=[{"term":"こんにちは","translit":"","script":"japanese","review":"verified"}]
-    assert audit_rows(rows,"ja")[0][2]=="missing-reading"
+    rows = [{"term": "こんにちは", "translit": "", "script": "japanese", "review": "verified"}]
+    assert audit_rows(rows, "ja")[0][2] == "missing-reading"
+
+
 def test_machine_imported_reading_is_flagged_for_human_review():
-    rows=[{"term":"早安","translit":"zǎo ān","script":"han","review":"auto_imported"}]
-    assert "unverified-reading-needs-human-review" in [x[2] for x in audit_rows(rows,"zh")]
+    rows = [{"term": "早安", "translit": "zǎo ān", "script": "han", "review": "auto_imported"}]
+    assert "unverified-reading-needs-human-review" in [x[2] for x in audit_rows(rows, "zh")]
+
+
 def test_script_mismatch_is_reported():
-    rows=[{"term":"你好","translit":"nǐ hǎo","script":"latin","review":"verified"}]
-    assert "script-mismatch" in [x[2] for x in audit_rows(rows,"zh")]
+    rows = [{"term": "你好", "translit": "nǐ hǎo", "script": "latin", "review": "verified"}]
+    assert "script-mismatch" in [x[2] for x in audit_rows(rows, "zh")]
+
 
 def test_latin_script_identity_is_not_a_transliteration_error():
-    rows=[{"term":"habari","translit":"habari","script":"latin","review":"verified"}]
-    assert audit_rows(rows,"sw")==[]
+    rows = [{"term": "habari", "translit": "habari", "script": "latin", "review": "verified"}]
+    assert audit_rows(rows, "sw") == []
+
+
+def test_collect_issues_exports_traceable_records_without_mutating_corpus(tmp_path):
+    import json
+    from tools.common import write_jsonl
+
+    terms = [
+        {"concept": "greeting", "term": "こんにちは", "translit": "konnichiwa",
+         "script": "japanese", "review": "verified", "source": "dictionary",
+         "license": "CC-BY-SA"},
+        {"concept": "morning", "term": "おはよう", "translit": "ohayou",
+         "script": "japanese", "review": "auto_imported", "source": "import",
+         "license": "CC-BY-SA"},
+    ]
+    write_jsonl(tmp_path / "languages" / "ja" / "terms.jsonl", terms)
+    before = (tmp_path / "languages" / "ja" / "terms.jsonl").read_text(encoding="utf-8")
+    records = collect_issues(tmp_path, langs=["ja"])
+    assert len(records) == 1
+    assert records[0]["row_index"] == 1
+    assert records[0]["concept"] == "morning"
+    assert records[0]["severity"] == "human-review"
+    assert (tmp_path / "languages" / "ja" / "terms.jsonl").read_text(encoding="utf-8") == before
+
+
+def test_json_and_csv_reports_are_machine_readable(tmp_path):
+    records = [{
+        "lang": "zh", "row_index": 3, "concept": "hello", "term": "你好",
+        "translit": "nǐ hǎo", "script": "han", "review": "needs_review",
+        "issue": "unverified-reading-needs-human-review", "severity": "human-review",
+        "reviewer": "", "source": "dictionary", "source_ref": "", "notes": "",
+    }]
+    json_path = tmp_path / "audit.json"
+    csv_path = tmp_path / "audit.csv"
+    write_report(records, "json", json_path)
+    write_report(records, "csv", csv_path)
+    payload = json.loads(json_path.read_text(encoding="utf-8"))
+    assert payload["diagnostic_only"] is True
+    assert payload["records"][0]["row_index"] == 3
+    with csv_path.open(encoding="utf-8", newline="") as stream:
+        row = next(csv.DictReader(stream))
+    assert row["lang"] == "zh"
+    assert row["row_index"] == "3"
+
+
+def test_unknown_language_filter_fails_clearly(tmp_path):
+    import pytest
+    from tools.translit_audit import collect_issues
+
+    (tmp_path / "languages").mkdir(parents=True)
+    with pytest.raises(ValueError, match="Unknown corpus language"):
+        collect_issues(tmp_path, langs=["xx"])
