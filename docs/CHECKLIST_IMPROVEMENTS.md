@@ -62,7 +62,7 @@
 - [ ] **QA-003** Run the Japanese/Chinese CSV export and inspect 30 examples per language.
 - [ ] **QA-004** Run `python -m tools.check_all .`, `python -m pytest tests -q` and `node --test js/tests/*.test.js`.
 - [ ] **QA-005** Rebuild datasets and verify source corpus / compiled data consistency.
-- [x] **QA-006** Verify the latest PR CI run is green before marking this block complete (run 46191523894, JavaScript + Python + corpus validation all passed).
+- [x] **QA-006** Verify the latest PR CI run is green before marking this block complete (run 46194273521, JavaScript + Python + corpus validation all passed after the extended exercise changes).
 - [ ] **QA-007** Keep PR draft; no merge or deployment without explicit authorization.
 
 ## Baseline findings (2026-11-28)
