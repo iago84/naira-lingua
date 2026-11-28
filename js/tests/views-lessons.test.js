@@ -95,3 +95,25 @@ test("renderLesson presenta objetivos antes de la práctica", () => {
   assert.match(html, /data-lesson-stage="practice"/);
   assert.match(html, /lessonCompletion/);
 });
+
+
+test("renderLesson admite escritura, escucha, asociación y ordenación", () => {
+  const lesson = {
+    ...LESSON,
+    exercises: [
+      { type: "typing", title: { es: "Escribe" }, items: [{ prompt: "Traduce hola", answer: "bonjour", answers: ["bonjour", "salut"] }] },
+      { type: "listening", title: { es: "Escucha" }, items: [{ instruction: "Identifica el saludo", audioText: "Bonjour", audioLang: "fr", answer: "saludo", options: ["saludo", "despedida"] }] },
+      { type: "matching", title: { es: "Relaciona" }, items: [{ pairs: [{ left: "hola", right: "bonjour" }, { left: "adiós", right: "au revoir" }] }] },
+      { type: "ordering", title: { es: "Ordena" }, items: [{ tokens: ["soir", "Bonsoir", "!"], answer: ["Bonsoir", "soir", "!"] }] },
+    ],
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /data-exercise-type="typing"/);
+  assert.match(html, /data-typing-check/);
+  assert.match(html, /data-exercise-type="listening"/);
+  assert.match(html, /data-audio/);
+  assert.match(html, /data-exercise-type="matching"/);
+  assert.match(html, /data-matching-check/);
+  assert.match(html, /data-exercise-type="ordering"/);
+  assert.match(html, /data-order-check/);
+});
