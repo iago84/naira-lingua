@@ -1,0 +1,48 @@
+# NAIRA LINGUA — Índice de revisión estática
+
+**Rama de trabajo:** `docs/naira-lingua-2-implementation-plan`  
+**Última actualización:** 2026-11-28
+
+## Inventario del corpus
+
+| Idioma | auto_imported | needs_review | verified | Total |
+|---|---:|---:|---:|---:|
+| Alemán (de) | 2.029 | 6 | 0 | 2.035 |
+| Inglés (en) | 2.029 | 6 | 0 | 2.035 |
+| Español (es) | 0 | 0 | 2.035 | 2.035 |
+| Francés (fr) | 2.020 | 6 | 9 | 2.035 |
+| Gallego (gl) | 2.028 | 6 | 1 | 2.035 |
+| Hindi (hi) | 0 | 0 | 2.035 | 2.035 |
+| Italiano (it) | 2.020 | 6 | 9 | 2.035 |
+| Japonés (ja) | 1.953 | 47 | 35 | 2.035 |
+| Portugués (pt) | 2.028 | 6 | 1 | 2.035 |
+| Suajili (sw) | 0 | 940 | 1.095 | 2.035 |
+| Urdu (ur) | 0 | 1 | 2.034 | 2.035 |
+| Chino simplificado (zh) | 1.908 | 92 | 35 | 2.035 |
+| **Total** | **16.015** | **1.116** | **7.289** | **24.420** |
+
+Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial; hindi y urdu proceden en gran parte de una migración previa. Se revisarán por muestreo antes de afirmar calidad nativa.
+
+## Lotes
+
+| Lote | Cobertura | Estado | Evidencia |
+|---|---|---|---|
+| Placeholder japonés | 3 términos | Corregido; `needs_review` | [Informe de correcciones](2026-11-28-ja-placeholder-corrections.jsonl) |
+| 01 — Saludos y expresiones | 13 ja + 15 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-01-core-greetings.jsonl) · [Resumen](batch-01-core-greetings.md) |
+
+## Prioridades
+
+1. Japonés y chino: revisar lotes de alta frecuencia; tienen el mayor volumen de entradas importadas automáticamente.
+2. Alemán, inglés, francés, gallego, italiano y portugués: auditar calidad semántica y naturalidad, no solo el estado de importación.
+3. Suajili: revisar los 940 registros marcados `needs_review` y los avisos de coincidencia con el ancla.
+4. Hindi y urdu: comprobar por muestreo la escritura, romanización, registro y procedencia heredada.
+5. Mantener el español como ancla, revisando ambigüedades conceptuales antes de propagar cambios.
+
+## Política
+
+- No sobrescribir registros `verified` con propuestas no revisadas.
+- Toda propuesta generada por ChatGPT queda en `needs_review`.
+- Guardar valor original, propuesta, justificación, concept ID y estado en el JSONL del lote.
+- Las traducciones alternativas deben estar justificadas por contexto y modo de respuesta.
+- Ejecutar validación, pruebas y regeneración de `data/` después de cada lote.
+- No fusionar a `main` ni desplegar sin autorización explícita.
