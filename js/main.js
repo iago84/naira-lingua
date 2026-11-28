@@ -1,4 +1,4 @@
-import{availableLangs,normalizeLang,t as tRaw}from"./i18n.js";import{langLabel,isRtl}from"./langs.js";import{createStore,defaultStorage}from"./store.js";import{createDataSource}from"./data.js";import{parseHash,toHash}from"./router.js";import{buildPair,filterByDomain,domainsOf}from"./pairs.js";import{renderHome}from"./views/home.js";import{renderPick}from"./views/pick.js";import{mountStudy}from"./views/study.js";import{mountQuiz}from"./views/quiz.js";import{renderLessonList,renderLesson}from"./views/lessons.js";import{renderAlphabetList,renderAlphabet,mountAlphabet}from"./views/alphabet.js";import{mountDictionary}from"./views/dictionary.js";import{mountProgress}from"./views/progress.js";import{page}from"./views/common.js";import{esc}from"./util.js";import{speakText,availableVoices,waitForVoices,setPreferredVoice,preferredVoiceURI,preferredRate,setPreferredRate}from"./services/tts.js";
+import{availableLangs,normalizeLang,t as tRaw}from"./i18n.js";import{langLabel,isRtl}from"./langs.js";import{createStore,defaultStorage}from"./store.js";import{createDataSource}from"./data.js";import{parseHash,toHash}from"./router.js";import{buildPair,filterByDomain,domainsOf}from"./pairs.js";import{renderHome}from"./views/home.js";import{renderPick}from"./views/pick.js";import{mountStudy}from"./views/study.js";import{mountQuiz}from"./views/quiz.js";import{renderLessonList,renderLesson}from"./views/lessons.js";import{renderAlphabetList,renderAlphabet,mountAlphabet}from"./views/alphabet.js";import{mountDictionary}from"./views/dictionary.js";import{mountProgress}from"./views/progress.js";import{page}from"./views/common.js";import{esc}from"./util.js";import{speakText,availableVoices,waitForVoices,setPreferredVoice,preferredVoiceURI,preferredRate,setPreferredRate,isTtsSupported}from"./services/tts.js";
 const store=createStore(defaultStorage()),data=createDataSource("."),NAV=["home","pick","study","quiz","lessons","alphabet","dictionary","progress"],MODES=new Set(["study","quiz","lessons","dictionary","progress"]);let uiLang=normalizeLang(store.getState().ui.lang||navigator.language),manifest=null,concepts=null,alphabets=null;const termsCache=new Map(),lessonsCache=new Map(),t=k=>tRaw(uiLang,k);
 async function getManifest(){if(!manifest)manifest=await data.loadManifest();return manifest;}async function getConcepts(){if(!concepts)concepts=await data.loadConcepts();return concepts;}async function getTerms(l){if(!termsCache.has(l))termsCache.set(l,await data.loadTerms(l));return termsCache.get(l);}async function getLessons(l){if(!lessonsCache.has(l))lessonsCache.set(l,await data.loadLessons(l).catch(()=>[]));return lessonsCache.get(l);}async function getAlphabets(){if(!alphabets)alphabets=await data.loadAlphabets().catch(()=>({}));return alphabets;}
 function pair(){const s=store.getState(),langs=manifest?.languages??[],src=s.lastPair?.src&&langs.includes(s.lastPair.src)?s.lastPair.src:langs[0];let tgt=s.lastPair?.tgt&&langs.includes(s.lastPair.tgt)?s.lastPair.tgt:langs.find(x=>x!==src);if(tgt===src)tgt=langs.find(x=>x!==src)??tgt;return{src,tgt};}
@@ -20,17 +20,20 @@ function refreshTtsVoices(){
 async function initTtsControls(langs){
  const langSelect=document.getElementById("ttsLang"),voiceSelect=document.getElementById("ttsVoice"),rate=document.getElementById("ttsRate"),rateValue=document.getElementById("ttsRateValue"),preview=document.getElementById("ttsPreview");
  if(!langSelect||!voiceSelect)return;
+ const supported=isTtsSupported();
  ttsLanguages=langs||[];
  if(!langSelect.options.length)langSelect.innerHTML=ttsLanguages.map(l=>'<option value="'+esc(l)+'">'+esc(langLabel(l))+'</option>').join("");
  const selected=pair().tgt;if(!langSelect.value&&ttsLanguages.includes(selected))langSelect.value=selected;
  if(!ttsControlsReady){
-  rate.value=String(preferredRate());rateValue.textContent=Number(rate.value).toFixed(2)+"×";
+  rate.value=String(preferredRate());
+  for(const control of [langSelect,voiceSelect,rate,preview])control.disabled=!supported;
+  if(!supported){const status=document.getElementById("ttsVoiceStatus");if(status)status.textContent="Este navegador no ofrece síntesis de voz. Prueba con otro navegador o instala voces del sistema.";}rateValue.textContent=Number(rate.value).toFixed(2)+"×";
   langSelect.addEventListener("change",()=>{refreshTtsVoices();});
   voiceSelect.addEventListener("change",()=>setPreferredVoice(langSelect.value,voiceSelect.value));
   rate.addEventListener("input",()=>{rateValue.textContent=Number(rate.value).toFixed(2)+"×";setPreferredRate(rate.value);});
   preview.addEventListener("click",async()=>{const l=langSelect.value,rows=await getTerms(l).catch(()=>[]),sample=rows[0]?.term||({es:"Hola, ¿cómo estás?",en:"Hello, how are you?",fr:"Bonjour, comment allez-vous?",ja:"こんにちは",zh:"你好",hi:"नमस्ते",ur:"السلام علیکم",ar:"مرحباً"}[l]||"Hello");speakText(sample,l);});
   ttsControlsReady=true;
-  if("speechSynthesis"in window)window.speechSynthesis.addEventListener("voiceschanged",refreshTtsVoices);
+  if(supported&&"speechSynthesis"in window)window.speechSynthesis.addEventListener("voiceschanged",refreshTtsVoices);
  }
  await waitForVoices();refreshTtsVoices();
 }
