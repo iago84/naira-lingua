@@ -18,7 +18,7 @@ permissions:
 
 concurrency:
   group: build-data-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -33,6 +33,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+
+      - name: Sincronizar rama antes de compilar
+        run: |
+          git fetch origin "$GITHUB_REF_NAME"
+          git rebase "origin/$GITHUB_REF_NAME"
 
       - name: Validar corpus y compilar dataset
         run: python -m tools.check_all .
