@@ -97,7 +97,7 @@ def _load_inputs(repo: Path, kinds: set[str], pending_only: bool = True) -> list
                 "content_type": "alphabet",
                 "lang": path.stem,
                 "source_path": str(path.relative_to(repo)),
-                "reference": {},
+                "reference": {"available_languages": sorted(term_maps)},
                 "current": alphabet,
             })
     return items
@@ -118,12 +118,13 @@ def _system_prompt() -> str:
         "content and Roman Urdu; for other languages assess grammar, register, dialect and "
         "idiomatic usage. Check lesson prompts, answers, distractors, consistency, "
         "explanations and level appropriateness. For lesson records, localize title, "
-        "objectives, explanation and exercise titles into the lesson language when the "
-        "map lacks that language key; preserve Spanish and English keys and keep learner "
-        "prompts in their intended source language. Verify target-language dialogue and "
-        "answer values against the canonical concept. For alphabet records, localize title, "
-        "intro, section titles and column labels into the alphabet language when missing, "
-        "preserving existing locales. Check alphabet facts and writing-system claims. "
+        "objectives, explanation and exercise titles into EVERY locale listed in "
+        "reference.available_languages when keys are missing; preserve every existing "
+        "locale value and keep learner prompts in their intended source language. Verify "
+        "target-language dialogue and answer values against the canonical concept. For "
+        "alphabet records, localize title, intro, section titles and column labels into "
+        "EVERY locale listed in reference.available_languages when missing, preserving "
+        "existing locales. Check alphabet facts and writing-system claims. "
         "Do not invent IPA or transliterations when uncertain. Return ONLY one "
         "JSON object with key 'reviews', containing exactly one result per input item. "
         "Each result must contain id, verdict (correct|minor_issue|major_issue|uncertain), "
