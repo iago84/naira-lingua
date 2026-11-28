@@ -52,7 +52,7 @@
 ## Evidencia de ejecución
 
 - [x] **TASK-1 código/documentación** Retirado el revisor externo y sustituido por flujo editorial estático.
-- [ ] **TASK-1 CI** Ejecutar y verificar suites Python, JavaScript y validación de corpus después de los cambios.
-- [ ] **TASK-1 cierre** Revisar referencias residuales y documentar el resultado de CI.
+- [x] **TASK-1 CI** CI #181 / run `46197731036`: JavaScript, Python y validación de corpus/transliteraciones completadas correctamente.
+- [x] **TASK-1 cierre** Revisión de los entrypoints de build, quality gate y runtime; sin dependencia del revisor externo.
 
 Los informes y propuestas históricos que existan en `reports/ai-review/` se conservan como archivo de auditoría; no son fuente de verdad, no se consumen en el build y no forman parte del flujo editorial vigente.
