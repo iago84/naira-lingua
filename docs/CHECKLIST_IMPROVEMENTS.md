@@ -1,0 +1,83 @@
+# NAIRA LINGUA — Improvements checklist
+
+**Branch baseline:** `feat/lingua-core-pronunciation-v2`  
+**Baseline commit:** `a553c9c42cee970add152a74e6825f79b68dde45`  
+**Scope:** linguistic quality, lesson system, alphabet learning, pronunciation, accessibility and release validation.
+
+> This checklist is an implementation backlog, not a claim that the items are already fixed. Corpus edits require review; generated or machine-imported readings must never be marked verified automatically.
+
+## P0 — Content integrity and learning correctness
+
+- [ ] **LING-001** Build a review queue with language, issue, concept, source row, current value, proposed value, reviewer, timestamp and decision.
+- [ ] **LING-002** Add a proposal workflow (accept/reject/edit) that writes only after explicit human approval.
+- [ ] **LING-003** Preserve verified corpus rows and source/license metadata; make edits atomic and auditable.
+- [ ] **LING-004** Add placeholder detection for values such as `?`, `??`, empty terms and punctuation-only strings. Do not treat punctuation equality as a transliteration error.
+- [ ] **LING-005** Review Japanese source translations semantically, not only their rōmaji. Initial examples include the concepts `como-estas`, `como-esta-usted` and `bienvenido-a`, whose current Japanese terms appear semantically incorrect or contextually mismatched.
+- [ ] **LING-006** Review Mandarin translations for semantic fit, simplified/traditional script policy, punctuation and tone-marked Hanyu Pinyin.
+- [ ] **LING-007** Add language-specific linguistic checks and regression fixtures; do not infer correctness from transliteration-library output.
+- [ ] **LING-008** Record source commit and export timestamp in every audit report.
+
+## P1 — Lessons: structure, content and pedagogy
+
+- [ ] **LESSON-001** Add a dedicated alphabet/writing-system learning lesson for every language with a defined writing system.
+- [ ] **LESSON-002** Make lesson progression explicit: objectives, explanation, examples, guided practice, recall exercise and completion criteria.
+- [ ] **LESSON-003** Add exercise types beyond multiple choice: character/word recognition, matching, ordering, typing and listening where supported.
+- [ ] **LESSON-004** Ensure distractors are unique and semantically plausible; avoid duplicate answer terms and ambiguous questions.
+- [ ] **LESSON-005** Validate that lesson concepts exist in both selected languages and show a useful fallback when a translation is missing.
+- [ ] **LESSON-006** Fix lesson language presentation: UI language, source language and target language must be distinct and consistently labelled.
+- [ ] **LESSON-007** Preserve correct source/target direction when switching language pairs; never silently display an unrelated fallback translation.
+- [ ] **LESSON-008** Add progress and resume state per lesson and language pair.
+- [ ] **LESSON-009** Expand tests for lesson routes, empty lessons, missing translations, RTL content, audio and exercises.
+
+## P1 — Alphabet / writing-system course
+
+- [ ] **ALPHA-001** Turn the alphabet catalogue into a guided lesson, not only a static reference table.
+- [ ] **ALPHA-002** Add sections, learning order, examples, pronunciation audio and short explanations.
+- [ ] **ALPHA-003** Add practice mode: identify the glyph, choose its sound, match pairs and recall without hints.
+- [ ] **ALPHA-004** Cover complete basic sets and common combinations: Latin diacritics, Japanese hiragana/katakana (dakuten, handakuten, yōon, sokuon and long vowels), Devanagari, Urdu/Arabic-derived script and Chinese Pinyin initials/finals/tones.
+- [ ] **ALPHA-005** Explain writing-system differences accurately: Chinese uses characters and Pinyin, not an alphabet; Japanese uses kana and kanji.
+- [ ] **ALPHA-006** Support RTL layout and correct shaping for Urdu and Arabic-derived scripts.
+- [ ] **ALPHA-007** Add keyboard/touch navigation, focus management and accessible labels for glyph cards.
+- [ ] **ALPHA-008** Add validator tests for duplicate glyphs, missing readings, invalid sections and script metadata.
+
+## P1 — Pronunciation and TTS
+
+- [ ] **TTS-001** Keep voice selection per language and persist rate/preferences safely.
+- [ ] **TTS-002** Provide clear fallback and error states when no suitable system voice is installed.
+- [ ] **TTS-003** Test Japanese, Mandarin, Hindi, Urdu and RTL language voice selection on supported browsers.
+- [ ] **TTS-004** Distinguish romanization from pronunciation guidance; never label browser TTS output as verified native pronunciation.
+
+## P2 — UX, accessibility and quality
+
+- [ ] **UX-001** Add lesson and alphabet loading, empty, error and completion states.
+- [ ] **UX-002** Validate mobile layouts at 320, 390, 768, 1024 and 1440 CSS px.
+- [ ] **UX-003** Validate keyboard navigation, focus visibility, semantic headings, contrast and screen-reader labels.
+- [ ] **UX-004** Ensure tables reflow or scroll accessibly on narrow screens.
+- [ ] **UX-005** Add visual regression coverage for lessons and alphabet screens.
+
+## P0 — Verification and release gates
+
+- [ ] **QA-001** Run `python -m tools.translit_audit corpus --format csv --output reports/transliteration-review.csv`.
+- [ ] **QA-002** Run `python -m tools.translit_audit corpus --format json --output reports/transliteration-review.json`.
+- [ ] **QA-003** Run the Japanese/Chinese CSV export and inspect 30 examples per language.
+- [ ] **QA-004** Run `python -m tools.check_all .`, `python -m pytest tests -q` and `node --test js/tests/*.test.js`.
+- [ ] **QA-005** Rebuild datasets and verify source corpus / compiled data consistency.
+- [ ] **QA-006** Verify the latest PR CI run is green before marking this block complete.
+- [ ] **QA-007** Keep PR draft; no merge or deployment without explicit authorization.
+
+## Baseline findings (2026-11-28)
+
+- Current branch contains 12 language term files with 2,035 rows each (24,420 rows total).
+- Audit logic over the current branch snapshot: 4,005 diagnostic records across all languages; 4,001 are pending human review and 4 are `same-as-source` placeholder-like values. No missing-reading or script-mismatch records were found.
+- Japanese and Chinese together: 4,004 diagnostic records (2,003 Japanese; 2,001 Chinese). These counts are review workload, not a count of confirmed errors.
+- The alphabet catalogue currently has 12 files. Japanese has hiragana, katakana and a small voiced-mark sample; Chinese has Pinyin initials, finals and tones. Both are reference tables rather than a complete guided course.
+- The current lesson renderer displays dialogue, tables and multiple-choice exercises. The lesson generator's authored title/objective/explanation scaffolding is Spanish/English unless a translation engine is supplied.
+- A file named `checklist improvements` was not present in the repository tree on `main` or the current feature branch; this document establishes the tracked checklist going forward.
+
+## Change policy
+
+1. Never modify a corpus row merely to clear an audit warning.
+2. Keep proposed corrections separate from accepted corrections.
+3. Require explicit human approval for each corpus write or an explicitly approved reviewed batch.
+4. Preserve concept IDs, source attribution, licensing and unrelated metadata.
+5. Update this checklist with commit/test evidence as each task is completed.
