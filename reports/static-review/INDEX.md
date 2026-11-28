@@ -35,6 +35,7 @@ Los estados describen la procedencia/revisión registrada en el corpus; `verifie
 | 03 — Números 40–59 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-03-numbers-40-59.jsonl) · [Resumen](batch-03-numbers-40-59.md) |
 | 04 — Números 60–79 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-04-numbers-60-79.jsonl) · [Resumen](batch-04-numbers-60-79.md) |
 | 05 — Números 80–99 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-05-numbers-80-99.jsonl) · [Resumen](batch-05-numbers-80-99.md) |
+| 06 — Número 100 | 1 ja + 1 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-06-number-100.jsonl) · [Resumen](batch-06-number-100.md) |
 
 **Cobertura acumulada de lotes 01–03:** 124 propuestas ja/zh; 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur.
 
