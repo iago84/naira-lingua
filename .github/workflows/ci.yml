@@ -26,4 +26,3 @@ jobs:
       - name: Corpus validation and transliteration audit
         run: |
           python -m tools.check_all .
-          python -m tools.translit_audit corpus

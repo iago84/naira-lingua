@@ -27,4 +27,4 @@ Future options include recorded native-speaker audio or a self-hosted Piper serv
 Run: python -m tools.translit_audit corpus
 Strict checks: python -m tools.translit_audit corpus --strict
 
-The audit detects missing readings, identical source/readings, script mismatches and machine-imported entries needing human review. It cannot certify phonetic correctness; human/native-speaker review remains necessary.
+The audit detects missing readings, identical source/readings, script mismatches and machine-imported or pending-review entries needing human review. It cannot certify phonetic correctness; human/native-speaker review remains necessary.

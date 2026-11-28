@@ -11,9 +11,9 @@ def audit_rows(rows,lang):
     for i,row in enumerate(rows):
         term=str(row.get("term") or "").strip();reading=str(row.get("translit") or "").strip()
         if lang in NON_LATIN and term and not reading:issues.append((i,row,"missing-reading"))
-        if reading and term and reading.casefold()==term.casefold():issues.append((i,row,"same-as-source"))
+        if lang in NON_LATIN and reading and term and reading.casefold()==term.casefold():issues.append((i,row,"same-as-source"))
         if lang in SCRIPT_BY_LANG and row.get("script")!=SCRIPT_BY_LANG[lang]:issues.append((i,row,"script-mismatch"))
-        if lang in NON_LATIN and row.get("review")=="auto_imported":issues.append((i,row,"machine-reading-needs-human-review"))
+        if lang in NON_LATIN and row.get("review") in {"auto_imported","needs_review"}:issues.append((i,row,"unverified-reading-needs-human-review"))
     return issues
 def run(corpus_dir,show=5,strict=False):
     root=Path(corpus_dir)/"languages";counts=Counter();total=0
