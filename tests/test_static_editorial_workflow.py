@@ -27,7 +27,7 @@ def test_documented_build_and_validation_commands_are_local_and_static():
     assert "python -m tools.build ." in readme
     assert "python -m tools.check_all ." in readme
     assert "No se requiere" in workflow
-    assert "no realizan traducción aproximada" in workflow
+    assert "no realizar traducción aproximada" in workflow
 
 
 def test_multilingual_build_is_documented_without_an_editorial_service():
