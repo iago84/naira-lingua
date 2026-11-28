@@ -28,25 +28,44 @@ export function mountLessonExercises(root,{store=null,src="",tgt="",lessonId="",
  const total=questions.length;
  let progress=store&&lessonId?store.getLessonProgress(src,tgt,lessonId):{answers:{},answered:0,correct:0,total,completed:false};
  let answered=progress.answered||0,correct=progress.correct||0;
- function paint(){if(score)score.textContent=`${correct} / ${answered} · ${total} ${t("lessons.answered")}`;if(completion)completion.textContent=progress.completed?t("lessons.completed"):"";}
- questions.forEach(question=>{
-  const id=question.dataset.question,buttons=[...question.querySelectorAll(".lesson-option")],feedback=question.querySelector(".lesson-answer-feedback");
-  const saved=progress.answers?.[id];
+ const norm=v=>String(v??"").normalize("NFC").trim().toLocaleLowerCase();
+ function paint(){if(score)score.textContent=correct+" / "+answered+" · "+total+" "+t("lessons.answered");if(completion)completion.textContent=progress.completed?t("lessons.completed"):"";}
+ function finish(q,selected,ok,message){
+  if(q.dataset.done==="true")return;
+  q.dataset.done="true";answered++;if(ok)correct++;
+  q.querySelectorAll("button,input,select").forEach(el=>{el.disabled=true;});
+  const feedback=q.querySelector(".lesson-answer-feedback");if(feedback)feedback.textContent=message||(ok?t("quiz.correct"):t("quiz.wrong"));
+  const id=q.dataset.question;
+  if(store&&lessonId)progress=store.recordLessonAnswer(src,tgt,lessonId,id,selected,ok,total);
+  else{progress={...progress,answers:{...(progress.answers||{}),[id]:{selected,correct:ok}},answered,correct,total,completed:answered>=total};}
+  paint();
+ }
+ questions.forEach(q=>{
+  const type=q.dataset.exerciseType||"choice",id=q.dataset.question,saved=progress.answers?.[id],feedback=q.querySelector(".lesson-answer-feedback");
   if(saved){
-   buttons.forEach(option=>{option.disabled=true;if(option.dataset.correct==="true")option.classList.add("is-correct");if(option.dataset.optionLabel===saved.selected){option.setAttribute("aria-pressed","true");if(!saved.correct)option.classList.add("is-wrong");}});
-   const answer=buttons.find(option=>option.dataset.correct==="true")?.dataset.optionLabel||"";
-   feedback.textContent=saved.correct?t("quiz.correct"):`${t("quiz.wrong")}: ${answer}`;
+   q.dataset.done="true";
+   if(type==="typing"){const input=q.querySelector("[data-typing-input]");if(input)input.value=saved.selected;}
+   if(type==="matching"){let values={};try{values=JSON.parse(saved.selected);}catch{}q.querySelectorAll("[data-match-left]").forEach(s=>s.value=values[s.dataset.matchLeft]||"");}
+   if(type==="ordering"){let values=[];try{values=JSON.parse(saved.selected);}catch{}const list=q.querySelector("[data-order-list]");if(list&&values.length){const nodes=[...list.children];values.forEach(v=>{const n=nodes.find(x=>x.dataset.orderToken===v);if(n)list.append(n);});}}
+   q.querySelectorAll("button,input,select").forEach(el=>{el.disabled=true;});
+   if(feedback)feedback.textContent=saved.correct?t("quiz.correct"):t("quiz.wrong");
+   return;
   }
-  buttons.forEach(button=>button.addEventListener("click",()=>{
-   if(buttons.some(b=>b.disabled))return;
-   const isCorrect=button.dataset.correct==="true";answered++;if(isCorrect)correct++;
-   buttons.forEach(option=>{option.disabled=true;option.setAttribute("aria-pressed",option===button?"true":"false");if(option.dataset.correct==="true")option.classList.add("is-correct");});
-   if(!isCorrect){button.classList.add("is-wrong");const answer=buttons.find(option=>option.dataset.correct==="true")?.dataset.optionLabel||"";feedback.textContent=`${t("quiz.wrong")}: ${answer}`;}
-   else feedback.textContent=t("quiz.correct");
-   if(store&&lessonId)progress=store.recordLessonAnswer(src,tgt,lessonId,id,button.dataset.optionLabel,isCorrect,total);
-   else progress={...progress,answered,correct,total,completed:answered>=total};
-   paint();
-  }));
+  if(type==="choice"||type==="listening"){
+   const buttons=[...q.querySelectorAll(".lesson-option")];
+   buttons.forEach(b=>b.addEventListener("click",()=>{const ok=b.dataset.correct==="true";buttons.forEach(x=>{x.disabled=true;if(x.dataset.correct==="true")x.classList.add("is-correct");});if(!ok)b.classList.add("is-wrong");finish(q,b.dataset.optionLabel,ok,ok?t("quiz.correct"):t("quiz.wrong")+": "+(buttons.find(x=>x.dataset.correct==="true")?.dataset.optionLabel||""));}));
+  }else if(type==="typing"){
+   const input=q.querySelector("[data-typing-input]"),check=q.querySelector("[data-typing-check]");
+   check?.addEventListener("click",()=>{let answers=[];try{answers=JSON.parse(check.dataset.answers||"[]");}catch{}const value=input?.value||"",ok=answers.some(a=>norm(a)===norm(value));finish(q,value,ok);});
+   input?.addEventListener("keydown",e=>{if(e.key==="Enter")check?.click();});
+  }else if(type==="matching"){
+   const check=q.querySelector("[data-matching-check]");
+   check?.addEventListener("click",()=>{let pairs=[];try{pairs=JSON.parse(check.dataset.pairs||"[]");}catch{}const values={};q.querySelectorAll("[data-match-left]").forEach(s=>values[s.dataset.matchLeft]=s.value);const ok=pairs.length>0&&pairs.every(p=>values[p.left]===p.right);finish(q,JSON.stringify(values),ok);});
+  }else if(type==="ordering"){
+   const list=q.querySelector("[data-order-list]"),check=q.querySelector("[data-order-check]");
+   list?.addEventListener("click",e=>{const b=e.target.closest("[data-move]");if(!b)return;const item=b.closest("li"),siblings=[...list.children],i=siblings.indexOf(item),target=siblings[i+Number(b.dataset.move)];if(!target)return;if(Number(b.dataset.move)<0)list.insertBefore(item,target);else list.insertBefore(target,item);});
+   check?.addEventListener("click",()=>{let expected=[];try{expected=JSON.parse(check.dataset.orderAnswer||"[]");}catch{}const selected=[...(list?.children||[])].map(n=>n.dataset.orderToken);const ok=expected.length>0&&expected.length===selected.length&&expected.every((v,i)=>v===selected[i]);finish(q,JSON.stringify(selected),ok);});
+  }
  });
  paint();
 }
