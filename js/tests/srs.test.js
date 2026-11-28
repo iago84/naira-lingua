@@ -1,0 +1,4 @@
+import{test}from"node:test";import assert from"node:assert/strict";import{createStore,memoryStorage}from"../store.js";
+test("SM2 schedule stores one and six day intervals",()=>{const s=createStore(memoryStorage()),now=1700000000000;assert.equal(s.reviewCard("es","ja","c:hi",4,now).interval,1);assert.equal(s.reviewCard("es","ja","c:hi",4,now+86400000).interval,6);});
+test("failed recall is scheduled for retry and review",()=>{const s=createStore(memoryStorage()),v=s.reviewCard("es","zh","c:hi",1,1700000000000);assert.equal(v.interval,1);assert.deepEqual(s.getPair("es","zh").review,["c:hi"]);});
+test("dueCards only counts due items",()=>{const s=createStore(memoryStorage()),now=1700000000000;s.reviewCard("es","hi","c:one",4,now);assert.equal(s.dueCards("es","hi",now),0);assert.equal(s.dueCards("es","hi",now+86400001),1);});

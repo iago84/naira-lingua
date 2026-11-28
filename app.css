@@ -64,3 +64,12 @@ th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
 .script-han .glyph,.script-han .glyph-big{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif}
 .script-arabic .glyph,.script-arabic .glyph-big{font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,serif}
 .script-devanagari .glyph,.script-devanagari .glyph-big{font-family:"Noto Sans Devanagari","Nirmala UI",sans-serif}
+
+.audio-btn{display:inline-flex;align-items:center;justify-content:center;min-width:30px;min-height:30px;margin-inline:5px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer;font:inherit;font-size:15px;vertical-align:middle}
+.audio-btn:hover,.audio-btn:focus-visible{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}
+.reading-line{display:flex;flex-direction:column;gap:2px;align-items:center;color:var(--muted)}
+.reading-line small,.translit small{font-size:.72em;font-style:normal;opacity:.8}
+.rating-row{justify-content:center}
+.rating-row .btn{min-width:88px}
+.dialogue-line{padding:4px 12px;border-inline-start:3px solid var(--line);margin:10px 0}
+.exercise li{margin:8px 0}
