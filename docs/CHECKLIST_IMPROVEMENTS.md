@@ -68,3 +68,5 @@ Los informes y propuestas históricos que existan en `reports/ai-review/` se con
 - [x] **Incidencia de rama** Un archivo de auditoría se creó accidentalmente en `main`; se eliminó mediante commit de reversión `5311804f7f831d2d8fb4dd8854099cdd382789d5`. El archivo ya no existe en `main`; el despliegue correctivo de Pages terminó correctamente. La copia de auditoría está en la rama de implementación.
 
 - [x] **TASK-3 parcial — lote 03** 40 numerales japoneses/chinos (40–59) corregidos con auditoría y estado `needs_review`; CI y regeneración de datos correctos.
+
+- [x] **TASK-3 parcial — lote 04** 40 numerales japoneses/chinos (60–79) corregidos con auditoría y estado `needs_review`; CI y regeneración de datos correctos.
