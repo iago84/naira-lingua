@@ -1,4 +1,4 @@
-import{esc,translitFor}from"../util.js";import{page}from"./common.js";import{toHash}from"../router.js";import{speakText,isTtsSupported}from"../services/tts.js";import{readingInfo}from"../core/reading.js";
+import{esc,translitFor}from"../util.js";import{page}from"./common.js";import{toHash}from"../router.js";import{isTtsSupported}from"../services/tts.js";import{readingInfo}from"../core/reading.js";
 function textFor(map,lang,fallback="es"){if(typeof map==="string")return map;if(!map)return"";return map[lang]??map[fallback]??Object.values(map)[0]??"";}
 export function renderLessonList({t,lessons,uiLang}){if(!lessons?.length)return page(t("lessons.title"),`<p class="muted">${{esc(t("lessons.empty"))}</p>`);return page(t("lessons.title"),`<div class="grid">${{lessons.map(l=>`<a class="card" href="${{toHash("lessons",l.id)}"><h3>U${{esc(l.unit)} · L${{esc(l.lesson)} — ${{esc(textFor(l.title,uiLang))}</h3></a>`).join("")}</div>`);}
 export function renderLesson({t,lesson,uiLang,srcLang,translit=true}){
