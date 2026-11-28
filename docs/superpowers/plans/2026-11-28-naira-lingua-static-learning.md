@@ -90,12 +90,12 @@
 - Do not accept changes solely because a literal or sibling-language translation looks similar.
 
 - [ ] Inventory missing, placeholder, duplicate and unverified terms by language and concept.
-- [x] Build prioritized review batches; address high-frequency/core vocabulary and known Japanese/Chinese issues first (batches 01–09: 360 records/recommendations (65 greeting proposals + 292 numerals + 3 read-only legacy observations)).
+- [x] Build prioritized review batches; address high-frequency/core vocabulary and known Japanese/Chinese issues first (batches 01–10: 480 records/recommendations (65 greeting proposals + 412 numerals + 3 read-only legacy observations)).
 - [ ] Produce static translations and transliterations with separate fields; mark uncertain idioms/variants `needs_review`.
 - [ ] Add accepted alternatives only where linguistically valid and scoped to the relevant answer mode.
 - [ ] Review Galician vs Portuguese distinctly; review Urdu script separately from Arabic.
-- [x] Validate batches 01–09 and record 360 concept IDs/recommendations, original values, proposals and unresolved native review.
-- [x] Rebuild datasets and assert 12 languages and stable concept IDs remain intact after batches 01–09.
+- [x] Validate batches 01–10 and record 480 concept IDs/recommendations, original values, proposals and unresolved native review.
+- [x] Rebuild datasets and assert 12 languages and stable concept IDs remain intact after batches 01–10.
 
 ---
 
@@ -266,3 +266,5 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 - Batch 08: read-only audit of three legacy greeting records in sw/ur; verified corpus entries were preserved and recommendations recorded for human review.
 
 - Batch 09: 114 European number terms (0–19) normalized across de/en/fr/gl/it/pt; prior verified French/Italian records were preserved.
+
+- Batch 10: 120 European cardinal terms (20–39) in de/en/fr/gl/it/pt; prior verified entries were preserved.
