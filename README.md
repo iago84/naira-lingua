@@ -60,3 +60,30 @@ python -m tools.translit_audit corpus --langs ja,zh --format csv --output report
 ```
 
 Consulta [docs/LINGUISTIC_REVIEW.md](docs/LINGUISTIC_REVIEW.md) para el significado de cada incidencia y el protocolo de revisión. Los registros pendientes no se consideran incorrectos automáticamente y las lecturas verificadas no se sobrescriben.
+
+
+## Paquete JSON multilingüe
+
+El build genera también `data/multilingual-content.json`, un único paquete con:
+- conceptos canónicos;
+- términos agrupados por concepto e idioma;
+- lecciones agrupadas por idioma;
+- alfabetos y sistemas de escritura;
+- códigos de todos los idiomas incluidos.
+
+La aplicación puede cargarlo con `createDataSource().loadMultilingualContent()`. Se conservan los JSON por idioma para compatibilidad. Esquema: [schemas/multilingual-content.schema.json](schemas/multilingual-content.schema.json).
+
+## Revisión asistida por IA
+
+El revisor procesa términos, lecciones y alfabetos de los 12 idiomas. Compara los textos con los conceptos en español e inglés, comprueba el contexto entre idiomas y genera propuestas JSONL sin modificar el corpus.
+
+Para ejecutarlo con LM Studio (servidor local OpenAI-compatible):
+
+```bash
+export NAIRA_LLM_BASE_URL="http://127.0.0.1:1234/v1"
+export NAIRA_LLM_MODEL="nombre-del-modelo-cargado"
+export NAIRA_LLM_API_KEY="lm-studio"
+python -m tools.ai_content_review . --types terms,lessons,alphabets
+```
+
+Por defecto, el resultado se guarda en `reports/ai-review/proposals.jsonl`. El proceso es reanudable y registra la versión original, el modelo, la confianza y la explicación. No aplica cambios automáticamente. Guía: [docs/AI_LINGUISTIC_REVIEW.md](docs/AI_LINGUISTIC_REVIEW.md).
