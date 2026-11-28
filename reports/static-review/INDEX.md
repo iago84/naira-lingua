@@ -7,19 +7,19 @@
 
 | Idioma | auto_imported | needs_review | verified | Total |
 |---|---:|---:|---:|---:|
-| Alemán (de) | 2.029 | 6 | 0 | 2.035 |
-| Inglés (en) | 2.029 | 6 | 0 | 2.035 |
+| Alemán (de) | 2.021 | 14 | 0 | 2.035 |
+| Inglés (en) | 2.025 | 10 | 0 | 2.035 |
 | Español (es) | 0 | 0 | 2.035 | 2.035 |
-| Francés (fr) | 2.020 | 6 | 9 | 2.035 |
-| Gallego (gl) | 2.028 | 6 | 1 | 2.035 |
+| Francés (fr) | 2.013 | 13 | 9 | 2.035 |
+| Gallego (gl) | 2.020 | 14 | 1 | 2.035 |
 | Hindi (hi) | 0 | 0 | 2.035 | 2.035 |
-| Italiano (it) | 2.020 | 6 | 9 | 2.035 |
+| Italiano (it) | 2.016 | 10 | 9 | 2.035 |
 | Japonés (ja) | 1.866 | 134 | 35 | 2.035 |
-| Portugués (pt) | 2.028 | 6 | 1 | 2.035 |
+| Portugués (pt) | 2.022 | 12 | 1 | 2.035 |
 | Suajili (sw) | 0 | 940 | 1.095 | 2.035 |
 | Urdu (ur) | 0 | 1 | 2.034 | 2.035 |
 | Chino simplificado (zh) | 1.820 | 180 | 35 | 2.035 |
-| **Total** | **15.840** | **1.291** | **7.289** | **24.420** |
+| **Total** | **15.803** | **1.328** | **7.289** | **24.420** |
 
 Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial. Hindi y urdu tienen origen `legacy_v1` en prácticamente todos sus registros; se revisarán por muestreo antes de afirmar calidad nativa.
 
