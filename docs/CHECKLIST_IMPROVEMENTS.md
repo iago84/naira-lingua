@@ -78,3 +78,5 @@ Los informes y propuestas históricos que existan en `reports/ai-review/` se con
 - [x] **TASK-3 parcial — lote 07** 37 saludos europeos (de/en/fr/gl/it/pt) revisados, auditados y marcados `needs_review`.
 
 - [x] **TASK-3 parcial — lote 08** Tres observaciones de sw/ur registradas sin modificar registros `verified`; propuestas separadas para revisión humana.
+
+- [x] **TASK-3 parcial — lote 09** 114 cardinales europeos (0–19) normalizados en de/en/fr/gl/it/pt; auditoría completa y CI satisfactorio.
