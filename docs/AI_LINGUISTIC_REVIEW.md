@@ -30,7 +30,7 @@ python -m tools.ai_content_review . --types terms --langs ja,zh --max-items 100
 Review all pending vocabulary, lessons and alphabet content:
 
 ```bash
-python -m tools.ai_content_review . --types terms,lessons,alphabets
+python -m tools.ai_content_review . --types concepts,terms,lessons,alphabets
 ```
 
 Review all vocabulary including already verified rows:
