@@ -1,0 +1,25 @@
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_external_model_reviewer_is_not_part_of_the_repository():
+    assert not (ROOT / "tools" / "ai_content_review.py").exists()
+    assert not (ROOT / "schemas" / "ai-review-proposal.schema.json").exists()
+
+
+def test_documented_build_and_validation_commands_are_local_and_static():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    workflow = (ROOT / "docs" / "STATIC_EDITORIAL_WORKFLOW.md").read_text(encoding="utf-8")
+
+    assert "python -m tools.build ." in readme
+    assert "python -m tools.check_all ." in readme
+    assert "No se requiere" in workflow
+    assert "no realizan traducción aproximada" in workflow
+
+
+def test_multilingual_build_is_documented_without_an_editorial_service():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "data/multilingual-content.json" in readme
+    assert "NAIRA_LLM_" not in readme
