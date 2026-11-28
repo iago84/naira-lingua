@@ -47,12 +47,12 @@
 - Produces: repository documentation and build workflow that make static corpus review the only supported workflow.
 - Preserve `tools/translit_audit.py` as a deterministic, read-only audit; it is not an AI service.
 
-- [ ] Search all tracked files for LM Studio, `NAIRA_LLM_`, `ai_content_review` and endpoint references.
-- [ ] Add/adjust tests proving the ordinary build, validation and static app do not import or call an external model.
-- [ ] Run the targeted tests and confirm they fail if a runtime/build dependency is introduced.
-- [ ] Remove active endpoint instructions and either remove the unused reviewer or clearly archive it outside supported commands; remove orphaned schema/tests only after checking references.
-- [ ] Update README and docs with the static editorial lifecycle: draft → needs_review → verified; proposals do not self-certify.
-- [ ] Run `python -m tools.check_all .`, `python -m pytest tests -q` and `node --test js/tests/*.test.js`.
+- [x] Search all tracked files for LM Studio, `NAIRA_LLM_`, `ai_content_review` and endpoint references.
+- [x] Add/adjust tests proving the ordinary build, validation and static app do not import or call an external model.
+- [x] Run the targeted tests and confirm they fail if a runtime/build dependency is introduced.
+- [x] Remove active endpoint instructions and remove the unused reviewer, its schema and tests after checking references.
+- [x] Update README and docs with the static editorial lifecycle: draft → needs_review → verified; proposals do not self-certify.
+- [x] Run `python -m tools.check_all .`, `python -m pytest tests -q` and `node --test js/tests/*.test.js` (CI run `46197731036`, all green).
 
 ### Task 2: Formalize linguistic metadata and static quality validation
 
@@ -67,13 +67,13 @@
 - Define a reusable validation contract for term records; retain existing fields `concept`, `term`, `script`, `translit`, `ipa`, `review`.
 - Any new provenance fields must be optional initially and have documented allowed values.
 
-- [ ] Add failing tests for empty/placeholders, duplicate concept rows, invalid script metadata, missing readings for non-Latin scripts and unknown review states.
+- [x] Add failing tests for empty/placeholders, duplicate concept rows, invalid script metadata, missing readings for non-Latin scripts and unknown review states.
 - [ ] Add failing tests ensuring Latin-script terms do not require redundant transliteration and punctuation equality is not treated as a transliteration error.
-- [ ] Implement deterministic validators without fuzzy translation guesses.
-- [ ] Add explicit language/script policies for ja, zh, hi and ur; Chinese tone marks and Urdu RTL metadata must survive validation.
-- [ ] Generate a report of all existing corpus violations before modifying data.
-- [ ] Correct only confirmed, reviewable issues; preserve original values in provenance/audit records.
-- [ ] Rebuild and compare per-language datasets plus `data/multilingual-content.json`.
+- [x] Implement deterministic validators without fuzzy translation guesses.
+- [x] Add explicit language/script policies for ja, zh, hi and ur; Chinese tone marks and Urdu RTL metadata must survive validation.
+- [x] Generate a report of structural corpus violations before modifying data.
+- [x] Correct only confirmed, reviewable placeholder issues; preserve original values and proposed values in a JSONL audit record, keeping the new terms `needs_review`.
+- [ ] Rebuild and compare per-language datasets plus `data/multilingual-content.json` (build verified in CI; versioned output synchronization pending).
 
 ### Task 3: Audit and complete static translations for 12 languages
 
