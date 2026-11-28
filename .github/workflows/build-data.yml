@@ -34,22 +34,33 @@ jobs:
         with:
           python-version: "3.13"
 
-      - name: Sincronizar rama antes de compilar
+      - name: Compilar y publicar data con reintentos
         run: |
-          git fetch origin "$GITHUB_REF_NAME"
-          git rebase "origin/$GITHUB_REF_NAME"
-
-      - name: Validar corpus y compilar dataset
-        run: python -m tools.check_all .
-
-      - name: Commit data/ si cambió
-        run: |
-          if [ -z "$(git status --porcelain data)" ]; then
-            echo "data/ sin cambios; nada que hacer."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git commit -m "chore(data): regenerar dataset [skip ci]"
-          git push
+          for attempt in 1 2 3 4 5; do
+            echo "Intento $attempt/5: sincronizar, validar y compilar"
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
+            python -m tools.check_all .
+            git add data
+            if ! git diff --cached --quiet; then
+              if [[ "$(git log -1 --pretty=%s)" == chore\\(data\\):* ]]; then
+                git commit --amend --no-edit
+              else
+                git commit -m "chore(data): regenerar dataset [skip ci]"
+              fi
+            fi
+            if [ -z "$(git rev-list --count "origin/$GITHUB_REF_NAME"..HEAD)" ]; then
+              echo "No hay commits de data pendientes."
+              exit 0
+            fi
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Dataset publicado en $GITHUB_REF_NAME."
+              exit 0
+            fi
+            echo "La rama avanzó durante el build; se reintentará."
+            sleep 2
+          done
+          echo "No se pudo publicar data/ tras cinco intentos."
+          exit 1
