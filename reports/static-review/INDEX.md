@@ -29,6 +29,7 @@ Los estados describen la procedencia/revisión registrada en el corpus; `verifie
 |---|---|---|---|
 | Placeholder japonés | 3 términos | Corregido; `needs_review` | [Informe de correcciones](2026-11-28-ja-placeholder-corrections.jsonl) |
 | 01 — Saludos y expresiones | 13 ja + 15 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-01-core-greetings.jsonl) · [Resumen](batch-01-core-greetings.md) |
+| 02 — Números 12–39 | 28 ja + 28 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-02-numbers-12-39.jsonl) · [Resumen](batch-02-numbers-12-39.md) |
 
 ## Prioridades
 
