@@ -37,3 +37,13 @@ Son valores sin contenido léxico, no traducciones japonesas válidas. Se mantie
 - No hay duplicados estructurales ni errores de script/lectura en la matriz actual.
 - Los tres placeholders deben corregirse antes de activar el nuevo control bloqueante en la validación integral.
 - El inventario estructural no certifica la calidad semántica, naturalidad, registro ni adecuación contextual de las 24.420 traducciones. Esa revisión pertenece al siguiente bloque editorial.
+
+## Seguimiento editorial — 2026-11-28
+
+- Los tres valores placeholder japoneses fueron sustituidos por borradores estáticos: `何 / nani`, `どう / dou` y `どれ / dore`.
+- Los tres registros quedaron en `needs_review`; no se marcaron como verificados.
+- Los valores originales y las propuestas, con su justificación, se preservan en [`2026-11-28-ja-placeholder-corrections.jsonl`](2026-11-28-ja-placeholder-corrections.jsonl).
+- Los validadores ahora exigen metadatos de escritura coherentes para los 12 idiomas y lectura no vacía para ja/zh/hi/ur.
+- Urdu valida escritura árabe y dirección RTL; japonés, chino e hindi tienen políticas de escritura explícitas.
+- CI posterior a las correcciones: 65 tests Python, 78 tests JavaScript, validación y build correctos. Build: 2.035 conceptos, 12 idiomas, 12 catálogos de escritura y 240 lecciones.
+- La auditoría de transliteración mantiene 4.002 incidencias diagnósticas (4.001 pendientes de revisión humana y una coincidencia de origen); no son 4.002 errores confirmados. La calidad léxica mantiene 16 avisos en swahili para revisión posterior.
