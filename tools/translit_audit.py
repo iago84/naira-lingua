@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -17,6 +18,13 @@ from .translit import SCRIPT_BY_LANG
 NON_LATIN = {"ja", "zh", "hi", "ur", "ar"}
 HUMAN_REVIEW_STATES = {"auto_imported", "needs_review"}
 BLOCKING_ISSUES = {"missing-reading", "same-as-source", "script-mismatch"}
+
+
+def _comparison_form(value: str) -> str:
+    """Canonical Unicode comparison that preserves tones and diacritics."""
+    return unicodedata.normalize("NFC", value).casefold()
+
+
 CSV_FIELDS = [
     "lang", "row_index", "concept", "term", "translit", "script", "review",
     "issue", "severity", "reviewer", "source", "source_ref", "notes",
@@ -31,7 +39,7 @@ def audit_rows(rows, lang):
         reading = str(row.get("translit") or "").strip()
         if lang in NON_LATIN and term and not reading:
             issues.append((index, row, "missing-reading"))
-        if lang in NON_LATIN and reading and term and reading.casefold() == term.casefold():
+        if lang in NON_LATIN and reading and term and _comparison_form(reading) == _comparison_form(term):
             issues.append((index, row, "same-as-source"))
         if lang in SCRIPT_BY_LANG and row.get("script") != SCRIPT_BY_LANG[lang]:
             issues.append((index, row, "script-mismatch"))
