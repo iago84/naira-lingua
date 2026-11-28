@@ -41,8 +41,9 @@ El sitio se sirve desde la rama `main` en la **raíz** del repositorio. `data/`
 debe estar **versionado** (Pages no ejecuta Python).
 
 El workflow [`.github/workflows/build-data.yml`](.github/workflows/build-data.yml)
-regenera `data/` automáticamente: cuando un push a `main` toca `corpus/` o
-`tools/`, valida el corpus y recompila el dataset, commiteando `data/` si cambió.
+regenera `data/` automáticamente: cuando un push a `main` o a la rama de implementación
+`docs/naira-lingua-2-implementation-plan` toca `corpus/` o `tools/`, valida el corpus y
+recompila el dataset, commiteando `data/` si cambió.
 La fecha del manifiesto es **determinista** (proviene del último commit que tocó
 `corpus/`), así que no se generan commits vacíos. También puede lanzarse a mano
 desde la pestaña *Actions* (`workflow_dispatch`).
