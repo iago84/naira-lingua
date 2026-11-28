@@ -13,6 +13,7 @@ These are separate concepts:
 | Mandarin | Hanyu Pinyin with tone marks | Tone marks are phonemic; tone sandhi is a spoken phenomenon. |
 | Hindi | IAST-style transliteration | Diacritics distinguish retroflex, aspirated and long-vowel sounds. |
 | Urdu | Curated Roman Urdu | No universal spelling standard; human review is required. |
+| Arabic (future corpus) | DIN 31635 | Preserve ḥ, ʿ, ṯ, ḏ, ṣ, ḍ, ṭ, ẓ, ġ and ḫ; never approximate these with Spanish consonants. |
 | Latin-script languages | Native spelling | Do not duplicate source as fake transliteration. |
 
 The corpus includes Urdu in an Arabic-derived script. It does not yet include Arabic (ar). Do not label Urdu readings as Arabic transliteration.

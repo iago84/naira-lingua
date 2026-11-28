@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 from . import common
 from .translit import SCRIPT_BY_LANG
-NON_LATIN={"ja","zh","hi","ur"}
+NON_LATIN={"ja","zh","hi","ur","ar"}
 def audit_rows(rows,lang):
     issues=[]
     for i,row in enumerate(rows):

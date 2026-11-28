@@ -2,7 +2,7 @@ export const READING_SYSTEMS = Object.freeze({
   ja:{label:"Hepburn rōmaji",kind:"romanization",locale:"ja-JP"},
   zh:{label:"Hanyu Pinyin · tonos",kind:"romanization",locale:"zh-CN"},
   hi:{label:"IAST",kind:"romanization",locale:"hi-IN"},
-  ur:{label:"Roman Urdu",kind:"transliteration",locale:"ur-PK"},
+  ur:{label:"Roman Urdu",kind:"transliteration",locale:"ur-PK"},ar:{label:"DIN 31635 · árabe",kind:"romanization",locale:"ar-SA"},
   es:{label:"Alfabeto latino",kind:"native",locale:"es-ES"},en:{label:"Alfabeto latino",kind:"native",locale:"en"},
   fr:{label:"Alfabeto latino",kind:"native",locale:"fr"},it:{label:"Alfabeto latino",kind:"native",locale:"it"},
   pt:{label:"Alfabeto latino",kind:"native",locale:"pt"},de:{label:"Alfabeto latino",kind:"native",locale:"de"},

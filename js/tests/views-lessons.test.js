@@ -57,24 +57,24 @@ test("renderLesson sin ejercicios no muestra la sección", () => {
 const LESSON_TL = {
   ...LESSON,
   lang: "ja",
-  dialogue: [{ speaker: "A", ja: "こんにちは", translit: "konnichiha", es: "¡Hola!" }],
+  dialogue: [{ speaker: "A", ja: "こんにちは", translit: "konnichiwa", es: "¡Hola!" }],
   exercises: [{
     type: "choice",
     title: { es: "Elige" },
     items: [{ concept: "c:x", prompt: "hola", answer: "こんにちは",
               options: ["こんにちは", "さようなら"],
-              optionTranslit: { "こんにちは": "konnichiha", "さようなら": "sayounara" } }],
+              optionTranslit: { "こんにちは": "konnichiwa", "さようなら": "sayōnara" } }],
   }],
 };
 
 test("renderLesson muestra transliteración en diálogo y ejercicios", () => {
   const html = renderLesson({ t: tt, lesson: LESSON_TL, uiLang: "es", srcLang: "es", translit: true });
-  assert.match(html, /konnichiha/);
-  assert.match(html, /sayounara/);
+  assert.match(html, /konnichiwa/);
+  assert.match(html, /sayōnara/);
 });
 
 test("renderLesson omite la transliteración si está desactivada", () => {
   const html = renderLesson({ t: tt, lesson: LESSON_TL, uiLang: "es", srcLang: "es", translit: false });
-  assert.doesNotMatch(html, /konnichiha/);
-  assert.doesNotMatch(html, /sayounara/);
+  assert.doesNotMatch(html, /konnichiwa/);
+  assert.doesNotMatch(html, /sayōnara/);
 });

@@ -3,7 +3,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 from . import common
-SCRIPT_BY_LANG={"es":"latin","en":"latin","fr":"latin","it":"latin","pt":"latin","de":"latin","gl":"latin","sw":"latin","hi":"devanagari","ur":"arabic","ja":"japanese","zh":"han"}
+SCRIPT_BY_LANG={"es":"latin","en":"latin","fr":"latin","it":"latin","pt":"latin","de":"latin","gl":"latin","sw":"latin","hi":"devanagari","ur":"arabic","ar":"arabic","ja":"japanese","zh":"han"}
 GENERATED=("ja","zh")
 JA_OVERRIDES={"こんにちは":"konnichiwa","こんばんは":"konbanwa","ありがとう":"arigatō","ありがとうございます":"arigatō gozaimasu","さようなら":"sayōnara"}
 _ja=None
