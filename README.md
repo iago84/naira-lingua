@@ -48,3 +48,15 @@ La fecha del manifiesto es **determinista** (proviene del último commit que toc
 desde la pestaña *Actions* (`workflow_dispatch`).
 
 Para reproducir el resultado en local basta `python -m tools.check_all .`.
+
+## Revisión de transliteraciones
+
+La auditoría lingüística es de solo lectura y puede exportar una cola de revisión en CSV o JSON:
+
+```bash
+python -m tools.translit_audit corpus --format csv --output reports/transliteration-review.csv
+python -m tools.translit_audit corpus --format json --output reports/transliteration-review.json
+python -m tools.translit_audit corpus --langs ja,zh --format csv --output reports/transliteration-review-ja-zh.csv
+```
+
+Consulta [docs/LINGUISTIC_REVIEW.md](docs/LINGUISTIC_REVIEW.md) para el significado de cada incidencia y el protocolo de revisión. Los registros pendientes no se consideran incorrectos automáticamente y las lecturas verificadas no se sobrescriben.
