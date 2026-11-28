@@ -35,9 +35,9 @@ def test_review_report_counts():
 
 def test_terms_rejects_placeholder_and_punctuation_only_values():
     rows = [
-        {"concept": "c:x", "lang": "fr", "term": "??", "source": "manual",
+        {"concept": "c:x", "lang": "fr", "term": "??", "script": "latin", "source": "manual",
          "license": "CC-BY-SA-4.0", "review": "verified"},
-        {"concept": "c:x", "lang": "fr", "term": "!!!", "source": "manual",
+        {"concept": "c:x", "lang": "fr", "term": "!!!", "script": "latin", "source": "manual",
          "license": "CC-BY-SA-4.0", "review": "verified"},
     ]
     errors = validate.validate_terms(rows, concept_ids={"c:x"})
@@ -46,9 +46,9 @@ def test_terms_rejects_placeholder_and_punctuation_only_values():
 
 def test_terms_rejects_duplicate_concept_language_even_with_different_terms():
     rows = [
-        {"concept": "c:x", "lang": "fr", "term": "bonjour", "source": "manual",
+        {"concept": "c:x", "lang": "fr", "term": "bonjour", "script": "latin", "source": "manual",
          "license": "CC-BY-SA-4.0", "review": "verified"},
-        {"concept": "c:x", "lang": "fr", "term": "salut", "source": "manual",
+        {"concept": "c:x", "lang": "fr", "term": "salut", "script": "latin", "source": "manual",
          "license": "CC-BY-SA-4.0", "review": "needs_review"},
     ]
     errors = validate.validate_terms(rows, concept_ids={"c:x"})
