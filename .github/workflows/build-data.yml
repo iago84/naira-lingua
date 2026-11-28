@@ -45,11 +45,10 @@ jobs:
             python -m tools.check_all .
             git add data
             if ! git diff --cached --quiet; then
-              if [[ "$(git log -1 --pretty=%s)" == chore\\(data\\):* ]]; then
-                git commit --amend --no-edit
-              else
-                git commit -m "chore(data): regenerar dataset [skip ci]"
-              fi
+              case "$(git log -1 --pretty=%s)" in
+                "chore(data):"*) git commit --amend --no-edit ;;
+                *) git commit -m "chore(data): regenerar dataset [skip ci]" ;;
+              esac
             fi
             if [ -z "$(git rev-list --count "origin/$GITHUB_REF_NAME"..HEAD)" ]; then
               echo "No hay commits de data pendientes."
