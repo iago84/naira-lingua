@@ -83,7 +83,7 @@ Para ejecutarlo con LM Studio (servidor local OpenAI-compatible):
 export NAIRA_LLM_BASE_URL="http://127.0.0.1:1234/v1"
 export NAIRA_LLM_MODEL="nombre-del-modelo-cargado"
 export NAIRA_LLM_API_KEY="lm-studio"
-python -m tools.ai_content_review . --types terms,lessons,alphabets
+python -m tools.ai_content_review . --types concepts,terms,lessons,alphabets
 ```
 
 Por defecto, el resultado se guarda en `reports/ai-review/proposals.jsonl`. El proceso es reanudable y registra la versión original, el modelo, la confianza y la explicación. No aplica cambios automáticamente. Guía: [docs/AI_LINGUISTIC_REVIEW.md](docs/AI_LINGUISTIC_REVIEW.md).
