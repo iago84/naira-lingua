@@ -7,6 +7,9 @@ from tools import ai_content_review, build_multilingual_content
 
 
 class AIContentReviewTests(unittest.TestCase):
+    def test_concept_review_is_supported(self):
+        self.assertIn("concepts", ai_content_review.REVIEW_TYPES)
+
     def test_system_prompt_requires_uncertain_when_evidence_is_insufficient(self):
         prompt = ai_content_review._system_prompt()
         self.assertIn("verdict uncertain", prompt)
