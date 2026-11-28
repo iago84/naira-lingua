@@ -6,7 +6,7 @@
   "required": ["id", "content_type", "lang", "verdict", "confidence", "issues", "proposed_record", "review_status", "corpus_modified"],
   "properties": {
     "id": {"type": "string"},
-    "content_type": {"enum": ["term", "lesson", "alphabet"]},
+    "content_type": {"enum": ["concept", "term", "lesson", "alphabet"]},
     "lang": {"type": "string"},
     "verdict": {"enum": ["correct", "minor_issue", "major_issue", "uncertain"]},
     "confidence": {"type": "number", "minimum": 0, "maximum": 1},
