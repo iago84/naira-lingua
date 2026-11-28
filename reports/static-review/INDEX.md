@@ -21,7 +21,7 @@
 | Chino simplificado (zh) | 1.908 | 92 | 35 | 2.035 |
 | **Total** | **16.015** | **1.116** | **7.289** | **24.420** |
 
-Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial; hindi y urdu proceden en gran parte de una migración previa. Se revisarán por muestreo antes de afirmar calidad nativa.
+Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial. Hindi y urdu tienen origen `legacy_v1` en prácticamente todos sus registros; se revisarán por muestreo antes de afirmar calidad nativa.
 
 ## Lotes
 
