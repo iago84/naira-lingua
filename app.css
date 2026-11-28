@@ -82,3 +82,16 @@ th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
 .pronunciation-panel select,.pronunciation-panel input{width:100%;min-width:0;padding:7px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink)}
 .pronunciation-panel output{font-variant-numeric:tabular-nums;color:var(--accent)}
 @media(max-width:600px){.pronunciation-panel{position:fixed;top:72px;right:12px}}
+
+.alphabet-lesson{margin:18px 0;padding:18px}
+.alphabet-study-card{display:grid;justify-items:center;gap:8px;margin:12px auto;max-width:520px}
+.alphabet-study-card .glyph-big{font-size:clamp(54px,12vw,104px);min-width:120px;padding:20px 32px}
+.alphabet-study-reading{font-size:1.2rem;font-weight:600;text-align:center}
+.alphabet-lesson .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.lesson-options{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.lesson-option{min-height:42px}
+.lesson-option.is-correct{border-color:#238636;background:#23863618}
+.lesson-option.is-wrong{border-color:#cf222e;background:#cf222e18}
+.lesson-option:disabled{cursor:default;opacity:.9}
+.lesson-answer-feedback{min-height:1.4em;font-weight:600}
+@media(max-width:480px){.lesson-options{display:grid;grid-template-columns:1fr}.lesson-option{text-align:start}}
