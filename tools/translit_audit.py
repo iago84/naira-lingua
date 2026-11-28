@@ -18,7 +18,7 @@ NON_LATIN = {"ja", "zh", "hi", "ur", "ar"}
 HUMAN_REVIEW_STATES = {"auto_imported", "needs_review"}
 BLOCKING_ISSUES = {"missing-reading", "same-as-source", "script-mismatch"}
 CSV_FIELDS = [
-    "lang", "concept", "term", "translit", "script", "review",
+    "lang", "row_index", "concept", "term", "translit", "script", "review",
     "issue", "severity", "reviewer", "source", "source_ref", "notes",
 ]
 
