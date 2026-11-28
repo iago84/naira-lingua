@@ -14,14 +14,16 @@
 | Gallego (gl) | 2.028 | 6 | 1 | 2.035 |
 | Hindi (hi) | 0 | 0 | 2.035 | 2.035 |
 | Italiano (it) | 2.020 | 6 | 9 | 2.035 |
-| Japonés (ja) | 1.953 | 47 | 35 | 2.035 |
+| Japonés (ja) | 1.925 | 75 | 35 | 2.035 |
 | Portugués (pt) | 2.028 | 6 | 1 | 2.035 |
 | Suajili (sw) | 0 | 940 | 1.095 | 2.035 |
 | Urdu (ur) | 0 | 1 | 2.034 | 2.035 |
-| Chino simplificado (zh) | 1.908 | 92 | 35 | 2.035 |
-| **Total** | **16.015** | **1.116** | **7.289** | **24.420** |
+| Chino simplificado (zh) | 1.881 | 119 | 35 | 2.035 |
+| **Total** | **15.960** | **1.171** | **7.289** | **24.420** |
 
 Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial. Hindi y urdu tienen origen `legacy_v1` en prácticamente todos sus registros; se revisarán por muestreo antes de afirmar calidad nativa.
+
+**Después de los dos primeros lotes:** 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur; 24.420 registros siguen presentes y los IDs de concepto se conservan.
 
 ## Lotes
 
