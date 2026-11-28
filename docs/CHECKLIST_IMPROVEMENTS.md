@@ -31,9 +31,9 @@
 
 ## P1 — Alphabet / writing-system course
 
-- [ ] **ALPHA-001** Turn the alphabet catalogue into a guided lesson, not only a static reference table.
+- [x] **ALPHA-001** Turn the alphabet catalogue into a guided lesson, not only a static reference table.
 - [ ] **ALPHA-002** Add sections, learning order, examples, pronunciation audio and short explanations.
-- [ ] **ALPHA-003** Add practice mode: identify the glyph, choose its sound, match pairs and recall without hints.
+- [ ] **ALPHA-003** Add full practice mode: current guided flashcard reveal/next flow is implemented; identify-sound quiz, matching pairs and no-hint recall remain pending.
 - [ ] **ALPHA-004** Cover complete basic sets and common combinations: Latin diacritics, Japanese hiragana/katakana (dakuten, handakuten, yōon, sokuon and long vowels), Devanagari, Urdu/Arabic-derived script and Chinese Pinyin initials/finals/tones.
 - [ ] **ALPHA-005** Explain writing-system differences accurately: Chinese uses characters and Pinyin, not an alphabet; Japanese uses kana and kanji.
 - [ ] **ALPHA-006** Support RTL layout and correct shaping for Urdu and Arabic-derived scripts.
@@ -62,7 +62,7 @@
 - [ ] **QA-003** Run the Japanese/Chinese CSV export and inspect 30 examples per language.
 - [ ] **QA-004** Run `python -m tools.check_all .`, `python -m pytest tests -q` and `node --test js/tests/*.test.js`.
 - [ ] **QA-005** Rebuild datasets and verify source corpus / compiled data consistency.
-- [ ] **QA-006** Verify the latest PR CI run is green before marking this block complete.
+- [x] **QA-006** Verify the latest PR CI run is green before marking this block complete (run 46191523894, JavaScript + Python + corpus validation all passed).
 - [ ] **QA-007** Keep PR draft; no merge or deployment without explicit authorization.
 
 ## Baseline findings (2026-11-28)
@@ -74,7 +74,7 @@
 - The current lesson renderer displays dialogue, tables and multiple-choice exercises. The lesson generator's authored title/objective/explanation scaffolding is Spanish/English unless a translation engine is supplied.
 - A file named `checklist improvements` was not present in the repository tree on `main` or the current feature branch; this document establishes the tracked checklist going forward.
 
-## Change policy
+## Implemented in this branch\n\n- Generated and committed the full CSV/JSON audit reports and the Japanese/Chinese CSV review queue. The audit was executed against the exact branch corpus snapshot; the shell CLI itself could not be launched in the isolated execution container.\n- Added guided alphabet flashcard practice with reveal, next-card and speech controls.\n- Made lesson multiple-choice questions interactive, hiding the correct answer until selection and showing feedback/score.\n- Latest CI run 46191523894 passed JavaScript tests, Python tests and corpus validation.\n\n## Change policy
 
 1. Never modify a corpus row merely to clear an audit warning.
 2. Keep proposed corrections separate from accepted corrections.
