@@ -32,7 +32,7 @@ test("renderLessonList avisa si está vacío", () => {
   assert.match(html, /no hay lecciones/i);
 });
 
-test("renderLesson muestra ejercicios y marca la respuesta", () => {
+test("renderLesson presenta ejercicios interactivos sin revelar la respuesta", () => {
   const lesson = {
     ...LESSON,
     exercises: [{
@@ -46,7 +46,7 @@ test("renderLesson muestra ejercicios y marca la respuesta", () => {
   assert.match(html, /Ejercicios/);
   assert.match(html, /rojo/);
   assert.match(html, /rouge/);
-  assert.match(html, /respuesta/);
+  assert.match(html, /class="lesson-option"/);\n  assert.match(html, /data-correct="true"/);\n  assert.doesNotMatch(html, /— Respuesta/);
 });
 
 test("renderLesson sin ejercicios no muestra la sección", () => {
