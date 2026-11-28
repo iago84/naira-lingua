@@ -16,7 +16,7 @@ from . import common
 
 DEFAULT_BASE_URL = "http://127.0.0.1:1234/v1"
 DEFAULT_BATCH = 8
-REVIEW_TYPES = {"terms", "lessons", "alphabets"}
+REVIEW_TYPES = {"concepts", "terms", "lessons", "alphabets"}
 
 
 def _load_inputs(repo: Path, kinds: set[str], pending_only: bool = True) -> list[dict]:
@@ -32,6 +32,21 @@ def _load_inputs(repo: Path, kinds: set[str], pending_only: bool = True) -> list
         }
 
     items: list[dict] = []
+    if "concepts" in kinds:
+        for concept_id, concept in concepts.items():
+            translations = {
+                lang: mapping[concept_id].get("term", "")
+                for lang, mapping in term_maps.items()
+                if concept_id in mapping
+            }
+            items.append({
+                "id": f"concept:{concept_id}",
+                "content_type": "concept",
+                "lang": "es",
+                "reference": {"translations_by_language": translations},
+                "current": concept,
+            })
+
     if "terms" in kinds:
         for lang in sorted(term_maps):
             for concept_id, row in term_maps[lang].items():
@@ -92,7 +107,10 @@ def _system_prompt() -> str:
     return (
         "You are a senior multilingual lexicographer, translator and language teacher. "
         "Audit the supplied language-learning content against its meaning, not merely "
-        "surface similarity. Use the Spanish and English glosses as semantic pivots and "
+        "surface similarity. For canonical concepts, detect ambiguous or merged senses, "
+        "unclear register labels and source glosses that cannot be translated consistently; "
+        "do not change concept IDs and recommend splitting a concept in rationale when "
+        "one ID mixes unrelated senses. Use Spanish and English glosses as semantic pivots and "
         "sibling translations only as supporting evidence; never assume a majority vote "
         "is correct. For Japanese assess natural usage, politeness, particles and Hepburn "
         "romaji; for Mandarin assess simplified characters and tone-marked Hanyu Pinyin; "
@@ -243,7 +261,7 @@ def run(repo_dir: str | Path, *, kinds: set[str], langs: set[str] | None = None,
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("repo", nargs="?", default=".")
-    parser.add_argument("--types", default="terms,lessons,alphabets")
+    parser.add_argument("--types", default="concepts,terms,lessons,alphabets")
     parser.add_argument("--langs", default="", help="Comma-separated language codes")
     parser.add_argument("--all", action="store_true", help="Include verified term rows")
     parser.add_argument("--base-url", default=os.environ.get("NAIRA_LLM_BASE_URL", DEFAULT_BASE_URL))
