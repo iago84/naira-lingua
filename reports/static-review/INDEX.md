@@ -39,6 +39,7 @@ Los estados describen la procedencia/revisión registrada en el corpus; `verifie
 | 07 — Saludos europeos | 37 de/en/fr/gl/it/pt | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-07-european-greetings.jsonl) · [Resumen](batch-07-european-greetings.md) |
 | 08 — Saludos heredados | 3 sw/ur | Auditoría de solo lectura; corpus preservado | [Observaciones JSONL](batch-08-legacy-greetings-review.jsonl) · [Resumen](batch-08-legacy-greetings-review.md) |
 | 09 — Números europeos 0–19 | 114 de/en/fr/gl/it/pt | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-09-european-numbers-0-19.jsonl) · [Resumen](batch-09-european-numbers-0-19.md) |
+| 10 — Números europeos 20–39 | 120 de/en/fr/gl/it/pt | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-10-european-numbers-20-39.jsonl) · [Resumen](batch-10-european-numbers-20-39.md) |
 
 **Cobertura acumulada de lotes 01–03:** 124 propuestas ja/zh; 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur.
 
