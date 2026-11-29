@@ -11,7 +11,6 @@
 - [x] **A-003** Formalizar metadatos editoriales y validación lingüística por idioma.
 - [x] **A-004** Inventario estructural de 24.420 registros, duplicados, placeholders, lecturas y metadatos; véase `reports/static-review/2026-11-28-inventory.md`.
 - [ ] **A-005** Completar la revisión semántica y naturalidad de todos los idiomas; los lotes 01–10 suman 477 propuestas y 3 observaciones, todavía no certificadas por hablantes nativos.
-- [ ] **A-005** Revisar lotes lingüísticos priorizados; no sobrescribir registros verificados sin revisión.
 - [x] **A-006** Reconstruir datasets y comprobar IDs conceptuales y compatibilidad.
 
 ## Bloque B — Lecciones y progresión pedagógica
