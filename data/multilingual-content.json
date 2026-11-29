@@ -16108,7 +16108,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
-            "de": "Dorf/Stadt",
+            "de": "Dorf",
             "en": "village / town",
             "es": "pueblo / aldea",
             "speaker": "B"
@@ -16122,29 +16122,29 @@
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "de": "Staat/Provinz",
-            "en": "State / province",
+            "de": "Staat / Provinz",
+            "en": "state / province",
             "es": "estado / provincia",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.capital",
-            "de": "Kapital",
+            "de": "Hauptstadt",
             "en": "capital",
             "es": "capital",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.zona-area",
-            "de": "Gebiet/Zone",
+            "de": "Gebiet / Zone",
             "en": "area / zone",
             "es": "zona / área",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "de": "Straße/Straße",
-            "en": "Street / road",
+            "de": "Straße / Landstraße",
+            "en": "street / road",
             "es": "calle / carretera",
             "speaker": "A"
           },
@@ -16157,8 +16157,8 @@
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "de": "Kreuzung/Kreuzungspunkt",
-            "en": "cross / intersection",
+            "de": "Kreuzung",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
             "speaker": "A"
           },
@@ -16171,8 +16171,8 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "de": "Quadrat",
-            "en": "square",
+            "de": "Platz",
+            "en": "square / plaza",
             "es": "plaza",
             "speaker": "A"
           },
@@ -16191,21 +16191,21 @@
                 "answer": "Stadt",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "options": [
-                  "Land",
-                  "Gebiet/Zone",
-                  "Brücke",
-                  "Stadt"
+                  "Stadt",
+                  "Staat / Provinz",
+                  "Straße / Landstraße",
+                  "Brücke"
                 ],
                 "prompt": "ciudad"
               },
               {
-                "answer": "Dorf/Stadt",
+                "answer": "Dorf",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "options": [
-                  "Kapital",
-                  "Dorf/Stadt",
-                  "Brücke",
-                  "Quadrat"
+                  "Dorf",
+                  "Hauptstadt",
+                  "Gasse",
+                  "Platz"
                 ],
                 "prompt": "pueblo / aldea"
               },
@@ -16213,54 +16213,54 @@
                 "answer": "Land",
                 "concept": "c:ciudad-y-lugares.pais",
                 "options": [
-                  "Straße/Straße",
                   "Land",
-                  "Staat/Provinz",
-                  "Gasse"
+                  "Gebiet / Zone",
+                  "Kreuzung",
+                  "Markt"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "Staat/Provinz",
+                "answer": "Staat / Provinz",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "options": [
-                  "Markt",
-                  "Stadt",
-                  "Staat/Provinz",
-                  "Kreuzung/Kreuzungspunkt"
+                  "Staat / Provinz",
+                  "Straße / Landstraße",
+                  "Brücke",
+                  "Stadt"
                 ],
                 "prompt": "estado / provincia"
               },
               {
-                "answer": "Kapital",
+                "answer": "Hauptstadt",
                 "concept": "c:ciudad-y-lugares.capital",
                 "options": [
-                  "Brücke",
-                  "Staat/Provinz",
-                  "Kapital",
-                  "Quadrat"
+                  "Hauptstadt",
+                  "Gasse",
+                  "Platz",
+                  "Dorf"
                 ],
                 "prompt": "capital"
               },
               {
-                "answer": "Gebiet/Zone",
+                "answer": "Gebiet / Zone",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "options": [
-                  "Straße/Straße",
-                  "Staat/Provinz",
-                  "Land",
-                  "Gebiet/Zone"
+                  "Gebiet / Zone",
+                  "Kreuzung",
+                  "Markt",
+                  "Land"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "Straße/Straße",
+                "answer": "Straße / Landstraße",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "options": [
-                  "Land",
-                  "Straße/Straße",
+                  "Straße / Landstraße",
+                  "Brücke",
                   "Stadt",
-                  "Brücke"
+                  "Staat / Provinz"
                 ],
                 "prompt": "calle / carretera"
               },
@@ -16268,24 +16268,88 @@
                 "answer": "Gasse",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "options": [
-                  "Quadrat",
-                  "Gebiet/Zone",
                   "Gasse",
-                  "Straße/Straße"
+                  "Platz",
+                  "Dorf",
+                  "Hauptstadt"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "Kreuzung",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "options": [
+                  "Kreuzung",
+                  "Markt",
+                  "Land",
+                  "Gebiet / Zone"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "Brücke",
+                "concept": "c:ciudad-y-lugares.puente",
+                "options": [
+                  "Brücke",
+                  "Stadt",
+                  "Staat / Provinz",
+                  "Straße / Landstraße"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "Platz",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "options": [
+                  "Platz",
+                  "Dorf",
+                  "Hauptstadt",
+                  "Gasse"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "Markt",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "options": [
+                  "Markt",
+                  "Land",
+                  "Gebiet / Zone",
+                  "Kreuzung"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "de-u10-l1",
@@ -16295,13 +16359,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -16320,7 +16424,7 @@
               [
                 "pueblo / aldea",
                 "village / town",
-                "Dorf/Stadt"
+                "Dorf"
               ],
               [
                 "país",
@@ -16329,23 +16433,23 @@
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "Staat/Provinz"
+                "state / province",
+                "Staat / Provinz"
               ],
               [
                 "capital",
                 "capital",
-                "Kapital"
+                "Hauptstadt"
               ],
               [
                 "zona / área",
                 "area / zone",
-                "Gebiet/Zone"
+                "Gebiet / Zone"
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "Straße/Straße"
+                "street / road",
+                "Straße / Landstraße"
               ],
               [
                 "callejón",
@@ -16354,8 +16458,8 @@
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
-                "Kreuzung/Kreuzungspunkt"
+                "crossroads / intersection",
+                "Kreuzung"
               ],
               [
                 "puente",
@@ -16364,8 +16468,8 @@
               ],
               [
                 "plaza",
-                "square",
-                "Quadrat"
+                "square / plaza",
+                "Platz"
               ],
               [
                 "mercado",
@@ -16378,8 +16482,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -22854,7 +22968,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
             "speaker": "B"
           },
@@ -22872,7 +22986,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
             "speaker": "A"
           },
@@ -22884,7 +22998,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
             "speaker": "A"
           },
@@ -22896,7 +23010,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
             "speaker": "A"
           },
@@ -22914,10 +23028,10 @@
                 "answer": "city",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "options": [
-                  "country",
-                  "area / zone",
-                  "bridge",
-                  "city"
+                  "city",
+                  "state / province",
+                  "street / road",
+                  "bridge"
                 ],
                 "prompt": "ciudad"
               },
@@ -22925,10 +23039,10 @@
                 "answer": "village / town",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "options": [
-                  "capital",
                   "village / town",
-                  "bridge",
-                  "square"
+                  "capital",
+                  "alley",
+                  "square / plaza"
                 ],
                 "prompt": "pueblo / aldea"
               },
@@ -22936,21 +23050,21 @@
                 "answer": "country",
                 "concept": "c:ciudad-y-lugares.pais",
                 "options": [
-                  "Street / road",
                   "country",
-                  "State / province",
-                  "alley"
+                  "area / zone",
+                  "crossroads / intersection",
+                  "market"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "State / province",
+                "answer": "state / province",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "options": [
-                  "market",
-                  "city",
-                  "State / province",
-                  "cross / intersection"
+                  "state / province",
+                  "street / road",
+                  "bridge",
+                  "city"
                 ],
                 "prompt": "estado / provincia"
               },
@@ -22958,10 +23072,10 @@
                 "answer": "capital",
                 "concept": "c:ciudad-y-lugares.capital",
                 "options": [
-                  "bridge",
-                  "State / province",
                   "capital",
-                  "square"
+                  "alley",
+                  "square / plaza",
+                  "village / town"
                 ],
                 "prompt": "capital"
               },
@@ -22969,21 +23083,21 @@
                 "answer": "area / zone",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "options": [
-                  "Street / road",
-                  "State / province",
-                  "country",
-                  "area / zone"
+                  "area / zone",
+                  "crossroads / intersection",
+                  "market",
+                  "country"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "Street / road",
+                "answer": "street / road",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "options": [
-                  "country",
-                  "Street / road",
+                  "street / road",
+                  "bridge",
                   "city",
-                  "bridge"
+                  "state / province"
                 ],
                 "prompt": "calle / carretera"
               },
@@ -22991,24 +23105,88 @@
                 "answer": "alley",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "options": [
-                  "square",
-                  "area / zone",
                   "alley",
-                  "Street / road"
+                  "square / plaza",
+                  "village / town",
+                  "capital"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "crossroads / intersection",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "options": [
+                  "crossroads / intersection",
+                  "market",
+                  "country",
+                  "area / zone"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "bridge",
+                "concept": "c:ciudad-y-lugares.puente",
+                "options": [
+                  "bridge",
+                  "city",
+                  "state / province",
+                  "street / road"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "square / plaza",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "options": [
+                  "square / plaza",
+                  "village / town",
+                  "capital",
+                  "alley"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "market",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "options": [
+                  "market",
+                  "country",
+                  "area / zone",
+                  "crossroads / intersection"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "en-u10-l1",
@@ -23018,13 +23196,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -23048,7 +23266,7 @@
               ],
               [
                 "estado / provincia",
-                "State / province"
+                "state / province"
               ],
               [
                 "capital",
@@ -23060,7 +23278,7 @@
               ],
               [
                 "calle / carretera",
-                "Street / road"
+                "street / road"
               ],
               [
                 "callejón",
@@ -23068,7 +23286,7 @@
               ],
               [
                 "cruce / intersección",
-                "cross / intersection"
+                "crossroads / intersection"
               ],
               [
                 "puente",
@@ -23076,7 +23294,7 @@
               ],
               [
                 "plaza",
-                "square"
+                "square / plaza"
               ],
               [
                 "mercado",
@@ -23088,8 +23306,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -29140,7 +29368,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
             "speaker": "B"
           },
@@ -29158,7 +29386,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
             "speaker": "A"
           },
@@ -29170,7 +29398,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
             "speaker": "A"
           },
@@ -29182,7 +29410,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
             "speaker": "A"
           },
@@ -29200,10 +29428,10 @@
                 "answer": "ciudad",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "options": [
-                  "país",
-                  "zona / área",
-                  "puente",
-                  "ciudad"
+                  "ciudad",
+                  "estado / provincia",
+                  "calle / carretera",
+                  "puente"
                 ],
                 "prompt": "ciudad"
               },
@@ -29211,9 +29439,9 @@
                 "answer": "pueblo / aldea",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "options": [
-                  "capital",
                   "pueblo / aldea",
-                  "puente",
+                  "capital",
+                  "callejón",
                   "plaza"
                 ],
                 "prompt": "pueblo / aldea"
@@ -29222,10 +29450,10 @@
                 "answer": "país",
                 "concept": "c:ciudad-y-lugares.pais",
                 "options": [
-                  "calle / carretera",
                   "país",
-                  "estado / provincia",
-                  "callejón"
+                  "zona / área",
+                  "cruce / intersección",
+                  "mercado"
                 ],
                 "prompt": "país"
               },
@@ -29233,10 +29461,10 @@
                 "answer": "estado / provincia",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "options": [
-                  "mercado",
-                  "ciudad",
                   "estado / provincia",
-                  "cruce / intersección"
+                  "calle / carretera",
+                  "puente",
+                  "ciudad"
                 ],
                 "prompt": "estado / provincia"
               },
@@ -29244,10 +29472,10 @@
                 "answer": "capital",
                 "concept": "c:ciudad-y-lugares.capital",
                 "options": [
-                  "puente",
-                  "estado / provincia",
                   "capital",
-                  "plaza"
+                  "callejón",
+                  "plaza",
+                  "pueblo / aldea"
                 ],
                 "prompt": "capital"
               },
@@ -29255,10 +29483,10 @@
                 "answer": "zona / área",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "options": [
-                  "calle / carretera",
-                  "estado / provincia",
-                  "país",
-                  "zona / área"
+                  "zona / área",
+                  "cruce / intersección",
+                  "mercado",
+                  "país"
                 ],
                 "prompt": "zona / área"
               },
@@ -29266,10 +29494,10 @@
                 "answer": "calle / carretera",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "options": [
-                  "país",
                   "calle / carretera",
+                  "puente",
                   "ciudad",
-                  "puente"
+                  "estado / provincia"
                 ],
                 "prompt": "calle / carretera"
               },
@@ -29277,24 +29505,88 @@
                 "answer": "callejón",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "options": [
-                  "plaza",
-                  "zona / área",
                   "callejón",
-                  "calle / carretera"
+                  "plaza",
+                  "pueblo / aldea",
+                  "capital"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "cruce / intersección",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "options": [
+                  "cruce / intersección",
+                  "mercado",
+                  "país",
+                  "zona / área"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "puente",
+                "concept": "c:ciudad-y-lugares.puente",
+                "options": [
+                  "puente",
+                  "ciudad",
+                  "estado / provincia",
+                  "calle / carretera"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "plaza",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "options": [
+                  "plaza",
+                  "pueblo / aldea",
+                  "capital",
+                  "callejón"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "mercado",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "options": [
+                  "mercado",
+                  "país",
+                  "zona / área",
+                  "cruce / intersección"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "es-u10-l1",
@@ -29304,13 +29596,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -29334,7 +29666,7 @@
               ],
               [
                 "estado / provincia",
-                "State / province"
+                "state / province"
               ],
               [
                 "capital",
@@ -29346,7 +29678,7 @@
               ],
               [
                 "calle / carretera",
-                "Street / road"
+                "street / road"
               ],
               [
                 "callejón",
@@ -29354,7 +29686,7 @@
               ],
               [
                 "cruce / intersección",
-                "cross / intersection"
+                "crossroads / intersection"
               ],
               [
                 "puente",
@@ -29362,7 +29694,7 @@
               ],
               [
                 "plaza",
-                "square"
+                "square / plaza"
               ],
               [
                 "mercado",
@@ -29374,8 +29706,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -35440,42 +35782,42 @@
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "en": "village / town",
             "es": "pueblo / aldea",
-            "fr": "village / ville",
+            "fr": "village / bourg",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.pais",
             "en": "country",
             "es": "país",
-            "fr": "Pays",
+            "fr": "pays",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
-            "fr": "État/province",
+            "fr": "État / province",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.capital",
             "en": "capital",
             "es": "capital",
-            "fr": "capitaux",
+            "fr": "capitale",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.zona-area",
             "en": "area / zone",
             "es": "zona / área",
-            "fr": "zone/zone",
+            "fr": "zone / région",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
-            "fr": "Rue/route",
+            "fr": "rue / route",
             "speaker": "A"
           },
           {
@@ -35487,9 +35829,9 @@
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
-            "fr": "Croix/intersection",
+            "fr": "carrefour / intersection",
             "speaker": "A"
           },
           {
@@ -35501,9 +35843,9 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
-            "fr": "carré",
+            "fr": "place",
             "speaker": "A"
           },
           {
@@ -35521,76 +35863,76 @@
                 "answer": "ville",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "options": [
-                  "Pays",
-                  "zone/zone",
-                  "pont",
-                  "ville"
+                  "ville",
+                  "État / province",
+                  "rue / route",
+                  "pont"
                 ],
                 "prompt": "ciudad"
               },
               {
-                "answer": "village / ville",
+                "answer": "village / bourg",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "options": [
-                  "capitaux",
-                  "village / ville",
-                  "pont",
-                  "carré"
+                  "village / bourg",
+                  "capitale",
+                  "ruelle",
+                  "place"
                 ],
                 "prompt": "pueblo / aldea"
               },
               {
-                "answer": "Pays",
+                "answer": "pays",
                 "concept": "c:ciudad-y-lugares.pais",
                 "options": [
-                  "Rue/route",
-                  "Pays",
-                  "État/province",
-                  "ruelle"
+                  "pays",
+                  "zone / région",
+                  "carrefour / intersection",
+                  "marché"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "État/province",
+                "answer": "État / province",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "options": [
-                  "marché",
-                  "ville",
-                  "État/province",
-                  "Croix/intersection"
+                  "État / province",
+                  "rue / route",
+                  "pont",
+                  "ville"
                 ],
                 "prompt": "estado / provincia"
               },
               {
-                "answer": "capitaux",
+                "answer": "capitale",
                 "concept": "c:ciudad-y-lugares.capital",
                 "options": [
-                  "pont",
-                  "État/province",
-                  "capitaux",
-                  "carré"
+                  "capitale",
+                  "ruelle",
+                  "place",
+                  "village / bourg"
                 ],
                 "prompt": "capital"
               },
               {
-                "answer": "zone/zone",
+                "answer": "zone / région",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "options": [
-                  "Rue/route",
-                  "État/province",
-                  "Pays",
-                  "zone/zone"
+                  "zone / région",
+                  "carrefour / intersection",
+                  "marché",
+                  "pays"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "Rue/route",
+                "answer": "rue / route",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "options": [
-                  "Pays",
-                  "Rue/route",
+                  "rue / route",
+                  "pont",
                   "ville",
-                  "pont"
+                  "État / province"
                 ],
                 "prompt": "calle / carretera"
               },
@@ -35598,24 +35940,88 @@
                 "answer": "ruelle",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "options": [
-                  "carré",
-                  "zone/zone",
                   "ruelle",
-                  "Rue/route"
+                  "place",
+                  "village / bourg",
+                  "capitale"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "carrefour / intersection",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "options": [
+                  "carrefour / intersection",
+                  "marché",
+                  "pays",
+                  "zone / région"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "pont",
+                "concept": "c:ciudad-y-lugares.puente",
+                "options": [
+                  "pont",
+                  "ville",
+                  "État / province",
+                  "rue / route"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "place",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "options": [
+                  "place",
+                  "village / bourg",
+                  "capitale",
+                  "ruelle"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "marché",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "options": [
+                  "marché",
+                  "pays",
+                  "zone / région",
+                  "carrefour / intersection"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "fr-u10-l1",
@@ -35625,13 +36031,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -35650,32 +36096,32 @@
               [
                 "pueblo / aldea",
                 "village / town",
-                "village / ville"
+                "village / bourg"
               ],
               [
                 "país",
                 "country",
-                "Pays"
+                "pays"
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "État/province"
+                "state / province",
+                "État / province"
               ],
               [
                 "capital",
                 "capital",
-                "capitaux"
+                "capitale"
               ],
               [
                 "zona / área",
                 "area / zone",
-                "zone/zone"
+                "zone / région"
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "Rue/route"
+                "street / road",
+                "rue / route"
               ],
               [
                 "callejón",
@@ -35684,8 +36130,8 @@
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
-                "Croix/intersection"
+                "crossroads / intersection",
+                "carrefour / intersection"
               ],
               [
                 "puente",
@@ -35694,8 +36140,8 @@
               ],
               [
                 "plaza",
-                "square",
-                "carré"
+                "square / plaza",
+                "place"
               ],
               [
                 "mercado",
@@ -35708,8 +36154,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -42198,7 +42654,7 @@
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "en": "village / town",
             "es": "pueblo / aldea",
-            "gl": "Cidade / Vila",
+            "gl": "vila",
             "speaker": "B"
           },
           {
@@ -42210,9 +42666,9 @@
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
-            "gl": "Estado / Provincia",
+            "gl": "estado / provincia",
             "speaker": "B"
           },
           {
@@ -42226,49 +42682,49 @@
             "concept": "c:ciudad-y-lugares.zona-area",
             "en": "area / zone",
             "es": "zona / área",
-            "gl": "Zona / zona",
+            "gl": "zona / área",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
-            "gl": "Rúa / Estrada",
+            "gl": "rúa / estrada",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.callejon",
             "en": "alley",
             "es": "callejón",
-            "gl": "Alley",
+            "gl": "ruela",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
-            "gl": "Cruz / Interseccional",
+            "gl": "cruzamento / intersección",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.puente",
             "en": "bridge",
             "es": "puente",
-            "gl": "Ponte",
+            "gl": "ponte",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
-            "gl": "Plaza",
+            "gl": "praza",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.mercado",
             "en": "market",
             "es": "mercado",
-            "gl": "Mercado",
+            "gl": "mercado",
             "speaker": "B"
           }
         ],
@@ -42279,21 +42735,21 @@
                 "answer": "cidade",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "options": [
-                  "país",
-                  "Zona / zona",
-                  "Ponte",
-                  "cidade"
+                  "cidade",
+                  "estado / provincia",
+                  "rúa / estrada",
+                  "ponte"
                 ],
                 "prompt": "ciudad"
               },
               {
-                "answer": "Cidade / Vila",
+                "answer": "vila",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "options": [
+                  "vila",
                   "capital",
-                  "Cidade / Vila",
-                  "Ponte",
-                  "Plaza"
+                  "ruela",
+                  "praza"
                 ],
                 "prompt": "pueblo / aldea"
               },
@@ -42301,21 +42757,21 @@
                 "answer": "país",
                 "concept": "c:ciudad-y-lugares.pais",
                 "options": [
-                  "Rúa / Estrada",
                   "país",
-                  "Estado / Provincia",
-                  "Alley"
+                  "zona / área",
+                  "cruzamento / intersección",
+                  "mercado"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "Estado / Provincia",
+                "answer": "estado / provincia",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "options": [
-                  "Mercado",
-                  "cidade",
-                  "Estado / Provincia",
-                  "Cruz / Interseccional"
+                  "estado / provincia",
+                  "rúa / estrada",
+                  "ponte",
+                  "cidade"
                 ],
                 "prompt": "estado / provincia"
               },
@@ -42323,57 +42779,121 @@
                 "answer": "capital",
                 "concept": "c:ciudad-y-lugares.capital",
                 "options": [
-                  "Ponte",
-                  "Estado / Provincia",
                   "capital",
-                  "Plaza"
+                  "ruela",
+                  "praza",
+                  "vila"
                 ],
                 "prompt": "capital"
               },
               {
-                "answer": "Zona / zona",
+                "answer": "zona / área",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "options": [
-                  "Rúa / Estrada",
-                  "Estado / Provincia",
-                  "país",
-                  "Zona / zona"
+                  "zona / área",
+                  "cruzamento / intersección",
+                  "mercado",
+                  "país"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "Rúa / Estrada",
+                "answer": "rúa / estrada",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "options": [
-                  "país",
-                  "Rúa / Estrada",
+                  "rúa / estrada",
+                  "ponte",
                   "cidade",
-                  "Ponte"
+                  "estado / provincia"
                 ],
                 "prompt": "calle / carretera"
               },
               {
-                "answer": "Alley",
+                "answer": "ruela",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "options": [
-                  "Plaza",
-                  "Zona / zona",
-                  "Alley",
-                  "Rúa / Estrada"
+                  "ruela",
+                  "praza",
+                  "vila",
+                  "capital"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "cruzamento / intersección",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "options": [
+                  "cruzamento / intersección",
+                  "mercado",
+                  "país",
+                  "zona / área"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "ponte",
+                "concept": "c:ciudad-y-lugares.puente",
+                "options": [
+                  "ponte",
+                  "cidade",
+                  "estado / provincia",
+                  "rúa / estrada"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "praza",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "options": [
+                  "praza",
+                  "vila",
+                  "capital",
+                  "ruela"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "mercado",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "options": [
+                  "mercado",
+                  "país",
+                  "zona / área",
+                  "cruzamento / intersección"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "gl-u10-l1",
@@ -42383,13 +42903,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -42408,7 +42968,7 @@
               [
                 "pueblo / aldea",
                 "village / town",
-                "Cidade / Vila"
+                "vila"
               ],
               [
                 "país",
@@ -42417,8 +42977,8 @@
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "Estado / Provincia"
+                "state / province",
+                "estado / provincia"
               ],
               [
                 "capital",
@@ -42428,37 +42988,37 @@
               [
                 "zona / área",
                 "area / zone",
-                "Zona / zona"
+                "zona / área"
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "Rúa / Estrada"
+                "street / road",
+                "rúa / estrada"
               ],
               [
                 "callejón",
                 "alley",
-                "Alley"
+                "ruela"
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
-                "Cruz / Interseccional"
+                "crossroads / intersection",
+                "cruzamento / intersección"
               ],
               [
                 "puente",
                 "bridge",
-                "Ponte"
+                "ponte"
               ],
               [
                 "plaza",
-                "square",
-                "Plaza"
+                "square / plaza",
+                "praza"
               ],
               [
                 "mercado",
                 "market",
-                "Mercado"
+                "mercado"
               ]
             ],
             "title": "es · en · gl",
@@ -42466,8 +43026,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -49027,11 +49597,11 @@
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
-            "hi": "राज्य",
+            "hi": "राज्य / प्रांत",
             "speaker": "B",
-            "translit": "rājya"
+            "translit": "rājya / prānt"
           },
           {
             "concept": "c:ciudad-y-lugares.capital",
@@ -49045,17 +49615,17 @@
             "concept": "c:ciudad-y-lugares.zona-area",
             "en": "area / zone",
             "es": "zona / área",
-            "hi": "इलाका",
+            "hi": "इलाका / क्षेत्र",
             "speaker": "B",
-            "translit": "ilākā"
+            "translit": "ilākā / kṣetra"
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
-            "hi": "सड़क",
+            "hi": "सड़क / मार्ग",
             "speaker": "A",
-            "translit": "saṛak"
+            "translit": "saṛak / mārg"
           },
           {
             "concept": "c:ciudad-y-lugares.callejon",
@@ -49067,7 +49637,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
             "hi": "चौराहा",
             "speaker": "A",
@@ -49083,11 +49653,11 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
-            "hi": "चौक",
+            "hi": "चौक / खुला मैदान",
             "speaker": "A",
-            "translit": "cauk"
+            "translit": "cauk / khulā maidān"
           },
           {
             "concept": "c:ciudad-y-lugares.mercado",
@@ -49106,16 +49676,16 @@
                 "answerTranslit": "śahar",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "optionTranslit": {
-                  "इलाका": "ilākā",
-                  "देश": "deś",
                   "पुल": "pul",
-                  "शहर": "śahar"
+                  "राज्य / प्रांत": "rājya / prānt",
+                  "शहर": "śahar",
+                  "सड़क / मार्ग": "saṛak / mārg"
                 },
                 "options": [
-                  "देश",
-                  "इलाका",
-                  "पुल",
-                  "शहर"
+                  "शहर",
+                  "राज्य / प्रांत",
+                  "सड़क / मार्ग",
+                  "पुल"
                 ],
                 "prompt": "ciudad"
               },
@@ -49124,16 +49694,16 @@
                 "answerTranslit": "gā̃v",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "optionTranslit": {
+                  "गली": "galī",
                   "गाँव": "gā̃v",
-                  "चौक": "cauk",
-                  "पुल": "pul",
+                  "चौक / खुला मैदान": "cauk / khulā maidān",
                   "राजधानी": "rājdhānī"
                 },
                 "options": [
-                  "राजधानी",
                   "गाँव",
-                  "पुल",
-                  "चौक"
+                  "राजधानी",
+                  "गली",
+                  "चौक / खुला मैदान"
                 ],
                 "prompt": "pueblo / aldea"
               },
@@ -49142,34 +49712,34 @@
                 "answerTranslit": "deś",
                 "concept": "c:ciudad-y-lugares.pais",
                 "optionTranslit": {
-                  "गली": "galī",
+                  "इलाका / क्षेत्र": "ilākā / kṣetra",
+                  "चौराहा": "caurāhā",
                   "देश": "deś",
-                  "राज्य": "rājya",
-                  "सड़क": "saṛak"
+                  "बाज़ार": "bāzār"
                 },
                 "options": [
-                  "सड़क",
                   "देश",
-                  "राज्य",
-                  "गली"
+                  "इलाका / क्षेत्र",
+                  "चौराहा",
+                  "बाज़ार"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "राज्य",
-                "answerTranslit": "rājya",
+                "answer": "राज्य / प्रांत",
+                "answerTranslit": "rājya / prānt",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "optionTranslit": {
-                  "चौराहा": "caurāhā",
-                  "बाज़ार": "bāzār",
-                  "राज्य": "rājya",
-                  "शहर": "śahar"
+                  "पुल": "pul",
+                  "राज्य / प्रांत": "rājya / prānt",
+                  "शहर": "śahar",
+                  "सड़क / मार्ग": "saṛak / mārg"
                 },
                 "options": [
-                  "बाज़ार",
-                  "शहर",
-                  "राज्य",
-                  "चौराहा"
+                  "राज्य / प्रांत",
+                  "सड़क / मार्ग",
+                  "पुल",
+                  "शहर"
                 ],
                 "prompt": "estado / provincia"
               },
@@ -49178,52 +49748,52 @@
                 "answerTranslit": "rājdhānī",
                 "concept": "c:ciudad-y-lugares.capital",
                 "optionTranslit": {
-                  "चौक": "cauk",
-                  "पुल": "pul",
-                  "राजधानी": "rājdhānī",
-                  "राज्य": "rājya"
+                  "गली": "galī",
+                  "गाँव": "gā̃v",
+                  "चौक / खुला मैदान": "cauk / khulā maidān",
+                  "राजधानी": "rājdhānī"
                 },
                 "options": [
-                  "पुल",
-                  "राज्य",
                   "राजधानी",
-                  "चौक"
+                  "गली",
+                  "चौक / खुला मैदान",
+                  "गाँव"
                 ],
                 "prompt": "capital"
               },
               {
-                "answer": "इलाका",
-                "answerTranslit": "ilākā",
+                "answer": "इलाका / क्षेत्र",
+                "answerTranslit": "ilākā / kṣetra",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "optionTranslit": {
-                  "इलाका": "ilākā",
+                  "इलाका / क्षेत्र": "ilākā / kṣetra",
+                  "चौराहा": "caurāhā",
                   "देश": "deś",
-                  "राज्य": "rājya",
-                  "सड़क": "saṛak"
+                  "बाज़ार": "bāzār"
                 },
                 "options": [
-                  "सड़क",
-                  "राज्य",
-                  "देश",
-                  "इलाका"
+                  "इलाका / क्षेत्र",
+                  "चौराहा",
+                  "बाज़ार",
+                  "देश"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "सड़क",
-                "answerTranslit": "saṛak",
+                "answer": "सड़क / मार्ग",
+                "answerTranslit": "saṛak / mārg",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "optionTranslit": {
-                  "देश": "deś",
                   "पुल": "pul",
+                  "राज्य / प्रांत": "rājya / prānt",
                   "शहर": "śahar",
-                  "सड़क": "saṛak"
+                  "सड़क / मार्ग": "saṛak / mārg"
                 },
                 "options": [
-                  "देश",
-                  "सड़क",
+                  "सड़क / मार्ग",
+                  "पुल",
                   "शहर",
-                  "पुल"
+                  "राज्य / प्रांत"
                 ],
                 "prompt": "calle / carretera"
               },
@@ -49232,30 +49802,122 @@
                 "answerTranslit": "galī",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "optionTranslit": {
-                  "इलाका": "ilākā",
                   "गली": "galī",
-                  "चौक": "cauk",
-                  "सड़क": "saṛak"
+                  "गाँव": "gā̃v",
+                  "चौक / खुला मैदान": "cauk / khulā maidān",
+                  "राजधानी": "rājdhānī"
                 },
                 "options": [
-                  "चौक",
-                  "इलाका",
                   "गली",
-                  "सड़क"
+                  "चौक / खुला मैदान",
+                  "गाँव",
+                  "राजधानी"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "चौराहा",
+                "answerTranslit": "caurāhā",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "optionTranslit": {
+                  "इलाका / क्षेत्र": "ilākā / kṣetra",
+                  "चौराहा": "caurāhā",
+                  "देश": "deś",
+                  "बाज़ार": "bāzār"
+                },
+                "options": [
+                  "चौराहा",
+                  "बाज़ार",
+                  "देश",
+                  "इलाका / क्षेत्र"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "पुल",
+                "answerTranslit": "pul",
+                "concept": "c:ciudad-y-lugares.puente",
+                "optionTranslit": {
+                  "पुल": "pul",
+                  "राज्य / प्रांत": "rājya / prānt",
+                  "शहर": "śahar",
+                  "सड़क / मार्ग": "saṛak / mārg"
+                },
+                "options": [
+                  "पुल",
+                  "शहर",
+                  "राज्य / प्रांत",
+                  "सड़क / मार्ग"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "चौक / खुला मैदान",
+                "answerTranslit": "cauk / khulā maidān",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "optionTranslit": {
+                  "गली": "galī",
+                  "गाँव": "gā̃v",
+                  "चौक / खुला मैदान": "cauk / khulā maidān",
+                  "राजधानी": "rājdhānī"
+                },
+                "options": [
+                  "चौक / खुला मैदान",
+                  "गाँव",
+                  "राजधानी",
+                  "गली"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "बाज़ार",
+                "answerTranslit": "bāzār",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "optionTranslit": {
+                  "इलाका / क्षेत्र": "ilākā / kṣetra",
+                  "चौराहा": "caurāhā",
+                  "देश": "deś",
+                  "बाज़ार": "bāzār"
+                },
+                "options": [
+                  "बाज़ार",
+                  "देश",
+                  "इलाका / क्षेत्र",
+                  "चौराहा"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "hi-u10-l1",
@@ -49265,13 +49927,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -49299,8 +50001,8 @@
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "राज्य"
+                "state / province",
+                "राज्य / प्रांत"
               ],
               [
                 "capital",
@@ -49310,12 +50012,12 @@
               [
                 "zona / área",
                 "area / zone",
-                "इलाका"
+                "इलाका / क्षेत्र"
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "सड़क"
+                "street / road",
+                "सड़क / मार्ग"
               ],
               [
                 "callejón",
@@ -49324,7 +50026,7 @@
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
+                "crossroads / intersection",
                 "चौराहा"
               ],
               [
@@ -49334,8 +50036,8 @@
               ],
               [
                 "plaza",
-                "square",
-                "चौक"
+                "square / plaza",
+                "चौक / खुला मैदान"
               ],
               [
                 "mercado",
@@ -49348,8 +50050,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -57191,21 +57903,21 @@
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "en": "village / town",
             "es": "pueblo / aldea",
-            "it": "villaggio / città",
+            "it": "villaggio / paese",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.pais",
             "en": "country",
             "es": "país",
-            "it": "Paese",
+            "it": "paese",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
-            "it": "Stato / provincia",
+            "it": "stato / provincia",
             "speaker": "B"
           },
           {
@@ -57224,23 +57936,23 @@
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
-            "it": "Strada / strada",
+            "it": "strada / via",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.callejon",
             "en": "alley",
             "es": "callejón",
-            "it": "Vicolo",
+            "it": "vicolo",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
-            "it": "croce / intersezione",
+            "it": "incrocio / intersezione",
             "speaker": "A"
           },
           {
@@ -57252,9 +57964,9 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
-            "it": "quadrato",
+            "it": "piazza",
             "speaker": "A"
           },
           {
@@ -57272,43 +57984,43 @@
                 "answer": "città",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "options": [
-                  "Paese",
-                  "zona / area",
-                  "ponte",
-                  "città"
+                  "città",
+                  "stato / provincia",
+                  "strada / via",
+                  "ponte"
                 ],
                 "prompt": "ciudad"
               },
               {
-                "answer": "villaggio / città",
+                "answer": "villaggio / paese",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "options": [
+                  "villaggio / paese",
                   "capitale",
-                  "villaggio / città",
-                  "ponte",
-                  "quadrato"
+                  "vicolo",
+                  "piazza"
                 ],
                 "prompt": "pueblo / aldea"
               },
               {
-                "answer": "Paese",
+                "answer": "paese",
                 "concept": "c:ciudad-y-lugares.pais",
                 "options": [
-                  "Strada / strada",
-                  "Paese",
-                  "Stato / provincia",
-                  "Vicolo"
+                  "paese",
+                  "zona / area",
+                  "incrocio / intersezione",
+                  "mercato"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "Stato / provincia",
+                "answer": "stato / provincia",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "options": [
-                  "mercato",
-                  "città",
-                  "Stato / provincia",
-                  "croce / intersezione"
+                  "stato / provincia",
+                  "strada / via",
+                  "ponte",
+                  "città"
                 ],
                 "prompt": "estado / provincia"
               },
@@ -57316,10 +58028,10 @@
                 "answer": "capitale",
                 "concept": "c:ciudad-y-lugares.capital",
                 "options": [
-                  "ponte",
-                  "Stato / provincia",
                   "capitale",
-                  "quadrato"
+                  "vicolo",
+                  "piazza",
+                  "villaggio / paese"
                 ],
                 "prompt": "capital"
               },
@@ -57327,46 +58039,110 @@
                 "answer": "zona / area",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "options": [
-                  "Strada / strada",
-                  "Stato / provincia",
-                  "Paese",
-                  "zona / area"
+                  "zona / area",
+                  "incrocio / intersezione",
+                  "mercato",
+                  "paese"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "Strada / strada",
+                "answer": "strada / via",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "options": [
-                  "Paese",
-                  "Strada / strada",
+                  "strada / via",
+                  "ponte",
                   "città",
-                  "ponte"
+                  "stato / provincia"
                 ],
                 "prompt": "calle / carretera"
               },
               {
-                "answer": "Vicolo",
+                "answer": "vicolo",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "options": [
-                  "quadrato",
-                  "zona / area",
-                  "Vicolo",
-                  "Strada / strada"
+                  "vicolo",
+                  "piazza",
+                  "villaggio / paese",
+                  "capitale"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "incrocio / intersezione",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "options": [
+                  "incrocio / intersezione",
+                  "mercato",
+                  "paese",
+                  "zona / area"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "ponte",
+                "concept": "c:ciudad-y-lugares.puente",
+                "options": [
+                  "ponte",
+                  "città",
+                  "stato / provincia",
+                  "strada / via"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "piazza",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "options": [
+                  "piazza",
+                  "villaggio / paese",
+                  "capitale",
+                  "vicolo"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "mercato",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "options": [
+                  "mercato",
+                  "paese",
+                  "zona / area",
+                  "incrocio / intersezione"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "it-u10-l1",
@@ -57376,13 +58152,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -57401,17 +58217,17 @@
               [
                 "pueblo / aldea",
                 "village / town",
-                "villaggio / città"
+                "villaggio / paese"
               ],
               [
                 "país",
                 "country",
-                "Paese"
+                "paese"
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "Stato / provincia"
+                "state / province",
+                "stato / provincia"
               ],
               [
                 "capital",
@@ -57425,18 +58241,18 @@
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "Strada / strada"
+                "street / road",
+                "strada / via"
               ],
               [
                 "callejón",
                 "alley",
-                "Vicolo"
+                "vicolo"
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
-                "croce / intersezione"
+                "crossroads / intersection",
+                "incrocio / intersezione"
               ],
               [
                 "puente",
@@ -57445,8 +58261,8 @@
               ],
               [
                 "plaza",
-                "square",
-                "quadrato"
+                "square / plaza",
+                "piazza"
               ],
               [
                 "mercado",
@@ -57459,8 +58275,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -63998,257 +64824,349 @@
             "concept": "c:ciudad-y-lugares.ciudad",
             "en": "city",
             "es": "ciudad",
-            "ja": "市町村",
+            "ja": "都市",
             "speaker": "A",
-            "translit": "shichouson"
+            "translit": "toshi"
           },
           {
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "en": "village / town",
             "es": "pueblo / aldea",
-            "ja": "村 / 都市",
+            "ja": "村 / 町",
             "speaker": "B",
-            "translit": "mura / toshi"
+            "translit": "mura / machi"
           },
           {
             "concept": "c:ciudad-y-lugares.pais",
             "en": "country",
             "es": "país",
-            "ja": "カントリー",
+            "ja": "国",
             "speaker": "A",
-            "translit": "kantorii"
+            "translit": "kuni"
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
-            "ja": "州/地域",
+            "ja": "州 / 県",
             "speaker": "B",
-            "translit": "shuu / chiiki"
+            "translit": "shū / ken"
           },
           {
             "concept": "c:ciudad-y-lugares.capital",
             "en": "capital",
             "es": "capital",
-            "ja": "資本金:",
+            "ja": "首都",
             "speaker": "A",
-            "translit": "shihonkin :"
+            "translit": "shuto"
           },
           {
             "concept": "c:ciudad-y-lugares.zona-area",
             "en": "area / zone",
             "es": "zona / área",
-            "ja": "区域/地帯",
+            "ja": "地域 / 区域",
             "speaker": "B",
-            "translit": "kuiki / chitai"
+            "translit": "chiiki / kuiki"
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
-            "ja": "通り/道",
+            "ja": "通り / 道路",
             "speaker": "A",
-            "translit": "touri / michi"
+            "translit": "tōri / dōro"
           },
           {
             "concept": "c:ciudad-y-lugares.callejon",
             "en": "alley",
             "es": "callejón",
-            "ja": "セイア",
+            "ja": "路地",
             "speaker": "B",
-            "translit": "seia"
+            "translit": "roji"
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
-            "ja": "クロス/交差点",
+            "ja": "交差点",
             "speaker": "A",
-            "translit": "kurosu / kousaten"
+            "translit": "kōsaten"
           },
           {
             "concept": "c:ciudad-y-lugares.puente",
             "en": "bridge",
             "es": "puente",
-            "ja": "ブリッジ",
+            "ja": "橋",
             "speaker": "B",
-            "translit": "burijji"
+            "translit": "hashi"
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
-            "ja": "スクエア",
+            "ja": "広場",
             "speaker": "A",
-            "translit": "sukuea"
+            "translit": "hiroba"
           },
           {
             "concept": "c:ciudad-y-lugares.mercado",
             "en": "market",
             "es": "mercado",
-            "ja": "マーケット",
+            "ja": "市場",
             "speaker": "B",
-            "translit": "maaketto"
+            "translit": "ichiba"
           }
         ],
         "exercises": [
           {
             "items": [
               {
-                "answer": "市町村",
-                "answerTranslit": "shichouson",
+                "answer": "都市",
+                "answerTranslit": "toshi",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "optionTranslit": {
-                  "カントリー": "kantorii",
-                  "ブリッジ": "burijji",
-                  "区域/地帯": "kuiki / chitai",
-                  "市町村": "shichouson"
+                  "州 / 県": "shū / ken",
+                  "橋": "hashi",
+                  "通り / 道路": "tōri / dōro",
+                  "都市": "toshi"
                 },
                 "options": [
-                  "カントリー",
-                  "区域/地帯",
-                  "ブリッジ",
-                  "市町村"
+                  "都市",
+                  "州 / 県",
+                  "通り / 道路",
+                  "橋"
                 ],
                 "prompt": "ciudad"
               },
               {
-                "answer": "村 / 都市",
-                "answerTranslit": "mura / toshi",
+                "answer": "村 / 町",
+                "answerTranslit": "mura / machi",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "optionTranslit": {
-                  "スクエア": "sukuea",
-                  "ブリッジ": "burijji",
-                  "村 / 都市": "mura / toshi",
-                  "資本金:": "shihonkin :"
+                  "広場": "hiroba",
+                  "村 / 町": "mura / machi",
+                  "路地": "roji",
+                  "首都": "shuto"
                 },
                 "options": [
-                  "資本金:",
-                  "村 / 都市",
-                  "ブリッジ",
-                  "スクエア"
+                  "村 / 町",
+                  "首都",
+                  "路地",
+                  "広場"
                 ],
                 "prompt": "pueblo / aldea"
               },
               {
-                "answer": "カントリー",
-                "answerTranslit": "kantorii",
+                "answer": "国",
+                "answerTranslit": "kuni",
                 "concept": "c:ciudad-y-lugares.pais",
                 "optionTranslit": {
-                  "カントリー": "kantorii",
-                  "セイア": "seia",
-                  "州/地域": "shuu / chiiki",
-                  "通り/道": "touri / michi"
+                  "交差点": "kōsaten",
+                  "国": "kuni",
+                  "地域 / 区域": "chiiki / kuiki",
+                  "市場": "ichiba"
                 },
                 "options": [
-                  "通り/道",
-                  "カントリー",
-                  "州/地域",
-                  "セイア"
+                  "国",
+                  "地域 / 区域",
+                  "交差点",
+                  "市場"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "州/地域",
-                "answerTranslit": "shuu / chiiki",
+                "answer": "州 / 県",
+                "answerTranslit": "shū / ken",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "optionTranslit": {
-                  "クロス/交差点": "kurosu / kousaten",
-                  "マーケット": "maaketto",
-                  "州/地域": "shuu / chiiki",
-                  "市町村": "shichouson"
+                  "州 / 県": "shū / ken",
+                  "橋": "hashi",
+                  "通り / 道路": "tōri / dōro",
+                  "都市": "toshi"
                 },
                 "options": [
-                  "マーケット",
-                  "市町村",
-                  "州/地域",
-                  "クロス/交差点"
+                  "州 / 県",
+                  "通り / 道路",
+                  "橋",
+                  "都市"
                 ],
                 "prompt": "estado / provincia"
               },
               {
-                "answer": "資本金:",
-                "answerTranslit": "shihonkin :",
+                "answer": "首都",
+                "answerTranslit": "shuto",
                 "concept": "c:ciudad-y-lugares.capital",
                 "optionTranslit": {
-                  "スクエア": "sukuea",
-                  "ブリッジ": "burijji",
-                  "州/地域": "shuu / chiiki",
-                  "資本金:": "shihonkin :"
+                  "広場": "hiroba",
+                  "村 / 町": "mura / machi",
+                  "路地": "roji",
+                  "首都": "shuto"
                 },
                 "options": [
-                  "ブリッジ",
-                  "州/地域",
-                  "資本金:",
-                  "スクエア"
+                  "首都",
+                  "路地",
+                  "広場",
+                  "村 / 町"
                 ],
                 "prompt": "capital"
               },
               {
-                "answer": "区域/地帯",
-                "answerTranslit": "kuiki / chitai",
+                "answer": "地域 / 区域",
+                "answerTranslit": "chiiki / kuiki",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "optionTranslit": {
-                  "カントリー": "kantorii",
-                  "区域/地帯": "kuiki / chitai",
-                  "州/地域": "shuu / chiiki",
-                  "通り/道": "touri / michi"
+                  "交差点": "kōsaten",
+                  "国": "kuni",
+                  "地域 / 区域": "chiiki / kuiki",
+                  "市場": "ichiba"
                 },
                 "options": [
-                  "通り/道",
-                  "州/地域",
-                  "カントリー",
-                  "区域/地帯"
+                  "地域 / 区域",
+                  "交差点",
+                  "市場",
+                  "国"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "通り/道",
-                "answerTranslit": "touri / michi",
+                "answer": "通り / 道路",
+                "answerTranslit": "tōri / dōro",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "optionTranslit": {
-                  "カントリー": "kantorii",
-                  "ブリッジ": "burijji",
-                  "市町村": "shichouson",
-                  "通り/道": "touri / michi"
+                  "州 / 県": "shū / ken",
+                  "橋": "hashi",
+                  "通り / 道路": "tōri / dōro",
+                  "都市": "toshi"
                 },
                 "options": [
-                  "カントリー",
-                  "通り/道",
-                  "市町村",
-                  "ブリッジ"
+                  "通り / 道路",
+                  "橋",
+                  "都市",
+                  "州 / 県"
                 ],
                 "prompt": "calle / carretera"
               },
               {
-                "answer": "セイア",
-                "answerTranslit": "seia",
+                "answer": "路地",
+                "answerTranslit": "roji",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "optionTranslit": {
-                  "スクエア": "sukuea",
-                  "セイア": "seia",
-                  "区域/地帯": "kuiki / chitai",
-                  "通り/道": "touri / michi"
+                  "広場": "hiroba",
+                  "村 / 町": "mura / machi",
+                  "路地": "roji",
+                  "首都": "shuto"
                 },
                 "options": [
-                  "スクエア",
-                  "区域/地帯",
-                  "セイア",
-                  "通り/道"
+                  "路地",
+                  "広場",
+                  "村 / 町",
+                  "首都"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "交差点",
+                "answerTranslit": "kōsaten",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "optionTranslit": {
+                  "交差点": "kōsaten",
+                  "国": "kuni",
+                  "地域 / 区域": "chiiki / kuiki",
+                  "市場": "ichiba"
+                },
+                "options": [
+                  "交差点",
+                  "市場",
+                  "国",
+                  "地域 / 区域"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "橋",
+                "answerTranslit": "hashi",
+                "concept": "c:ciudad-y-lugares.puente",
+                "optionTranslit": {
+                  "州 / 県": "shū / ken",
+                  "橋": "hashi",
+                  "通り / 道路": "tōri / dōro",
+                  "都市": "toshi"
+                },
+                "options": [
+                  "橋",
+                  "都市",
+                  "州 / 県",
+                  "通り / 道路"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "広場",
+                "answerTranslit": "hiroba",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "optionTranslit": {
+                  "広場": "hiroba",
+                  "村 / 町": "mura / machi",
+                  "路地": "roji",
+                  "首都": "shuto"
+                },
+                "options": [
+                  "広場",
+                  "村 / 町",
+                  "首都",
+                  "路地"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "市場",
+                "answerTranslit": "ichiba",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "optionTranslit": {
+                  "交差点": "kōsaten",
+                  "国": "kuni",
+                  "地域 / 区域": "chiiki / kuiki",
+                  "市場": "ichiba"
+                },
+                "options": [
+                  "市場",
+                  "国",
+                  "地域 / 区域",
+                  "交差点"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "ja-u10-l1",
@@ -64258,13 +65176,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -64278,62 +65236,62 @@
               [
                 "ciudad",
                 "city",
-                "市町村"
+                "都市"
               ],
               [
                 "pueblo / aldea",
                 "village / town",
-                "村 / 都市"
+                "村 / 町"
               ],
               [
                 "país",
                 "country",
-                "カントリー"
+                "国"
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "州/地域"
+                "state / province",
+                "州 / 県"
               ],
               [
                 "capital",
                 "capital",
-                "資本金:"
+                "首都"
               ],
               [
                 "zona / área",
                 "area / zone",
-                "区域/地帯"
+                "地域 / 区域"
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "通り/道"
+                "street / road",
+                "通り / 道路"
               ],
               [
                 "callejón",
                 "alley",
-                "セイア"
+                "路地"
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
-                "クロス/交差点"
+                "crossroads / intersection",
+                "交差点"
               ],
               [
                 "puente",
                 "bridge",
-                "ブリッジ"
+                "橋"
               ],
               [
                 "plaza",
-                "square",
-                "スクエア"
+                "square / plaza",
+                "広場"
               ],
               [
                 "mercado",
                 "market",
-                "マーケット"
+                "市場"
               ]
             ],
             "title": "es · en · ja",
@@ -64341,8 +65299,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -72183,21 +73151,21 @@
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "en": "village / town",
             "es": "pueblo / aldea",
-            "pt": "aldeia / cidade",
+            "pt": "aldeia / vila",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.pais",
             "en": "country",
             "es": "país",
-            "pt": "País",
+            "pt": "país",
             "speaker": "A"
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
-            "pt": "Estado / província",
+            "pt": "estado / província",
             "speaker": "B"
           },
           {
@@ -72211,14 +73179,14 @@
             "concept": "c:ciudad-y-lugares.zona-area",
             "en": "area / zone",
             "es": "zona / área",
-            "pt": "área/zona",
+            "pt": "zona / área",
             "speaker": "B"
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
-            "pt": "Rua / estrada",
+            "pt": "rua / estrada",
             "speaker": "A"
           },
           {
@@ -72230,9 +73198,9 @@
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
-            "pt": "cruz / intersecção",
+            "pt": "cruzamento / interseção",
             "speaker": "A"
           },
           {
@@ -72244,9 +73212,9 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
-            "pt": "quadrado",
+            "pt": "praça",
             "speaker": "A"
           },
           {
@@ -72264,43 +73232,43 @@
                 "answer": "cidade",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "options": [
-                  "País",
-                  "área/zona",
-                  "ponte",
-                  "cidade"
+                  "cidade",
+                  "estado / província",
+                  "rua / estrada",
+                  "ponte"
                 ],
                 "prompt": "ciudad"
               },
               {
-                "answer": "aldeia / cidade",
+                "answer": "aldeia / vila",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "options": [
+                  "aldeia / vila",
                   "capital",
-                  "aldeia / cidade",
-                  "ponte",
-                  "quadrado"
+                  "beco",
+                  "praça"
                 ],
                 "prompt": "pueblo / aldea"
               },
               {
-                "answer": "País",
+                "answer": "país",
                 "concept": "c:ciudad-y-lugares.pais",
                 "options": [
-                  "Rua / estrada",
-                  "País",
-                  "Estado / província",
-                  "beco"
+                  "país",
+                  "zona / área",
+                  "cruzamento / interseção",
+                  "mercado"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "Estado / província",
+                "answer": "estado / província",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "options": [
-                  "mercado",
-                  "cidade",
-                  "Estado / província",
-                  "cruz / intersecção"
+                  "estado / província",
+                  "rua / estrada",
+                  "ponte",
+                  "cidade"
                 ],
                 "prompt": "estado / provincia"
               },
@@ -72308,32 +73276,32 @@
                 "answer": "capital",
                 "concept": "c:ciudad-y-lugares.capital",
                 "options": [
-                  "ponte",
-                  "Estado / província",
                   "capital",
-                  "quadrado"
+                  "beco",
+                  "praça",
+                  "aldeia / vila"
                 ],
                 "prompt": "capital"
               },
               {
-                "answer": "área/zona",
+                "answer": "zona / área",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "options": [
-                  "Rua / estrada",
-                  "Estado / província",
-                  "País",
-                  "área/zona"
+                  "zona / área",
+                  "cruzamento / interseção",
+                  "mercado",
+                  "país"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "Rua / estrada",
+                "answer": "rua / estrada",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "options": [
-                  "País",
-                  "Rua / estrada",
+                  "rua / estrada",
+                  "ponte",
                   "cidade",
-                  "ponte"
+                  "estado / província"
                 ],
                 "prompt": "calle / carretera"
               },
@@ -72341,24 +73309,88 @@
                 "answer": "beco",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "options": [
-                  "quadrado",
-                  "área/zona",
                   "beco",
-                  "Rua / estrada"
+                  "praça",
+                  "aldeia / vila",
+                  "capital"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "cruzamento / interseção",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "options": [
+                  "cruzamento / interseção",
+                  "mercado",
+                  "país",
+                  "zona / área"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "ponte",
+                "concept": "c:ciudad-y-lugares.puente",
+                "options": [
+                  "ponte",
+                  "cidade",
+                  "estado / província",
+                  "rua / estrada"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "praça",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "options": [
+                  "praça",
+                  "aldeia / vila",
+                  "capital",
+                  "beco"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "mercado",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "options": [
+                  "mercado",
+                  "país",
+                  "zona / área",
+                  "cruzamento / interseção"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "pt-u10-l1",
@@ -72368,13 +73400,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -72393,17 +73465,17 @@
               [
                 "pueblo / aldea",
                 "village / town",
-                "aldeia / cidade"
+                "aldeia / vila"
               ],
               [
                 "país",
                 "country",
-                "País"
+                "país"
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "Estado / província"
+                "state / province",
+                "estado / província"
               ],
               [
                 "capital",
@@ -72413,12 +73485,12 @@
               [
                 "zona / área",
                 "area / zone",
-                "área/zona"
+                "zona / área"
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "Rua / estrada"
+                "street / road",
+                "rua / estrada"
               ],
               [
                 "callejón",
@@ -72427,8 +73499,8 @@
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
-                "cruz / intersecção"
+                "crossroads / intersection",
+                "cruzamento / interseção"
               ],
               [
                 "puente",
@@ -72437,8 +73509,8 @@
               ],
               [
                 "plaza",
-                "square",
-                "quadrado"
+                "square / plaza",
+                "praça"
               ],
               [
                 "mercado",
@@ -72451,8 +73523,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -78924,7 +80006,7 @@
             "en": "city",
             "es": "ciudad",
             "speaker": "A",
-            "sw": "jiji / mji"
+            "sw": "jiji"
           },
           {
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
@@ -78938,11 +80020,11 @@
             "en": "country",
             "es": "país",
             "speaker": "A",
-            "sw": "nchi / taifa"
+            "sw": "nchi"
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
             "speaker": "B",
             "sw": "jimbo / mkoa"
@@ -78963,7 +80045,7 @@
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
             "speaker": "A",
             "sw": "barabara / mtaa"
@@ -78973,11 +80055,11 @@
             "en": "alley",
             "es": "callejón",
             "speaker": "B",
-            "sw": "mtaro"
+            "sw": "kichochoro"
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
             "speaker": "A",
             "sw": "makutano / njia panda"
@@ -78991,10 +80073,10 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
             "speaker": "A",
-            "sw": "uwanja / mahali pa wazi"
+            "sw": "mraba / uwanja wa wazi"
           },
           {
             "concept": "c:ciudad-y-lugares.mercado",
@@ -79008,13 +80090,13 @@
           {
             "items": [
               {
-                "answer": "jiji / mji",
+                "answer": "jiji",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "options": [
-                  "nchi / taifa",
-                  "eneo / sehemu",
-                  "daraja",
-                  "jiji / mji"
+                  "jiji",
+                  "jimbo / mkoa",
+                  "barabara / mtaa",
+                  "daraja"
                 ],
                 "prompt": "ciudad"
               },
@@ -79022,21 +80104,21 @@
                 "answer": "kijiji",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "options": [
-                  "mji mkuu",
                   "kijiji",
-                  "daraja",
-                  "uwanja / mahali pa wazi"
+                  "mji mkuu",
+                  "kichochoro",
+                  "mraba / uwanja wa wazi"
                 ],
                 "prompt": "pueblo / aldea"
               },
               {
-                "answer": "nchi / taifa",
+                "answer": "nchi",
                 "concept": "c:ciudad-y-lugares.pais",
                 "options": [
-                  "barabara / mtaa",
-                  "nchi / taifa",
-                  "jimbo / mkoa",
-                  "mtaro"
+                  "nchi",
+                  "eneo / sehemu",
+                  "makutano / njia panda",
+                  "soko"
                 ],
                 "prompt": "país"
               },
@@ -79044,10 +80126,10 @@
                 "answer": "jimbo / mkoa",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "options": [
-                  "soko",
-                  "jiji / mji",
                   "jimbo / mkoa",
-                  "makutano / njia panda"
+                  "barabara / mtaa",
+                  "daraja",
+                  "jiji"
                 ],
                 "prompt": "estado / provincia"
               },
@@ -79055,10 +80137,10 @@
                 "answer": "mji mkuu",
                 "concept": "c:ciudad-y-lugares.capital",
                 "options": [
-                  "daraja",
-                  "jimbo / mkoa",
                   "mji mkuu",
-                  "uwanja / mahali pa wazi"
+                  "kichochoro",
+                  "mraba / uwanja wa wazi",
+                  "kijiji"
                 ],
                 "prompt": "capital"
               },
@@ -79066,10 +80148,10 @@
                 "answer": "eneo / sehemu",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "options": [
-                  "barabara / mtaa",
-                  "jimbo / mkoa",
-                  "nchi / taifa",
-                  "eneo / sehemu"
+                  "eneo / sehemu",
+                  "makutano / njia panda",
+                  "soko",
+                  "nchi"
                 ],
                 "prompt": "zona / área"
               },
@@ -79077,35 +80159,99 @@
                 "answer": "barabara / mtaa",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "options": [
-                  "nchi / taifa",
                   "barabara / mtaa",
-                  "jiji / mji",
-                  "daraja"
+                  "daraja",
+                  "jiji",
+                  "jimbo / mkoa"
                 ],
                 "prompt": "calle / carretera"
               },
               {
-                "answer": "mtaro",
+                "answer": "kichochoro",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "options": [
-                  "uwanja / mahali pa wazi",
-                  "eneo / sehemu",
-                  "mtaro",
-                  "barabara / mtaa"
+                  "kichochoro",
+                  "mraba / uwanja wa wazi",
+                  "kijiji",
+                  "mji mkuu"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "makutano / njia panda",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "options": [
+                  "makutano / njia panda",
+                  "soko",
+                  "nchi",
+                  "eneo / sehemu"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "daraja",
+                "concept": "c:ciudad-y-lugares.puente",
+                "options": [
+                  "daraja",
+                  "jiji",
+                  "jimbo / mkoa",
+                  "barabara / mtaa"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "mraba / uwanja wa wazi",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "options": [
+                  "mraba / uwanja wa wazi",
+                  "kijiji",
+                  "mji mkuu",
+                  "kichochoro"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "soko",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "options": [
+                  "soko",
+                  "nchi",
+                  "eneo / sehemu",
+                  "makutano / njia panda"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "sw-u10-l1",
@@ -79115,13 +80261,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -79135,7 +80321,7 @@
               [
                 "ciudad",
                 "city",
-                "jiji / mji"
+                "jiji"
               ],
               [
                 "pueblo / aldea",
@@ -79145,11 +80331,11 @@
               [
                 "país",
                 "country",
-                "nchi / taifa"
+                "nchi"
               ],
               [
                 "estado / provincia",
-                "State / province",
+                "state / province",
                 "jimbo / mkoa"
               ],
               [
@@ -79164,17 +80350,17 @@
               ],
               [
                 "calle / carretera",
-                "Street / road",
+                "street / road",
                 "barabara / mtaa"
               ],
               [
                 "callejón",
                 "alley",
-                "mtaro"
+                "kichochoro"
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
+                "crossroads / intersection",
                 "makutano / njia panda"
               ],
               [
@@ -79184,8 +80370,8 @@
               ],
               [
                 "plaza",
-                "square",
-                "uwanja / mahali pa wazi"
+                "square / plaza",
+                "mraba / uwanja wa wazi"
               ],
               [
                 "mercado",
@@ -79198,8 +80384,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -85738,7 +86934,7 @@
             "en": "city",
             "es": "ciudad",
             "speaker": "A",
-            "translit": "sheher",
+            "translit": "shehar",
             "ur": "شہر"
           },
           {
@@ -85747,47 +86943,47 @@
             "es": "pueblo / aldea",
             "speaker": "B",
             "translit": "gā̃v",
-            "ur": "گاںو"
+            "ur": "گاؤں"
           },
           {
             "concept": "c:ciudad-y-lugares.pais",
             "en": "country",
             "es": "país",
             "speaker": "A",
-            "translit": "mulk / desh",
-            "ur": "ملک / دیش"
+            "translit": "mulk",
+            "ur": "ملک"
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
             "speaker": "B",
-            "translit": "rājya",
-            "ur": "راجی"
+            "translit": "riyāsat / ṣūbah",
+            "ur": "ریاست / صوبہ"
           },
           {
             "concept": "c:ciudad-y-lugares.capital",
             "en": "capital",
             "es": "capital",
             "speaker": "A",
-            "translit": "rājdhānī",
-            "ur": "راجدھانی"
+            "translit": "dār al-ḥukūmat",
+            "ur": "دارالحکومت"
           },
           {
             "concept": "c:ciudad-y-lugares.zona-area",
             "en": "area / zone",
             "es": "zona / área",
             "speaker": "B",
-            "translit": "ilākā",
-            "ur": "اِلاکا"
+            "translit": "ilāqah",
+            "ur": "علاقہ"
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
             "speaker": "A",
             "translit": "saṛak",
-            "ur": "سڈک"
+            "ur": "سڑک"
           },
           {
             "concept": "c:ciudad-y-lugares.callejon",
@@ -85799,10 +86995,10 @@
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
             "speaker": "A",
-            "translit": "caurāhā",
+            "translit": "chaurāhā",
             "ur": "چوراہا"
           },
           {
@@ -85811,14 +87007,14 @@
             "es": "puente",
             "speaker": "B",
             "translit": "pul",
-            "ur": "پُل"
+            "ur": "پل"
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
             "speaker": "A",
-            "translit": "cauk",
+            "translit": "chauk",
             "ur": "چوک"
           },
           {
@@ -85826,7 +87022,7 @@
             "en": "market",
             "es": "mercado",
             "speaker": "B",
-            "translit": "baazaar",
+            "translit": "bāzār",
             "ur": "بازار"
           }
         ],
@@ -85835,127 +87031,127 @@
             "items": [
               {
                 "answer": "شہر",
-                "answerTranslit": "sheher",
+                "answerTranslit": "shehar",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "optionTranslit": {
-                  "اِلاکا": "ilākā",
-                  "شہر": "sheher",
-                  "ملک / دیش": "mulk / desh",
-                  "پُل": "pul"
+                  "ریاست / صوبہ": "riyāsat / ṣūbah",
+                  "سڑک": "saṛak",
+                  "شہر": "shehar",
+                  "پل": "pul"
                 },
                 "options": [
-                  "ملک / دیش",
-                  "اِلاکا",
-                  "پُل",
-                  "شہر"
+                  "شہر",
+                  "ریاست / صوبہ",
+                  "سڑک",
+                  "پل"
                 ],
                 "prompt": "ciudad"
               },
               {
-                "answer": "گاںو",
+                "answer": "گاؤں",
                 "answerTranslit": "gā̃v",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "optionTranslit": {
-                  "راجدھانی": "rājdhānī",
-                  "پُل": "pul",
-                  "چوک": "cauk",
-                  "گاںو": "gā̃v"
+                  "دارالحکومت": "dār al-ḥukūmat",
+                  "چوک": "chauk",
+                  "گاؤں": "gā̃v",
+                  "گلی": "galī"
                 },
                 "options": [
-                  "راجدھانی",
-                  "گاںو",
-                  "پُل",
+                  "گاؤں",
+                  "دارالحکومت",
+                  "گلی",
                   "چوک"
                 ],
                 "prompt": "pueblo / aldea"
               },
               {
-                "answer": "ملک / دیش",
-                "answerTranslit": "mulk / desh",
+                "answer": "ملک",
+                "answerTranslit": "mulk",
                 "concept": "c:ciudad-y-lugares.pais",
                 "optionTranslit": {
-                  "راجی": "rājya",
-                  "سڈک": "saṛak",
-                  "ملک / دیش": "mulk / desh",
-                  "گلی": "galī"
+                  "بازار": "bāzār",
+                  "علاقہ": "ilāqah",
+                  "ملک": "mulk",
+                  "چوراہا": "chaurāhā"
                 },
                 "options": [
-                  "سڈک",
-                  "ملک / دیش",
-                  "راجی",
-                  "گلی"
+                  "ملک",
+                  "علاقہ",
+                  "چوراہا",
+                  "بازار"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "راجی",
-                "answerTranslit": "rājya",
+                "answer": "ریاست / صوبہ",
+                "answerTranslit": "riyāsat / ṣūbah",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "optionTranslit": {
-                  "بازار": "baazaar",
-                  "راجی": "rājya",
-                  "شہر": "sheher",
-                  "چوراہا": "caurāhā"
+                  "ریاست / صوبہ": "riyāsat / ṣūbah",
+                  "سڑک": "saṛak",
+                  "شہر": "shehar",
+                  "پل": "pul"
                 },
                 "options": [
-                  "بازار",
-                  "شہر",
-                  "راجی",
-                  "چوراہا"
+                  "ریاست / صوبہ",
+                  "سڑک",
+                  "پل",
+                  "شہر"
                 ],
                 "prompt": "estado / provincia"
               },
               {
-                "answer": "راجدھانی",
-                "answerTranslit": "rājdhānī",
+                "answer": "دارالحکومت",
+                "answerTranslit": "dār al-ḥukūmat",
                 "concept": "c:ciudad-y-lugares.capital",
                 "optionTranslit": {
-                  "راجدھانی": "rājdhānī",
-                  "راجی": "rājya",
-                  "پُل": "pul",
-                  "چوک": "cauk"
+                  "دارالحکومت": "dār al-ḥukūmat",
+                  "چوک": "chauk",
+                  "گاؤں": "gā̃v",
+                  "گلی": "galī"
                 },
                 "options": [
-                  "پُل",
-                  "راجی",
-                  "راجدھانی",
-                  "چوک"
+                  "دارالحکومت",
+                  "گلی",
+                  "چوک",
+                  "گاؤں"
                 ],
                 "prompt": "capital"
               },
               {
-                "answer": "اِلاکا",
-                "answerTranslit": "ilākā",
+                "answer": "علاقہ",
+                "answerTranslit": "ilāqah",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "optionTranslit": {
-                  "اِلاکا": "ilākā",
-                  "راجی": "rājya",
-                  "سڈک": "saṛak",
-                  "ملک / دیش": "mulk / desh"
+                  "بازار": "bāzār",
+                  "علاقہ": "ilāqah",
+                  "ملک": "mulk",
+                  "چوراہا": "chaurāhā"
                 },
                 "options": [
-                  "سڈک",
-                  "راجی",
-                  "ملک / دیش",
-                  "اِلاکا"
+                  "علاقہ",
+                  "چوراہا",
+                  "بازار",
+                  "ملک"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "سڈک",
+                "answer": "سڑک",
                 "answerTranslit": "saṛak",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "optionTranslit": {
-                  "سڈک": "saṛak",
-                  "شہر": "sheher",
-                  "ملک / دیش": "mulk / desh",
-                  "پُل": "pul"
+                  "ریاست / صوبہ": "riyāsat / ṣūbah",
+                  "سڑک": "saṛak",
+                  "شہر": "shehar",
+                  "پل": "pul"
                 },
                 "options": [
-                  "ملک / دیش",
-                  "سڈک",
+                  "سڑک",
+                  "پل",
                   "شہر",
-                  "پُل"
+                  "ریاست / صوبہ"
                 ],
                 "prompt": "calle / carretera"
               },
@@ -85964,30 +87160,122 @@
                 "answerTranslit": "galī",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "optionTranslit": {
-                  "اِلاکا": "ilākā",
-                  "سڈک": "saṛak",
-                  "چوک": "cauk",
+                  "دارالحکومت": "dār al-ḥukūmat",
+                  "چوک": "chauk",
+                  "گاؤں": "gā̃v",
+                  "گلی": "galī"
+                },
+                "options": [
+                  "گلی",
+                  "چوک",
+                  "گاؤں",
+                  "دارالحکومت"
+                ],
+                "prompt": "callejón"
+              },
+              {
+                "answer": "چوراہا",
+                "answerTranslit": "chaurāhā",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "optionTranslit": {
+                  "بازار": "bāzār",
+                  "علاقہ": "ilāqah",
+                  "ملک": "mulk",
+                  "چوراہا": "chaurāhā"
+                },
+                "options": [
+                  "چوراہا",
+                  "بازار",
+                  "ملک",
+                  "علاقہ"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "پل",
+                "answerTranslit": "pul",
+                "concept": "c:ciudad-y-lugares.puente",
+                "optionTranslit": {
+                  "ریاست / صوبہ": "riyāsat / ṣūbah",
+                  "سڑک": "saṛak",
+                  "شہر": "shehar",
+                  "پل": "pul"
+                },
+                "options": [
+                  "پل",
+                  "شہر",
+                  "ریاست / صوبہ",
+                  "سڑک"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "چوک",
+                "answerTranslit": "chauk",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "optionTranslit": {
+                  "دارالحکومت": "dār al-ḥukūmat",
+                  "چوک": "chauk",
+                  "گاؤں": "gā̃v",
                   "گلی": "galī"
                 },
                 "options": [
                   "چوک",
-                  "اِلاکا",
-                  "گلی",
-                  "سڈک"
+                  "گاؤں",
+                  "دارالحکومت",
+                  "گلی"
                 ],
-                "prompt": "callejón"
+                "prompt": "plaza"
+              },
+              {
+                "answer": "بازار",
+                "answerTranslit": "bāzār",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "optionTranslit": {
+                  "بازار": "bāzār",
+                  "علاقہ": "ilāqah",
+                  "ملک": "mulk",
+                  "چوراہا": "chaurāhā"
+                },
+                "options": [
+                  "بازار",
+                  "ملک",
+                  "علاقہ",
+                  "چوراہا"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "ur-u10-l1",
@@ -85997,13 +87285,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -86022,32 +87350,32 @@
               [
                 "pueblo / aldea",
                 "village / town",
-                "گاںو"
+                "گاؤں"
               ],
               [
                 "país",
                 "country",
-                "ملک / دیش"
+                "ملک"
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "راجی"
+                "state / province",
+                "ریاست / صوبہ"
               ],
               [
                 "capital",
                 "capital",
-                "راجدھانی"
+                "دارالحکومت"
               ],
               [
                 "zona / área",
                 "area / zone",
-                "اِلاکا"
+                "علاقہ"
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "سڈک"
+                "street / road",
+                "سڑک"
               ],
               [
                 "callejón",
@@ -86056,17 +87384,17 @@
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
+                "crossroads / intersection",
                 "چوراہا"
               ],
               [
                 "puente",
                 "bridge",
-                "پُل"
+                "پل"
               ],
               [
                 "plaza",
-                "square",
+                "square / plaza",
                 "چوک"
               ],
               [
@@ -86080,8 +87408,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },
@@ -93984,72 +95322,72 @@
             "en": "city",
             "es": "ciudad",
             "speaker": "A",
-            "translit": "chéng shì ( C)",
-            "zh": "城市( C)"
+            "translit": "chéngshì",
+            "zh": "城市"
           },
           {
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "en": "village / town",
             "es": "pueblo / aldea",
             "speaker": "B",
-            "translit": "cūn zhuāng / chéng zhèn",
-            "zh": "村庄/城镇"
+            "translit": "cūnzhuāng / chéngzhèn",
+            "zh": "村庄 / 城镇"
           },
           {
             "concept": "c:ciudad-y-lugares.pais",
             "en": "country",
             "es": "país",
             "speaker": "A",
-            "translit": "guó jiā",
+            "translit": "guójiā",
             "zh": "国家"
           },
           {
             "concept": "c:ciudad-y-lugares.estado-provincia",
-            "en": "State / province",
+            "en": "state / province",
             "es": "estado / provincia",
             "speaker": "B",
             "translit": "zhōu / shěng",
-            "zh": "州/省"
+            "zh": "州 / 省"
           },
           {
             "concept": "c:ciudad-y-lugares.capital",
             "en": "capital",
             "es": "capital",
             "speaker": "A",
-            "translit": "zī běn",
-            "zh": "资本"
+            "translit": "shǒudū",
+            "zh": "首都"
           },
           {
             "concept": "c:ciudad-y-lugares.zona-area",
             "en": "area / zone",
             "es": "zona / área",
             "speaker": "B",
-            "translit": "qū yù / qū",
-            "zh": "区域/区"
+            "translit": "qūyù",
+            "zh": "区域"
           },
           {
             "concept": "c:ciudad-y-lugares.calle-carretera",
-            "en": "Street / road",
+            "en": "street / road",
             "es": "calle / carretera",
             "speaker": "A",
-            "translit": "jiē dào / dào lù",
-            "zh": "街道/道路"
+            "translit": "jiēdào / dàolù",
+            "zh": "街道 / 道路"
           },
           {
             "concept": "c:ciudad-y-lugares.callejon",
             "en": "alley",
             "es": "callejón",
             "speaker": "B",
-            "translit": "xiàng zi ( xiǎo xiàng )",
-            "zh": "巷子(小巷)"
+            "translit": "xiǎoxiàng",
+            "zh": "小巷"
           },
           {
             "concept": "c:ciudad-y-lugares.cruce-interseccion",
-            "en": "cross / intersection",
+            "en": "crossroads / intersection",
             "es": "cruce / intersección",
             "speaker": "A",
-            "translit": "jiāo chā / xiāng jiāo diǎn",
-            "zh": "交叉/相交点"
+            "translit": "shízìlùkǒu / jiāochākǒu",
+            "zh": "十字路口 / 交叉口"
           },
           {
             "concept": "c:ciudad-y-lugares.puente",
@@ -94061,18 +95399,18 @@
           },
           {
             "concept": "c:ciudad-y-lugares.plaza",
-            "en": "square",
+            "en": "square / plaza",
             "es": "plaza",
             "speaker": "A",
-            "translit": "píng fāng yuán",
-            "zh": "平方圆"
+            "translit": "guǎngchǎng",
+            "zh": "广场"
           },
           {
             "concept": "c:ciudad-y-lugares.mercado",
             "en": "market",
             "es": "mercado",
             "speaker": "B",
-            "translit": "shì chǎng",
+            "translit": "shìchǎng",
             "zh": "市场"
           }
         ],
@@ -94080,160 +95418,252 @@
           {
             "items": [
               {
-                "answer": "城市( C)",
-                "answerTranslit": "chéng shì ( C)",
+                "answer": "城市",
+                "answerTranslit": "chéngshì",
                 "concept": "c:ciudad-y-lugares.ciudad",
                 "optionTranslit": {
-                  "区域/区": "qū yù / qū",
-                  "国家": "guó jiā",
-                  "城市( C)": "chéng shì ( C)",
-                  "桥": "qiáo"
+                  "城市": "chéngshì",
+                  "州 / 省": "zhōu / shěng",
+                  "桥": "qiáo",
+                  "街道 / 道路": "jiēdào / dàolù"
                 },
                 "options": [
-                  "国家",
-                  "区域/区",
-                  "桥",
-                  "城市( C)"
+                  "城市",
+                  "州 / 省",
+                  "街道 / 道路",
+                  "桥"
                 ],
                 "prompt": "ciudad"
               },
               {
-                "answer": "村庄/城镇",
-                "answerTranslit": "cūn zhuāng / chéng zhèn",
+                "answer": "村庄 / 城镇",
+                "answerTranslit": "cūnzhuāng / chéngzhèn",
                 "concept": "c:ciudad-y-lugares.pueblo-aldea",
                 "optionTranslit": {
-                  "平方圆": "píng fāng yuán",
-                  "村庄/城镇": "cūn zhuāng / chéng zhèn",
-                  "桥": "qiáo",
-                  "资本": "zī běn"
+                  "小巷": "xiǎoxiàng",
+                  "广场": "guǎngchǎng",
+                  "村庄 / 城镇": "cūnzhuāng / chéngzhèn",
+                  "首都": "shǒudū"
                 },
                 "options": [
-                  "资本",
-                  "村庄/城镇",
-                  "桥",
-                  "平方圆"
+                  "村庄 / 城镇",
+                  "首都",
+                  "小巷",
+                  "广场"
                 ],
                 "prompt": "pueblo / aldea"
               },
               {
                 "answer": "国家",
-                "answerTranslit": "guó jiā",
+                "answerTranslit": "guójiā",
                 "concept": "c:ciudad-y-lugares.pais",
                 "optionTranslit": {
-                  "国家": "guó jiā",
-                  "州/省": "zhōu / shěng",
-                  "巷子(小巷)": "xiàng zi ( xiǎo xiàng )",
-                  "街道/道路": "jiē dào / dào lù"
+                  "区域": "qūyù",
+                  "十字路口 / 交叉口": "shízìlùkǒu / jiāochākǒu",
+                  "国家": "guójiā",
+                  "市场": "shìchǎng"
                 },
                 "options": [
-                  "街道/道路",
                   "国家",
-                  "州/省",
-                  "巷子(小巷)"
+                  "区域",
+                  "十字路口 / 交叉口",
+                  "市场"
                 ],
                 "prompt": "país"
               },
               {
-                "answer": "州/省",
+                "answer": "州 / 省",
                 "answerTranslit": "zhōu / shěng",
                 "concept": "c:ciudad-y-lugares.estado-provincia",
                 "optionTranslit": {
-                  "交叉/相交点": "jiāo chā / xiāng jiāo diǎn",
-                  "城市( C)": "chéng shì ( C)",
-                  "州/省": "zhōu / shěng",
-                  "市场": "shì chǎng"
+                  "城市": "chéngshì",
+                  "州 / 省": "zhōu / shěng",
+                  "桥": "qiáo",
+                  "街道 / 道路": "jiēdào / dàolù"
                 },
                 "options": [
-                  "市场",
-                  "城市( C)",
-                  "州/省",
-                  "交叉/相交点"
+                  "州 / 省",
+                  "街道 / 道路",
+                  "桥",
+                  "城市"
                 ],
                 "prompt": "estado / provincia"
               },
               {
-                "answer": "资本",
-                "answerTranslit": "zī běn",
+                "answer": "首都",
+                "answerTranslit": "shǒudū",
                 "concept": "c:ciudad-y-lugares.capital",
                 "optionTranslit": {
-                  "州/省": "zhōu / shěng",
-                  "平方圆": "píng fāng yuán",
-                  "桥": "qiáo",
-                  "资本": "zī běn"
+                  "小巷": "xiǎoxiàng",
+                  "广场": "guǎngchǎng",
+                  "村庄 / 城镇": "cūnzhuāng / chéngzhèn",
+                  "首都": "shǒudū"
                 },
                 "options": [
-                  "桥",
-                  "州/省",
-                  "资本",
-                  "平方圆"
+                  "首都",
+                  "小巷",
+                  "广场",
+                  "村庄 / 城镇"
                 ],
                 "prompt": "capital"
               },
               {
-                "answer": "区域/区",
-                "answerTranslit": "qū yù / qū",
+                "answer": "区域",
+                "answerTranslit": "qūyù",
                 "concept": "c:ciudad-y-lugares.zona-area",
                 "optionTranslit": {
-                  "区域/区": "qū yù / qū",
-                  "国家": "guó jiā",
-                  "州/省": "zhōu / shěng",
-                  "街道/道路": "jiē dào / dào lù"
+                  "区域": "qūyù",
+                  "十字路口 / 交叉口": "shízìlùkǒu / jiāochākǒu",
+                  "国家": "guójiā",
+                  "市场": "shìchǎng"
                 },
                 "options": [
-                  "街道/道路",
-                  "州/省",
-                  "国家",
-                  "区域/区"
+                  "区域",
+                  "十字路口 / 交叉口",
+                  "市场",
+                  "国家"
                 ],
                 "prompt": "zona / área"
               },
               {
-                "answer": "街道/道路",
-                "answerTranslit": "jiē dào / dào lù",
+                "answer": "街道 / 道路",
+                "answerTranslit": "jiēdào / dàolù",
                 "concept": "c:ciudad-y-lugares.calle-carretera",
                 "optionTranslit": {
-                  "国家": "guó jiā",
-                  "城市( C)": "chéng shì ( C)",
+                  "城市": "chéngshì",
+                  "州 / 省": "zhōu / shěng",
                   "桥": "qiáo",
-                  "街道/道路": "jiē dào / dào lù"
+                  "街道 / 道路": "jiēdào / dàolù"
                 },
                 "options": [
-                  "国家",
-                  "街道/道路",
-                  "城市( C)",
-                  "桥"
+                  "街道 / 道路",
+                  "桥",
+                  "城市",
+                  "州 / 省"
                 ],
                 "prompt": "calle / carretera"
               },
               {
-                "answer": "巷子(小巷)",
-                "answerTranslit": "xiàng zi ( xiǎo xiàng )",
+                "answer": "小巷",
+                "answerTranslit": "xiǎoxiàng",
                 "concept": "c:ciudad-y-lugares.callejon",
                 "optionTranslit": {
-                  "区域/区": "qū yù / qū",
-                  "巷子(小巷)": "xiàng zi ( xiǎo xiàng )",
-                  "平方圆": "píng fāng yuán",
-                  "街道/道路": "jiē dào / dào lù"
+                  "小巷": "xiǎoxiàng",
+                  "广场": "guǎngchǎng",
+                  "村庄 / 城镇": "cūnzhuāng / chéngzhèn",
+                  "首都": "shǒudū"
                 },
                 "options": [
-                  "平方圆",
-                  "区域/区",
-                  "巷子(小巷)",
-                  "街道/道路"
+                  "小巷",
+                  "广场",
+                  "村庄 / 城镇",
+                  "首都"
                 ],
                 "prompt": "callejón"
+              },
+              {
+                "answer": "十字路口 / 交叉口",
+                "answerTranslit": "shízìlùkǒu / jiāochākǒu",
+                "concept": "c:ciudad-y-lugares.cruce-interseccion",
+                "optionTranslit": {
+                  "区域": "qūyù",
+                  "十字路口 / 交叉口": "shízìlùkǒu / jiāochākǒu",
+                  "国家": "guójiā",
+                  "市场": "shìchǎng"
+                },
+                "options": [
+                  "十字路口 / 交叉口",
+                  "市场",
+                  "国家",
+                  "区域"
+                ],
+                "prompt": "cruce / intersección"
+              },
+              {
+                "answer": "桥",
+                "answerTranslit": "qiáo",
+                "concept": "c:ciudad-y-lugares.puente",
+                "optionTranslit": {
+                  "城市": "chéngshì",
+                  "州 / 省": "zhōu / shěng",
+                  "桥": "qiáo",
+                  "街道 / 道路": "jiēdào / dàolù"
+                },
+                "options": [
+                  "桥",
+                  "城市",
+                  "州 / 省",
+                  "街道 / 道路"
+                ],
+                "prompt": "puente"
+              },
+              {
+                "answer": "广场",
+                "answerTranslit": "guǎngchǎng",
+                "concept": "c:ciudad-y-lugares.plaza",
+                "optionTranslit": {
+                  "小巷": "xiǎoxiàng",
+                  "广场": "guǎngchǎng",
+                  "村庄 / 城镇": "cūnzhuāng / chéngzhèn",
+                  "首都": "shǒudū"
+                },
+                "options": [
+                  "广场",
+                  "村庄 / 城镇",
+                  "首都",
+                  "小巷"
+                ],
+                "prompt": "plaza"
+              },
+              {
+                "answer": "市场",
+                "answerTranslit": "shìchǎng",
+                "concept": "c:ciudad-y-lugares.mercado",
+                "optionTranslit": {
+                  "区域": "qūyù",
+                  "十字路口 / 交叉口": "shízìlùkǒu / jiāochākǒu",
+                  "国家": "guójiā",
+                  "市场": "shìchǎng"
+                },
+                "options": [
+                  "市场",
+                  "国家",
+                  "区域",
+                  "十字路口 / 交叉口"
+                ],
+                "prompt": "mercado"
               }
             ],
             "title": {
+              "de": "Wähle das richtige Wort",
               "en": "Choose the correct word",
-              "es": "Elige la palabra correcta"
+              "es": "Elige la palabra correcta",
+              "fr": "Choisis le mot correct",
+              "gl": "Escolle a palabra correcta",
+              "hi": "सही शब्द चुनें",
+              "it": "Scegli la parola corretta",
+              "ja": "正しい言葉を選んでください",
+              "pt": "Escolha a palavra correta",
+              "sw": "Chagua neno sahihi",
+              "ur": "درست لفظ منتخب کریں",
+              "zh": "选择正确的词语"
             },
             "type": "choice"
           }
         ],
         "explanation": {
-          "en": "Places in the city to move around and ask for directions.",
-          "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+          "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+          "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+          "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+          "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+          "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+          "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+          "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+          "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+          "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+          "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+          "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+          "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
         },
         "generator": "build_lessons",
         "id": "zh-u10-l1",
@@ -94243,13 +95673,53 @@
         "level_basis": "estimación editorial por temática; pendiente de validación curricular",
         "level_review": "needs_review",
         "objectives": {
+          "de": [
+            "Wichtige Orte und Bereiche einer Stadt benennen",
+            "Nach dem Weg fragen und Ortsangaben verstehen"
+          ],
           "en": [
-            "Name places in the city",
-            "Ask for directions"
+            "Name important places and areas in a city",
+            "Ask for directions and understand location terms"
           ],
           "es": [
-            "Nombrar lugares de la ciudad",
-            "Pedir direcciones"
+            "Nombrar lugares y zonas importantes de una ciudad",
+            "Preguntar cómo llegar y entender indicaciones"
+          ],
+          "fr": [
+            "Nommer les lieux et les zones importants d’une ville",
+            "Demander son chemin et comprendre les indications"
+          ],
+          "gl": [
+            "Nomear lugares e zonas importantes dunha cidade",
+            "Preguntar como chegar e comprender indicacións"
+          ],
+          "hi": [
+            "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+            "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+          ],
+          "it": [
+            "Nominare i luoghi e le zone principali di una città",
+            "Chiedere indicazioni e comprendere le indicazioni stradali"
+          ],
+          "ja": [
+            "街の主な場所や地域の名前を言う",
+            "道を尋ね、場所を示す表現を理解する"
+          ],
+          "pt": [
+            "Nomear os lugares e as zonas importantes de uma cidade",
+            "Pedir indicações e compreender referências de localização"
+          ],
+          "sw": [
+            "Kutaja maeneo muhimu ya jiji",
+            "Kuuliza njia na kuelewa maelezo ya mahali"
+          ],
+          "ur": [
+            "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+            "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+          ],
+          "zh": [
+            "说出城市中重要地点和区域的名称",
+            "询问路线并理解方位和地点表达"
           ]
         },
         "tables": [
@@ -94263,12 +95733,12 @@
               [
                 "ciudad",
                 "city",
-                "城市( C)"
+                "城市"
               ],
               [
                 "pueblo / aldea",
                 "village / town",
-                "村庄/城镇"
+                "村庄 / 城镇"
               ],
               [
                 "país",
@@ -94277,33 +95747,33 @@
               ],
               [
                 "estado / provincia",
-                "State / province",
-                "州/省"
+                "state / province",
+                "州 / 省"
               ],
               [
                 "capital",
                 "capital",
-                "资本"
+                "首都"
               ],
               [
                 "zona / área",
                 "area / zone",
-                "区域/区"
+                "区域"
               ],
               [
                 "calle / carretera",
-                "Street / road",
-                "街道/道路"
+                "street / road",
+                "街道 / 道路"
               ],
               [
                 "callejón",
                 "alley",
-                "巷子(小巷)"
+                "小巷"
               ],
               [
                 "cruce / intersección",
-                "cross / intersection",
-                "交叉/相交点"
+                "crossroads / intersection",
+                "十字路口 / 交叉口"
               ],
               [
                 "puente",
@@ -94312,8 +95782,8 @@
               ],
               [
                 "plaza",
-                "square",
-                "平方圆"
+                "square / plaza",
+                "广场"
               ],
               [
                 "mercado",
@@ -94326,8 +95796,18 @@
           }
         ],
         "title": {
-          "en": "City and places",
-          "es": "La ciudad y los lugares"
+          "de": "Die Stadt und ihre Orte",
+          "en": "The city and places",
+          "es": "La ciudad y los lugares",
+          "fr": "La ville et les lieux",
+          "gl": "A cidade e os lugares",
+          "hi": "शहर और उसके स्थान",
+          "it": "La città e i luoghi",
+          "ja": "街と場所",
+          "pt": "A cidade e os lugares",
+          "sw": "Jiji na maeneo yake",
+          "ur": "شہر اور اس کے مقامات",
+          "zh": "城市与地点"
         },
         "unit": 10
       },

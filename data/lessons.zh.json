@@ -434,72 +434,72 @@
         "en": "city",
         "es": "ciudad",
         "speaker": "A",
-        "translit": "chéng shì ( C)",
-        "zh": "城市( C)"
+        "translit": "chéngshì",
+        "zh": "城市"
       },
       {
         "concept": "c:ciudad-y-lugares.pueblo-aldea",
         "en": "village / town",
         "es": "pueblo / aldea",
         "speaker": "B",
-        "translit": "cūn zhuāng / chéng zhèn",
-        "zh": "村庄/城镇"
+        "translit": "cūnzhuāng / chéngzhèn",
+        "zh": "村庄 / 城镇"
       },
       {
         "concept": "c:ciudad-y-lugares.pais",
         "en": "country",
         "es": "país",
         "speaker": "A",
-        "translit": "guó jiā",
+        "translit": "guójiā",
         "zh": "国家"
       },
       {
         "concept": "c:ciudad-y-lugares.estado-provincia",
-        "en": "State / province",
+        "en": "state / province",
         "es": "estado / provincia",
         "speaker": "B",
         "translit": "zhōu / shěng",
-        "zh": "州/省"
+        "zh": "州 / 省"
       },
       {
         "concept": "c:ciudad-y-lugares.capital",
         "en": "capital",
         "es": "capital",
         "speaker": "A",
-        "translit": "zī běn",
-        "zh": "资本"
+        "translit": "shǒudū",
+        "zh": "首都"
       },
       {
         "concept": "c:ciudad-y-lugares.zona-area",
         "en": "area / zone",
         "es": "zona / área",
         "speaker": "B",
-        "translit": "qū yù / qū",
-        "zh": "区域/区"
+        "translit": "qūyù",
+        "zh": "区域"
       },
       {
         "concept": "c:ciudad-y-lugares.calle-carretera",
-        "en": "Street / road",
+        "en": "street / road",
         "es": "calle / carretera",
         "speaker": "A",
-        "translit": "jiē dào / dào lù",
-        "zh": "街道/道路"
+        "translit": "jiēdào / dàolù",
+        "zh": "街道 / 道路"
       },
       {
         "concept": "c:ciudad-y-lugares.callejon",
         "en": "alley",
         "es": "callejón",
         "speaker": "B",
-        "translit": "xiàng zi ( xiǎo xiàng )",
-        "zh": "巷子(小巷)"
+        "translit": "xiǎoxiàng",
+        "zh": "小巷"
       },
       {
         "concept": "c:ciudad-y-lugares.cruce-interseccion",
-        "en": "cross / intersection",
+        "en": "crossroads / intersection",
         "es": "cruce / intersección",
         "speaker": "A",
-        "translit": "jiāo chā / xiāng jiāo diǎn",
-        "zh": "交叉/相交点"
+        "translit": "shízìlùkǒu / jiāochākǒu",
+        "zh": "十字路口 / 交叉口"
       },
       {
         "concept": "c:ciudad-y-lugares.puente",
@@ -511,18 +511,18 @@
       },
       {
         "concept": "c:ciudad-y-lugares.plaza",
-        "en": "square",
+        "en": "square / plaza",
         "es": "plaza",
         "speaker": "A",
-        "translit": "píng fāng yuán",
-        "zh": "平方圆"
+        "translit": "guǎngchǎng",
+        "zh": "广场"
       },
       {
         "concept": "c:ciudad-y-lugares.mercado",
         "en": "market",
         "es": "mercado",
         "speaker": "B",
-        "translit": "shì chǎng",
+        "translit": "shìchǎng",
         "zh": "市场"
       }
     ],
@@ -530,160 +530,252 @@
       {
         "items": [
           {
-            "answer": "城市( C)",
-            "answerTranslit": "chéng shì ( C)",
+            "answer": "城市",
+            "answerTranslit": "chéngshì",
             "concept": "c:ciudad-y-lugares.ciudad",
             "optionTranslit": {
-              "区域/区": "qū yù / qū",
-              "国家": "guó jiā",
-              "城市( C)": "chéng shì ( C)",
-              "桥": "qiáo"
+              "城市": "chéngshì",
+              "州 / 省": "zhōu / shěng",
+              "桥": "qiáo",
+              "街道 / 道路": "jiēdào / dàolù"
             },
             "options": [
-              "国家",
-              "区域/区",
-              "桥",
-              "城市( C)"
+              "城市",
+              "州 / 省",
+              "街道 / 道路",
+              "桥"
             ],
             "prompt": "ciudad"
           },
           {
-            "answer": "村庄/城镇",
-            "answerTranslit": "cūn zhuāng / chéng zhèn",
+            "answer": "村庄 / 城镇",
+            "answerTranslit": "cūnzhuāng / chéngzhèn",
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "optionTranslit": {
-              "平方圆": "píng fāng yuán",
-              "村庄/城镇": "cūn zhuāng / chéng zhèn",
-              "桥": "qiáo",
-              "资本": "zī běn"
+              "小巷": "xiǎoxiàng",
+              "广场": "guǎngchǎng",
+              "村庄 / 城镇": "cūnzhuāng / chéngzhèn",
+              "首都": "shǒudū"
             },
             "options": [
-              "资本",
-              "村庄/城镇",
-              "桥",
-              "平方圆"
+              "村庄 / 城镇",
+              "首都",
+              "小巷",
+              "广场"
             ],
             "prompt": "pueblo / aldea"
           },
           {
             "answer": "国家",
-            "answerTranslit": "guó jiā",
+            "answerTranslit": "guójiā",
             "concept": "c:ciudad-y-lugares.pais",
             "optionTranslit": {
-              "国家": "guó jiā",
-              "州/省": "zhōu / shěng",
-              "巷子(小巷)": "xiàng zi ( xiǎo xiàng )",
-              "街道/道路": "jiē dào / dào lù"
+              "区域": "qūyù",
+              "十字路口 / 交叉口": "shízìlùkǒu / jiāochākǒu",
+              "国家": "guójiā",
+              "市场": "shìchǎng"
             },
             "options": [
-              "街道/道路",
               "国家",
-              "州/省",
-              "巷子(小巷)"
+              "区域",
+              "十字路口 / 交叉口",
+              "市场"
             ],
             "prompt": "país"
           },
           {
-            "answer": "州/省",
+            "answer": "州 / 省",
             "answerTranslit": "zhōu / shěng",
             "concept": "c:ciudad-y-lugares.estado-provincia",
             "optionTranslit": {
-              "交叉/相交点": "jiāo chā / xiāng jiāo diǎn",
-              "城市( C)": "chéng shì ( C)",
-              "州/省": "zhōu / shěng",
-              "市场": "shì chǎng"
+              "城市": "chéngshì",
+              "州 / 省": "zhōu / shěng",
+              "桥": "qiáo",
+              "街道 / 道路": "jiēdào / dàolù"
             },
             "options": [
-              "市场",
-              "城市( C)",
-              "州/省",
-              "交叉/相交点"
+              "州 / 省",
+              "街道 / 道路",
+              "桥",
+              "城市"
             ],
             "prompt": "estado / provincia"
           },
           {
-            "answer": "资本",
-            "answerTranslit": "zī běn",
+            "answer": "首都",
+            "answerTranslit": "shǒudū",
             "concept": "c:ciudad-y-lugares.capital",
             "optionTranslit": {
-              "州/省": "zhōu / shěng",
-              "平方圆": "píng fāng yuán",
-              "桥": "qiáo",
-              "资本": "zī běn"
+              "小巷": "xiǎoxiàng",
+              "广场": "guǎngchǎng",
+              "村庄 / 城镇": "cūnzhuāng / chéngzhèn",
+              "首都": "shǒudū"
             },
             "options": [
-              "桥",
-              "州/省",
-              "资本",
-              "平方圆"
+              "首都",
+              "小巷",
+              "广场",
+              "村庄 / 城镇"
             ],
             "prompt": "capital"
           },
           {
-            "answer": "区域/区",
-            "answerTranslit": "qū yù / qū",
+            "answer": "区域",
+            "answerTranslit": "qūyù",
             "concept": "c:ciudad-y-lugares.zona-area",
             "optionTranslit": {
-              "区域/区": "qū yù / qū",
-              "国家": "guó jiā",
-              "州/省": "zhōu / shěng",
-              "街道/道路": "jiē dào / dào lù"
+              "区域": "qūyù",
+              "十字路口 / 交叉口": "shízìlùkǒu / jiāochākǒu",
+              "国家": "guójiā",
+              "市场": "shìchǎng"
             },
             "options": [
-              "街道/道路",
-              "州/省",
-              "国家",
-              "区域/区"
+              "区域",
+              "十字路口 / 交叉口",
+              "市场",
+              "国家"
             ],
             "prompt": "zona / área"
           },
           {
-            "answer": "街道/道路",
-            "answerTranslit": "jiē dào / dào lù",
+            "answer": "街道 / 道路",
+            "answerTranslit": "jiēdào / dàolù",
             "concept": "c:ciudad-y-lugares.calle-carretera",
             "optionTranslit": {
-              "国家": "guó jiā",
-              "城市( C)": "chéng shì ( C)",
+              "城市": "chéngshì",
+              "州 / 省": "zhōu / shěng",
               "桥": "qiáo",
-              "街道/道路": "jiē dào / dào lù"
+              "街道 / 道路": "jiēdào / dàolù"
             },
             "options": [
-              "国家",
-              "街道/道路",
-              "城市( C)",
-              "桥"
+              "街道 / 道路",
+              "桥",
+              "城市",
+              "州 / 省"
             ],
             "prompt": "calle / carretera"
           },
           {
-            "answer": "巷子(小巷)",
-            "answerTranslit": "xiàng zi ( xiǎo xiàng )",
+            "answer": "小巷",
+            "answerTranslit": "xiǎoxiàng",
             "concept": "c:ciudad-y-lugares.callejon",
             "optionTranslit": {
-              "区域/区": "qū yù / qū",
-              "巷子(小巷)": "xiàng zi ( xiǎo xiàng )",
-              "平方圆": "píng fāng yuán",
-              "街道/道路": "jiē dào / dào lù"
+              "小巷": "xiǎoxiàng",
+              "广场": "guǎngchǎng",
+              "村庄 / 城镇": "cūnzhuāng / chéngzhèn",
+              "首都": "shǒudū"
             },
             "options": [
-              "平方圆",
-              "区域/区",
-              "巷子(小巷)",
-              "街道/道路"
+              "小巷",
+              "广场",
+              "村庄 / 城镇",
+              "首都"
             ],
             "prompt": "callejón"
+          },
+          {
+            "answer": "十字路口 / 交叉口",
+            "answerTranslit": "shízìlùkǒu / jiāochākǒu",
+            "concept": "c:ciudad-y-lugares.cruce-interseccion",
+            "optionTranslit": {
+              "区域": "qūyù",
+              "十字路口 / 交叉口": "shízìlùkǒu / jiāochākǒu",
+              "国家": "guójiā",
+              "市场": "shìchǎng"
+            },
+            "options": [
+              "十字路口 / 交叉口",
+              "市场",
+              "国家",
+              "区域"
+            ],
+            "prompt": "cruce / intersección"
+          },
+          {
+            "answer": "桥",
+            "answerTranslit": "qiáo",
+            "concept": "c:ciudad-y-lugares.puente",
+            "optionTranslit": {
+              "城市": "chéngshì",
+              "州 / 省": "zhōu / shěng",
+              "桥": "qiáo",
+              "街道 / 道路": "jiēdào / dàolù"
+            },
+            "options": [
+              "桥",
+              "城市",
+              "州 / 省",
+              "街道 / 道路"
+            ],
+            "prompt": "puente"
+          },
+          {
+            "answer": "广场",
+            "answerTranslit": "guǎngchǎng",
+            "concept": "c:ciudad-y-lugares.plaza",
+            "optionTranslit": {
+              "小巷": "xiǎoxiàng",
+              "广场": "guǎngchǎng",
+              "村庄 / 城镇": "cūnzhuāng / chéngzhèn",
+              "首都": "shǒudū"
+            },
+            "options": [
+              "广场",
+              "村庄 / 城镇",
+              "首都",
+              "小巷"
+            ],
+            "prompt": "plaza"
+          },
+          {
+            "answer": "市场",
+            "answerTranslit": "shìchǎng",
+            "concept": "c:ciudad-y-lugares.mercado",
+            "optionTranslit": {
+              "区域": "qūyù",
+              "十字路口 / 交叉口": "shízìlùkǒu / jiāochākǒu",
+              "国家": "guójiā",
+              "市场": "shìchǎng"
+            },
+            "options": [
+              "市场",
+              "国家",
+              "区域",
+              "十字路口 / 交叉口"
+            ],
+            "prompt": "mercado"
           }
         ],
         "title": {
+          "de": "Wähle das richtige Wort",
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "fr": "Choisis le mot correct",
+          "gl": "Escolle a palabra correcta",
+          "hi": "सही शब्द चुनें",
+          "it": "Scegli la parola corretta",
+          "ja": "正しい言葉を選んでください",
+          "pt": "Escolha a palavra correta",
+          "sw": "Chagua neno sahihi",
+          "ur": "درست لفظ منتخب کریں",
+          "zh": "选择正确的词语"
         },
         "type": "choice"
       }
     ],
     "explanation": {
-      "en": "Places in the city to move around and ask for directions.",
-      "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+      "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+      "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+      "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+      "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+      "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+      "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+      "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+      "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+      "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+      "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+      "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+      "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
     },
     "generator": "build_lessons",
     "id": "zh-u10-l1",
@@ -693,13 +785,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Wichtige Orte und Bereiche einer Stadt benennen",
+        "Nach dem Weg fragen und Ortsangaben verstehen"
+      ],
       "en": [
-        "Name places in the city",
-        "Ask for directions"
+        "Name important places and areas in a city",
+        "Ask for directions and understand location terms"
       ],
       "es": [
-        "Nombrar lugares de la ciudad",
-        "Pedir direcciones"
+        "Nombrar lugares y zonas importantes de una ciudad",
+        "Preguntar cómo llegar y entender indicaciones"
+      ],
+      "fr": [
+        "Nommer les lieux et les zones importants d’une ville",
+        "Demander son chemin et comprendre les indications"
+      ],
+      "gl": [
+        "Nomear lugares e zonas importantes dunha cidade",
+        "Preguntar como chegar e comprender indicacións"
+      ],
+      "hi": [
+        "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+        "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+      ],
+      "it": [
+        "Nominare i luoghi e le zone principali di una città",
+        "Chiedere indicazioni e comprendere le indicazioni stradali"
+      ],
+      "ja": [
+        "街の主な場所や地域の名前を言う",
+        "道を尋ね、場所を示す表現を理解する"
+      ],
+      "pt": [
+        "Nomear os lugares e as zonas importantes de uma cidade",
+        "Pedir indicações e compreender referências de localização"
+      ],
+      "sw": [
+        "Kutaja maeneo muhimu ya jiji",
+        "Kuuliza njia na kuelewa maelezo ya mahali"
+      ],
+      "ur": [
+        "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+        "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+      ],
+      "zh": [
+        "说出城市中重要地点和区域的名称",
+        "询问路线并理解方位和地点表达"
       ]
     },
     "tables": [
@@ -713,12 +845,12 @@
           [
             "ciudad",
             "city",
-            "城市( C)"
+            "城市"
           ],
           [
             "pueblo / aldea",
             "village / town",
-            "村庄/城镇"
+            "村庄 / 城镇"
           ],
           [
             "país",
@@ -727,33 +859,33 @@
           ],
           [
             "estado / provincia",
-            "State / province",
-            "州/省"
+            "state / province",
+            "州 / 省"
           ],
           [
             "capital",
             "capital",
-            "资本"
+            "首都"
           ],
           [
             "zona / área",
             "area / zone",
-            "区域/区"
+            "区域"
           ],
           [
             "calle / carretera",
-            "Street / road",
-            "街道/道路"
+            "street / road",
+            "街道 / 道路"
           ],
           [
             "callejón",
             "alley",
-            "巷子(小巷)"
+            "小巷"
           ],
           [
             "cruce / intersección",
-            "cross / intersection",
-            "交叉/相交点"
+            "crossroads / intersection",
+            "十字路口 / 交叉口"
           ],
           [
             "puente",
@@ -762,8 +894,8 @@
           ],
           [
             "plaza",
-            "square",
-            "平方圆"
+            "square / plaza",
+            "广场"
           ],
           [
             "mercado",
@@ -776,8 +908,18 @@
       }
     ],
     "title": {
-      "en": "City and places",
-      "es": "La ciudad y los lugares"
+      "de": "Die Stadt und ihre Orte",
+      "en": "The city and places",
+      "es": "La ciudad y los lugares",
+      "fr": "La ville et les lieux",
+      "gl": "A cidade e os lugares",
+      "hi": "शहर और उसके स्थान",
+      "it": "La città e i luoghi",
+      "ja": "街と場所",
+      "pt": "A cidade e os lugares",
+      "sw": "Jiji na maeneo yake",
+      "ur": "شہر اور اس کے مقامات",
+      "zh": "城市与地点"
     },
     "unit": 10
   },

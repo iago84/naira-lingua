@@ -433,257 +433,349 @@
         "concept": "c:ciudad-y-lugares.ciudad",
         "en": "city",
         "es": "ciudad",
-        "ja": "市町村",
+        "ja": "都市",
         "speaker": "A",
-        "translit": "shichouson"
+        "translit": "toshi"
       },
       {
         "concept": "c:ciudad-y-lugares.pueblo-aldea",
         "en": "village / town",
         "es": "pueblo / aldea",
-        "ja": "村 / 都市",
+        "ja": "村 / 町",
         "speaker": "B",
-        "translit": "mura / toshi"
+        "translit": "mura / machi"
       },
       {
         "concept": "c:ciudad-y-lugares.pais",
         "en": "country",
         "es": "país",
-        "ja": "カントリー",
+        "ja": "国",
         "speaker": "A",
-        "translit": "kantorii"
+        "translit": "kuni"
       },
       {
         "concept": "c:ciudad-y-lugares.estado-provincia",
-        "en": "State / province",
+        "en": "state / province",
         "es": "estado / provincia",
-        "ja": "州/地域",
+        "ja": "州 / 県",
         "speaker": "B",
-        "translit": "shuu / chiiki"
+        "translit": "shū / ken"
       },
       {
         "concept": "c:ciudad-y-lugares.capital",
         "en": "capital",
         "es": "capital",
-        "ja": "資本金:",
+        "ja": "首都",
         "speaker": "A",
-        "translit": "shihonkin :"
+        "translit": "shuto"
       },
       {
         "concept": "c:ciudad-y-lugares.zona-area",
         "en": "area / zone",
         "es": "zona / área",
-        "ja": "区域/地帯",
+        "ja": "地域 / 区域",
         "speaker": "B",
-        "translit": "kuiki / chitai"
+        "translit": "chiiki / kuiki"
       },
       {
         "concept": "c:ciudad-y-lugares.calle-carretera",
-        "en": "Street / road",
+        "en": "street / road",
         "es": "calle / carretera",
-        "ja": "通り/道",
+        "ja": "通り / 道路",
         "speaker": "A",
-        "translit": "touri / michi"
+        "translit": "tōri / dōro"
       },
       {
         "concept": "c:ciudad-y-lugares.callejon",
         "en": "alley",
         "es": "callejón",
-        "ja": "セイア",
+        "ja": "路地",
         "speaker": "B",
-        "translit": "seia"
+        "translit": "roji"
       },
       {
         "concept": "c:ciudad-y-lugares.cruce-interseccion",
-        "en": "cross / intersection",
+        "en": "crossroads / intersection",
         "es": "cruce / intersección",
-        "ja": "クロス/交差点",
+        "ja": "交差点",
         "speaker": "A",
-        "translit": "kurosu / kousaten"
+        "translit": "kōsaten"
       },
       {
         "concept": "c:ciudad-y-lugares.puente",
         "en": "bridge",
         "es": "puente",
-        "ja": "ブリッジ",
+        "ja": "橋",
         "speaker": "B",
-        "translit": "burijji"
+        "translit": "hashi"
       },
       {
         "concept": "c:ciudad-y-lugares.plaza",
-        "en": "square",
+        "en": "square / plaza",
         "es": "plaza",
-        "ja": "スクエア",
+        "ja": "広場",
         "speaker": "A",
-        "translit": "sukuea"
+        "translit": "hiroba"
       },
       {
         "concept": "c:ciudad-y-lugares.mercado",
         "en": "market",
         "es": "mercado",
-        "ja": "マーケット",
+        "ja": "市場",
         "speaker": "B",
-        "translit": "maaketto"
+        "translit": "ichiba"
       }
     ],
     "exercises": [
       {
         "items": [
           {
-            "answer": "市町村",
-            "answerTranslit": "shichouson",
+            "answer": "都市",
+            "answerTranslit": "toshi",
             "concept": "c:ciudad-y-lugares.ciudad",
             "optionTranslit": {
-              "カントリー": "kantorii",
-              "ブリッジ": "burijji",
-              "区域/地帯": "kuiki / chitai",
-              "市町村": "shichouson"
+              "州 / 県": "shū / ken",
+              "橋": "hashi",
+              "通り / 道路": "tōri / dōro",
+              "都市": "toshi"
             },
             "options": [
-              "カントリー",
-              "区域/地帯",
-              "ブリッジ",
-              "市町村"
+              "都市",
+              "州 / 県",
+              "通り / 道路",
+              "橋"
             ],
             "prompt": "ciudad"
           },
           {
-            "answer": "村 / 都市",
-            "answerTranslit": "mura / toshi",
+            "answer": "村 / 町",
+            "answerTranslit": "mura / machi",
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "optionTranslit": {
-              "スクエア": "sukuea",
-              "ブリッジ": "burijji",
-              "村 / 都市": "mura / toshi",
-              "資本金:": "shihonkin :"
+              "広場": "hiroba",
+              "村 / 町": "mura / machi",
+              "路地": "roji",
+              "首都": "shuto"
             },
             "options": [
-              "資本金:",
-              "村 / 都市",
-              "ブリッジ",
-              "スクエア"
+              "村 / 町",
+              "首都",
+              "路地",
+              "広場"
             ],
             "prompt": "pueblo / aldea"
           },
           {
-            "answer": "カントリー",
-            "answerTranslit": "kantorii",
+            "answer": "国",
+            "answerTranslit": "kuni",
             "concept": "c:ciudad-y-lugares.pais",
             "optionTranslit": {
-              "カントリー": "kantorii",
-              "セイア": "seia",
-              "州/地域": "shuu / chiiki",
-              "通り/道": "touri / michi"
+              "交差点": "kōsaten",
+              "国": "kuni",
+              "地域 / 区域": "chiiki / kuiki",
+              "市場": "ichiba"
             },
             "options": [
-              "通り/道",
-              "カントリー",
-              "州/地域",
-              "セイア"
+              "国",
+              "地域 / 区域",
+              "交差点",
+              "市場"
             ],
             "prompt": "país"
           },
           {
-            "answer": "州/地域",
-            "answerTranslit": "shuu / chiiki",
+            "answer": "州 / 県",
+            "answerTranslit": "shū / ken",
             "concept": "c:ciudad-y-lugares.estado-provincia",
             "optionTranslit": {
-              "クロス/交差点": "kurosu / kousaten",
-              "マーケット": "maaketto",
-              "州/地域": "shuu / chiiki",
-              "市町村": "shichouson"
+              "州 / 県": "shū / ken",
+              "橋": "hashi",
+              "通り / 道路": "tōri / dōro",
+              "都市": "toshi"
             },
             "options": [
-              "マーケット",
-              "市町村",
-              "州/地域",
-              "クロス/交差点"
+              "州 / 県",
+              "通り / 道路",
+              "橋",
+              "都市"
             ],
             "prompt": "estado / provincia"
           },
           {
-            "answer": "資本金:",
-            "answerTranslit": "shihonkin :",
+            "answer": "首都",
+            "answerTranslit": "shuto",
             "concept": "c:ciudad-y-lugares.capital",
             "optionTranslit": {
-              "スクエア": "sukuea",
-              "ブリッジ": "burijji",
-              "州/地域": "shuu / chiiki",
-              "資本金:": "shihonkin :"
+              "広場": "hiroba",
+              "村 / 町": "mura / machi",
+              "路地": "roji",
+              "首都": "shuto"
             },
             "options": [
-              "ブリッジ",
-              "州/地域",
-              "資本金:",
-              "スクエア"
+              "首都",
+              "路地",
+              "広場",
+              "村 / 町"
             ],
             "prompt": "capital"
           },
           {
-            "answer": "区域/地帯",
-            "answerTranslit": "kuiki / chitai",
+            "answer": "地域 / 区域",
+            "answerTranslit": "chiiki / kuiki",
             "concept": "c:ciudad-y-lugares.zona-area",
             "optionTranslit": {
-              "カントリー": "kantorii",
-              "区域/地帯": "kuiki / chitai",
-              "州/地域": "shuu / chiiki",
-              "通り/道": "touri / michi"
+              "交差点": "kōsaten",
+              "国": "kuni",
+              "地域 / 区域": "chiiki / kuiki",
+              "市場": "ichiba"
             },
             "options": [
-              "通り/道",
-              "州/地域",
-              "カントリー",
-              "区域/地帯"
+              "地域 / 区域",
+              "交差点",
+              "市場",
+              "国"
             ],
             "prompt": "zona / área"
           },
           {
-            "answer": "通り/道",
-            "answerTranslit": "touri / michi",
+            "answer": "通り / 道路",
+            "answerTranslit": "tōri / dōro",
             "concept": "c:ciudad-y-lugares.calle-carretera",
             "optionTranslit": {
-              "カントリー": "kantorii",
-              "ブリッジ": "burijji",
-              "市町村": "shichouson",
-              "通り/道": "touri / michi"
+              "州 / 県": "shū / ken",
+              "橋": "hashi",
+              "通り / 道路": "tōri / dōro",
+              "都市": "toshi"
             },
             "options": [
-              "カントリー",
-              "通り/道",
-              "市町村",
-              "ブリッジ"
+              "通り / 道路",
+              "橋",
+              "都市",
+              "州 / 県"
             ],
             "prompt": "calle / carretera"
           },
           {
-            "answer": "セイア",
-            "answerTranslit": "seia",
+            "answer": "路地",
+            "answerTranslit": "roji",
             "concept": "c:ciudad-y-lugares.callejon",
             "optionTranslit": {
-              "スクエア": "sukuea",
-              "セイア": "seia",
-              "区域/地帯": "kuiki / chitai",
-              "通り/道": "touri / michi"
+              "広場": "hiroba",
+              "村 / 町": "mura / machi",
+              "路地": "roji",
+              "首都": "shuto"
             },
             "options": [
-              "スクエア",
-              "区域/地帯",
-              "セイア",
-              "通り/道"
+              "路地",
+              "広場",
+              "村 / 町",
+              "首都"
             ],
             "prompt": "callejón"
+          },
+          {
+            "answer": "交差点",
+            "answerTranslit": "kōsaten",
+            "concept": "c:ciudad-y-lugares.cruce-interseccion",
+            "optionTranslit": {
+              "交差点": "kōsaten",
+              "国": "kuni",
+              "地域 / 区域": "chiiki / kuiki",
+              "市場": "ichiba"
+            },
+            "options": [
+              "交差点",
+              "市場",
+              "国",
+              "地域 / 区域"
+            ],
+            "prompt": "cruce / intersección"
+          },
+          {
+            "answer": "橋",
+            "answerTranslit": "hashi",
+            "concept": "c:ciudad-y-lugares.puente",
+            "optionTranslit": {
+              "州 / 県": "shū / ken",
+              "橋": "hashi",
+              "通り / 道路": "tōri / dōro",
+              "都市": "toshi"
+            },
+            "options": [
+              "橋",
+              "都市",
+              "州 / 県",
+              "通り / 道路"
+            ],
+            "prompt": "puente"
+          },
+          {
+            "answer": "広場",
+            "answerTranslit": "hiroba",
+            "concept": "c:ciudad-y-lugares.plaza",
+            "optionTranslit": {
+              "広場": "hiroba",
+              "村 / 町": "mura / machi",
+              "路地": "roji",
+              "首都": "shuto"
+            },
+            "options": [
+              "広場",
+              "村 / 町",
+              "首都",
+              "路地"
+            ],
+            "prompt": "plaza"
+          },
+          {
+            "answer": "市場",
+            "answerTranslit": "ichiba",
+            "concept": "c:ciudad-y-lugares.mercado",
+            "optionTranslit": {
+              "交差点": "kōsaten",
+              "国": "kuni",
+              "地域 / 区域": "chiiki / kuiki",
+              "市場": "ichiba"
+            },
+            "options": [
+              "市場",
+              "国",
+              "地域 / 区域",
+              "交差点"
+            ],
+            "prompt": "mercado"
           }
         ],
         "title": {
+          "de": "Wähle das richtige Wort",
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "fr": "Choisis le mot correct",
+          "gl": "Escolle a palabra correcta",
+          "hi": "सही शब्द चुनें",
+          "it": "Scegli la parola corretta",
+          "ja": "正しい言葉を選んでください",
+          "pt": "Escolha a palavra correta",
+          "sw": "Chagua neno sahihi",
+          "ur": "درست لفظ منتخب کریں",
+          "zh": "选择正确的词语"
         },
         "type": "choice"
       }
     ],
     "explanation": {
-      "en": "Places in the city to move around and ask for directions.",
-      "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+      "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+      "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+      "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+      "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+      "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+      "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+      "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+      "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+      "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+      "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+      "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+      "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
     },
     "generator": "build_lessons",
     "id": "ja-u10-l1",
@@ -693,13 +785,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Wichtige Orte und Bereiche einer Stadt benennen",
+        "Nach dem Weg fragen und Ortsangaben verstehen"
+      ],
       "en": [
-        "Name places in the city",
-        "Ask for directions"
+        "Name important places and areas in a city",
+        "Ask for directions and understand location terms"
       ],
       "es": [
-        "Nombrar lugares de la ciudad",
-        "Pedir direcciones"
+        "Nombrar lugares y zonas importantes de una ciudad",
+        "Preguntar cómo llegar y entender indicaciones"
+      ],
+      "fr": [
+        "Nommer les lieux et les zones importants d’une ville",
+        "Demander son chemin et comprendre les indications"
+      ],
+      "gl": [
+        "Nomear lugares e zonas importantes dunha cidade",
+        "Preguntar como chegar e comprender indicacións"
+      ],
+      "hi": [
+        "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+        "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+      ],
+      "it": [
+        "Nominare i luoghi e le zone principali di una città",
+        "Chiedere indicazioni e comprendere le indicazioni stradali"
+      ],
+      "ja": [
+        "街の主な場所や地域の名前を言う",
+        "道を尋ね、場所を示す表現を理解する"
+      ],
+      "pt": [
+        "Nomear os lugares e as zonas importantes de uma cidade",
+        "Pedir indicações e compreender referências de localização"
+      ],
+      "sw": [
+        "Kutaja maeneo muhimu ya jiji",
+        "Kuuliza njia na kuelewa maelezo ya mahali"
+      ],
+      "ur": [
+        "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+        "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+      ],
+      "zh": [
+        "说出城市中重要地点和区域的名称",
+        "询问路线并理解方位和地点表达"
       ]
     },
     "tables": [
@@ -713,62 +845,62 @@
           [
             "ciudad",
             "city",
-            "市町村"
+            "都市"
           ],
           [
             "pueblo / aldea",
             "village / town",
-            "村 / 都市"
+            "村 / 町"
           ],
           [
             "país",
             "country",
-            "カントリー"
+            "国"
           ],
           [
             "estado / provincia",
-            "State / province",
-            "州/地域"
+            "state / province",
+            "州 / 県"
           ],
           [
             "capital",
             "capital",
-            "資本金:"
+            "首都"
           ],
           [
             "zona / área",
             "area / zone",
-            "区域/地帯"
+            "地域 / 区域"
           ],
           [
             "calle / carretera",
-            "Street / road",
-            "通り/道"
+            "street / road",
+            "通り / 道路"
           ],
           [
             "callejón",
             "alley",
-            "セイア"
+            "路地"
           ],
           [
             "cruce / intersección",
-            "cross / intersection",
-            "クロス/交差点"
+            "crossroads / intersection",
+            "交差点"
           ],
           [
             "puente",
             "bridge",
-            "ブリッジ"
+            "橋"
           ],
           [
             "plaza",
-            "square",
-            "スクエア"
+            "square / plaza",
+            "広場"
           ],
           [
             "mercado",
             "market",
-            "マーケット"
+            "市場"
           ]
         ],
         "title": "es · en · ja",
@@ -776,8 +908,18 @@
       }
     ],
     "title": {
-      "en": "City and places",
-      "es": "La ciudad y los lugares"
+      "de": "Die Stadt und ihre Orte",
+      "en": "The city and places",
+      "es": "La ciudad y los lugares",
+      "fr": "La ville et les lieux",
+      "gl": "A cidade e os lugares",
+      "hi": "शहर और उसके स्थान",
+      "it": "La città e i luoghi",
+      "ja": "街と場所",
+      "pt": "A cidade e os lugares",
+      "sw": "Jiji na maeneo yake",
+      "ur": "شہر اور اس کے مقامات",
+      "zh": "城市与地点"
     },
     "unit": 10
   },

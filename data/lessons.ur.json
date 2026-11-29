@@ -434,7 +434,7 @@
         "en": "city",
         "es": "ciudad",
         "speaker": "A",
-        "translit": "sheher",
+        "translit": "shehar",
         "ur": "شہر"
       },
       {
@@ -443,47 +443,47 @@
         "es": "pueblo / aldea",
         "speaker": "B",
         "translit": "gā̃v",
-        "ur": "گاںو"
+        "ur": "گاؤں"
       },
       {
         "concept": "c:ciudad-y-lugares.pais",
         "en": "country",
         "es": "país",
         "speaker": "A",
-        "translit": "mulk / desh",
-        "ur": "ملک / دیش"
+        "translit": "mulk",
+        "ur": "ملک"
       },
       {
         "concept": "c:ciudad-y-lugares.estado-provincia",
-        "en": "State / province",
+        "en": "state / province",
         "es": "estado / provincia",
         "speaker": "B",
-        "translit": "rājya",
-        "ur": "راجی"
+        "translit": "riyāsat / ṣūbah",
+        "ur": "ریاست / صوبہ"
       },
       {
         "concept": "c:ciudad-y-lugares.capital",
         "en": "capital",
         "es": "capital",
         "speaker": "A",
-        "translit": "rājdhānī",
-        "ur": "راجدھانی"
+        "translit": "dār al-ḥukūmat",
+        "ur": "دارالحکومت"
       },
       {
         "concept": "c:ciudad-y-lugares.zona-area",
         "en": "area / zone",
         "es": "zona / área",
         "speaker": "B",
-        "translit": "ilākā",
-        "ur": "اِلاکا"
+        "translit": "ilāqah",
+        "ur": "علاقہ"
       },
       {
         "concept": "c:ciudad-y-lugares.calle-carretera",
-        "en": "Street / road",
+        "en": "street / road",
         "es": "calle / carretera",
         "speaker": "A",
         "translit": "saṛak",
-        "ur": "سڈک"
+        "ur": "سڑک"
       },
       {
         "concept": "c:ciudad-y-lugares.callejon",
@@ -495,10 +495,10 @@
       },
       {
         "concept": "c:ciudad-y-lugares.cruce-interseccion",
-        "en": "cross / intersection",
+        "en": "crossroads / intersection",
         "es": "cruce / intersección",
         "speaker": "A",
-        "translit": "caurāhā",
+        "translit": "chaurāhā",
         "ur": "چوراہا"
       },
       {
@@ -507,14 +507,14 @@
         "es": "puente",
         "speaker": "B",
         "translit": "pul",
-        "ur": "پُل"
+        "ur": "پل"
       },
       {
         "concept": "c:ciudad-y-lugares.plaza",
-        "en": "square",
+        "en": "square / plaza",
         "es": "plaza",
         "speaker": "A",
-        "translit": "cauk",
+        "translit": "chauk",
         "ur": "چوک"
       },
       {
@@ -522,7 +522,7 @@
         "en": "market",
         "es": "mercado",
         "speaker": "B",
-        "translit": "baazaar",
+        "translit": "bāzār",
         "ur": "بازار"
       }
     ],
@@ -531,127 +531,127 @@
         "items": [
           {
             "answer": "شہر",
-            "answerTranslit": "sheher",
+            "answerTranslit": "shehar",
             "concept": "c:ciudad-y-lugares.ciudad",
             "optionTranslit": {
-              "اِلاکا": "ilākā",
-              "شہر": "sheher",
-              "ملک / دیش": "mulk / desh",
-              "پُل": "pul"
+              "ریاست / صوبہ": "riyāsat / ṣūbah",
+              "سڑک": "saṛak",
+              "شہر": "shehar",
+              "پل": "pul"
             },
             "options": [
-              "ملک / دیش",
-              "اِلاکا",
-              "پُل",
-              "شہر"
+              "شہر",
+              "ریاست / صوبہ",
+              "سڑک",
+              "پل"
             ],
             "prompt": "ciudad"
           },
           {
-            "answer": "گاںو",
+            "answer": "گاؤں",
             "answerTranslit": "gā̃v",
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "optionTranslit": {
-              "راجدھانی": "rājdhānī",
-              "پُل": "pul",
-              "چوک": "cauk",
-              "گاںو": "gā̃v"
+              "دارالحکومت": "dār al-ḥukūmat",
+              "چوک": "chauk",
+              "گاؤں": "gā̃v",
+              "گلی": "galī"
             },
             "options": [
-              "راجدھانی",
-              "گاںو",
-              "پُل",
+              "گاؤں",
+              "دارالحکومت",
+              "گلی",
               "چوک"
             ],
             "prompt": "pueblo / aldea"
           },
           {
-            "answer": "ملک / دیش",
-            "answerTranslit": "mulk / desh",
+            "answer": "ملک",
+            "answerTranslit": "mulk",
             "concept": "c:ciudad-y-lugares.pais",
             "optionTranslit": {
-              "راجی": "rājya",
-              "سڈک": "saṛak",
-              "ملک / دیش": "mulk / desh",
-              "گلی": "galī"
+              "بازار": "bāzār",
+              "علاقہ": "ilāqah",
+              "ملک": "mulk",
+              "چوراہا": "chaurāhā"
             },
             "options": [
-              "سڈک",
-              "ملک / دیش",
-              "راجی",
-              "گلی"
+              "ملک",
+              "علاقہ",
+              "چوراہا",
+              "بازار"
             ],
             "prompt": "país"
           },
           {
-            "answer": "راجی",
-            "answerTranslit": "rājya",
+            "answer": "ریاست / صوبہ",
+            "answerTranslit": "riyāsat / ṣūbah",
             "concept": "c:ciudad-y-lugares.estado-provincia",
             "optionTranslit": {
-              "بازار": "baazaar",
-              "راجی": "rājya",
-              "شہر": "sheher",
-              "چوراہا": "caurāhā"
+              "ریاست / صوبہ": "riyāsat / ṣūbah",
+              "سڑک": "saṛak",
+              "شہر": "shehar",
+              "پل": "pul"
             },
             "options": [
-              "بازار",
-              "شہر",
-              "راجی",
-              "چوراہا"
+              "ریاست / صوبہ",
+              "سڑک",
+              "پل",
+              "شہر"
             ],
             "prompt": "estado / provincia"
           },
           {
-            "answer": "راجدھانی",
-            "answerTranslit": "rājdhānī",
+            "answer": "دارالحکومت",
+            "answerTranslit": "dār al-ḥukūmat",
             "concept": "c:ciudad-y-lugares.capital",
             "optionTranslit": {
-              "راجدھانی": "rājdhānī",
-              "راجی": "rājya",
-              "پُل": "pul",
-              "چوک": "cauk"
+              "دارالحکومت": "dār al-ḥukūmat",
+              "چوک": "chauk",
+              "گاؤں": "gā̃v",
+              "گلی": "galī"
             },
             "options": [
-              "پُل",
-              "راجی",
-              "راجدھانی",
-              "چوک"
+              "دارالحکومت",
+              "گلی",
+              "چوک",
+              "گاؤں"
             ],
             "prompt": "capital"
           },
           {
-            "answer": "اِلاکا",
-            "answerTranslit": "ilākā",
+            "answer": "علاقہ",
+            "answerTranslit": "ilāqah",
             "concept": "c:ciudad-y-lugares.zona-area",
             "optionTranslit": {
-              "اِلاکا": "ilākā",
-              "راجی": "rājya",
-              "سڈک": "saṛak",
-              "ملک / دیش": "mulk / desh"
+              "بازار": "bāzār",
+              "علاقہ": "ilāqah",
+              "ملک": "mulk",
+              "چوراہا": "chaurāhā"
             },
             "options": [
-              "سڈک",
-              "راجی",
-              "ملک / دیش",
-              "اِلاکا"
+              "علاقہ",
+              "چوراہا",
+              "بازار",
+              "ملک"
             ],
             "prompt": "zona / área"
           },
           {
-            "answer": "سڈک",
+            "answer": "سڑک",
             "answerTranslit": "saṛak",
             "concept": "c:ciudad-y-lugares.calle-carretera",
             "optionTranslit": {
-              "سڈک": "saṛak",
-              "شہر": "sheher",
-              "ملک / دیش": "mulk / desh",
-              "پُل": "pul"
+              "ریاست / صوبہ": "riyāsat / ṣūbah",
+              "سڑک": "saṛak",
+              "شہر": "shehar",
+              "پل": "pul"
             },
             "options": [
-              "ملک / دیش",
-              "سڈک",
+              "سڑک",
+              "پل",
               "شہر",
-              "پُل"
+              "ریاست / صوبہ"
             ],
             "prompt": "calle / carretera"
           },
@@ -660,30 +660,122 @@
             "answerTranslit": "galī",
             "concept": "c:ciudad-y-lugares.callejon",
             "optionTranslit": {
-              "اِلاکا": "ilākā",
-              "سڈک": "saṛak",
-              "چوک": "cauk",
+              "دارالحکومت": "dār al-ḥukūmat",
+              "چوک": "chauk",
+              "گاؤں": "gā̃v",
+              "گلی": "galī"
+            },
+            "options": [
+              "گلی",
+              "چوک",
+              "گاؤں",
+              "دارالحکومت"
+            ],
+            "prompt": "callejón"
+          },
+          {
+            "answer": "چوراہا",
+            "answerTranslit": "chaurāhā",
+            "concept": "c:ciudad-y-lugares.cruce-interseccion",
+            "optionTranslit": {
+              "بازار": "bāzār",
+              "علاقہ": "ilāqah",
+              "ملک": "mulk",
+              "چوراہا": "chaurāhā"
+            },
+            "options": [
+              "چوراہا",
+              "بازار",
+              "ملک",
+              "علاقہ"
+            ],
+            "prompt": "cruce / intersección"
+          },
+          {
+            "answer": "پل",
+            "answerTranslit": "pul",
+            "concept": "c:ciudad-y-lugares.puente",
+            "optionTranslit": {
+              "ریاست / صوبہ": "riyāsat / ṣūbah",
+              "سڑک": "saṛak",
+              "شہر": "shehar",
+              "پل": "pul"
+            },
+            "options": [
+              "پل",
+              "شہر",
+              "ریاست / صوبہ",
+              "سڑک"
+            ],
+            "prompt": "puente"
+          },
+          {
+            "answer": "چوک",
+            "answerTranslit": "chauk",
+            "concept": "c:ciudad-y-lugares.plaza",
+            "optionTranslit": {
+              "دارالحکومت": "dār al-ḥukūmat",
+              "چوک": "chauk",
+              "گاؤں": "gā̃v",
               "گلی": "galī"
             },
             "options": [
               "چوک",
-              "اِلاکا",
-              "گلی",
-              "سڈک"
+              "گاؤں",
+              "دارالحکومت",
+              "گلی"
             ],
-            "prompt": "callejón"
+            "prompt": "plaza"
+          },
+          {
+            "answer": "بازار",
+            "answerTranslit": "bāzār",
+            "concept": "c:ciudad-y-lugares.mercado",
+            "optionTranslit": {
+              "بازار": "bāzār",
+              "علاقہ": "ilāqah",
+              "ملک": "mulk",
+              "چوراہا": "chaurāhā"
+            },
+            "options": [
+              "بازار",
+              "ملک",
+              "علاقہ",
+              "چوراہا"
+            ],
+            "prompt": "mercado"
           }
         ],
         "title": {
+          "de": "Wähle das richtige Wort",
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "fr": "Choisis le mot correct",
+          "gl": "Escolle a palabra correcta",
+          "hi": "सही शब्द चुनें",
+          "it": "Scegli la parola corretta",
+          "ja": "正しい言葉を選んでください",
+          "pt": "Escolha a palavra correta",
+          "sw": "Chagua neno sahihi",
+          "ur": "درست لفظ منتخب کریں",
+          "zh": "选择正确的词语"
         },
         "type": "choice"
       }
     ],
     "explanation": {
-      "en": "Places in the city to move around and ask for directions.",
-      "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+      "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+      "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+      "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+      "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+      "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+      "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+      "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+      "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+      "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+      "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+      "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+      "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
     },
     "generator": "build_lessons",
     "id": "ur-u10-l1",
@@ -693,13 +785,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Wichtige Orte und Bereiche einer Stadt benennen",
+        "Nach dem Weg fragen und Ortsangaben verstehen"
+      ],
       "en": [
-        "Name places in the city",
-        "Ask for directions"
+        "Name important places and areas in a city",
+        "Ask for directions and understand location terms"
       ],
       "es": [
-        "Nombrar lugares de la ciudad",
-        "Pedir direcciones"
+        "Nombrar lugares y zonas importantes de una ciudad",
+        "Preguntar cómo llegar y entender indicaciones"
+      ],
+      "fr": [
+        "Nommer les lieux et les zones importants d’une ville",
+        "Demander son chemin et comprendre les indications"
+      ],
+      "gl": [
+        "Nomear lugares e zonas importantes dunha cidade",
+        "Preguntar como chegar e comprender indicacións"
+      ],
+      "hi": [
+        "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+        "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+      ],
+      "it": [
+        "Nominare i luoghi e le zone principali di una città",
+        "Chiedere indicazioni e comprendere le indicazioni stradali"
+      ],
+      "ja": [
+        "街の主な場所や地域の名前を言う",
+        "道を尋ね、場所を示す表現を理解する"
+      ],
+      "pt": [
+        "Nomear os lugares e as zonas importantes de uma cidade",
+        "Pedir indicações e compreender referências de localização"
+      ],
+      "sw": [
+        "Kutaja maeneo muhimu ya jiji",
+        "Kuuliza njia na kuelewa maelezo ya mahali"
+      ],
+      "ur": [
+        "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+        "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+      ],
+      "zh": [
+        "说出城市中重要地点和区域的名称",
+        "询问路线并理解方位和地点表达"
       ]
     },
     "tables": [
@@ -718,32 +850,32 @@
           [
             "pueblo / aldea",
             "village / town",
-            "گاںو"
+            "گاؤں"
           ],
           [
             "país",
             "country",
-            "ملک / دیش"
+            "ملک"
           ],
           [
             "estado / provincia",
-            "State / province",
-            "راجی"
+            "state / province",
+            "ریاست / صوبہ"
           ],
           [
             "capital",
             "capital",
-            "راجدھانی"
+            "دارالحکومت"
           ],
           [
             "zona / área",
             "area / zone",
-            "اِلاکا"
+            "علاقہ"
           ],
           [
             "calle / carretera",
-            "Street / road",
-            "سڈک"
+            "street / road",
+            "سڑک"
           ],
           [
             "callejón",
@@ -752,17 +884,17 @@
           ],
           [
             "cruce / intersección",
-            "cross / intersection",
+            "crossroads / intersection",
             "چوراہا"
           ],
           [
             "puente",
             "bridge",
-            "پُل"
+            "پل"
           ],
           [
             "plaza",
-            "square",
+            "square / plaza",
             "چوک"
           ],
           [
@@ -776,8 +908,18 @@
       }
     ],
     "title": {
-      "en": "City and places",
-      "es": "La ciudad y los lugares"
+      "de": "Die Stadt und ihre Orte",
+      "en": "The city and places",
+      "es": "La ciudad y los lugares",
+      "fr": "La ville et les lieux",
+      "gl": "A cidade e os lugares",
+      "hi": "शहर और उसके स्थान",
+      "it": "La città e i luoghi",
+      "ja": "街と場所",
+      "pt": "A cidade e os lugares",
+      "sw": "Jiji na maeneo yake",
+      "ur": "شہر اور اس کے مقامات",
+      "zh": "城市与地点"
     },
     "unit": 10
   },
