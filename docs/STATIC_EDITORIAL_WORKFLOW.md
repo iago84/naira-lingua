@@ -33,6 +33,7 @@ Comandos principales:
 
 ```bash
 python -m tools.check_all .
+python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
 python -m pytest tests -q
 node --test js/tests/*.test.js
 ```
