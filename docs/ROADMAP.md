@@ -15,8 +15,8 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 - Práctica de alfabetos con tarjetas guiadas, reconocimiento y escritura.
 - Validadores de corpus, alfabetos y lecciones; auditoría de cobertura de 240 lecciones.
 - Niveles CEFR asignados como estimaciones provisionales: requieren revisión editorial.
-- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 5 de 240 lecciones para los 12 idiomas (60 archivos de idioma-lección; lotes 01–05).
-- La revisión de U5-L1 detectó corrupción semántica grave (`ceja` → `Beef`/`牛肉`); se corrigieron los 12 vocabularios y los 12 ejercicios en una rama de seguimiento. Sigue pendiente revisión nativa; véase `reports/lessons/u5-l1-semantic-correction.md`.
+- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 6 de 240 lecciones para los 12 idiomas (72 archivos de idioma-lección; lotes 01–06).
+- U5-L1 y U6-L1 han recibido correcciones de vocabulario, tablas y ejercicios en los 12 idiomas; ambas siguen pendientes de revisión nativa. Evidencias: `reports/lessons/u5-l1-semantic-correction.md` y `reports/lessons/localization-batch-06.md`.
 - La localización asistida por IA permanece en `needs_review`; no equivale a validación nativa ni habilita release.
 
 ## Roadmap por fases
@@ -35,7 +35,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 ### Fase 1 — Localización estática de las 240 lecciones
 **Prioridad:** P0 · **Salida:** metadatos completos y contenido pedagógico localizado.
 
-- [ ] Completar `title`, `objectives` y `explanation` para las 235 lecciones restantes en los 12 idiomas.
+- [ ] Completar `title`, `objectives` y `explanation` para las 234 lecciones restantes en los 12 idiomas.
 - [ ] Localizar también diálogos, tablas, instrucciones, feedback y opciones de ejercicios.
 - [ ] Comprobar que no queden claves ausentes ni textos de idioma equivocado.
 - [ ] Registrar cada lote, idiomas cubiertos, archivos y estado editorial.

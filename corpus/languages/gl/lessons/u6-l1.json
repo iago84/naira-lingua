@@ -16,16 +16,16 @@
   "dialogue": [
     {
       "concept": "c:comida-y-bebida.comida-comer",
-      "en": "food / eat",
+      "en": "food / to eat",
       "es": "comida / comer",
-      "gl": "Comida / Come",
+      "gl": "comida / comer",
       "speaker": "A"
     },
     {
       "concept": "c:comida-y-bebida.comida-formal",
       "en": "food (formal)",
-      "es": "comida (formal)",
-      "gl": "Comida (formal)",
+      "es": "alimento(s)",
+      "gl": "alimento(s)",
       "speaker": "B"
     },
     {
@@ -39,7 +39,7 @@
       "concept": "c:comida-y-bebida.almuerzo",
       "en": "lunch",
       "es": "almuerzo",
-      "gl": "Almorzamento",
+      "gl": "xantar",
       "speaker": "B"
     },
     {
@@ -53,7 +53,7 @@
       "concept": "c:comida-y-bebida.agua",
       "en": "water",
       "es": "agua",
-      "gl": "Auga",
+      "gl": "auga",
       "speaker": "B"
     },
     {
@@ -79,23 +79,23 @@
     },
     {
       "concept": "c:comida-y-bebida.zumo-jugo",
-      "en": "juice / juices",
+      "en": "juice",
       "es": "zumo / jugo",
-      "gl": "Zumes / Jugo",
+      "gl": "zume",
       "speaker": "B"
     },
     {
       "concept": "c:comida-y-bebida.lassi-yogur-batido",
-      "en": "lassi (yoghurt beaten)",
-      "es": "lassi (yogur batido)",
-      "gl": "Lossi (yoghurt)",
+      "en": "lassi (yogurt drink)",
+      "es": "lassi (bebida de yogur)",
+      "gl": "lassi (bebida de iogur)",
       "speaker": "A"
     },
     {
       "concept": "c:comida-y-bebida.alcohol-vino",
       "en": "alcohol / wine",
       "es": "alcohol / vino",
-      "gl": "Alcohol / viño",
+      "gl": "alcohol / viño",
       "speaker": "B"
     }
   ],
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "Comida / Come",
           "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "comida / comer",
+          "answer": "comida / comer",
           "options": [
-            "Zumes / Jugo",
-            "Comida / Come",
-            "Alcohol / viño",
-            "café"
-          ],
-          "prompt": "comida / comer"
+            "comida / comer",
+            "alimento(s)",
+            "cea",
+            "té"
+          ]
         },
         {
-          "answer": "Comida (formal)",
           "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "comida (formal)",
+          "answer": "alimento(s)",
           "options": [
-            "café",
-            "Comida / Come",
-            "Comida (formal)",
-            "Alcohol / viño"
-          ],
-          "prompt": "comida (formal)"
+            "alimento(s)",
+            "almorzo",
+            "auga",
+            "café"
+          ]
         },
         {
-          "answer": "almorzo",
           "concept": "c:comida-y-bebida.desayuno",
+          "prompt": "desayuno",
+          "answer": "almorzo",
           "options": [
-            "Comida (formal)",
             "almorzo",
-            "café",
-            "Comida / Come"
-          ],
-          "prompt": "desayuno"
+            "xantar",
+            "leite",
+            "zume"
+          ]
         },
         {
-          "answer": "Almorzamento",
           "concept": "c:comida-y-bebida.almuerzo",
+          "prompt": "almuerzo",
+          "answer": "xantar",
           "options": [
-            "Auga",
-            "Almorzamento",
-            "Comida (formal)",
-            "Comida / Come"
-          ],
-          "prompt": "almuerzo"
+            "xantar",
+            "cea",
+            "té",
+            "lassi (bebida de iogur)"
+          ]
         },
         {
-          "answer": "cea",
           "concept": "c:comida-y-bebida.cena",
+          "prompt": "cena",
+          "answer": "cea",
           "options": [
-            "té",
-            "Auga",
-            "almorzo",
-            "cea"
-          ],
-          "prompt": "cena"
+            "cea",
+            "auga",
+            "café",
+            "alcohol / viño"
+          ]
         },
         {
-          "answer": "Auga",
           "concept": "c:comida-y-bebida.agua",
+          "prompt": "agua",
+          "answer": "auga",
           "options": [
-            "Auga",
-            "café",
+            "auga",
             "leite",
-            "almorzo"
-          ],
-          "prompt": "agua"
+            "zume",
+            "comida / comer"
+          ]
         },
         {
-          "answer": "leite",
           "concept": "c:comida-y-bebida.leche",
+          "prompt": "leche",
+          "answer": "leite",
           "options": [
-            "cea",
-            "Lossi (yoghurt)",
             "leite",
-            "Alcohol / viño"
-          ],
-          "prompt": "leche"
+            "té",
+            "lassi (bebida de iogur)",
+            "alimento(s)"
+          ]
         },
         {
-          "answer": "té",
           "concept": "c:comida-y-bebida.te",
+          "prompt": "té",
+          "answer": "té",
           "options": [
-            "cea",
-            "café",
             "té",
-            "Almorzamento"
-          ],
-          "prompt": "té"
+            "café",
+            "alcohol / viño",
+            "almorzo"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.cafe",
+          "prompt": "café",
+          "answer": "café",
+          "options": [
+            "café",
+            "zume",
+            "comida / comer",
+            "xantar"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.zumo-jugo",
+          "prompt": "zumo / jugo",
+          "answer": "zume",
+          "options": [
+            "zume",
+            "lassi (bebida de iogur)",
+            "alimento(s)",
+            "cea"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.lassi-yogur-batido",
+          "prompt": "lassi (yogur batido)",
+          "answer": "lassi (bebida de iogur)",
+          "options": [
+            "lassi (bebida de iogur)",
+            "alcohol / viño",
+            "almorzo",
+            "auga"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.alcohol-vino",
+          "prompt": "alcohol / vino",
+          "answer": "alcohol / viño",
+          "options": [
+            "alcohol / viño",
+            "comida / comer",
+            "xantar",
+            "leite"
+          ]
         }
       ],
       "title": {
@@ -199,8 +243,18 @@
     }
   ],
   "explanation": {
-    "en": "Basic foods and drinks, very useful when shopping or eating out.",
-    "es": "Alimentos y bebidas básicos, muy útiles al comprar o comer fuera de casa."
+    "de": "Lerne wichtige Wörter für Lebensmittel, Getränke und Mahlzeiten und verwende sie in einfachen Alltagssituationen.",
+    "en": "Learn useful words for food, drinks and meals, and use them in simple everyday situations.",
+    "es": "Aprende palabras útiles sobre alimentos, bebidas y comidas, y utilízalas en situaciones cotidianas sencillas.",
+    "fr": "Apprends le vocabulaire des aliments, des boissons et des repas pour l'utiliser dans des situations simples du quotidien.",
+    "gl": "Aprende vocabulario útil sobre alimentos, bebidas e comidas e utilízao en situacións cotiás sinxelas.",
+    "hi": "खाद्य पदार्थों, पेय और भोजन से जुड़े उपयोगी शब्द सीखें और उन्हें रोज़मर्रा की सरल परिस्थितियों में इस्तेमाल करें।",
+    "it": "Impara parole utili su cibi, bevande e pasti e usale in semplici situazioni quotidiane.",
+    "ja": "食べ物、飲み物、食事に関する基本的な語彙を学び、日常の簡単な場面で使います。",
+    "pt": "Aprenda palavras úteis sobre alimentos, bebidas e refeições e use-as em situações simples do dia a dia.",
+    "sw": "Jifunze maneno muhimu kuhusu vyakula, vinywaji na milo, kisha uyatumie katika hali rahisi za kila siku.",
+    "ur": "کھانوں، مشروبات اور کھانے کے اوقات سے متعلق مفید الفاظ سیکھیں اور انہیں روزمرہ کی سادہ صورتِ حال میں استعمال کریں۔",
+    "zh": "学习食物、饮料和餐食的常用词汇，并在简单的日常情境中使用。"
   },
   "generator": "build_lessons",
   "id": "gl-u6-l1",
@@ -210,13 +264,53 @@
   "level_basis": "estimación editorial por temática; pendiente de validación curricular",
   "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Lebensmittel und Getränke benennen",
+      "Über Mahlzeiten und einfache Vorlieben sprechen"
+    ],
     "en": [
-      "Name food and drinks",
-      "Order in a restaurant"
+      "Name common foods and drinks",
+      "Talk about meals and simple preferences"
     ],
     "es": [
-      "Nombrar alimentos y bebidas",
-      "Pedir en un restaurante"
+      "Nombrar alimentos y bebidas habituales",
+      "Hablar de comidas y preferencias sencillas"
+    ],
+    "fr": [
+      "Nommer des aliments et boissons courants",
+      "Parler des repas et de préférences simples"
+    ],
+    "gl": [
+      "Nomear alimentos e bebidas habituais",
+      "Falar das comidas e de preferencias sinxelas"
+    ],
+    "hi": [
+      "सामान्य खाद्य पदार्थों और पेय के नाम बताना",
+      "भोजन और सरल पसंद के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare cibi e bevande comuni",
+      "Parlare dei pasti e di semplici preferenze"
+    ],
+    "ja": [
+      "身近な食べ物や飲み物の名前を言う",
+      "食事や簡単な好みについて話す"
+    ],
+    "pt": [
+      "Nomear alimentos e bebidas comuns",
+      "Falar sobre refeições e preferências simples"
+    ],
+    "sw": [
+      "Kutaja vyakula na vinywaji vya kawaida",
+      "Kuzungumza kuhusu milo na mapendeleo rahisi"
+    ],
+    "ur": [
+      "عام کھانوں اور مشروبات کے نام بتانا",
+      "کھانوں اور سادہ پسند کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出常见食物和饮料的名称",
+      "谈论餐食和简单的喜好"
     ]
   },
   "tables": [
@@ -229,13 +323,13 @@
       "rows": [
         [
           "comida / comer",
-          "food / eat",
-          "Comida / Come"
+          "food / to eat",
+          "comida / comer"
         ],
         [
-          "comida (formal)",
+          "alimento(s)",
           "food (formal)",
-          "Comida (formal)"
+          "alimento(s)"
         ],
         [
           "desayuno",
@@ -245,7 +339,7 @@
         [
           "almuerzo",
           "lunch",
-          "Almorzamento"
+          "xantar"
         ],
         [
           "cena",
@@ -255,7 +349,7 @@
         [
           "agua",
           "water",
-          "Auga"
+          "auga"
         ],
         [
           "leche",
@@ -274,18 +368,18 @@
         ],
         [
           "zumo / jugo",
-          "juice / juices",
-          "Zumes / Jugo"
+          "juice",
+          "zume"
         ],
         [
-          "lassi (yogur batido)",
-          "lassi (yoghurt beaten)",
-          "Lossi (yoghurt)"
+          "lassi (bebida de yogur)",
+          "lassi (yogurt drink)",
+          "lassi (bebida de iogur)"
         ],
         [
           "alcohol / vino",
           "alcohol / wine",
-          "Alcohol / viño"
+          "alcohol / viño"
         ]
       ],
       "title": "es · en · gl",
@@ -293,8 +387,18 @@
     }
   ],
   "title": {
+    "de": "Essen und Trinken",
     "en": "Food and drink",
-    "es": "La comida y la bebida"
+    "es": "La comida y la bebida",
+    "fr": "Nourriture et boissons",
+    "gl": "Comida e bebida",
+    "hi": "भोजन और पेय",
+    "it": "Cibo e bevande",
+    "ja": "食べ物と飲み物",
+    "pt": "Comida e bebida",
+    "sw": "Chakula na vinywaji",
+    "ur": "کھانا اور مشروبات",
+    "zh": "食物和饮料"
   },
   "unit": 6
 }
