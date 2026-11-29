@@ -52,7 +52,7 @@
       "es": "cuatro",
       "ja": "四",
       "speaker": "A",
-      "translit": "shi"
+      "translit": "yon"
     },
     {
       "concept": "c:numeros.cinco",
@@ -76,7 +76,7 @@
       "es": "siete",
       "ja": "七",
       "speaker": "B",
-      "translit": "shichi"
+      "translit": "nana"
     },
     {
       "concept": "c:numeros.ocho",
@@ -92,7 +92,7 @@
       "es": "nueve",
       "ja": "九",
       "speaker": "B",
-      "translit": "kyuu"
+      "translit": "kyū"
     },
     {
       "concept": "c:numeros.diez",
@@ -100,7 +100,7 @@
       "es": "diez",
       "ja": "十",
       "speaker": "A",
-      "translit": "juu"
+      "translit": "jū"
     },
     {
       "concept": "c:numeros.once",
@@ -108,7 +108,7 @@
       "es": "once",
       "ja": "十一",
       "speaker": "B",
-      "translit": "juuichi"
+      "translit": "jūichi"
     }
   ],
   "exercises": [
@@ -119,10 +119,10 @@
           "answerTranslit": "zero",
           "concept": "c:numeros.cero",
           "optionTranslit": {
+            "九": "kyū",
             "ゼロ": "zero",
-            "一": "ichi",
-            "七": "shichi",
-            "九": "kyuu"
+            "七": "nana",
+            "一": "ichi"
           },
           "options": [
             "九",
@@ -137,10 +137,10 @@
           "answerTranslit": "ichi",
           "concept": "c:numeros.uno",
           "optionTranslit": {
-            "一": "ichi",
-            "二": "ni",
             "五": "go",
-            "十": "juu"
+            "二": "ni",
+            "十": "jū",
+            "一": "ichi"
           },
           "options": [
             "五",
@@ -155,10 +155,10 @@
           "answerTranslit": "ni",
           "concept": "c:numeros.dos",
           "optionTranslit": {
-            "九": "kyuu",
-            "二": "ni",
+            "六": "roku",
+            "九": "kyū",
             "五": "go",
-            "六": "roku"
+            "二": "ni"
           },
           "options": [
             "六",
@@ -173,10 +173,10 @@
           "answerTranslit": "san",
           "concept": "c:numeros.tres",
           "optionTranslit": {
-            "三": "san",
-            "二": "ni",
+            "十": "jū",
             "六": "roku",
-            "十": "juu"
+            "二": "ni",
+            "三": "san"
           },
           "options": [
             "十",
@@ -188,13 +188,13 @@
         },
         {
           "answer": "四",
-          "answerTranslit": "shi",
+          "answerTranslit": "yon",
           "concept": "c:numeros.cuatro",
           "optionTranslit": {
+            "四": "yon",
             "五": "go",
-            "八": "hachi",
-            "十": "juu",
-            "四": "shi"
+            "十": "jū",
+            "八": "hachi"
           },
           "options": [
             "四",
@@ -209,10 +209,10 @@
           "answerTranslit": "go",
           "concept": "c:numeros.cinco",
           "optionTranslit": {
+            "四": "yon",
             "ゼロ": "zero",
-            "七": "shichi",
-            "五": "go",
-            "四": "shi"
+            "七": "nana",
+            "五": "go"
           },
           "options": [
             "四",
@@ -227,10 +227,10 @@
           "answerTranslit": "roku",
           "concept": "c:numeros.seis",
           "optionTranslit": {
-            "ゼロ": "zero",
             "二": "ni",
+            "十一": "jūichi",
             "六": "roku",
-            "十一": "juuichi"
+            "ゼロ": "zero"
           },
           "options": [
             "二",
@@ -242,13 +242,13 @@
         },
         {
           "answer": "七",
-          "answerTranslit": "shichi",
+          "answerTranslit": "nana",
           "concept": "c:numeros.siete",
           "optionTranslit": {
-            "七": "shichi",
-            "五": "go",
             "八": "hachi",
-            "四": "shi"
+            "七": "nana",
+            "五": "go",
+            "四": "yon"
           },
           "options": [
             "八",
@@ -257,6 +257,78 @@
             "四"
           ],
           "prompt": "siete"
+        },
+        {
+          "concept": "c:numeros.ocho",
+          "prompt": "ocho",
+          "answer": "八",
+          "options": [
+            "八",
+            "五",
+            "十",
+            "二"
+          ],
+          "answerTranslit": "hachi",
+          "optionTranslit": {
+            "八": "hachi",
+            "五": "go",
+            "十": "jū",
+            "二": "ni"
+          }
+        },
+        {
+          "concept": "c:numeros.nueve",
+          "prompt": "nueve",
+          "answer": "九",
+          "options": [
+            "九",
+            "六",
+            "十一",
+            "三"
+          ],
+          "answerTranslit": "kyū",
+          "optionTranslit": {
+            "九": "kyū",
+            "六": "roku",
+            "十一": "jūichi",
+            "三": "san"
+          }
+        },
+        {
+          "concept": "c:numeros.diez",
+          "prompt": "diez",
+          "answer": "十",
+          "options": [
+            "十",
+            "七",
+            "八",
+            "四"
+          ],
+          "answerTranslit": "jū",
+          "optionTranslit": {
+            "十": "jū",
+            "七": "nana",
+            "八": "hachi",
+            "四": "yon"
+          }
+        },
+        {
+          "concept": "c:numeros.once",
+          "prompt": "once",
+          "answer": "十一",
+          "options": [
+            "十一",
+            "ゼロ",
+            "九",
+            "五"
+          ],
+          "answerTranslit": "jūichi",
+          "optionTranslit": {
+            "十一": "jūichi",
+            "ゼロ": "zero",
+            "九": "kyū",
+            "五": "go"
+          }
         }
       ],
       "title": {
