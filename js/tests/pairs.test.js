@@ -1,7 +1,7 @@
 // js/tests/pairs.test.js
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { indexTerms, pickTerm, buildPair, domainsOf, filterByDomain, termsForConcept, translitOf } from "../pairs.js";
+import { indexTerms, pickTerm, buildPair, domainsOf, filterByDomain, termsForConcept, translitOf, orientPair, orientPairs } from "../pairs.js";
 
 const CONCEPTS = [
   { id: "c:saludos.hola", domain: "saludos", icon: "👋", gloss_es: "saludo" },
@@ -63,4 +63,31 @@ test("buildPair descarta la transliteración latina (sw) pero conserva la no lat
   const ja = [{ concept: "c:saludos.hola", lang: "ja", term: "こんにちは", translit: "konnichiha", script: "japanese" }];
   assert.equal(buildPair(concepts, sw, ja)[0].srcTranslit, "");
   assert.equal(buildPair(concepts, sw, ja)[0].tgtTranslit, "konnichiha");
+});
+
+
+test("orientPair invierte término, lectura e IPA sin mutar el par original", () => {
+  const original = {
+    concept: "c:test", src: "hola", tgt: "こんにちは",
+    srcTranslit: "", tgtTranslit: "konnichiwa",
+    srcIpa: "", tgtIpa: "koɴnitɕiwa",
+  };
+  const reversed = orientPair(original, "reverse");
+  assert.equal(reversed.src, "こんにちは");
+  assert.equal(reversed.tgt, "hola");
+  assert.equal(reversed.srcTranslit, "konnichiwa");
+  assert.equal(reversed.tgtTranslit, "");
+  assert.equal(reversed.srcIpa, "koɴnitɕiwa");
+  assert.equal(reversed.tgtIpa, "");
+  assert.equal(original.src, "hola");
+  assert.equal(original.tgt, "こんにちは");
+});
+
+test("orientPairs conserva la identidad conceptual en ambas direcciones", () => {
+  const pairs = buildPair(CONCEPTS, ES, FR);
+  const reverse = orientPairs(pairs, "reverse");
+  assert.equal(reverse.length, pairs.length);
+  assert.equal(reverse[0].concept, pairs[0].concept);
+  assert.equal(reverse[0].src, pairs[0].tgt);
+  assert.equal(reverse[0].tgt, pairs[0].src);
 });
