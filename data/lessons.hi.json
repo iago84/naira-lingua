@@ -7765,7 +7765,7 @@
         "es": "animal",
         "hi": "जानवर",
         "speaker": "A",
-        "translit": "jānvar"
+        "translit": "jānavar"
       },
       {
         "concept": "c:animales.perro",
@@ -7795,9 +7795,9 @@
         "concept": "c:animales.buey-toro",
         "en": "ox / bull",
         "es": "buey / toro",
-        "hi": "बैल",
+        "hi": "बैल / सांड",
         "speaker": "A",
-        "translit": "bail"
+        "translit": "bail / sāṇḍ"
       },
       {
         "concept": "c:animales.bufalo",
@@ -7805,7 +7805,7 @@
         "es": "búfalo",
         "hi": "भैंस",
         "speaker": "B",
-        "translit": "bhaĩs"
+        "translit": "bhains"
       },
       {
         "concept": "c:animales.caballo",
@@ -7817,7 +7817,7 @@
       },
       {
         "concept": "c:animales.burro-asno",
-        "en": "donkey / ass",
+        "en": "donkey",
         "es": "burro / asno",
         "hi": "गधा",
         "speaker": "B",
@@ -7849,11 +7849,11 @@
       },
       {
         "concept": "c:animales.gallina",
-        "en": "chicken",
+        "en": "hen",
         "es": "gallina",
         "hi": "मुर्गी",
         "speaker": "B",
-        "translit": "murgī"
+        "translit": "murghī"
       }
     ],
     "exercises": [
@@ -7861,19 +7861,19 @@
         "items": [
           {
             "answer": "जानवर",
-            "answerTranslit": "jānvar",
+            "answerTranslit": "jānavar",
             "concept": "c:animales.animal",
             "optionTranslit": {
+              "गाय": "gāy",
               "घोड़ा": "ghoṛā",
-              "जानवर": "jānvar",
-              "बिल्ली": "billī",
-              "सूअर": "sūar"
+              "जानवर": "jānavar",
+              "भेड़": "bheṛ"
             },
             "options": [
-              "घोड़ा",
               "जानवर",
-              "बिल्ली",
-              "सूअर"
+              "गाय",
+              "घोड़ा",
+              "भेड़"
             ],
             "prompt": "animal"
           },
@@ -7883,15 +7883,15 @@
             "concept": "c:animales.perro",
             "optionTranslit": {
               "कुत्ता": "kuttā",
-              "जानवर": "jānvar",
-              "मुर्गी": "murgī",
+              "गधा": "gadhā",
+              "बैल / सांड": "bail / sāṇḍ",
               "सूअर": "sūar"
             },
             "options": [
-              "मुर्गी",
               "कुत्ता",
-              "सूअर",
-              "जानवर"
+              "बैल / सांड",
+              "गधा",
+              "सूअर"
             ],
             "prompt": "perro"
           },
@@ -7900,16 +7900,16 @@
             "answerTranslit": "billī",
             "concept": "c:animales.gato",
             "optionTranslit": {
-              "घोड़ा": "ghoṛā",
-              "जानवर": "jānvar",
+              "बकरी": "bakrī",
               "बिल्ली": "billī",
-              "सूअर": "sūar"
+              "भैंस": "bhains",
+              "मुर्गी": "murghī"
             },
             "options": [
               "बिल्ली",
-              "सूअर",
-              "घोड़ा",
-              "जानवर"
+              "भैंस",
+              "बकरी",
+              "मुर्गी"
             ],
             "prompt": "gato"
           },
@@ -7919,51 +7919,51 @@
             "concept": "c:animales.vaca",
             "optionTranslit": {
               "गाय": "gāy",
-              "बिल्ली": "billī",
-              "बैल": "bail",
-              "सूअर": "sūar"
+              "घोड़ा": "ghoṛā",
+              "जानवर": "jānavar",
+              "भेड़": "bheṛ"
             },
             "options": [
               "गाय",
-              "बैल",
-              "बिल्ली",
-              "सूअर"
+              "घोड़ा",
+              "भेड़",
+              "जानवर"
             ],
             "prompt": "vaca"
           },
           {
-            "answer": "बैल",
-            "answerTranslit": "bail",
+            "answer": "बैल / सांड",
+            "answerTranslit": "bail / sāṇḍ",
             "concept": "c:animales.buey-toro",
             "optionTranslit": {
               "कुत्ता": "kuttā",
               "गधा": "gadhā",
-              "बैल": "bail",
-              "भैंस": "bhaĩs"
+              "बैल / सांड": "bail / sāṇḍ",
+              "सूअर": "sūar"
             },
             "options": [
-              "भैंस",
+              "बैल / सांड",
               "गधा",
-              "बैल",
+              "सूअर",
               "कुत्ता"
             ],
             "prompt": "buey / toro"
           },
           {
             "answer": "भैंस",
-            "answerTranslit": "bhaĩs",
+            "answerTranslit": "bhains",
             "concept": "c:animales.bufalo",
             "optionTranslit": {
-              "जानवर": "jānvar",
               "बकरी": "bakrī",
-              "भैंस": "bhaĩs",
-              "मुर्गी": "murgī"
+              "बिल्ली": "billī",
+              "भैंस": "bhains",
+              "मुर्गी": "murghī"
             },
             "options": [
               "भैंस",
               "बकरी",
               "मुर्गी",
-              "जानवर"
+              "बिल्ली"
             ],
             "prompt": "búfalo"
           },
@@ -7972,16 +7972,16 @@
             "answerTranslit": "ghoṛā",
             "concept": "c:animales.caballo",
             "optionTranslit": {
+              "गाय": "gāy",
               "घोड़ा": "ghoṛā",
-              "जानवर": "jānvar",
-              "बैल": "bail",
-              "मुर्गी": "murgī"
+              "जानवर": "jānavar",
+              "भेड़": "bheṛ"
             },
             "options": [
-              "बैल",
-              "मुर्गी",
+              "घोड़ा",
+              "भेड़",
               "जानवर",
-              "घोड़ा"
+              "गाय"
             ],
             "prompt": "caballo"
           },
@@ -7992,16 +7992,88 @@
             "optionTranslit": {
               "कुत्ता": "kuttā",
               "गधा": "gadhā",
+              "बैल / सांड": "bail / sāṇḍ",
+              "सूअर": "sūar"
+            },
+            "options": [
+              "गधा",
+              "सूअर",
+              "कुत्ता",
+              "बैल / सांड"
+            ],
+            "prompt": "burro / asno"
+          },
+          {
+            "answer": "बकरी",
+            "answerTranslit": "bakrī",
+            "concept": "c:animales.cabra",
+            "optionTranslit": {
+              "बकरी": "bakrī",
+              "बिल्ली": "billī",
+              "भैंस": "bhains",
+              "मुर्गी": "murghī"
+            },
+            "options": [
+              "बकरी",
+              "मुर्गी",
+              "बिल्ली",
+              "भैंस"
+            ],
+            "prompt": "cabra"
+          },
+          {
+            "answer": "भेड़",
+            "answerTranslit": "bheṛ",
+            "concept": "c:animales.oveja",
+            "optionTranslit": {
               "गाय": "gāy",
+              "घोड़ा": "ghoṛā",
+              "जानवर": "jānavar",
               "भेड़": "bheṛ"
             },
             "options": [
               "भेड़",
-              "कुत्ता",
+              "जानवर",
               "गाय",
+              "घोड़ा"
+            ],
+            "prompt": "oveja"
+          },
+          {
+            "answer": "सूअर",
+            "answerTranslit": "sūar",
+            "concept": "c:animales.cerdo",
+            "optionTranslit": {
+              "कुत्ता": "kuttā",
+              "गधा": "gadhā",
+              "बैल / सांड": "bail / sāṇḍ",
+              "सूअर": "sūar"
+            },
+            "options": [
+              "सूअर",
+              "कुत्ता",
+              "बैल / सांड",
               "गधा"
             ],
-            "prompt": "burro / asno"
+            "prompt": "cerdo"
+          },
+          {
+            "answer": "मुर्गी",
+            "answerTranslit": "murghī",
+            "concept": "c:animales.gallina",
+            "optionTranslit": {
+              "बकरी": "bakrī",
+              "बिल्ली": "billī",
+              "भैंस": "bhains",
+              "मुर्गी": "murghī"
+            },
+            "options": [
+              "मुर्गी",
+              "बिल्ली",
+              "भैंस",
+              "बकरी"
+            ],
+            "prompt": "gallina"
           }
         ],
         "title": {
@@ -8012,8 +8084,18 @@
       }
     ],
     "explanation": {
-      "en": "Common animals, both domestic and wild.",
-      "es": "Animales frecuentes, tanto domésticos como salvajes."
+      "de": "Lerne die Namen häufiger Tiere, darunter Haustiere und Nutztiere.",
+      "en": "Learn the names of common animals, including pets and farm animals.",
+      "es": "Aprende los nombres de animales comunes, incluidos los domésticos y los de granja.",
+      "fr": "Apprends le nom des animaux courants, notamment les animaux domestiques et ceux de la ferme.",
+      "gl": "Aprende os nomes de animais comúns, incluídos os domésticos e os da granxa.",
+      "hi": "पालतू और खेतों में पाए जाने वाले जानवरों सहित आम जानवरों के नाम सीखें।",
+      "it": "Impara i nomi degli animali più comuni, compresi quelli domestici e da fattoria.",
+      "ja": "ペットや家畜を含む、身近な動物の名前を学びます。",
+      "pt": "Aprenda os nomes de animais comuns, incluindo animais domésticos e de quinta.",
+      "sw": "Jifunze majina ya wanyama wa kawaida, wakiwemo wanyama wa kufugwa na wa shambani.",
+      "ur": "پالتو اور کھیتوں میں پائے جانے والے جانوروں سمیت عام جانوروں کے نام سیکھیں。",
+      "zh": "学习常见动物的名称，包括宠物和农场动物。"
     },
     "generator": "build_lessons",
     "id": "hi-u9-l1",
@@ -8023,13 +8105,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Häufige Tiere benennen",
+        "Haustiere und Nutztiere unterscheiden"
+      ],
       "en": [
         "Name common animals",
-        "Describe animals"
+        "Distinguish common domestic and farm animals"
       ],
       "es": [
         "Nombrar animales comunes",
-        "Describir animales"
+        "Distinguir animales domésticos y de granja"
+      ],
+      "fr": [
+        "Nommer des animaux courants",
+        "Distinguer les animaux domestiques et les animaux de la ferme"
+      ],
+      "gl": [
+        "Nomear animais comúns",
+        "Distinguir animais domésticos e animais da granxa"
+      ],
+      "hi": [
+        "आम जानवरों के नाम बताना",
+        "पालतू और खेतों में पाए जाने वाले जानवरों में अंतर करना"
+      ],
+      "it": [
+        "Nominare gli animali più comuni",
+        "Distinguere gli animali domestici e quelli da fattoria"
+      ],
+      "ja": [
+        "身近な動物の名前を言う",
+        "ペットや家畜などの動物を区別する"
+      ],
+      "pt": [
+        "Nomear animais comuns",
+        "Distinguir animais domésticos e animais de quinta"
+      ],
+      "sw": [
+        "Kutaja majina ya wanyama wa kawaida",
+        "Kutofautisha wanyama wa kufugwa na wa shambani"
+      ],
+      "ur": [
+        "عام جانوروں کے نام بتانا",
+        "پالتو اور کھیتوں میں پائے جانے والے جانوروں میں فرق کرنا"
+      ],
+      "zh": [
+        "说出常见动物的名称",
+        "区分常见的家养动物和农场动物"
       ]
     },
     "tables": [
@@ -8063,7 +8185,7 @@
           [
             "buey / toro",
             "ox / bull",
-            "बैल"
+            "बैल / सांड"
           ],
           [
             "búfalo",
@@ -8077,7 +8199,7 @@
           ],
           [
             "burro / asno",
-            "donkey / ass",
+            "donkey",
             "गधा"
           ],
           [
@@ -8097,7 +8219,7 @@
           ],
           [
             "gallina",
-            "chicken",
+            "hen",
             "मुर्गी"
           ]
         ],
@@ -8106,8 +8228,18 @@
       }
     ],
     "title": {
+      "de": "Tiere",
       "en": "Animals",
-      "es": "Los animales"
+      "es": "Los animales",
+      "fr": "Les animaux",
+      "gl": "Os animais",
+      "hi": "जानवर",
+      "it": "Gli animali",
+      "ja": "動物",
+      "pt": "Os animais",
+      "sw": "Wanyama",
+      "ur": "جانور",
+      "zh": "动物"
     },
     "unit": 9
   }

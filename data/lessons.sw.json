@@ -6361,7 +6361,7 @@
         "en": "animal",
         "es": "animal",
         "speaker": "A",
-        "sw": "mnyama / wanyama"
+        "sw": "mnyama"
       },
       {
         "concept": "c:animales.perro",
@@ -6382,14 +6382,14 @@
         "en": "cow",
         "es": "vaca",
         "speaker": "B",
-        "sw": "ng'ombe wa kike"
+        "sw": "ng'ombe"
       },
       {
         "concept": "c:animales.buey-toro",
         "en": "ox / bull",
         "es": "buey / toro",
         "speaker": "A",
-        "sw": "ng'ombe"
+        "sw": "maksai / fahali"
       },
       {
         "concept": "c:animales.bufalo",
@@ -6407,7 +6407,7 @@
       },
       {
         "concept": "c:animales.burro-asno",
-        "en": "donkey / ass",
+        "en": "donkey",
         "es": "burro / asno",
         "speaker": "B",
         "sw": "punda"
@@ -6435,23 +6435,23 @@
       },
       {
         "concept": "c:animales.gallina",
-        "en": "chicken",
+        "en": "hen",
         "es": "gallina",
         "speaker": "B",
-        "sw": "kuku jike"
+        "sw": "kuku"
       }
     ],
     "exercises": [
       {
         "items": [
           {
-            "answer": "mnyama / wanyama",
+            "answer": "mnyama",
             "concept": "c:animales.animal",
             "options": [
+              "mnyama",
+              "ng'ombe",
               "farasi",
-              "mnyama / wanyama",
-              "paka",
-              "nguruwe"
+              "kondoo"
             ],
             "prompt": "animal"
           },
@@ -6459,10 +6459,10 @@
             "answer": "mbwa",
             "concept": "c:animales.perro",
             "options": [
-              "kuku jike",
               "mbwa",
-              "nguruwe",
-              "mnyama / wanyama"
+              "fahali / ng'ombe dume",
+              "punda",
+              "nguruwe"
             ],
             "prompt": "perro"
           },
@@ -6471,30 +6471,30 @@
             "concept": "c:animales.gato",
             "options": [
               "paka",
-              "nguruwe",
-              "farasi",
-              "mnyama / wanyama"
+              "nyati",
+              "mbuzi",
+              "kuku"
             ],
             "prompt": "gato"
           },
           {
-            "answer": "ng'ombe wa kike",
+            "answer": "ng'ombe",
             "concept": "c:animales.vaca",
             "options": [
-              "ng'ombe wa kike",
               "ng'ombe",
-              "paka",
-              "nguruwe"
+              "farasi",
+              "kondoo",
+              "mnyama"
             ],
             "prompt": "vaca"
           },
           {
-            "answer": "ng'ombe",
+            "answer": "maksai / fahali",
             "concept": "c:animales.buey-toro",
             "options": [
-              "nyati",
+              "maksai / fahali",
               "punda",
-              "ng'ombe",
+              "nguruwe",
               "mbwa"
             ],
             "prompt": "buey / toro"
@@ -6505,8 +6505,8 @@
             "options": [
               "nyati",
               "mbuzi",
-              "kuku jike",
-              "mnyama / wanyama"
+              "kuku",
+              "paka"
             ],
             "prompt": "búfalo"
           },
@@ -6514,10 +6514,10 @@
             "answer": "farasi",
             "concept": "c:animales.caballo",
             "options": [
-              "ng'ombe",
-              "kuku jike",
-              "mnyama / wanyama",
-              "farasi"
+              "farasi",
+              "kondoo",
+              "mnyama",
+              "ng'ombe"
             ],
             "prompt": "caballo"
           },
@@ -6525,12 +6525,56 @@
             "answer": "punda",
             "concept": "c:animales.burro-asno",
             "options": [
-              "kondoo",
+              "punda",
+              "nguruwe",
               "mbwa",
-              "ng'ombe wa kike",
-              "punda"
+              "fahali / ng'ombe dume"
             ],
             "prompt": "burro / asno"
+          },
+          {
+            "answer": "mbuzi",
+            "concept": "c:animales.cabra",
+            "options": [
+              "mbuzi",
+              "kuku",
+              "paka",
+              "nyati"
+            ],
+            "prompt": "cabra"
+          },
+          {
+            "answer": "kondoo",
+            "concept": "c:animales.oveja",
+            "options": [
+              "kondoo",
+              "mnyama",
+              "ng'ombe",
+              "farasi"
+            ],
+            "prompt": "oveja"
+          },
+          {
+            "answer": "nguruwe",
+            "concept": "c:animales.cerdo",
+            "options": [
+              "nguruwe",
+              "mbwa",
+              "fahali / ng'ombe dume",
+              "punda"
+            ],
+            "prompt": "cerdo"
+          },
+          {
+            "answer": "kuku",
+            "concept": "c:animales.gallina",
+            "options": [
+              "kuku",
+              "paka",
+              "nyati",
+              "mbuzi"
+            ],
+            "prompt": "gallina"
           }
         ],
         "title": {
@@ -6541,8 +6585,18 @@
       }
     ],
     "explanation": {
-      "en": "Common animals, both domestic and wild.",
-      "es": "Animales frecuentes, tanto domésticos como salvajes."
+      "de": "Lerne die Namen häufiger Tiere, darunter Haustiere und Nutztiere.",
+      "en": "Learn the names of common animals, including pets and farm animals.",
+      "es": "Aprende los nombres de animales comunes, incluidos los domésticos y los de granja.",
+      "fr": "Apprends le nom des animaux courants, notamment les animaux domestiques et ceux de la ferme.",
+      "gl": "Aprende os nomes de animais comúns, incluídos os domésticos e os da granxa.",
+      "hi": "पालतू और खेतों में पाए जाने वाले जानवरों सहित आम जानवरों के नाम सीखें।",
+      "it": "Impara i nomi degli animali più comuni, compresi quelli domestici e da fattoria.",
+      "ja": "ペットや家畜を含む、身近な動物の名前を学びます。",
+      "pt": "Aprenda os nomes de animais comuns, incluindo animais domésticos e de quinta.",
+      "sw": "Jifunze majina ya wanyama wa kawaida, wakiwemo wanyama wa kufugwa na wa shambani.",
+      "ur": "پالتو اور کھیتوں میں پائے جانے والے جانوروں سمیت عام جانوروں کے نام سیکھیں。",
+      "zh": "学习常见动物的名称，包括宠物和农场动物。"
     },
     "generator": "build_lessons",
     "id": "sw-u9-l1",
@@ -6552,13 +6606,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Häufige Tiere benennen",
+        "Haustiere und Nutztiere unterscheiden"
+      ],
       "en": [
         "Name common animals",
-        "Describe animals"
+        "Distinguish common domestic and farm animals"
       ],
       "es": [
         "Nombrar animales comunes",
-        "Describir animales"
+        "Distinguir animales domésticos y de granja"
+      ],
+      "fr": [
+        "Nommer des animaux courants",
+        "Distinguer les animaux domestiques et les animaux de la ferme"
+      ],
+      "gl": [
+        "Nomear animais comúns",
+        "Distinguir animais domésticos e animais da granxa"
+      ],
+      "hi": [
+        "आम जानवरों के नाम बताना",
+        "पालतू और खेतों में पाए जाने वाले जानवरों में अंतर करना"
+      ],
+      "it": [
+        "Nominare gli animali più comuni",
+        "Distinguere gli animali domestici e quelli da fattoria"
+      ],
+      "ja": [
+        "身近な動物の名前を言う",
+        "ペットや家畜などの動物を区別する"
+      ],
+      "pt": [
+        "Nomear animais comuns",
+        "Distinguir animais domésticos e animais de quinta"
+      ],
+      "sw": [
+        "Kutaja majina ya wanyama wa kawaida",
+        "Kutofautisha wanyama wa kufugwa na wa shambani"
+      ],
+      "ur": [
+        "عام جانوروں کے نام بتانا",
+        "پالتو اور کھیتوں میں پائے جانے والے جانوروں میں فرق کرنا"
+      ],
+      "zh": [
+        "说出常见动物的名称",
+        "区分常见的家养动物和农场动物"
       ]
     },
     "tables": [
@@ -6572,7 +6666,7 @@
           [
             "animal",
             "animal",
-            "mnyama / wanyama"
+            "mnyama"
           ],
           [
             "perro",
@@ -6587,12 +6681,12 @@
           [
             "vaca",
             "cow",
-            "ng'ombe wa kike"
+            "ng'ombe"
           ],
           [
             "buey / toro",
             "ox / bull",
-            "ng'ombe"
+            "maksai / fahali"
           ],
           [
             "búfalo",
@@ -6606,7 +6700,7 @@
           ],
           [
             "burro / asno",
-            "donkey / ass",
+            "donkey",
             "punda"
           ],
           [
@@ -6626,8 +6720,8 @@
           ],
           [
             "gallina",
-            "chicken",
-            "kuku jike"
+            "hen",
+            "kuku"
           ]
         ],
         "title": "es · en · sw",
@@ -6635,8 +6729,18 @@
       }
     ],
     "title": {
+      "de": "Tiere",
       "en": "Animals",
-      "es": "Los animales"
+      "es": "Los animales",
+      "fr": "Les animaux",
+      "gl": "Os animais",
+      "hi": "जानवर",
+      "it": "Gli animali",
+      "ja": "動物",
+      "pt": "Os animais",
+      "sw": "Wanyama",
+      "ur": "جانور",
+      "zh": "动物"
     },
     "unit": 9
   }
