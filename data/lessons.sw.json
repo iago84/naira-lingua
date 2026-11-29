@@ -5148,24 +5148,24 @@
     "dialogue": [
       {
         "concept": "c:comida-y-bebida.comida-comer",
-        "en": "food / eat",
+        "en": "food / to eat",
         "es": "comida / comer",
         "speaker": "A",
-        "sw": "chakula"
+        "sw": "chakula / kula"
       },
       {
         "concept": "c:comida-y-bebida.comida-formal",
         "en": "food (formal)",
-        "es": "comida (formal)",
+        "es": "alimento(s)",
         "speaker": "B",
-        "sw": "chakula"
+        "sw": "chakula (rasmi)"
       },
       {
         "concept": "c:comida-y-bebida.desayuno",
         "en": "breakfast",
         "es": "desayuno",
         "speaker": "A",
-        "sw": "kiamsha kinywa / kifungua kinywa"
+        "sw": "kifungua kinywa"
       },
       {
         "concept": "c:comida-y-bebida.almuerzo",
@@ -5211,59 +5211,59 @@
       },
       {
         "concept": "c:comida-y-bebida.zumo-jugo",
-        "en": "juice / juices",
+        "en": "juice",
         "es": "zumo / jugo",
         "speaker": "B",
-        "sw": "maji ya matunda"
+        "sw": "juisi ya matunda"
       },
       {
         "concept": "c:comida-y-bebida.lassi-yogur-batido",
-        "en": "lassi (yoghurt beaten)",
-        "es": "lassi (yogur batido)",
+        "en": "lassi (yogurt drink)",
+        "es": "lassi (bebida de yogur)",
         "speaker": "A",
-        "sw": "lassi"
+        "sw": "lassi (kinywaji cha mtindi)"
       },
       {
         "concept": "c:comida-y-bebida.alcohol-vino",
         "en": "alcohol / wine",
         "es": "alcohol / vino",
         "speaker": "B",
-        "sw": "divai / mvinyo"
+        "sw": "pombe / divai"
       }
     ],
     "exercises": [
       {
         "items": [
           {
-            "answer": "chakula",
+            "answer": "chakula / kula",
             "concept": "c:comida-y-bebida.comida-comer",
             "options": [
-              "lassi",
-              "chakula",
-              "divai / mvinyo",
-              "maji ya matunda"
+              "chakula / kula",
+              "chakula (rasmi)",
+              "chakula cha jioni",
+              "chai"
             ],
             "prompt": "comida / comer"
           },
           {
-            "answer": "chakula",
+            "answer": "chakula (rasmi)",
             "concept": "c:comida-y-bebida.comida-formal",
             "options": [
-              "maji ya matunda",
-              "kiamsha kinywa / kifungua kinywa",
-              "chakula",
-              "divai / mvinyo"
+              "chakula (rasmi)",
+              "kifungua kinywa",
+              "maji",
+              "kahawa"
             ],
             "prompt": "comida (formal)"
           },
           {
-            "answer": "kiamsha kinywa / kifungua kinywa",
+            "answer": "kifungua kinywa",
             "concept": "c:comida-y-bebida.desayuno",
             "options": [
+              "kifungua kinywa",
               "chakula cha mchana",
-              "kiamsha kinywa / kifungua kinywa",
-              "maji ya matunda",
-              "chakula"
+              "maziwa",
+              "juisi ya matunda"
             ],
             "prompt": "desayuno"
           },
@@ -5271,10 +5271,10 @@
             "answer": "chakula cha mchana",
             "concept": "c:comida-y-bebida.almuerzo",
             "options": [
-              "maziwa",
               "chakula cha mchana",
-              "kiamsha kinywa / kifungua kinywa",
-              "chakula"
+              "chakula cha jioni",
+              "chai",
+              "lassi (kinywaji cha mtindi)"
             ],
             "prompt": "almuerzo"
           },
@@ -5282,10 +5282,10 @@
             "answer": "chakula cha jioni",
             "concept": "c:comida-y-bebida.cena",
             "options": [
+              "chakula cha jioni",
+              "maji",
               "kahawa",
-              "maziwa",
-              "chakula cha mchana",
-              "chakula cha jioni"
+              "pombe / divai"
             ],
             "prompt": "cena"
           },
@@ -5294,9 +5294,9 @@
             "concept": "c:comida-y-bebida.agua",
             "options": [
               "maji",
-              "maji ya matunda",
-              "chai",
-              "chakula cha mchana"
+              "maziwa",
+              "juisi ya matunda",
+              "chakula / kula"
             ],
             "prompt": "agua"
           },
@@ -5304,10 +5304,10 @@
             "answer": "maziwa",
             "concept": "c:comida-y-bebida.leche",
             "options": [
-              "maji",
-              "lassi",
               "maziwa",
-              "divai / mvinyo"
+              "chai",
+              "lassi (kinywaji cha mtindi)",
+              "chakula (rasmi)"
             ],
             "prompt": "leche"
           },
@@ -5315,12 +5315,56 @@
             "answer": "chai",
             "concept": "c:comida-y-bebida.te",
             "options": [
-              "maji",
-              "maji ya matunda",
               "chai",
-              "chakula cha jioni"
+              "kahawa",
+              "pombe / divai",
+              "kifungua kinywa"
             ],
             "prompt": "té"
+          },
+          {
+            "answer": "kahawa",
+            "concept": "c:comida-y-bebida.cafe",
+            "options": [
+              "kahawa",
+              "juisi ya matunda",
+              "chakula / kula",
+              "chakula cha mchana"
+            ],
+            "prompt": "café"
+          },
+          {
+            "answer": "juisi ya matunda",
+            "concept": "c:comida-y-bebida.zumo-jugo",
+            "options": [
+              "juisi ya matunda",
+              "lassi (kinywaji cha mtindi)",
+              "chakula (rasmi)",
+              "chakula cha jioni"
+            ],
+            "prompt": "zumo / jugo"
+          },
+          {
+            "answer": "lassi (kinywaji cha mtindi)",
+            "concept": "c:comida-y-bebida.lassi-yogur-batido",
+            "options": [
+              "lassi (kinywaji cha mtindi)",
+              "pombe / divai",
+              "kifungua kinywa",
+              "maji"
+            ],
+            "prompt": "lassi (yogur batido)"
+          },
+          {
+            "answer": "pombe / divai",
+            "concept": "c:comida-y-bebida.alcohol-vino",
+            "options": [
+              "pombe / divai",
+              "chakula / kula",
+              "chakula cha mchana",
+              "maziwa"
+            ],
+            "prompt": "alcohol / vino"
           }
         ],
         "title": {
@@ -5331,8 +5375,18 @@
       }
     ],
     "explanation": {
-      "en": "Basic foods and drinks, very useful when shopping or eating out.",
-      "es": "Alimentos y bebidas básicos, muy útiles al comprar o comer fuera de casa."
+      "de": "Lerne wichtige Wörter für Lebensmittel, Getränke und Mahlzeiten und verwende sie in einfachen Alltagssituationen.",
+      "en": "Learn useful words for food, drinks and meals, and use them in simple everyday situations.",
+      "es": "Aprende palabras útiles sobre alimentos, bebidas y comidas, y utilízalas en situaciones cotidianas sencillas.",
+      "fr": "Apprends le vocabulaire des aliments, des boissons et des repas pour l'utiliser dans des situations simples du quotidien.",
+      "gl": "Aprende vocabulario útil sobre alimentos, bebidas e comidas e utilízao en situacións cotiás sinxelas.",
+      "hi": "खाद्य पदार्थों, पेय और भोजन से जुड़े उपयोगी शब्द सीखें और उन्हें रोज़मर्रा की सरल परिस्थितियों में इस्तेमाल करें।",
+      "it": "Impara parole utili su cibi, bevande e pasti e usale in semplici situazioni quotidiane.",
+      "ja": "食べ物、飲み物、食事に関する基本的な語彙を学び、日常の簡単な場面で使います。",
+      "pt": "Aprenda palavras úteis sobre alimentos, bebidas e refeições e use-as em situações simples do dia a dia.",
+      "sw": "Jifunze maneno muhimu kuhusu vyakula, vinywaji na milo, kisha uyatumie katika hali rahisi za kila siku.",
+      "ur": "کھانوں، مشروبات اور کھانے کے اوقات سے متعلق مفید الفاظ سیکھیں اور انہیں روزمرہ کی سادہ صورتِ حال میں استعمال کریں۔",
+      "zh": "学习食物、饮料和餐食的常用词汇，并在简单的日常情境中使用。"
     },
     "generator": "build_lessons",
     "id": "sw-u6-l1",
@@ -5342,13 +5396,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Lebensmittel und Getränke benennen",
+        "Über Mahlzeiten und einfache Vorlieben sprechen"
+      ],
       "en": [
-        "Name food and drinks",
-        "Order in a restaurant"
+        "Name common foods and drinks",
+        "Talk about meals and simple preferences"
       ],
       "es": [
-        "Nombrar alimentos y bebidas",
-        "Pedir en un restaurante"
+        "Nombrar alimentos y bebidas habituales",
+        "Hablar de comidas y preferencias sencillas"
+      ],
+      "fr": [
+        "Nommer des aliments et boissons courants",
+        "Parler des repas et de préférences simples"
+      ],
+      "gl": [
+        "Nomear alimentos e bebidas habituais",
+        "Falar das comidas e de preferencias sinxelas"
+      ],
+      "hi": [
+        "सामान्य खाद्य पदार्थों और पेय के नाम बताना",
+        "भोजन और सरल पसंद के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare cibi e bevande comuni",
+        "Parlare dei pasti e di semplici preferenze"
+      ],
+      "ja": [
+        "身近な食べ物や飲み物の名前を言う",
+        "食事や簡単な好みについて話す"
+      ],
+      "pt": [
+        "Nomear alimentos e bebidas comuns",
+        "Falar sobre refeições e preferências simples"
+      ],
+      "sw": [
+        "Kutaja vyakula na vinywaji vya kawaida",
+        "Kuzungumza kuhusu milo na mapendeleo rahisi"
+      ],
+      "ur": [
+        "عام کھانوں اور مشروبات کے نام بتانا",
+        "کھانوں اور سادہ پسند کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出常见食物和饮料的名称",
+        "谈论餐食和简单的喜好"
       ]
     },
     "tables": [
@@ -5361,18 +5455,18 @@
         "rows": [
           [
             "comida / comer",
-            "food / eat",
-            "chakula"
+            "food / to eat",
+            "chakula / kula"
           ],
           [
-            "comida (formal)",
+            "alimento(s)",
             "food (formal)",
-            "chakula"
+            "chakula (rasmi)"
           ],
           [
             "desayuno",
             "breakfast",
-            "kiamsha kinywa / kifungua kinywa"
+            "kifungua kinywa"
           ],
           [
             "almuerzo",
@@ -5406,18 +5500,18 @@
           ],
           [
             "zumo / jugo",
-            "juice / juices",
-            "maji ya matunda"
+            "juice",
+            "juisi ya matunda"
           ],
           [
-            "lassi (yogur batido)",
-            "lassi (yoghurt beaten)",
-            "lassi"
+            "lassi (bebida de yogur)",
+            "lassi (yogurt drink)",
+            "lassi (kinywaji cha mtindi)"
           ],
           [
             "alcohol / vino",
             "alcohol / wine",
-            "divai / mvinyo"
+            "pombe / divai"
           ]
         ],
         "title": "es · en · sw",
@@ -5425,8 +5519,18 @@
       }
     ],
     "title": {
+      "de": "Essen und Trinken",
       "en": "Food and drink",
-      "es": "La comida y la bebida"
+      "es": "La comida y la bebida",
+      "fr": "Nourriture et boissons",
+      "gl": "Comida e bebida",
+      "hi": "भोजन और पेय",
+      "it": "Cibo e bevande",
+      "ja": "食べ物と飲み物",
+      "pt": "Comida e bebida",
+      "sw": "Chakula na vinywaji",
+      "ur": "کھانا اور مشروبات",
+      "zh": "食物和饮料"
     },
     "unit": 6
   },

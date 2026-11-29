@@ -6263,67 +6263,67 @@
     "dialogue": [
       {
         "concept": "c:comida-y-bebida.comida-comer",
-        "en": "food / eat",
+        "en": "food / to eat",
         "es": "comida / comer",
-        "ja": "食・食べ方",
+        "ja": "食べ物 / 食べる",
         "speaker": "A",
-        "translit": "shoku ・ tabekata"
+        "translit": "tabemono / taberu"
       },
       {
         "concept": "c:comida-y-bebida.comida-formal",
         "en": "food (formal)",
-        "es": "comida (formal)",
-        "ja": "食品(フォーマル)",
+        "es": "alimento(s)",
+        "ja": "食品",
         "speaker": "B",
-        "translit": "shokuhin ( foomaru )"
+        "translit": "shokuhin"
       },
       {
         "concept": "c:comida-y-bebida.desayuno",
         "en": "breakfast",
         "es": "desayuno",
-        "ja": "朝ごはん",
+        "ja": "朝食",
         "speaker": "A",
-        "translit": "asagohan"
+        "translit": "chōshoku"
       },
       {
         "concept": "c:comida-y-bebida.almuerzo",
         "en": "lunch",
         "es": "almuerzo",
-        "ja": "ランチ",
+        "ja": "昼食",
         "speaker": "B",
-        "translit": "ranchi"
+        "translit": "chūshoku"
       },
       {
         "concept": "c:comida-y-bebida.cena",
         "en": "dinner",
         "es": "cena",
-        "ja": "ディナー",
+        "ja": "夕食",
         "speaker": "A",
-        "translit": "dinaa"
+        "translit": "yūshoku"
       },
       {
         "concept": "c:comida-y-bebida.agua",
         "en": "water",
         "es": "agua",
-        "ja": "ウォータークラス",
+        "ja": "水",
         "speaker": "B",
-        "translit": "uootaakurasu"
+        "translit": "mizu"
       },
       {
         "concept": "c:comida-y-bebida.leche",
         "en": "milk",
         "es": "leche",
-        "ja": "ミルク",
+        "ja": "牛乳",
         "speaker": "A",
-        "translit": "miruku"
+        "translit": "gyūnyū"
       },
       {
         "concept": "c:comida-y-bebida.te",
         "en": "tea",
         "es": "té",
-        "ja": "ティーチャー",
+        "ja": "お茶",
         "speaker": "B",
-        "translit": "teiichaa"
+        "translit": "ocha"
       },
       {
         "concept": "c:comida-y-bebida.cafe",
@@ -6331,179 +6331,251 @@
         "es": "café",
         "ja": "コーヒー",
         "speaker": "A",
-        "translit": "koohii"
+        "translit": "kōhī"
       },
       {
         "concept": "c:comida-y-bebida.zumo-jugo",
-        "en": "juice / juices",
+        "en": "juice",
         "es": "zumo / jugo",
-        "ja": "ジュース/ジュース",
+        "ja": "ジュース",
         "speaker": "B",
-        "translit": "juusu / juusu"
+        "translit": "jūsu"
       },
       {
         "concept": "c:comida-y-bebida.lassi-yogur-batido",
-        "en": "lassi (yoghurt beaten)",
-        "es": "lassi (yogur batido)",
-        "ja": "lassi (ヨーグルトの殴打)",
+        "en": "lassi (yogurt drink)",
+        "es": "lassi (bebida de yogur)",
+        "ja": "ラッシー（ヨーグルト飲料）",
         "speaker": "A",
-        "translit": "lassi ( yooguruto no ouda )"
+        "translit": "rasshī (yōguruto inryō)"
       },
       {
         "concept": "c:comida-y-bebida.alcohol-vino",
         "en": "alcohol / wine",
         "es": "alcohol / vino",
-        "ja": "アルコール・ワイン",
+        "ja": "アルコール / ワイン",
         "speaker": "B",
-        "translit": "arukooru・wain"
+        "translit": "arukōru / wain"
       }
     ],
     "exercises": [
       {
         "items": [
           {
-            "answer": "食・食べ方",
-            "answerTranslit": "shoku ・ tabekata",
+            "answer": "食べ物 / 食べる",
+            "answerTranslit": "tabemono / taberu",
             "concept": "c:comida-y-bebida.comida-comer",
             "optionTranslit": {
-              "アルコール・ワイン": "arukooru・wain",
-              "コーヒー": "koohii",
-              "ジュース/ジュース": "juusu / juusu",
-              "食・食べ方": "shoku ・ tabekata"
+              "お茶": "ocha",
+              "夕食": "yūshoku",
+              "食べ物 / 食べる": "tabemono / taberu",
+              "食品": "shokuhin"
             },
             "options": [
-              "ジュース/ジュース",
-              "食・食べ方",
-              "アルコール・ワイン",
-              "コーヒー"
+              "食べ物 / 食べる",
+              "食品",
+              "夕食",
+              "お茶"
             ],
             "prompt": "comida / comer"
           },
           {
-            "answer": "食品(フォーマル)",
-            "answerTranslit": "shokuhin ( foomaru )",
+            "answer": "食品",
+            "answerTranslit": "shokuhin",
             "concept": "c:comida-y-bebida.comida-formal",
             "optionTranslit": {
-              "アルコール・ワイン": "arukooru・wain",
-              "コーヒー": "koohii",
-              "食・食べ方": "shoku ・ tabekata",
-              "食品(フォーマル)": "shokuhin ( foomaru )"
+              "コーヒー": "kōhī",
+              "朝食": "chōshoku",
+              "水": "mizu",
+              "食品": "shokuhin"
             },
             "options": [
-              "コーヒー",
-              "食・食べ方",
-              "食品(フォーマル)",
-              "アルコール・ワイン"
+              "食品",
+              "朝食",
+              "水",
+              "コーヒー"
             ],
             "prompt": "comida (formal)"
           },
           {
-            "answer": "朝ごはん",
-            "answerTranslit": "asagohan",
+            "answer": "朝食",
+            "answerTranslit": "chōshoku",
             "concept": "c:comida-y-bebida.desayuno",
             "optionTranslit": {
-              "コーヒー": "koohii",
-              "朝ごはん": "asagohan",
-              "食・食べ方": "shoku ・ tabekata",
-              "食品(フォーマル)": "shokuhin ( foomaru )"
+              "ジュース": "jūsu",
+              "昼食": "chūshoku",
+              "朝食": "chōshoku",
+              "牛乳": "gyūnyū"
             },
             "options": [
-              "食品(フォーマル)",
-              "朝ごはん",
-              "コーヒー",
-              "食・食べ方"
+              "朝食",
+              "昼食",
+              "牛乳",
+              "ジュース"
             ],
             "prompt": "desayuno"
           },
           {
-            "answer": "ランチ",
-            "answerTranslit": "ranchi",
+            "answer": "昼食",
+            "answerTranslit": "chūshoku",
             "concept": "c:comida-y-bebida.almuerzo",
             "optionTranslit": {
-              "ウォータークラス": "uootaakurasu",
-              "ランチ": "ranchi",
-              "食・食べ方": "shoku ・ tabekata",
-              "食品(フォーマル)": "shokuhin ( foomaru )"
+              "お茶": "ocha",
+              "ラッシー（ヨーグルト飲料）": "rasshī (yōguruto inryō)",
+              "夕食": "yūshoku",
+              "昼食": "chūshoku"
             },
             "options": [
-              "ウォータークラス",
-              "ランチ",
-              "食品(フォーマル)",
-              "食・食べ方"
+              "昼食",
+              "夕食",
+              "お茶",
+              "ラッシー（ヨーグルト飲料）"
             ],
             "prompt": "almuerzo"
           },
           {
-            "answer": "ディナー",
-            "answerTranslit": "dinaa",
+            "answer": "夕食",
+            "answerTranslit": "yūshoku",
             "concept": "c:comida-y-bebida.cena",
             "optionTranslit": {
-              "ウォータークラス": "uootaakurasu",
-              "ティーチャー": "teiichaa",
-              "ディナー": "dinaa",
-              "朝ごはん": "asagohan"
+              "アルコール / ワイン": "arukōru / wain",
+              "コーヒー": "kōhī",
+              "夕食": "yūshoku",
+              "水": "mizu"
             },
             "options": [
-              "ティーチャー",
-              "ウォータークラス",
-              "朝ごはん",
-              "ディナー"
+              "夕食",
+              "水",
+              "コーヒー",
+              "アルコール / ワイン"
             ],
             "prompt": "cena"
           },
           {
-            "answer": "ウォータークラス",
-            "answerTranslit": "uootaakurasu",
+            "answer": "水",
+            "answerTranslit": "mizu",
             "concept": "c:comida-y-bebida.agua",
             "optionTranslit": {
-              "ウォータークラス": "uootaakurasu",
-              "コーヒー": "koohii",
-              "ミルク": "miruku",
-              "朝ごはん": "asagohan"
+              "ジュース": "jūsu",
+              "水": "mizu",
+              "牛乳": "gyūnyū",
+              "食べ物 / 食べる": "tabemono / taberu"
             },
             "options": [
-              "ウォータークラス",
-              "コーヒー",
-              "ミルク",
-              "朝ごはん"
+              "水",
+              "牛乳",
+              "ジュース",
+              "食べ物 / 食べる"
             ],
             "prompt": "agua"
           },
           {
-            "answer": "ミルク",
-            "answerTranslit": "miruku",
+            "answer": "牛乳",
+            "answerTranslit": "gyūnyū",
             "concept": "c:comida-y-bebida.leche",
             "optionTranslit": {
-              "lassi (ヨーグルトの殴打)": "lassi ( yooguruto no ouda )",
-              "アルコール・ワイン": "arukooru・wain",
-              "ディナー": "dinaa",
-              "ミルク": "miruku"
+              "お茶": "ocha",
+              "ラッシー（ヨーグルト飲料）": "rasshī (yōguruto inryō)",
+              "牛乳": "gyūnyū",
+              "食品": "shokuhin"
             },
             "options": [
-              "ディナー",
-              "lassi (ヨーグルトの殴打)",
-              "ミルク",
-              "アルコール・ワイン"
+              "牛乳",
+              "お茶",
+              "ラッシー（ヨーグルト飲料）",
+              "食品"
             ],
             "prompt": "leche"
           },
           {
-            "answer": "ティーチャー",
-            "answerTranslit": "teiichaa",
+            "answer": "お茶",
+            "answerTranslit": "ocha",
             "concept": "c:comida-y-bebida.te",
             "optionTranslit": {
-              "コーヒー": "koohii",
-              "ティーチャー": "teiichaa",
-              "ディナー": "dinaa",
-              "ランチ": "ranchi"
+              "お茶": "ocha",
+              "アルコール / ワイン": "arukōru / wain",
+              "コーヒー": "kōhī",
+              "朝食": "chōshoku"
             },
             "options": [
-              "ディナー",
+              "お茶",
               "コーヒー",
-              "ティーチャー",
-              "ランチ"
+              "アルコール / ワイン",
+              "朝食"
             ],
             "prompt": "té"
+          },
+          {
+            "answer": "コーヒー",
+            "answerTranslit": "kōhī",
+            "concept": "c:comida-y-bebida.cafe",
+            "optionTranslit": {
+              "コーヒー": "kōhī",
+              "ジュース": "jūsu",
+              "昼食": "chūshoku",
+              "食べ物 / 食べる": "tabemono / taberu"
+            },
+            "options": [
+              "コーヒー",
+              "ジュース",
+              "食べ物 / 食べる",
+              "昼食"
+            ],
+            "prompt": "café"
+          },
+          {
+            "answer": "ジュース",
+            "answerTranslit": "jūsu",
+            "concept": "c:comida-y-bebida.zumo-jugo",
+            "optionTranslit": {
+              "ジュース": "jūsu",
+              "ラッシー（ヨーグルト飲料）": "rasshī (yōguruto inryō)",
+              "夕食": "yūshoku",
+              "食品": "shokuhin"
+            },
+            "options": [
+              "ジュース",
+              "ラッシー（ヨーグルト飲料）",
+              "食品",
+              "夕食"
+            ],
+            "prompt": "zumo / jugo"
+          },
+          {
+            "answer": "ラッシー（ヨーグルト飲料）",
+            "answerTranslit": "rasshī (yōguruto inryō)",
+            "concept": "c:comida-y-bebida.lassi-yogur-batido",
+            "optionTranslit": {
+              "アルコール / ワイン": "arukōru / wain",
+              "ラッシー（ヨーグルト飲料）": "rasshī (yōguruto inryō)",
+              "朝食": "chōshoku",
+              "水": "mizu"
+            },
+            "options": [
+              "ラッシー（ヨーグルト飲料）",
+              "アルコール / ワイン",
+              "朝食",
+              "水"
+            ],
+            "prompt": "lassi (yogur batido)"
+          },
+          {
+            "answer": "アルコール / ワイン",
+            "answerTranslit": "arukōru / wain",
+            "concept": "c:comida-y-bebida.alcohol-vino",
+            "optionTranslit": {
+              "アルコール / ワイン": "arukōru / wain",
+              "昼食": "chūshoku",
+              "牛乳": "gyūnyū",
+              "食べ物 / 食べる": "tabemono / taberu"
+            },
+            "options": [
+              "アルコール / ワイン",
+              "食べ物 / 食べる",
+              "昼食",
+              "牛乳"
+            ],
+            "prompt": "alcohol / vino"
           }
         ],
         "title": {
@@ -6514,8 +6586,18 @@
       }
     ],
     "explanation": {
-      "en": "Basic foods and drinks, very useful when shopping or eating out.",
-      "es": "Alimentos y bebidas básicos, muy útiles al comprar o comer fuera de casa."
+      "de": "Lerne wichtige Wörter für Lebensmittel, Getränke und Mahlzeiten und verwende sie in einfachen Alltagssituationen.",
+      "en": "Learn useful words for food, drinks and meals, and use them in simple everyday situations.",
+      "es": "Aprende palabras útiles sobre alimentos, bebidas y comidas, y utilízalas en situaciones cotidianas sencillas.",
+      "fr": "Apprends le vocabulaire des aliments, des boissons et des repas pour l'utiliser dans des situations simples du quotidien.",
+      "gl": "Aprende vocabulario útil sobre alimentos, bebidas e comidas e utilízao en situacións cotiás sinxelas.",
+      "hi": "खाद्य पदार्थों, पेय और भोजन से जुड़े उपयोगी शब्द सीखें और उन्हें रोज़मर्रा की सरल परिस्थितियों में इस्तेमाल करें।",
+      "it": "Impara parole utili su cibi, bevande e pasti e usale in semplici situazioni quotidiane.",
+      "ja": "食べ物、飲み物、食事に関する基本的な語彙を学び、日常の簡単な場面で使います。",
+      "pt": "Aprenda palavras úteis sobre alimentos, bebidas e refeições e use-as em situações simples do dia a dia.",
+      "sw": "Jifunze maneno muhimu kuhusu vyakula, vinywaji na milo, kisha uyatumie katika hali rahisi za kila siku.",
+      "ur": "کھانوں، مشروبات اور کھانے کے اوقات سے متعلق مفید الفاظ سیکھیں اور انہیں روزمرہ کی سادہ صورتِ حال میں استعمال کریں۔",
+      "zh": "学习食物、饮料和餐食的常用词汇，并在简单的日常情境中使用。"
     },
     "generator": "build_lessons",
     "id": "ja-u6-l1",
@@ -6525,13 +6607,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Lebensmittel und Getränke benennen",
+        "Über Mahlzeiten und einfache Vorlieben sprechen"
+      ],
       "en": [
-        "Name food and drinks",
-        "Order in a restaurant"
+        "Name common foods and drinks",
+        "Talk about meals and simple preferences"
       ],
       "es": [
-        "Nombrar alimentos y bebidas",
-        "Pedir en un restaurante"
+        "Nombrar alimentos y bebidas habituales",
+        "Hablar de comidas y preferencias sencillas"
+      ],
+      "fr": [
+        "Nommer des aliments et boissons courants",
+        "Parler des repas et de préférences simples"
+      ],
+      "gl": [
+        "Nomear alimentos e bebidas habituais",
+        "Falar das comidas e de preferencias sinxelas"
+      ],
+      "hi": [
+        "सामान्य खाद्य पदार्थों और पेय के नाम बताना",
+        "भोजन और सरल पसंद के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare cibi e bevande comuni",
+        "Parlare dei pasti e di semplici preferenze"
+      ],
+      "ja": [
+        "身近な食べ物や飲み物の名前を言う",
+        "食事や簡単な好みについて話す"
+      ],
+      "pt": [
+        "Nomear alimentos e bebidas comuns",
+        "Falar sobre refeições e preferências simples"
+      ],
+      "sw": [
+        "Kutaja vyakula na vinywaji vya kawaida",
+        "Kuzungumza kuhusu milo na mapendeleo rahisi"
+      ],
+      "ur": [
+        "عام کھانوں اور مشروبات کے نام بتانا",
+        "کھانوں اور سادہ پسند کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出常见食物和饮料的名称",
+        "谈论餐食和简单的喜好"
       ]
     },
     "tables": [
@@ -6544,43 +6666,43 @@
         "rows": [
           [
             "comida / comer",
-            "food / eat",
-            "食・食べ方"
+            "food / to eat",
+            "食べ物 / 食べる"
           ],
           [
-            "comida (formal)",
+            "alimento(s)",
             "food (formal)",
-            "食品(フォーマル)"
+            "食品"
           ],
           [
             "desayuno",
             "breakfast",
-            "朝ごはん"
+            "朝食"
           ],
           [
             "almuerzo",
             "lunch",
-            "ランチ"
+            "昼食"
           ],
           [
             "cena",
             "dinner",
-            "ディナー"
+            "夕食"
           ],
           [
             "agua",
             "water",
-            "ウォータークラス"
+            "水"
           ],
           [
             "leche",
             "milk",
-            "ミルク"
+            "牛乳"
           ],
           [
             "té",
             "tea",
-            "ティーチャー"
+            "お茶"
           ],
           [
             "café",
@@ -6589,18 +6711,18 @@
           ],
           [
             "zumo / jugo",
-            "juice / juices",
-            "ジュース/ジュース"
+            "juice",
+            "ジュース"
           ],
           [
-            "lassi (yogur batido)",
-            "lassi (yoghurt beaten)",
-            "lassi (ヨーグルトの殴打)"
+            "lassi (bebida de yogur)",
+            "lassi (yogurt drink)",
+            "ラッシー（ヨーグルト飲料）"
           ],
           [
             "alcohol / vino",
             "alcohol / wine",
-            "アルコール・ワイン"
+            "アルコール / ワイン"
           ]
         ],
         "title": "es · en · ja",
@@ -6608,8 +6730,18 @@
       }
     ],
     "title": {
+      "de": "Essen und Trinken",
       "en": "Food and drink",
-      "es": "La comida y la bebida"
+      "es": "La comida y la bebida",
+      "fr": "Nourriture et boissons",
+      "gl": "Comida e bebida",
+      "hi": "भोजन और पेय",
+      "it": "Cibo e bevande",
+      "ja": "食べ物と飲み物",
+      "pt": "Comida e bebida",
+      "sw": "Chakula na vinywaji",
+      "ur": "کھانا اور مشروبات",
+      "zh": "食物和饮料"
     },
     "unit": 6
   },

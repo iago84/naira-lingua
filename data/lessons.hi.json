@@ -6263,19 +6263,19 @@
     "dialogue": [
       {
         "concept": "c:comida-y-bebida.comida-comer",
-        "en": "food / eat",
+        "en": "food / to eat",
         "es": "comida / comer",
-        "hi": "खाना",
+        "hi": "भोजन / खाना",
         "speaker": "A",
-        "translit": "khānā"
+        "translit": "bhojan / khānā"
       },
       {
         "concept": "c:comida-y-bebida.comida-formal",
         "en": "food (formal)",
-        "es": "comida (formal)",
-        "hi": "भोजन",
+        "es": "alimento(s)",
+        "hi": "खाद्य पदार्थ",
         "speaker": "B",
-        "translit": "bhojan"
+        "translit": "khādya padārth"
       },
       {
         "concept": "c:comida-y-bebida.desayuno",
@@ -6331,11 +6331,11 @@
         "es": "café",
         "hi": "कॉफ़ी",
         "speaker": "A",
-        "translit": "kôfī"
+        "translit": "kŏphī"
       },
       {
         "concept": "c:comida-y-bebida.zumo-jugo",
-        "en": "juice / juices",
+        "en": "juice",
         "es": "zumo / jugo",
         "hi": "जूस",
         "speaker": "B",
@@ -6343,57 +6343,57 @@
       },
       {
         "concept": "c:comida-y-bebida.lassi-yogur-batido",
-        "en": "lassi (yoghurt beaten)",
-        "es": "lassi (yogur batido)",
-        "hi": "लस्सी",
+        "en": "lassi (yogurt drink)",
+        "es": "lassi (bebida de yogur)",
+        "hi": "लस्सी (दही का पेय)",
         "speaker": "A",
-        "translit": "lassī"
+        "translit": "lassī (dahī kā pey)"
       },
       {
         "concept": "c:comida-y-bebida.alcohol-vino",
         "en": "alcohol / wine",
         "es": "alcohol / vino",
-        "hi": "शराब",
+        "hi": "शराब / वाइन",
         "speaker": "B",
-        "translit": "śarāb"
+        "translit": "śarāb / vāin"
       }
     ],
     "exercises": [
       {
         "items": [
           {
-            "answer": "खाना",
-            "answerTranslit": "khānā",
+            "answer": "भोजन / खाना",
+            "answerTranslit": "bhojan / khānā",
             "concept": "c:comida-y-bebida.comida-comer",
             "optionTranslit": {
-              "कॉफ़ी": "kôfī",
-              "खाना": "khānā",
-              "जूस": "jūs",
-              "शराब": "śarāb"
+              "खाद्य पदार्थ": "khādya padārth",
+              "चाय": "cāy",
+              "भोजन / खाना": "bhojan / khānā",
+              "रात का खाना": "rāt kā khānā"
             },
             "options": [
-              "जूस",
-              "खाना",
-              "शराब",
-              "कॉफ़ी"
+              "भोजन / खाना",
+              "खाद्य पदार्थ",
+              "रात का खाना",
+              "चाय"
             ],
             "prompt": "comida / comer"
           },
           {
-            "answer": "भोजन",
-            "answerTranslit": "bhojan",
+            "answer": "खाद्य पदार्थ",
+            "answerTranslit": "khādya padārth",
             "concept": "c:comida-y-bebida.comida-formal",
             "optionTranslit": {
-              "कॉफ़ी": "kôfī",
-              "खाना": "khānā",
-              "भोजन": "bhojan",
-              "शराब": "śarāb"
+              "कॉफ़ी": "kŏphī",
+              "खाद्य पदार्थ": "khādya padārth",
+              "नाश्ता": "nāśtā",
+              "पानी": "pānī"
             },
             "options": [
-              "कॉफ़ी",
-              "खाना",
-              "भोजन",
-              "शराब"
+              "खाद्य पदार्थ",
+              "नाश्ता",
+              "पानी",
+              "कॉफ़ी"
             ],
             "prompt": "comida (formal)"
           },
@@ -6402,16 +6402,16 @@
             "answerTranslit": "nāśtā",
             "concept": "c:comida-y-bebida.desayuno",
             "optionTranslit": {
-              "कॉफ़ी": "kôfī",
-              "खाना": "khānā",
-              "नाश्ता": "nāśtā",
-              "भोजन": "bhojan"
+              "जूस": "jūs",
+              "दूध": "dūdh",
+              "दोपहर का खाना": "dopahar kā khānā",
+              "नाश्ता": "nāśtā"
             },
             "options": [
-              "भोजन",
               "नाश्ता",
-              "कॉफ़ी",
-              "खाना"
+              "दोपहर का खाना",
+              "दूध",
+              "जूस"
             ],
             "prompt": "desayuno"
           },
@@ -6420,16 +6420,16 @@
             "answerTranslit": "dopahar kā khānā",
             "concept": "c:comida-y-bebida.almuerzo",
             "optionTranslit": {
-              "खाना": "khānā",
+              "चाय": "cāy",
               "दोपहर का खाना": "dopahar kā khānā",
-              "पानी": "pānī",
-              "भोजन": "bhojan"
+              "रात का खाना": "rāt kā khānā",
+              "लस्सी (दही का पेय)": "lassī (dahī kā pey)"
             },
             "options": [
-              "पानी",
               "दोपहर का खाना",
-              "भोजन",
-              "खाना"
+              "रात का खाना",
+              "चाय",
+              "लस्सी (दही का पेय)"
             ],
             "prompt": "almuerzo"
           },
@@ -6438,16 +6438,16 @@
             "answerTranslit": "rāt kā khānā",
             "concept": "c:comida-y-bebida.cena",
             "optionTranslit": {
-              "चाय": "cāy",
-              "नाश्ता": "nāśtā",
+              "कॉफ़ी": "kŏphī",
               "पानी": "pānī",
-              "रात का खाना": "rāt kā khānā"
+              "रात का खाना": "rāt kā khānā",
+              "शराब / वाइन": "śarāb / vāin"
             },
             "options": [
-              "चाय",
+              "रात का खाना",
               "पानी",
-              "नाश्ता",
-              "रात का खाना"
+              "कॉफ़ी",
+              "शराब / वाइन"
             ],
             "prompt": "cena"
           },
@@ -6456,16 +6456,16 @@
             "answerTranslit": "pānī",
             "concept": "c:comida-y-bebida.agua",
             "optionTranslit": {
-              "कॉफ़ी": "kôfī",
+              "जूस": "jūs",
               "दूध": "dūdh",
-              "नाश्ता": "nāśtā",
-              "पानी": "pānī"
+              "पानी": "pānī",
+              "भोजन / खाना": "bhojan / khānā"
             },
             "options": [
               "पानी",
-              "कॉफ़ी",
               "दूध",
-              "नाश्ता"
+              "जूस",
+              "भोजन / खाना"
             ],
             "prompt": "agua"
           },
@@ -6474,16 +6474,16 @@
             "answerTranslit": "dūdh",
             "concept": "c:comida-y-bebida.leche",
             "optionTranslit": {
+              "खाद्य पदार्थ": "khādya padārth",
+              "चाय": "cāy",
               "दूध": "dūdh",
-              "रात का खाना": "rāt kā khānā",
-              "लस्सी": "lassī",
-              "शराब": "śarāb"
+              "लस्सी (दही का पेय)": "lassī (dahī kā pey)"
             },
             "options": [
-              "रात का खाना",
-              "लस्सी",
               "दूध",
-              "शराब"
+              "चाय",
+              "लस्सी (दही का पेय)",
+              "खाद्य पदार्थ"
             ],
             "prompt": "leche"
           },
@@ -6492,18 +6492,90 @@
             "answerTranslit": "cāy",
             "concept": "c:comida-y-bebida.te",
             "optionTranslit": {
-              "कॉफ़ी": "kôfī",
+              "कॉफ़ी": "kŏphī",
               "चाय": "cāy",
-              "दोपहर का खाना": "dopahar kā khānā",
-              "रात का खाना": "rāt kā khānā"
+              "नाश्ता": "nāśtā",
+              "शराब / वाइन": "śarāb / vāin"
             },
             "options": [
-              "रात का खाना",
-              "कॉफ़ी",
               "चाय",
-              "दोपहर का खाना"
+              "कॉफ़ी",
+              "शराब / वाइन",
+              "नाश्ता"
             ],
             "prompt": "té"
+          },
+          {
+            "answer": "कॉफ़ी",
+            "answerTranslit": "kŏphī",
+            "concept": "c:comida-y-bebida.cafe",
+            "optionTranslit": {
+              "कॉफ़ी": "kŏphī",
+              "जूस": "jūs",
+              "दोपहर का खाना": "dopahar kā khānā",
+              "भोजन / खाना": "bhojan / khānā"
+            },
+            "options": [
+              "कॉफ़ी",
+              "जूस",
+              "भोजन / खाना",
+              "दोपहर का खाना"
+            ],
+            "prompt": "café"
+          },
+          {
+            "answer": "जूस",
+            "answerTranslit": "jūs",
+            "concept": "c:comida-y-bebida.zumo-jugo",
+            "optionTranslit": {
+              "खाद्य पदार्थ": "khādya padārth",
+              "जूस": "jūs",
+              "रात का खाना": "rāt kā khānā",
+              "लस्सी (दही का पेय)": "lassī (dahī kā pey)"
+            },
+            "options": [
+              "जूस",
+              "लस्सी (दही का पेय)",
+              "खाद्य पदार्थ",
+              "रात का खाना"
+            ],
+            "prompt": "zumo / jugo"
+          },
+          {
+            "answer": "लस्सी (दही का पेय)",
+            "answerTranslit": "lassī (dahī kā pey)",
+            "concept": "c:comida-y-bebida.lassi-yogur-batido",
+            "optionTranslit": {
+              "नाश्ता": "nāśtā",
+              "पानी": "pānī",
+              "लस्सी (दही का पेय)": "lassī (dahī kā pey)",
+              "शराब / वाइन": "śarāb / vāin"
+            },
+            "options": [
+              "लस्सी (दही का पेय)",
+              "शराब / वाइन",
+              "नाश्ता",
+              "पानी"
+            ],
+            "prompt": "lassi (yogur batido)"
+          },
+          {
+            "answer": "शराब / वाइन",
+            "answerTranslit": "śarāb / vāin",
+            "concept": "c:comida-y-bebida.alcohol-vino",
+            "optionTranslit": {
+              "दूध": "dūdh",
+              "दोपहर का खाना": "dopahar kā khānā",
+              "भोजन / खाना": "bhojan / khānā",
+              "शराब / वाइन": "śarāb / vāin"
+            },
+            "options": [
+              "शराब / वाइन",
+              "भोजन / खाना",
+              "दोपहर का खाना",
+              "दूध"
+            ],
+            "prompt": "alcohol / vino"
           }
         ],
         "title": {
@@ -6514,8 +6586,18 @@
       }
     ],
     "explanation": {
-      "en": "Basic foods and drinks, very useful when shopping or eating out.",
-      "es": "Alimentos y bebidas básicos, muy útiles al comprar o comer fuera de casa."
+      "de": "Lerne wichtige Wörter für Lebensmittel, Getränke und Mahlzeiten und verwende sie in einfachen Alltagssituationen.",
+      "en": "Learn useful words for food, drinks and meals, and use them in simple everyday situations.",
+      "es": "Aprende palabras útiles sobre alimentos, bebidas y comidas, y utilízalas en situaciones cotidianas sencillas.",
+      "fr": "Apprends le vocabulaire des aliments, des boissons et des repas pour l'utiliser dans des situations simples du quotidien.",
+      "gl": "Aprende vocabulario útil sobre alimentos, bebidas e comidas e utilízao en situacións cotiás sinxelas.",
+      "hi": "खाद्य पदार्थों, पेय और भोजन से जुड़े उपयोगी शब्द सीखें और उन्हें रोज़मर्रा की सरल परिस्थितियों में इस्तेमाल करें।",
+      "it": "Impara parole utili su cibi, bevande e pasti e usale in semplici situazioni quotidiane.",
+      "ja": "食べ物、飲み物、食事に関する基本的な語彙を学び、日常の簡単な場面で使います。",
+      "pt": "Aprenda palavras úteis sobre alimentos, bebidas e refeições e use-as em situações simples do dia a dia.",
+      "sw": "Jifunze maneno muhimu kuhusu vyakula, vinywaji na milo, kisha uyatumie katika hali rahisi za kila siku.",
+      "ur": "کھانوں، مشروبات اور کھانے کے اوقات سے متعلق مفید الفاظ سیکھیں اور انہیں روزمرہ کی سادہ صورتِ حال میں استعمال کریں۔",
+      "zh": "学习食物、饮料和餐食的常用词汇，并在简单的日常情境中使用。"
     },
     "generator": "build_lessons",
     "id": "hi-u6-l1",
@@ -6525,13 +6607,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Lebensmittel und Getränke benennen",
+        "Über Mahlzeiten und einfache Vorlieben sprechen"
+      ],
       "en": [
-        "Name food and drinks",
-        "Order in a restaurant"
+        "Name common foods and drinks",
+        "Talk about meals and simple preferences"
       ],
       "es": [
-        "Nombrar alimentos y bebidas",
-        "Pedir en un restaurante"
+        "Nombrar alimentos y bebidas habituales",
+        "Hablar de comidas y preferencias sencillas"
+      ],
+      "fr": [
+        "Nommer des aliments et boissons courants",
+        "Parler des repas et de préférences simples"
+      ],
+      "gl": [
+        "Nomear alimentos e bebidas habituais",
+        "Falar das comidas e de preferencias sinxelas"
+      ],
+      "hi": [
+        "सामान्य खाद्य पदार्थों और पेय के नाम बताना",
+        "भोजन और सरल पसंद के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare cibi e bevande comuni",
+        "Parlare dei pasti e di semplici preferenze"
+      ],
+      "ja": [
+        "身近な食べ物や飲み物の名前を言う",
+        "食事や簡単な好みについて話す"
+      ],
+      "pt": [
+        "Nomear alimentos e bebidas comuns",
+        "Falar sobre refeições e preferências simples"
+      ],
+      "sw": [
+        "Kutaja vyakula na vinywaji vya kawaida",
+        "Kuzungumza kuhusu milo na mapendeleo rahisi"
+      ],
+      "ur": [
+        "عام کھانوں اور مشروبات کے نام بتانا",
+        "کھانوں اور سادہ پسند کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出常见食物和饮料的名称",
+        "谈论餐食和简单的喜好"
       ]
     },
     "tables": [
@@ -6544,13 +6666,13 @@
         "rows": [
           [
             "comida / comer",
-            "food / eat",
-            "खाना"
+            "food / to eat",
+            "भोजन / खाना"
           ],
           [
-            "comida (formal)",
+            "alimento(s)",
             "food (formal)",
-            "भोजन"
+            "खाद्य पदार्थ"
           ],
           [
             "desayuno",
@@ -6589,18 +6711,18 @@
           ],
           [
             "zumo / jugo",
-            "juice / juices",
+            "juice",
             "जूस"
           ],
           [
-            "lassi (yogur batido)",
-            "lassi (yoghurt beaten)",
-            "लस्सी"
+            "lassi (bebida de yogur)",
+            "lassi (yogurt drink)",
+            "लस्सी (दही का पेय)"
           ],
           [
             "alcohol / vino",
             "alcohol / wine",
-            "शराब"
+            "शराब / वाइन"
           ]
         ],
         "title": "es · en · hi",
@@ -6608,8 +6730,18 @@
       }
     ],
     "title": {
+      "de": "Essen und Trinken",
       "en": "Food and drink",
-      "es": "La comida y la bebida"
+      "es": "La comida y la bebida",
+      "fr": "Nourriture et boissons",
+      "gl": "Comida e bebida",
+      "hi": "भोजन और पेय",
+      "it": "Cibo e bevande",
+      "ja": "食べ物と飲み物",
+      "pt": "Comida e bebida",
+      "sw": "Chakula na vinywaji",
+      "ur": "کھانا اور مشروبات",
+      "zh": "食物和饮料"
     },
     "unit": 6
   },
