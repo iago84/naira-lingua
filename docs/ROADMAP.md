@@ -15,7 +15,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 - Práctica de alfabetos con tarjetas guiadas, reconocimiento y escritura.
 - Validadores de corpus, alfabetos y lecciones; auditoría de cobertura de 240 lecciones.
 - Niveles CEFR asignados como estimaciones provisionales: requieren revisión editorial.
-- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 2 de 240 lecciones para los 12 idiomas.
+- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 3 de 240 lecciones para los 12 idiomas.
 - Se han detectado cinco fallos en la suite JavaScript del último CI conocido. Se han aplicado correcciones; la nueva ejecución debe confirmar el resultado.
 - No hay PR abierto en el momento de redactar este documento. No se debe integrar hasta validar CI y revisar la divergencia con `main`.
 
