@@ -308,3 +308,10 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 - [x] Identified missing localized metadata: each lesson contains Spanish/English title, objectives and explanation, leaving ten locale entries missing for each field.
 - [x] Identified missing explicit level metadata in all 240 lessons.
 - [ ] Author static metadata translations for all twelve languages, add explicit levels/prerequisites, and author a balanced exercise mix. Keep uncertain translations in `needs_review`.
+
+
+### CEFR metadata migration — prepared, awaiting execution evidence
+- [x] Added an idempotent migration that assigns topic-based provisional A1/A2/B1 levels to lesson units and marks every estimate `needs_review`.
+- [x] Extended lesson validation to restrict CEFR values and require an explicit review state.
+- [x] Made newly generated lessons include provisional level metadata.
+- [ ] Confirm the branch build-data workflow has applied the migration to all 240 files and regenerated the coverage report. The currently visible report predates this migration; do not claim levels are already present until the generated corpus confirms it.
