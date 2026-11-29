@@ -28,7 +28,7 @@
       "es": "empleo / trabajo",
       "hi": "रोज़गार",
       "speaker": "B",
-      "translit": "naukrī"
+      "translit": "rozgār"
     },
     {
       "concept": "c:trabajo-y-profesiones.profesion-oficio",
@@ -36,7 +36,7 @@
       "es": "profesión / oficio",
       "hi": "पेशा / व्यवसाय",
       "speaker": "A",
-      "translit": "peśā"
+      "translit": "peśā / vyavasāy"
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
@@ -44,7 +44,7 @@
       "es": "negocio / profesión",
       "hi": "व्यापार / काम",
       "speaker": "B",
-      "translit": "vyavsāy"
+      "translit": "vyāpār / kām"
     },
     {
       "concept": "c:trabajo-y-profesiones.empresa-compania",
@@ -123,7 +123,14 @@
             "दफ़्तर",
             "कर्मचारी"
           ],
-          "prompt": "trabajo / labor"
+          "prompt": "trabajo / labor",
+          "answerTranslit": "kām",
+          "optionTranslit": {
+            "काम": "kām",
+            "व्यापार / काम": "vyāpār / kām",
+            "दफ़्तर": "daftar",
+            "कर्मचारी": "karmacārī"
+          }
         },
         {
           "answer": "रोज़गार",
@@ -134,7 +141,14 @@
             "मालिक",
             "सहकर्मी"
           ],
-          "prompt": "empleo / trabajo"
+          "prompt": "empleo / trabajo",
+          "answerTranslit": "rozgār",
+          "optionTranslit": {
+            "रोज़गार": "rozgār",
+            "कंपनी": "kampanī",
+            "मालिक": "mālik",
+            "सहकर्मी": "sahkarmī"
+          }
         },
         {
           "answer": "पेशा / व्यवसाय",
@@ -145,7 +159,14 @@
             "बॉस",
             "टीम"
           ],
-          "prompt": "profesión / oficio"
+          "prompt": "profesión / oficio",
+          "answerTranslit": "peśā / vyavasāy",
+          "optionTranslit": {
+            "पेशा / व्यवसाय": "peśā / vyavasāy",
+            "कार्यालय": "kāryālay",
+            "बॉस": "bôs",
+            "टीम": "ṭīm"
+          }
         },
         {
           "answer": "व्यापार / काम",
@@ -156,7 +177,14 @@
             "कर्मचारी",
             "काम"
           ],
-          "prompt": "negocio / profesión"
+          "prompt": "negocio / profesión",
+          "answerTranslit": "vyāpār / kām",
+          "optionTranslit": {
+            "व्यापार / काम": "vyāpār / kām",
+            "दफ़्तर": "daftar",
+            "कर्मचारी": "karmacārī",
+            "काम": "kām"
+          }
         },
         {
           "answer": "कंपनी",
@@ -167,7 +195,14 @@
             "सहकर्मी",
             "रोज़गार"
           ],
-          "prompt": "empresa / compañía"
+          "prompt": "empresa / compañía",
+          "answerTranslit": "kampanī",
+          "optionTranslit": {
+            "कंपनी": "kampanī",
+            "मालिक": "mālik",
+            "सहकर्मी": "sahkarmī",
+            "रोज़गार": "rozgār"
+          }
         },
         {
           "answer": "कार्यालय",
@@ -178,7 +213,14 @@
             "टीम",
             "पेशा / व्यवसाय"
           ],
-          "prompt": "oficina"
+          "prompt": "oficina",
+          "answerTranslit": "kāryālay",
+          "optionTranslit": {
+            "कार्यालय": "kāryālay",
+            "बॉस": "bôs",
+            "टीम": "ṭīm",
+            "पेशा / व्यवसाय": "peśā / vyavasāy"
+          }
         },
         {
           "answer": "दफ़्तर",
@@ -189,7 +231,14 @@
             "काम",
             "व्यापार / काम"
           ],
-          "prompt": "oficina / despacho"
+          "prompt": "oficina / despacho",
+          "answerTranslit": "daftar",
+          "optionTranslit": {
+            "दफ़्तर": "daftar",
+            "कर्मचारी": "karmacārī",
+            "काम": "kām",
+            "व्यापार / काम": "vyāpār / kām"
+          }
         },
         {
           "answer": "मालिक",
@@ -200,7 +249,14 @@
             "रोज़गार",
             "कंपनी"
           ],
-          "prompt": "dueño / propietario"
+          "prompt": "dueño / propietario",
+          "answerTranslit": "mālik",
+          "optionTranslit": {
+            "मालिक": "mālik",
+            "सहकर्मी": "sahkarmī",
+            "रोज़गार": "rozgār",
+            "कंपनी": "kampanī"
+          }
         },
         {
           "answer": "बॉस",
@@ -211,7 +267,14 @@
             "पेशा / व्यवसाय",
             "कार्यालय"
           ],
-          "prompt": "jefe/a"
+          "prompt": "jefe/a",
+          "answerTranslit": "bôs",
+          "optionTranslit": {
+            "बॉस": "bôs",
+            "टीम": "ṭīm",
+            "पेशा / व्यवसाय": "peśā / vyavasāy",
+            "कार्यालय": "kāryālay"
+          }
         },
         {
           "answer": "कर्मचारी",
@@ -222,7 +285,14 @@
             "व्यापार / काम",
             "दफ़्तर"
           ],
-          "prompt": "empleado/a"
+          "prompt": "empleado/a",
+          "answerTranslit": "karmacārī",
+          "optionTranslit": {
+            "कर्मचारी": "karmacārī",
+            "काम": "kām",
+            "व्यापार / काम": "vyāpār / kām",
+            "दफ़्तर": "daftar"
+          }
         },
         {
           "answer": "सहकर्मी",
@@ -233,7 +303,14 @@
             "कंपनी",
             "मालिक"
           ],
-          "prompt": "colega"
+          "prompt": "colega",
+          "answerTranslit": "sahkarmī",
+          "optionTranslit": {
+            "सहकर्मी": "sahkarmī",
+            "रोज़गार": "rozgār",
+            "कंपनी": "kampanī",
+            "मालिक": "mālik"
+          }
         },
         {
           "answer": "टीम",
@@ -244,7 +321,14 @@
             "कार्यालय",
             "बॉस"
           ],
-          "prompt": "equipo"
+          "prompt": "equipo",
+          "answerTranslit": "ṭīm",
+          "optionTranslit": {
+            "टीम": "ṭīm",
+            "पेशा / व्यवसाय": "peśā / vyavasāy",
+            "कार्यालय": "kāryālay",
+            "बॉस": "bôs"
+          }
         }
       ],
       "title": {
