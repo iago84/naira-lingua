@@ -119,10 +119,10 @@
           "answerTranslit": "lāl",
           "concept": "c:colores.rojo",
           "optionTranslit": {
-            "नारंगी": "nāraṅgī",
+            "हरा": "harā",
             "लाल": "lāl",
             "सफ़ेद": "safed",
-            "हरा": "harā"
+            "नारंगी": "nāraṅgī"
           },
           "options": [
             "हरा",
@@ -137,10 +137,10 @@
           "answerTranslit": "nīlā",
           "concept": "c:colores.azul",
           "optionTranslit": {
-            "गुलाबी": "gulābī",
-            "नारंगी": "nāraṅgī",
+            "सुनहरा": "sunahrā",
             "नीला": "nīlā",
-            "सुनहरा": "sunahrā"
+            "गुलाबी": "gulābī",
+            "नारंगी": "nāraṅgī"
           },
           "options": [
             "सुनहरा",
@@ -156,9 +156,9 @@
           "concept": "c:colores.verde",
           "optionTranslit": {
             "नारंगी": "nāraṅgī",
-            "बैंगनी": "baiṅganī",
             "स्लेटी": "sleṭī",
-            "हरा": "harā"
+            "हरा": "harā",
+            "बैंगनी": "baiṅganī"
           },
           "options": [
             "नारंगी",
@@ -173,10 +173,10 @@
           "answerTranslit": "pīlā",
           "concept": "c:colores.amarillo",
           "optionTranslit": {
-            "पीला": "pīlā",
             "भूरा": "bhūrā",
             "लाल": "lāl",
-            "स्लेटी": "sleṭī"
+            "स्लेटी": "sleṭī",
+            "पीला": "pīlā"
           },
           "options": [
             "भूरा",
@@ -191,10 +191,10 @@
           "answerTranslit": "kālā",
           "concept": "c:colores.negro",
           "optionTranslit": {
-            "काला": "kālā",
-            "नारंगी": "nāraṅgī",
             "नीला": "nīlā",
-            "भूरा": "bhūrā"
+            "काला": "kālā",
+            "भूरा": "bhūrā",
+            "नारंगी": "nāraṅgī"
           },
           "options": [
             "नीला",
@@ -209,10 +209,10 @@
           "answerTranslit": "safed",
           "concept": "c:colores.blanco",
           "optionTranslit": {
+            "स्लेटी": "sleṭī",
             "पीला": "pīlā",
-            "सफ़ेद": "safed",
             "सुनहरा": "sunahrā",
-            "स्लेटी": "sleṭī"
+            "सफ़ेद": "safed"
           },
           "options": [
             "स्लेटी",
@@ -227,9 +227,9 @@
           "answerTranslit": "nāraṅgī",
           "concept": "c:colores.naranja",
           "optionTranslit": {
-            "नारंगी": "nāraṅgī",
-            "भूरा": "bhūrā",
             "सफ़ेद": "safed",
+            "भूरा": "bhūrā",
+            "नारंगी": "nāraṅgī",
             "सुनहरा": "sunahrā"
           },
           "options": [
@@ -245,10 +245,10 @@
           "answerTranslit": "gulābī",
           "concept": "c:colores.rosa",
           "optionTranslit": {
+            "लाल": "lāl",
             "काला": "kālā",
             "गुलाबी": "gulābī",
-            "पीला": "pīlā",
-            "लाल": "lāl"
+            "पीला": "pīlā"
           },
           "options": [
             "लाल",
@@ -257,6 +257,78 @@
             "पीला"
           ],
           "prompt": "rosa"
+        },
+        {
+          "concept": "c:colores.morado-violeta",
+          "prompt": "morado / violeta",
+          "answer": "बैंगनी",
+          "options": [
+            "बैंगनी",
+            "नीला",
+            "लाल",
+            "हरा"
+          ],
+          "answerTranslit": "baiṅganī",
+          "optionTranslit": {
+            "बैंगनी": "baiṅganī",
+            "नीला": "nīlā",
+            "लाल": "lāl",
+            "हरा": "harā"
+          }
+        },
+        {
+          "concept": "c:colores.marron",
+          "prompt": "marrón",
+          "answer": "भूरा",
+          "options": [
+            "भूरा",
+            "काला",
+            "सफ़ेद",
+            "नारंगी"
+          ],
+          "answerTranslit": "bhūrā",
+          "optionTranslit": {
+            "भूरा": "bhūrā",
+            "काला": "kālā",
+            "सफ़ेद": "safed",
+            "नारंगी": "nāraṅgī"
+          }
+        },
+        {
+          "concept": "c:colores.gris",
+          "prompt": "gris",
+          "answer": "स्लेटी",
+          "options": [
+            "स्लेटी",
+            "पीला",
+            "गुलाबी",
+            "काला"
+          ],
+          "answerTranslit": "sleṭī",
+          "optionTranslit": {
+            "स्लेटी": "sleṭī",
+            "पीला": "pīlā",
+            "गुलाबी": "gulābī",
+            "काला": "kālā"
+          }
+        },
+        {
+          "concept": "c:colores.dorado",
+          "prompt": "dorado",
+          "answer": "सुनहरा",
+          "options": [
+            "सुनहरा",
+            "हरा",
+            "बैंगनी",
+            "सफ़ेद"
+          ],
+          "answerTranslit": "sunahrā",
+          "optionTranslit": {
+            "सुनहरा": "sunahrā",
+            "हरा": "harā",
+            "बैंगनी": "baiṅganī",
+            "सफ़ेद": "safed"
+          }
         }
       ],
       "title": {
