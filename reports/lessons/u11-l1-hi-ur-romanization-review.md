@@ -24,6 +24,8 @@ Se normalizaron las transliteraciones de los doce términos en ambos idiomas y s
 
 Se mantuvieron las formas escritas nativas y las traducciones de vocabulario. No se modificó el contenido de los conceptos ni sus identificadores.
 
+Además, se detectó que las flashcards japonesas y chinas no tenían mapas `answerTranslit` y `optionTranslit`. Se generaron a partir de las transliteraciones ya presentes en el diálogo, completando la pronunciación de la respuesta correcta y de las cuatro opciones en ambos idiomas.
+
 ## Validación
 
 - Los dos JSON parsean correctamente.
