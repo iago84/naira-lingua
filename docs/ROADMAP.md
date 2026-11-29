@@ -35,7 +35,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 ### Fase 1 — Localización estática de las 240 lecciones
 **Prioridad:** P0 · **Salida:** metadatos completos y contenido pedagógico localizado.
 
-- [ ] Completar `title`, `objectives` y `explanation` para las 238 lecciones restantes en los 12 idiomas.
+- [ ] Completar `title`, `objectives` y `explanation` para las 237 lecciones restantes en los 12 idiomas.
 - [ ] Localizar también diálogos, tablas, instrucciones, feedback y opciones de ejercicios.
 - [ ] Comprobar que no queden claves ausentes ni textos de idioma equivocado.
 - [ ] Registrar cada lote, idiomas cubiertos, archivos y estado editorial.
