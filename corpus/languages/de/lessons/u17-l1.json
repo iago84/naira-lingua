@@ -23,37 +23,37 @@
     },
     {
       "concept": "c:educacion-y-aprendizaje.escuela",
-      "de": "Schuljahr",
+      "de": "Schule",
       "en": "school",
       "es": "escuela",
       "speaker": "B"
     },
     {
       "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
-      "de": "Klasse/Klasse",
+      "de": "Klasse / Klassenraum",
       "en": "class / classroom",
-      "es": "clase / aula / grado",
+      "es": "clase / aula",
       "speaker": "A"
     },
     {
       "concept": "c:educacion-y-aprendizaje.leccion",
-      "de": "Unterricht",
+      "de": "Lektion",
       "en": "lesson",
       "es": "lección",
       "speaker": "B"
     },
     {
       "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
-      "de": "Lehrplan/Kurs",
+      "de": "Lehrplan / Kurs",
       "en": "curriculum / course",
       "es": "plan de estudios / curso",
       "speaker": "A"
     },
     {
       "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
-      "de": "Thema / Themenbereich",
+      "de": "Fach / Thema",
       "en": "subject / topic",
-      "es": "materia / tema / asunto",
+      "es": "asignatura / tema",
       "speaker": "B"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "concept": "c:educacion-y-aprendizaje.ciencia",
-      "de": "Wissenschaft",
+      "de": "Naturwissenschaften",
       "en": "science",
       "es": "ciencia",
       "speaker": "B"
@@ -93,8 +93,8 @@
     },
     {
       "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-      "de": "Sprache/Sprache",
-      "en": "language / tongue",
+      "de": "Sprache",
+      "en": "language",
       "es": "idioma / lengua",
       "speaker": "B"
     }
@@ -106,89 +106,133 @@
           "answer": "Bildung",
           "concept": "c:educacion-y-aprendizaje.educacion",
           "options": [
-            "Thema / Themenbereich",
-            "Lehrplan/Kurs",
-            "Sprache/Sprache",
-            "Bildung"
+            "Bildung",
+            "Lektion",
+            "Mathematik",
+            "Geografie"
           ],
           "prompt": "educación"
         },
         {
-          "answer": "Schuljahr",
+          "answer": "Schule",
           "concept": "c:educacion-y-aprendizaje.escuela",
           "options": [
-            "Thema / Themenbereich",
-            "Geografie",
-            "Mathematik",
-            "Schuljahr"
+            "Schule",
+            "Lehrplan / Kurs",
+            "Naturwissenschaften",
+            "Literatur"
           ],
           "prompt": "escuela"
         },
         {
-          "answer": "Klasse/Klasse",
+          "answer": "Klasse / Klassenraum",
           "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
           "options": [
-            "Thema / Themenbereich",
-            "Geografie",
+            "Klasse / Klassenraum",
+            "Fach / Thema",
             "Geschichte",
-            "Klasse/Klasse"
+            "Sprache"
           ],
-          "prompt": "clase / aula / grado"
+          "prompt": "clase / aula"
         },
         {
-          "answer": "Unterricht",
+          "answer": "Lektion",
           "concept": "c:educacion-y-aprendizaje.leccion",
           "options": [
-            "Geschichte",
-            "Sprache/Sprache",
-            "Thema / Themenbereich",
-            "Unterricht"
+            "Lektion",
+            "Mathematik",
+            "Geografie",
+            "Bildung"
           ],
           "prompt": "lección"
         },
         {
-          "answer": "Lehrplan/Kurs",
+          "answer": "Lehrplan / Kurs",
           "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
           "options": [
-            "Schuljahr",
-            "Geografie",
-            "Mathematik",
-            "Lehrplan/Kurs"
+            "Lehrplan / Kurs",
+            "Naturwissenschaften",
+            "Literatur",
+            "Schule"
           ],
           "prompt": "plan de estudios / curso"
         },
         {
-          "answer": "Thema / Themenbereich",
+          "answer": "Fach / Thema",
           "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
           "options": [
-            "Thema / Themenbereich",
-            "Schuljahr",
-            "Geografie",
-            "Literatur"
+            "Fach / Thema",
+            "Geschichte",
+            "Sprache",
+            "Klasse / Klassenraum"
           ],
-          "prompt": "materia / tema / asunto"
+          "prompt": "asignatura / tema"
         },
         {
           "answer": "Mathematik",
           "concept": "c:educacion-y-aprendizaje.matematicas",
           "options": [
-            "Sprache/Sprache",
-            "Geografie",
             "Mathematik",
-            "Schuljahr"
+            "Geografie",
+            "Bildung",
+            "Lektion"
           ],
           "prompt": "matemáticas"
         },
         {
-          "answer": "Wissenschaft",
+          "answer": "Naturwissenschaften",
           "concept": "c:educacion-y-aprendizaje.ciencia",
           "options": [
-            "Bildung",
-            "Mathematik",
-            "Sprache/Sprache",
-            "Wissenschaft"
+            "Naturwissenschaften",
+            "Literatur",
+            "Schule",
+            "Lehrplan / Kurs"
           ],
           "prompt": "ciencia"
+        },
+        {
+          "answer": "Geschichte",
+          "concept": "c:educacion-y-aprendizaje.historia",
+          "options": [
+            "Geschichte",
+            "Sprache",
+            "Klasse / Klassenraum",
+            "Fach / Thema"
+          ],
+          "prompt": "historia"
+        },
+        {
+          "answer": "Geografie",
+          "concept": "c:educacion-y-aprendizaje.geografia",
+          "options": [
+            "Geografie",
+            "Bildung",
+            "Lektion",
+            "Mathematik"
+          ],
+          "prompt": "geografía"
+        },
+        {
+          "answer": "Literatur",
+          "concept": "c:educacion-y-aprendizaje.literatura",
+          "options": [
+            "Literatur",
+            "Schule",
+            "Lehrplan / Kurs",
+            "Naturwissenschaften"
+          ],
+          "prompt": "literatura"
+        },
+        {
+          "answer": "Sprache",
+          "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+          "options": [
+            "Sprache",
+            "Klasse / Klassenraum",
+            "Fach / Thema",
+            "Geschichte"
+          ],
+          "prompt": "idioma / lengua"
         }
       ],
       "title": {
@@ -199,8 +243,9 @@
     }
   ],
   "explanation": {
-    "en": "Words from school and learning.",
-    "es": "Palabras de la escuela y del aprendizaje."
+    "en": "Words for school, lessons, subjects and learning.",
+    "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+    "de": "Wörter rund um Schule, Unterricht und Lernen."
   },
   "generator": "build_lessons",
   "id": "de-u17-l1",
@@ -211,12 +256,16 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Talk about studies",
-      "Name school and its objects"
+      "Talk about education and studies",
+      "Name school subjects and places"
     ],
     "es": [
-      "Hablar de estudios",
-      "Nombrar la escuela y sus objetos"
+      "Hablar de educación y estudios",
+      "Nombrar asignaturas y espacios escolares"
+    ],
+    "de": [
+      "Über das Lernen und die Ausbildung sprechen",
+      "Schule und Unterrichtsfächer benennen"
     ]
   },
   "tables": [
@@ -235,27 +284,27 @@
         [
           "escuela",
           "school",
-          "Schuljahr"
+          "Schule"
         ],
         [
-          "clase / aula / grado",
+          "clase / aula",
           "class / classroom",
-          "Klasse/Klasse"
+          "Klasse / Klassenraum"
         ],
         [
           "lección",
           "lesson",
-          "Unterricht"
+          "Lektion"
         ],
         [
           "plan de estudios / curso",
           "curriculum / course",
-          "Lehrplan/Kurs"
+          "Lehrplan / Kurs"
         ],
         [
-          "materia / tema / asunto",
+          "asignatura / tema",
           "subject / topic",
-          "Thema / Themenbereich"
+          "Fach / Thema"
         ],
         [
           "matemáticas",
@@ -265,7 +314,7 @@
         [
           "ciencia",
           "science",
-          "Wissenschaft"
+          "Naturwissenschaften"
         ],
         [
           "historia",
@@ -284,8 +333,8 @@
         ],
         [
           "idioma / lengua",
-          "language / tongue",
-          "Sprache/Sprache"
+          "language",
+          "Sprache"
         ]
       ],
       "title": "es · en · de",
@@ -294,7 +343,8 @@
   ],
   "title": {
     "en": "Education and learning",
-    "es": "La educación y el aprendizaje"
+    "es": "La educación y el aprendizaje",
+    "de": "Bildung und Lernen"
   },
   "unit": 17
 }
