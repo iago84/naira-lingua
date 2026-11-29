@@ -39,6 +39,7 @@ export function buildPair(concepts, srcTerms, tgtTerms) {
       tgtTranslit: translitOf(target),
       srcIpa: source.ipa || "",
       tgtIpa: target.ipa || "",
+      contentVersion: JSON.stringify([source.term, target.term, source.translit || "", target.translit || "", source.ipa || "", target.ipa || ""]),
     });
   }
   return out;
