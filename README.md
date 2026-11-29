@@ -33,6 +33,7 @@ Abre `http://localhost:8080/`.
 node --test js/tests/*.test.js
 python -m pytest tests -q
 python -m tools.check_all .
+python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
 ```
 
 ## Publicar en GitHub Pages
