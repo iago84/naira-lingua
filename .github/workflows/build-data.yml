@@ -42,6 +42,8 @@ jobs:
             echo "Intento $attempt/5: sincronizar, validar y compilar"
             git fetch origin "$GITHUB_REF_NAME"
             git rebase "origin/$GITHUB_REF_NAME"
+            python -m tools.propagate_lesson_metadata .
+            python -m tools.propagate_lesson_metadata --check --units 11,12,13,14,15 .
             python -m tools.apply_lesson_levels .
             python -m tools.check_all .
             python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
