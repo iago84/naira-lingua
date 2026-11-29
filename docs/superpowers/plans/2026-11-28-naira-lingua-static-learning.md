@@ -291,3 +291,11 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 - [ ] Verify language-pair lesson direction, answer normalization, SRS migration and progress restoration in a browser.
 - [ ] Perform responsive, keyboard, screen-reader, RTL, TTS and offline/PWA smoke tests.
 - [ ] Resolve the four-commit divergence from `main` only after reviewing the exact merge base and conflicts. No force-push, merge to `main` or deployment is authorized by this implementation task.
+
+
+### Additional static-only and curriculum audit work — 2026-11-29
+- [x] Removed the optional Argos translation engine from the lesson generator, retired its module and tests, and added a regression test preventing external translation flags from returning.
+- [x] Added `tools/audit_lessons.py` to report per-language localized metadata gaps, missing objectives/explanations, absent exercises/levels, dialogue/table coverage and exercise type counts.
+- [x] Added tests for the lesson coverage audit and included its summary in CI logs.
+- [x] Configured the data workflow to generate `reports/lessons/coverage.md` alongside the compiled data.
+- [ ] Use the generated report to author and review localized static metadata for all 12 languages; do not bulk-regenerate existing lessons because that could overwrite hand-authored exercise content.
