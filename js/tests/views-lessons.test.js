@@ -117,3 +117,23 @@ test("renderLesson admite escritura, escucha, asociación y ordenación", () => 
   assert.match(html, /data-exercise-type="ordering"/);
   assert.match(html, /data-order-check/);
 });
+
+
+test("renderLesson matches NFC-equivalent text but preserves tone distinctions", () => {
+  const lesson = {
+    ...LESSON,
+    exercises: [{
+      type: "choice",
+      title: { es: "Unicode" },
+      items: [{
+        prompt: "Elige la forma",
+        answer: "Cafe\u0301",
+        options: ["Café", "mā", "ma"],
+      }],
+    }],
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /data-correct="true" data-option-label="Café"/);
+  assert.match(html, /data-correct="false" data-option-label="mā"/);
+  assert.match(html, /data-correct="false" data-option-label="ma"/);
+});
