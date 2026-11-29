@@ -89,3 +89,16 @@ El build genera también `data/multilingual-content.json`, un único paquete con
 La aplicación puede cargarlo con `createDataSource().loadMultilingualContent()`.
 Se conservan los JSON por idioma para compatibilidad. Esquema:
 [schemas/multilingual-content.schema.json](schemas/multilingual-content.schema.json).
+
+
+## Niveles curriculares provisionales
+
+La migración de niveles CEFR es explícita e idempotente. Ejecuta:
+
+```bash
+python -m tools.apply_lesson_levels .
+python -m tools.check_all .
+python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
+```
+
+Los niveles se marcan `needs_review` porque son estimaciones editoriales por temática, no certificaciones CEFR. El script preserva niveles ya existentes.
