@@ -16,11 +16,11 @@
   "dialogue": [
     {
       "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-      "en": "shopping / going for purchases",
+      "en": "shopping",
       "es": "compras / ir de compras",
       "speaker": "A",
       "translit": "kharīdārī",
-      "ur": "کھریداری"
+      "ur": "خریداری"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tienda",
@@ -28,7 +28,7 @@
       "es": "tienda",
       "speaker": "B",
       "translit": "dukān",
-      "ur": "دُکان — tienda"
+      "ur": "دکان"
     },
     {
       "concept": "c:viajes-compras-y-servicios.mercado",
@@ -36,7 +36,7 @@
       "es": "mercado",
       "speaker": "A",
       "translit": "baazaar",
-      "ur": "بازار — mercado"
+      "ur": "بازار"
     },
     {
       "concept": "c:viajes-compras-y-servicios.supermercado",
@@ -44,7 +44,7 @@
       "es": "supermercado",
       "speaker": "B",
       "translit": "suparmārkeṭ",
-      "ur": "سُپرمارکےٹ — supermercado"
+      "ur": "سپرمارکیٹ"
     },
     {
       "concept": "c:viajes-compras-y-servicios.centro-comercial",
@@ -52,15 +52,15 @@
       "es": "centro comercial",
       "speaker": "A",
       "translit": "môl",
-      "ur": "مال — centro comercial"
+      "ur": "شاپنگ سینٹر"
     },
     {
       "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-      "en": "seller / tenderer",
+      "en": "seller / shop assistant",
       "es": "vendedor / tendero",
       "speaker": "B",
       "translit": "dukāndār",
-      "ur": "دُکاندار"
+      "ur": "فروخت کنندہ / دکاندار"
     },
     {
       "concept": "c:viajes-compras-y-servicios.cliente-comprador",
@@ -68,7 +68,7 @@
       "es": "cliente / comprador",
       "speaker": "A",
       "translit": "grāhak",
-      "ur": "گراہک"
+      "ur": "گاہک / خریدار"
     },
     {
       "concept": "c:viajes-compras-y-servicios.precio",
@@ -76,7 +76,7 @@
       "es": "precio",
       "speaker": "B",
       "translit": "kīmat",
-      "ur": "کیمت"
+      "ur": "قیمت"
     },
     {
       "concept": "c:viajes-compras-y-servicios.dinero",
@@ -84,7 +84,7 @@
       "es": "dinero",
       "speaker": "A",
       "translit": "paisa / raqam",
-      "ur": "پیسہ / رقم"
+      "ur": "پیسہ"
     },
     {
       "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
@@ -92,15 +92,15 @@
       "es": "rupia india (INR)",
       "speaker": "B",
       "translit": "rupayā",
-      "ur": "رُپیا"
+      "ur": "بھارتی روپیہ (INR)"
     },
     {
       "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-      "en": "cash / money in the form of",
+      "en": "cash",
       "es": "efectivo / dinero en efectivo",
       "speaker": "A",
       "translit": "nakad",
-      "ur": "نکد"
+      "ur": "نقد رقم"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tarjeta",
@@ -115,153 +115,142 @@
     {
       "items": [
         {
-          "answer": "کھریداری",
-          "answerTranslit": "kharīdārī",
+          "answer": "خریداری",
           "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-          "optionTranslit": {
-            "سُپرمارکےٹ — supermercado": "suparmārkeṭ",
-            "مال — centro comercial": "môl",
-            "کھریداری": "kharīdārī",
-            "گراہک": "grāhak"
-          },
           "options": [
-            "سُپرمارکےٹ — supermercado",
-            "گراہک",
-            "کھریداری",
-            "مال — centro comercial"
+            "خریداری",
+            "سپرمارکیٹ",
+            "گاہک / خریدار",
+            "بھارتی روپیہ (INR)"
           ],
           "prompt": "compras / ir de compras"
         },
         {
-          "answer": "دُکان — tienda",
-          "answerTranslit": "dukān",
+          "answer": "دکان",
           "concept": "c:viajes-compras-y-servicios.tienda",
-          "optionTranslit": {
-            "دُکان — tienda": "dukān",
-            "دُکاندار": "dukāndār",
-            "نکد": "nakad",
-            "کارڈ": "kārḍ"
-          },
           "options": [
-            "دُکاندار",
-            "دُکان — tienda",
-            "کارڈ",
-            "نکد"
+            "دکان",
+            "شاپنگ سینٹر",
+            "قیمت",
+            "نقد رقم"
           ],
           "prompt": "tienda"
         },
         {
-          "answer": "بازار — mercado",
-          "answerTranslit": "baazaar",
+          "answer": "بازار",
           "concept": "c:viajes-compras-y-servicios.mercado",
-          "optionTranslit": {
-            "بازار — mercado": "baazaar",
-            "دُکان — tienda": "dukān",
-            "رُپیا": "rupayā",
-            "کارڈ": "kārḍ"
-          },
           "options": [
-            "رُپیا",
-            "دُکان — tienda",
-            "بازار — mercado",
+            "بازار",
+            "فروخت کنندہ / دکاندار",
+            "پیسہ",
             "کارڈ"
           ],
           "prompt": "mercado"
         },
         {
-          "answer": "سُپرمارکےٹ — supermercado",
-          "answerTranslit": "suparmārkeṭ",
+          "answer": "سپرمارکیٹ",
           "concept": "c:viajes-compras-y-servicios.supermercado",
-          "optionTranslit": {
-            "دُکان — tienda": "dukān",
-            "رُپیا": "rupayā",
-            "سُپرمارکےٹ — supermercado": "suparmārkeṭ",
-            "کیمت": "kīmat"
-          },
           "options": [
-            "رُپیا",
-            "کیمت",
-            "دُکان — tienda",
-            "سُپرمارکےٹ — supermercado"
+            "سپرمارکیٹ",
+            "گاہک / خریدار",
+            "بھارتی روپیہ (INR)",
+            "خریداری"
           ],
           "prompt": "supermercado"
         },
         {
-          "answer": "مال — centro comercial",
-          "answerTranslit": "môl",
+          "answer": "شاپنگ سینٹر",
           "concept": "c:viajes-compras-y-servicios.centro-comercial",
-          "optionTranslit": {
-            "بازار — mercado": "baazaar",
-            "دُکاندار": "dukāndār",
-            "سُپرمارکےٹ — supermercado": "suparmārkeṭ",
-            "مال — centro comercial": "môl"
-          },
           "options": [
-            "سُپرمارکےٹ — supermercado",
-            "دُکاندار",
-            "مال — centro comercial",
-            "بازار — mercado"
+            "شاپنگ سینٹر",
+            "قیمت",
+            "نقد رقم",
+            "دکان"
           ],
           "prompt": "centro comercial"
         },
         {
-          "answer": "دُکاندار",
-          "answerTranslit": "dukāndār",
+          "answer": "فروخت کنندہ / دکاندار",
           "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-          "optionTranslit": {
-            "دُکاندار": "dukāndār",
-            "رُپیا": "rupayā",
-            "سُپرمارکےٹ — supermercado": "suparmārkeṭ",
-            "کھریداری": "kharīdārī"
-          },
           "options": [
-            "کھریداری",
-            "رُپیا",
-            "دُکاندار",
-            "سُپرمارکےٹ — supermercado"
+            "فروخت کنندہ / دکاندار",
+            "پیسہ",
+            "کارڈ",
+            "بازار"
           ],
           "prompt": "vendedor / tendero"
         },
         {
-          "answer": "گراہک",
-          "answerTranslit": "grāhak",
+          "answer": "گاہک / خریدار",
           "concept": "c:viajes-compras-y-servicios.cliente-comprador",
-          "optionTranslit": {
-            "نکد": "nakad",
-            "کھریداری": "kharīdārī",
-            "کیمت": "kīmat",
-            "گراہک": "grāhak"
-          },
           "options": [
-            "کھریداری",
-            "کیمت",
-            "نکد",
-            "گراہک"
+            "گاہک / خریدار",
+            "بھارتی روپیہ (INR)",
+            "خریداری",
+            "سپرمارکیٹ"
           ],
           "prompt": "cliente / comprador"
         },
         {
-          "answer": "کیمت",
-          "answerTranslit": "kīmat",
+          "answer": "قیمت",
           "concept": "c:viajes-compras-y-servicios.precio",
-          "optionTranslit": {
-            "نکد": "nakad",
-            "پیسہ / رقم": "paisa / raqam",
-            "کھریداری": "kharīdārī",
-            "کیمت": "kīmat"
-          },
           "options": [
-            "پیسہ / رقم",
-            "نکد",
-            "کھریداری",
-            "کیمت"
+            "قیمت",
+            "نقد رقم",
+            "دکان",
+            "شاپنگ سینٹر"
           ],
           "prompt": "precio"
+        },
+        {
+          "answer": "پیسہ",
+          "concept": "c:viajes-compras-y-servicios.dinero",
+          "options": [
+            "پیسہ",
+            "کارڈ",
+            "بازار",
+            "فروخت کنندہ / دکاندار"
+          ],
+          "prompt": "dinero"
+        },
+        {
+          "answer": "بھارتی روپیہ (INR)",
+          "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+          "options": [
+            "بھارتی روپیہ (INR)",
+            "خریداری",
+            "سپرمارکیٹ",
+            "گاہک / خریدار"
+          ],
+          "prompt": "rupia india (INR)"
+        },
+        {
+          "answer": "نقد رقم",
+          "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+          "options": [
+            "نقد رقم",
+            "دکان",
+            "شاپنگ سینٹر",
+            "قیمت"
+          ],
+          "prompt": "efectivo / dinero en efectivo"
+        },
+        {
+          "answer": "کارڈ",
+          "concept": "c:viajes-compras-y-servicios.tarjeta",
+          "options": [
+            "کارڈ",
+            "بازار",
+            "فروخت کنندہ / دکاندار",
+            "پیسہ"
+          ],
+          "prompt": "tarjeta"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ur": "درست لفظ منتخب کریں"
       },
       "type": "choice"
     }
@@ -302,58 +291,58 @@
       "rows": [
         [
           "compras / ir de compras",
-          "shopping / going for purchases",
-          "کھریداری"
+          "shopping",
+          "خریداری"
         ],
         [
           "tienda",
           "shop",
-          "دُکان — tienda"
+          "دکان"
         ],
         [
           "mercado",
           "market",
-          "بازار — mercado"
+          "بازار"
         ],
         [
           "supermercado",
           "supermarket",
-          "سُپرمارکےٹ — supermercado"
+          "سپرمارکیٹ"
         ],
         [
           "centro comercial",
           "shopping centre",
-          "مال — centro comercial"
+          "شاپنگ سینٹر"
         ],
         [
           "vendedor / tendero",
-          "seller / tenderer",
-          "دُکاندار"
+          "seller / shop assistant",
+          "فروخت کنندہ / دکاندار"
         ],
         [
           "cliente / comprador",
           "customer / buyer",
-          "گراہک"
+          "گاہک / خریدار"
         ],
         [
           "precio",
           "price",
-          "کیمت"
+          "قیمت"
         ],
         [
           "dinero",
           "money",
-          "پیسہ / رقم"
+          "پیسہ"
         ],
         [
           "rupia india (INR)",
           "Indian rupee (INR)",
-          "رُپیا"
+          "بھارتی روپیہ (INR)"
         ],
         [
           "efectivo / dinero en efectivo",
-          "cash / money in the form of",
-          "نکد"
+          "cash",
+          "نقد رقم"
         ],
         [
           "tarjeta",
