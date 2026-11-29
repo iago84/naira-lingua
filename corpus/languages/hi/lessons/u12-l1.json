@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:trabajo-y-profesiones.trabajo-labor",
-      "en": "work /",
+      "en": "work",
       "es": "trabajo / labor",
       "hi": "काम",
       "speaker": "A",
@@ -26,7 +26,7 @@
       "concept": "c:trabajo-y-profesiones.empleo-trabajo",
       "en": "employment / work",
       "es": "empleo / trabajo",
-      "hi": "नौकरी",
+      "hi": "रोज़गार",
       "speaker": "B",
       "translit": "naukrī"
     },
@@ -34,15 +34,15 @@
       "concept": "c:trabajo-y-profesiones.profesion-oficio",
       "en": "profession / trade",
       "es": "profesión / oficio",
-      "hi": "पेशा",
+      "hi": "पेशा / व्यवसाय",
       "speaker": "A",
       "translit": "peśā"
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
-      "en": "business / profession",
+      "en": "business / occupation",
       "es": "negocio / profesión",
-      "hi": "व्यवसाय",
+      "hi": "व्यापार / काम",
       "speaker": "B",
       "translit": "vyavsāy"
     },
@@ -64,7 +64,7 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina-despacho",
-      "en": "office /",
+      "en": "office / study",
       "es": "oficina / despacho",
       "hi": "दफ़्तर",
       "speaker": "A",
@@ -80,7 +80,7 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.jefe-a",
-      "en": "Chief",
+      "en": "boss",
       "es": "jefe/a",
       "hi": "बॉस",
       "speaker": "A",
@@ -96,7 +96,7 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.colega",
-      "en": "- I'm sorry, buddy.",
+      "en": "colleague",
       "es": "colega",
       "hi": "सहकर्मी",
       "speaker": "A",
@@ -104,7 +104,7 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.equipo",
-      "en": "equipment",
+      "en": "team",
       "es": "equipo",
       "hi": "टीम",
       "speaker": "B",
@@ -116,159 +116,149 @@
       "items": [
         {
           "answer": "काम",
-          "answerTranslit": "kām",
           "concept": "c:trabajo-y-profesiones.trabajo-labor",
-          "optionTranslit": {
-            "कर्मचारी": "karmacārī",
-            "काम": "kām",
-            "टीम": "ṭīm",
-            "दफ़्तर": "daftar"
-          },
           "options": [
-            "दफ़्तर",
-            "कर्मचारी",
             "काम",
-            "टीम"
+            "व्यापार / काम",
+            "दफ़्तर",
+            "कर्मचारी"
           ],
           "prompt": "trabajo / labor"
         },
         {
-          "answer": "नौकरी",
-          "answerTranslit": "naukrī",
+          "answer": "रोज़गार",
           "concept": "c:trabajo-y-profesiones.empleo-trabajo",
-          "optionTranslit": {
-            "कंपनी": "kampanī",
-            "कर्मचारी": "karmacārī",
-            "कार्यालय": "kāryālay",
-            "नौकरी": "naukrī"
-          },
           "options": [
-            "नौकरी",
-            "कर्मचारी",
-            "कार्यालय",
-            "कंपनी"
+            "रोज़गार",
+            "कंपनी",
+            "मालिक",
+            "सहकर्मी"
           ],
           "prompt": "empleo / trabajo"
         },
         {
-          "answer": "पेशा",
-          "answerTranslit": "peśā",
+          "answer": "पेशा / व्यवसाय",
           "concept": "c:trabajo-y-profesiones.profesion-oficio",
-          "optionTranslit": {
-            "कर्मचारी": "karmacārī",
-            "काम": "kām",
-            "कार्यालय": "kāryālay",
-            "पेशा": "peśā"
-          },
           "options": [
-            "पेशा",
-            "काम",
+            "पेशा / व्यवसाय",
             "कार्यालय",
-            "कर्मचारी"
+            "बॉस",
+            "टीम"
           ],
           "prompt": "profesión / oficio"
         },
         {
-          "answer": "व्यवसाय",
-          "answerTranslit": "vyavsāy",
+          "answer": "व्यापार / काम",
           "concept": "c:trabajo-y-profesiones.negocio-profesion",
-          "optionTranslit": {
-            "कर्मचारी": "karmacārī",
-            "काम": "kām",
-            "बॉस": "bôs",
-            "व्यवसाय": "vyavsāy"
-          },
           "options": [
-            "काम",
-            "बॉस",
+            "व्यापार / काम",
+            "दफ़्तर",
             "कर्मचारी",
-            "व्यवसाय"
+            "काम"
           ],
           "prompt": "negocio / profesión"
         },
         {
           "answer": "कंपनी",
-          "answerTranslit": "kampanī",
           "concept": "c:trabajo-y-profesiones.empresa-compania",
-          "optionTranslit": {
-            "कंपनी": "kampanī",
-            "काम": "kām",
-            "मालिक": "mālik",
-            "व्यवसाय": "vyavsāy"
-          },
           "options": [
             "कंपनी",
-            "व्यवसाय",
             "मालिक",
-            "काम"
+            "सहकर्मी",
+            "रोज़गार"
           ],
           "prompt": "empresa / compañía"
         },
         {
           "answer": "कार्यालय",
-          "answerTranslit": "kāryālay",
           "concept": "c:trabajo-y-profesiones.oficina",
-          "optionTranslit": {
-            "कार्यालय": "kāryālay",
-            "टीम": "ṭīm",
-            "दफ़्तर": "daftar",
-            "मालिक": "mālik"
-          },
           "options": [
-            "मालिक",
             "कार्यालय",
+            "बॉस",
             "टीम",
-            "दफ़्तर"
+            "पेशा / व्यवसाय"
           ],
           "prompt": "oficina"
         },
         {
           "answer": "दफ़्तर",
-          "answerTranslit": "daftar",
           "concept": "c:trabajo-y-profesiones.oficina-despacho",
-          "optionTranslit": {
-            "काम": "kām",
-            "कार्यालय": "kāryālay",
-            "दफ़्तर": "daftar",
-            "नौकरी": "naukrī"
-          },
           "options": [
-            "नौकरी",
             "दफ़्तर",
+            "कर्मचारी",
             "काम",
-            "कार्यालय"
+            "व्यापार / काम"
           ],
           "prompt": "oficina / despacho"
         },
         {
           "answer": "मालिक",
-          "answerTranslit": "mālik",
           "concept": "c:trabajo-y-profesiones.dueno-propietario",
-          "optionTranslit": {
-            "कर्मचारी": "karmacārī",
-            "कार्यालय": "kāryālay",
-            "पेशा": "peśā",
-            "मालिक": "mālik"
-          },
           "options": [
-            "पेशा",
-            "कार्यालय",
             "मालिक",
-            "कर्मचारी"
+            "सहकर्मी",
+            "रोज़गार",
+            "कंपनी"
           ],
           "prompt": "dueño / propietario"
+        },
+        {
+          "answer": "बॉस",
+          "concept": "c:trabajo-y-profesiones.jefe-a",
+          "options": [
+            "बॉस",
+            "टीम",
+            "पेशा / व्यवसाय",
+            "कार्यालय"
+          ],
+          "prompt": "jefe/a"
+        },
+        {
+          "answer": "कर्मचारी",
+          "concept": "c:trabajo-y-profesiones.empleado-a",
+          "options": [
+            "कर्मचारी",
+            "काम",
+            "व्यापार / काम",
+            "दफ़्तर"
+          ],
+          "prompt": "empleado/a"
+        },
+        {
+          "answer": "सहकर्मी",
+          "concept": "c:trabajo-y-profesiones.colega",
+          "options": [
+            "सहकर्मी",
+            "रोज़गार",
+            "कंपनी",
+            "मालिक"
+          ],
+          "prompt": "colega"
+        },
+        {
+          "answer": "टीम",
+          "concept": "c:trabajo-y-profesiones.equipo",
+          "options": [
+            "टीम",
+            "पेशा / व्यवसाय",
+            "कार्यालय",
+            "बॉस"
+          ],
+          "prompt": "equipo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "hi": "सही शब्द चुनें"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Professions and words from the world of work.",
-    "es": "Profesiones y palabras del mundo laboral."
+    "es": "Profesiones y palabras del mundo laboral.",
+    "hi": "पेशों और कामकाज की दुनिया से जुड़े शब्द।"
   },
   "generator": "build_lessons",
   "id": "hi-u12-l1",
@@ -285,6 +275,10 @@
     "es": [
       "Nombrar profesiones",
       "Hablar del trabajo"
+    ],
+    "hi": [
+      "पेशों के नाम बताना",
+      "काम के बारे में बात करना"
     ]
   },
   "tables": [
@@ -297,23 +291,23 @@
       "rows": [
         [
           "trabajo / labor",
-          "work /",
+          "work",
           "काम"
         ],
         [
           "empleo / trabajo",
           "employment / work",
-          "नौकरी"
+          "रोज़गार"
         ],
         [
           "profesión / oficio",
           "profession / trade",
-          "पेशा"
+          "पेशा / व्यवसाय"
         ],
         [
           "negocio / profesión",
-          "business / profession",
-          "व्यवसाय"
+          "business / occupation",
+          "व्यापार / काम"
         ],
         [
           "empresa / compañía",
@@ -327,7 +321,7 @@
         ],
         [
           "oficina / despacho",
-          "office /",
+          "office / study",
           "दफ़्तर"
         ],
         [
@@ -337,7 +331,7 @@
         ],
         [
           "jefe/a",
-          "Chief",
+          "boss",
           "बॉस"
         ],
         [
@@ -347,12 +341,12 @@
         ],
         [
           "colega",
-          "- I'm sorry, buddy.",
+          "colleague",
           "सहकर्मी"
         ],
         [
           "equipo",
-          "equipment",
+          "team",
           "टीम"
         ]
       ],
@@ -362,7 +356,8 @@
   ],
   "title": {
     "en": "Work and professions",
-    "es": "El trabajo y las profesiones"
+    "es": "El trabajo y las profesiones",
+    "hi": "काम और पेशे"
   },
   "unit": 12
 }

@@ -16,10 +16,10 @@
   "dialogue": [
     {
       "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-      "en": "shopping / going for purchases",
+      "en": "shopping",
       "es": "compras / ir de compras",
       "speaker": "A",
-      "sw": "ununuzi"
+      "sw": "ununuzi / kwenda kununua"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tienda",
@@ -40,28 +40,28 @@
       "en": "supermarket",
       "es": "supermercado",
       "speaker": "B",
-      "sw": "supamaketi"
+      "sw": "duka kuu"
     },
     {
       "concept": "c:viajes-compras-y-servicios.centro-comercial",
       "en": "shopping centre",
       "es": "centro comercial",
       "speaker": "A",
-      "sw": "maduka makubwa"
+      "sw": "kituo cha ununuzi"
     },
     {
       "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-      "en": "seller / tenderer",
+      "en": "seller / shop assistant",
       "es": "vendedor / tendero",
       "speaker": "B",
-      "sw": "muuzaji"
+      "sw": "muuzaji / mfanyabiashara"
     },
     {
       "concept": "c:viajes-compras-y-servicios.cliente-comprador",
       "en": "customer / buyer",
       "es": "cliente / comprador",
       "speaker": "A",
-      "sw": "mteja"
+      "sw": "mteja / mnunuzi"
     },
     {
       "concept": "c:viajes-compras-y-servicios.precio",
@@ -82,14 +82,14 @@
       "en": "Indian rupee (INR)",
       "es": "rupia india (INR)",
       "speaker": "B",
-      "sw": "rupia"
+      "sw": "rupia ya India (INR)"
     },
     {
       "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-      "en": "cash / money in the form of",
+      "en": "cash",
       "es": "efectivo / dinero en efectivo",
       "speaker": "A",
-      "sw": "sare"
+      "sw": "fedha taslimu"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tarjeta",
@@ -103,13 +103,13 @@
     {
       "items": [
         {
-          "answer": "ununuzi",
+          "answer": "ununuzi / kwenda kununua",
           "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
           "options": [
-            "supamaketi",
-            "mteja",
-            "ununuzi",
-            "maduka makubwa"
+            "ununuzi / kwenda kununua",
+            "duka kuu",
+            "mteja / mnunuzi",
+            "rupia ya India (INR)"
           ],
           "prompt": "compras / ir de compras"
         },
@@ -117,10 +117,10 @@
           "answer": "duka",
           "concept": "c:viajes-compras-y-servicios.tienda",
           "options": [
-            "muuzaji",
             "duka",
-            "kadi",
-            "sare"
+            "kituo cha ununuzi",
+            "bei",
+            "fedha taslimu"
           ],
           "prompt": "tienda"
         },
@@ -128,54 +128,54 @@
           "answer": "soko",
           "concept": "c:viajes-compras-y-servicios.mercado",
           "options": [
-            "rupia",
-            "duka",
             "soko",
+            "muuzaji / mfanyabiashara",
+            "pesa",
             "kadi"
           ],
           "prompt": "mercado"
         },
         {
-          "answer": "supamaketi",
+          "answer": "duka kuu",
           "concept": "c:viajes-compras-y-servicios.supermercado",
           "options": [
-            "rupia",
-            "bei",
-            "duka",
-            "supamaketi"
+            "duka kuu",
+            "mteja / mnunuzi",
+            "rupia ya India (INR)",
+            "ununuzi / kwenda kununua"
           ],
           "prompt": "supermercado"
         },
         {
-          "answer": "maduka makubwa",
+          "answer": "kituo cha ununuzi",
           "concept": "c:viajes-compras-y-servicios.centro-comercial",
           "options": [
-            "supamaketi",
-            "muuzaji",
-            "maduka makubwa",
-            "soko"
+            "kituo cha ununuzi",
+            "bei",
+            "fedha taslimu",
+            "duka"
           ],
           "prompt": "centro comercial"
         },
         {
-          "answer": "muuzaji",
+          "answer": "muuzaji / mfanyabiashara",
           "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
           "options": [
-            "ununuzi",
-            "rupia",
-            "muuzaji",
-            "supamaketi"
+            "muuzaji / mfanyabiashara",
+            "pesa",
+            "kadi",
+            "soko"
           ],
           "prompt": "vendedor / tendero"
         },
         {
-          "answer": "mteja",
+          "answer": "mteja / mnunuzi",
           "concept": "c:viajes-compras-y-servicios.cliente-comprador",
           "options": [
-            "ununuzi",
-            "bei",
-            "sare",
-            "mteja"
+            "mteja / mnunuzi",
+            "rupia ya India (INR)",
+            "ununuzi / kwenda kununua",
+            "duka kuu"
           ],
           "prompt": "cliente / comprador"
         },
@@ -183,24 +183,70 @@
           "answer": "bei",
           "concept": "c:viajes-compras-y-servicios.precio",
           "options": [
-            "pesa",
-            "sare",
-            "ununuzi",
-            "bei"
+            "bei",
+            "fedha taslimu",
+            "duka",
+            "kituo cha ununuzi"
           ],
           "prompt": "precio"
+        },
+        {
+          "answer": "pesa",
+          "concept": "c:viajes-compras-y-servicios.dinero",
+          "options": [
+            "pesa",
+            "kadi",
+            "soko",
+            "muuzaji / mfanyabiashara"
+          ],
+          "prompt": "dinero"
+        },
+        {
+          "answer": "rupia ya India (INR)",
+          "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+          "options": [
+            "rupia ya India (INR)",
+            "ununuzi / kwenda kununua",
+            "duka kuu",
+            "mteja / mnunuzi"
+          ],
+          "prompt": "rupia india (INR)"
+        },
+        {
+          "answer": "fedha taslimu",
+          "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+          "options": [
+            "fedha taslimu",
+            "duka",
+            "kituo cha ununuzi",
+            "bei"
+          ],
+          "prompt": "efectivo / dinero en efectivo"
+        },
+        {
+          "answer": "kadi",
+          "concept": "c:viajes-compras-y-servicios.tarjeta",
+          "options": [
+            "kadi",
+            "soko",
+            "muuzaji / mfanyabiashara",
+            "pesa"
+          ],
+          "prompt": "tarjeta"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "sw": "Chagua neno sahihi"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Words to shop, pay and use services during a trip.",
-    "es": "Palabras para comprar, pagar y usar servicios durante un viaje."
+    "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
+    "sw": "Maneno ya kununua, kulipa na kutumia huduma wakati wa safari."
   },
   "generator": "build_lessons",
   "id": "sw-u15-l1",
@@ -217,6 +263,10 @@
     "es": [
       "Resolver compras y servicios",
       "Preguntar precios y horarios"
+    ],
+    "sw": [
+      "Kushughulikia ununuzi na huduma",
+      "Kuuliza bei na saa za kazi"
     ]
   },
   "tables": [
@@ -229,8 +279,8 @@
       "rows": [
         [
           "compras / ir de compras",
-          "shopping / going for purchases",
-          "ununuzi"
+          "shopping",
+          "ununuzi / kwenda kununua"
         ],
         [
           "tienda",
@@ -245,22 +295,22 @@
         [
           "supermercado",
           "supermarket",
-          "supamaketi"
+          "duka kuu"
         ],
         [
           "centro comercial",
           "shopping centre",
-          "maduka makubwa"
+          "kituo cha ununuzi"
         ],
         [
           "vendedor / tendero",
-          "seller / tenderer",
-          "muuzaji"
+          "seller / shop assistant",
+          "muuzaji / mfanyabiashara"
         ],
         [
           "cliente / comprador",
           "customer / buyer",
-          "mteja"
+          "mteja / mnunuzi"
         ],
         [
           "precio",
@@ -275,12 +325,12 @@
         [
           "rupia india (INR)",
           "Indian rupee (INR)",
-          "rupia"
+          "rupia ya India (INR)"
         ],
         [
           "efectivo / dinero en efectivo",
-          "cash / money in the form of",
-          "sare"
+          "cash",
+          "fedha taslimu"
         ],
         [
           "tarjeta",
@@ -294,7 +344,8 @@
   ],
   "title": {
     "en": "Travel, shopping and services",
-    "es": "Viajes, compras y servicios"
+    "es": "Viajes, compras y servicios",
+    "sw": "Safari, ununuzi na huduma"
   },
   "unit": 15
 }

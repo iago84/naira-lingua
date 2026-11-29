@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:verbos-comunes.ser-estar-haber",
-      "en": "be / are",
+      "en": "be",
       "es": "ser / estar / haber",
       "speaker": "A"
     },
@@ -34,7 +34,7 @@
     },
     {
       "concept": "c:verbos-comunes.venir",
-      "en": "Come",
+      "en": "come",
       "es": "venir",
       "speaker": "B"
     },
@@ -76,13 +76,13 @@
     },
     {
       "concept": "c:verbos-comunes.entender-comprender",
-      "en": "understand / comprehend",
+      "en": "understand",
       "es": "entender / comprender",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.saber-conocer",
-      "en": "know / understand",
+      "en": "know",
       "es": "saber / conocer",
       "speaker": "B"
     }
@@ -95,9 +95,9 @@
           "concept": "c:verbos-comunes.ser-estar-haber",
           "options": [
             "ser / estar / haber",
-            "ver / mirar",
             "venir",
-            "preguntar"
+            "hablar / decir",
+            "contar / explicar"
           ],
           "prompt": "ser / estar / haber"
         },
@@ -105,10 +105,10 @@
           "answer": "hacer",
           "concept": "c:verbos-comunes.hacer",
           "options": [
-            "ver / mirar",
             "hacer",
-            "contar / explicar",
-            "decir"
+            "ver / mirar",
+            "decir",
+            "entender / comprender"
           ],
           "prompt": "hacer"
         },
@@ -117,9 +117,9 @@
           "concept": "c:verbos-comunes.ir",
           "options": [
             "ir",
-            "ser / estar / haber",
-            "entender / comprender",
-            "venir"
+            "oír / escuchar",
+            "preguntar",
+            "saber / conocer"
           ],
           "prompt": "ir"
         },
@@ -127,10 +127,10 @@
           "answer": "venir",
           "concept": "c:verbos-comunes.venir",
           "options": [
-            "decir",
             "venir",
-            "entender / comprender",
-            "ver / mirar"
+            "hablar / decir",
+            "contar / explicar",
+            "ser / estar / haber"
           ],
           "prompt": "venir"
         },
@@ -139,9 +139,9 @@
           "concept": "c:verbos-comunes.ver-mirar",
           "options": [
             "ver / mirar",
-            "hablar / decir",
-            "saber / conocer",
-            "ir"
+            "decir",
+            "entender / comprender",
+            "hacer"
           ],
           "prompt": "ver / mirar"
         },
@@ -151,8 +151,8 @@
           "options": [
             "oír / escuchar",
             "preguntar",
-            "contar / explicar",
-            "entender / comprender"
+            "saber / conocer",
+            "ir"
           ],
           "prompt": "oír / escuchar"
         },
@@ -160,10 +160,10 @@
           "answer": "hablar / decir",
           "concept": "c:verbos-comunes.hablar-decir",
           "options": [
-            "entender / comprender",
             "hablar / decir",
+            "contar / explicar",
             "ser / estar / haber",
-            "saber / conocer"
+            "venir"
           ],
           "prompt": "hablar / decir"
         },
@@ -171,12 +171,56 @@
           "answer": "decir",
           "concept": "c:verbos-comunes.decir",
           "options": [
+            "decir",
+            "entender / comprender",
+            "hacer",
+            "ver / mirar"
+          ],
+          "prompt": "decir"
+        },
+        {
+          "answer": "preguntar",
+          "concept": "c:verbos-comunes.preguntar",
+          "options": [
+            "preguntar",
+            "saber / conocer",
             "ir",
+            "oír / escuchar"
+          ],
+          "prompt": "preguntar"
+        },
+        {
+          "answer": "contar / explicar",
+          "concept": "c:verbos-comunes.contar-explicar",
+          "options": [
+            "contar / explicar",
+            "ser / estar / haber",
+            "venir",
+            "hablar / decir"
+          ],
+          "prompt": "contar / explicar"
+        },
+        {
+          "answer": "entender / comprender",
+          "concept": "c:verbos-comunes.entender-comprender",
+          "options": [
+            "entender / comprender",
             "hacer",
             "ver / mirar",
             "decir"
           ],
-          "prompt": "decir"
+          "prompt": "entender / comprender"
+        },
+        {
+          "answer": "saber / conocer",
+          "concept": "c:verbos-comunes.saber-conocer",
+          "options": [
+            "saber / conocer",
+            "ir",
+            "oír / escuchar",
+            "preguntar"
+          ],
+          "prompt": "saber / conocer"
         }
       ],
       "title": {
@@ -216,7 +260,7 @@
       "rows": [
         [
           "ser / estar / haber",
-          "be / are"
+          "be"
         ],
         [
           "hacer",
@@ -228,7 +272,7 @@
         ],
         [
           "venir",
-          "Come"
+          "come"
         ],
         [
           "ver / mirar",
@@ -256,11 +300,11 @@
         ],
         [
           "entender / comprender",
-          "understand / comprehend"
+          "understand"
         ],
         [
           "saber / conocer",
-          "know / understand"
+          "know"
         ]
       ],
       "title": "es · en",

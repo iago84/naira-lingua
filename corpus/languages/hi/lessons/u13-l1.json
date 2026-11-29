@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:verbos-comunes.ser-estar-haber",
-      "en": "be / are",
+      "en": "be",
       "es": "ser / estar / haber",
       "hi": "होना",
       "speaker": "A",
@@ -40,7 +40,7 @@
     },
     {
       "concept": "c:verbos-comunes.venir",
-      "en": "Come",
+      "en": "come",
       "es": "venir",
       "hi": "आना",
       "speaker": "B",
@@ -90,13 +90,13 @@
       "concept": "c:verbos-comunes.contar-explicar",
       "en": "count / explain",
       "es": "contar / explicar",
-      "hi": "बताना",
+      "hi": "गिनना / समझाना",
       "speaker": "B",
       "translit": "batānā"
     },
     {
       "concept": "c:verbos-comunes.entender-comprender",
-      "en": "understand / comprehend",
+      "en": "understand",
       "es": "entender / comprender",
       "hi": "समझना",
       "speaker": "A",
@@ -104,7 +104,7 @@
     },
     {
       "concept": "c:verbos-comunes.saber-conocer",
-      "en": "know / understand",
+      "en": "know",
       "es": "saber / conocer",
       "hi": "जानना",
       "speaker": "B",
@@ -116,159 +116,149 @@
       "items": [
         {
           "answer": "होना",
-          "answerTranslit": "honā",
           "concept": "c:verbos-comunes.ser-estar-haber",
-          "optionTranslit": {
-            "आना": "ānā",
-            "देखना": "dekhnā",
-            "पूछना": "pūchnā",
-            "होना": "honā"
-          },
           "options": [
             "होना",
-            "देखना",
             "आना",
-            "पूछना"
+            "बोलना",
+            "गिनना / समझाना"
           ],
           "prompt": "ser / estar / haber"
         },
         {
           "answer": "करना",
-          "answerTranslit": "karnā",
           "concept": "c:verbos-comunes.hacer",
-          "optionTranslit": {
-            "करना": "karnā",
-            "कहना": "kahnā",
-            "देखना": "dekhnā",
-            "बताना": "batānā"
-          },
           "options": [
-            "देखना",
             "करना",
-            "बताना",
-            "कहना"
+            "देखना",
+            "कहना",
+            "समझना"
           ],
           "prompt": "hacer"
         },
         {
           "answer": "जाना",
-          "answerTranslit": "jānā",
           "concept": "c:verbos-comunes.ir",
-          "optionTranslit": {
-            "आना": "ānā",
-            "जाना": "jānā",
-            "समझना": "samajhnā",
-            "होना": "honā"
-          },
           "options": [
             "जाना",
-            "होना",
-            "समझना",
-            "आना"
+            "सुनना",
+            "पूछना",
+            "जानना"
           ],
           "prompt": "ir"
         },
         {
           "answer": "आना",
-          "answerTranslit": "ānā",
           "concept": "c:verbos-comunes.venir",
-          "optionTranslit": {
-            "आना": "ānā",
-            "कहना": "kahnā",
-            "देखना": "dekhnā",
-            "समझना": "samajhnā"
-          },
           "options": [
-            "कहना",
             "आना",
-            "समझना",
-            "देखना"
+            "बोलना",
+            "गिनना / समझाना",
+            "होना"
           ],
           "prompt": "venir"
         },
         {
           "answer": "देखना",
-          "answerTranslit": "dekhnā",
           "concept": "c:verbos-comunes.ver-mirar",
-          "optionTranslit": {
-            "जानना": "jānnā",
-            "जाना": "jānā",
-            "देखना": "dekhnā",
-            "बोलना": "bolnā"
-          },
           "options": [
             "देखना",
-            "बोलना",
-            "जानना",
-            "जाना"
+            "कहना",
+            "समझना",
+            "करना"
           ],
           "prompt": "ver / mirar"
         },
         {
           "answer": "सुनना",
-          "answerTranslit": "sunnā",
           "concept": "c:verbos-comunes.oir-escuchar",
-          "optionTranslit": {
-            "पूछना": "pūchnā",
-            "बताना": "batānā",
-            "समझना": "samajhnā",
-            "सुनना": "sunnā"
-          },
           "options": [
             "सुनना",
             "पूछना",
-            "बताना",
-            "समझना"
+            "जानना",
+            "जाना"
           ],
           "prompt": "oír / escuchar"
         },
         {
           "answer": "बोलना",
-          "answerTranslit": "bolnā",
           "concept": "c:verbos-comunes.hablar-decir",
-          "optionTranslit": {
-            "जानना": "jānnā",
-            "बोलना": "bolnā",
-            "समझना": "samajhnā",
-            "होना": "honā"
-          },
           "options": [
-            "समझना",
             "बोलना",
+            "गिनना / समझाना",
             "होना",
-            "जानना"
+            "आना"
           ],
           "prompt": "hablar / decir"
         },
         {
           "answer": "कहना",
-          "answerTranslit": "kahnā",
           "concept": "c:verbos-comunes.decir",
-          "optionTranslit": {
-            "करना": "karnā",
-            "कहना": "kahnā",
-            "जाना": "jānā",
-            "देखना": "dekhnā"
-          },
           "options": [
+            "कहना",
+            "समझना",
+            "करना",
+            "देखना"
+          ],
+          "prompt": "decir"
+        },
+        {
+          "answer": "पूछना",
+          "concept": "c:verbos-comunes.preguntar",
+          "options": [
+            "पूछना",
+            "जानना",
             "जाना",
+            "सुनना"
+          ],
+          "prompt": "preguntar"
+        },
+        {
+          "answer": "गिनना / समझाना",
+          "concept": "c:verbos-comunes.contar-explicar",
+          "options": [
+            "गिनना / समझाना",
+            "होना",
+            "आना",
+            "बोलना"
+          ],
+          "prompt": "contar / explicar"
+        },
+        {
+          "answer": "समझना",
+          "concept": "c:verbos-comunes.entender-comprender",
+          "options": [
+            "समझना",
             "करना",
             "देखना",
             "कहना"
           ],
-          "prompt": "decir"
+          "prompt": "entender / comprender"
+        },
+        {
+          "answer": "जानना",
+          "concept": "c:verbos-comunes.saber-conocer",
+          "options": [
+            "जानना",
+            "जाना",
+            "सुनना",
+            "पूछना"
+          ],
+          "prompt": "saber / conocer"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "hi": "सही शब्द चुनें"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "The most frequent verbs, the base for building sentences.",
-    "es": "Los verbos más frecuentes, la base para formar frases."
+    "es": "Los verbos más frecuentes, la base para formar frases.",
+    "hi": "वाक्य बनाने का आधार बनने वाली आम क्रियाएँ।"
   },
   "generator": "build_lessons",
   "id": "hi-u13-l1",
@@ -285,6 +275,10 @@
     "es": [
       "Reconocer los verbos más usados",
       "Nombrar acciones del día a día"
+    ],
+    "hi": [
+      "सबसे अधिक इस्तेमाल होने वाली क्रियाएँ पहचानना",
+      "रोज़मर्रा के कामों के नाम बताना"
     ]
   },
   "tables": [
@@ -297,7 +291,7 @@
       "rows": [
         [
           "ser / estar / haber",
-          "be / are",
+          "be",
           "होना"
         ],
         [
@@ -312,7 +306,7 @@
         ],
         [
           "venir",
-          "Come",
+          "come",
           "आना"
         ],
         [
@@ -343,16 +337,16 @@
         [
           "contar / explicar",
           "count / explain",
-          "बताना"
+          "गिनना / समझाना"
         ],
         [
           "entender / comprender",
-          "understand / comprehend",
+          "understand",
           "समझना"
         ],
         [
           "saber / conocer",
-          "know / understand",
+          "know",
           "जानना"
         ]
       ],
@@ -362,7 +356,8 @@
   ],
   "title": {
     "en": "Common verbs",
-    "es": "Los verbos comunes"
+    "es": "Los verbos comunes",
+    "hi": "सामान्य क्रियाएँ"
   },
   "unit": 13
 }

@@ -16,16 +16,16 @@
   "dialogue": [
     {
       "concept": "c:adjetivos.bueno",
-      "en": "Good.",
+      "en": "good",
       "es": "bueno",
-      "it": "Bene.",
+      "it": "buono",
       "speaker": "A"
     },
     {
       "concept": "c:adjetivos.malo",
       "en": "bad",
       "es": "malo",
-      "it": "- Non male.",
+      "it": "cattivo",
       "speaker": "B"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "concept": "c:adjetivos.largo-alto",
-      "en": "long / high",
+      "en": "long / tall",
       "es": "largo / alto",
       "it": "lungo / alto",
       "speaker": "A"
@@ -67,35 +67,35 @@
       "concept": "c:adjetivos.viejo-antiguo",
       "en": "old / ancient",
       "es": "viejo / antiguo",
-      "it": "antico / vecchio",
+      "it": "vecchio / antico",
       "speaker": "B"
     },
     {
       "concept": "c:adjetivos.joven",
       "en": "young",
       "es": "joven",
-      "it": "giovani",
+      "it": "giovane",
       "speaker": "A"
     },
     {
       "concept": "c:adjetivos.viejo-persona",
       "en": "old (person)",
       "es": "viejo (persona)",
-      "it": "vecchio (persona)",
+      "it": "anziano (persona)",
       "speaker": "B"
     },
     {
       "concept": "c:adjetivos.hermoso-bonito",
       "en": "beautiful / pretty",
       "es": "hermoso / bonito",
-      "it": "bello / carino",
+      "it": "bello / grazioso",
       "speaker": "A"
     },
     {
       "concept": "c:adjetivos.feo",
       "en": "ugly",
       "es": "feo",
-      "it": "brutto bruttino",
+      "it": "brutto",
       "speaker": "B"
     }
   ],
@@ -103,24 +103,24 @@
     {
       "items": [
         {
-          "answer": "Bene.",
+          "answer": "buono",
           "concept": "c:adjetivos.bueno",
           "options": [
-            "giovani",
+            "buono",
+            "piccolo",
             "nuovo",
-            "basso / corto",
-            "Bene."
+            "anziano (persona)"
           ],
           "prompt": "bueno"
         },
         {
-          "answer": "- Non male.",
+          "answer": "cattivo",
           "concept": "c:adjetivos.malo",
           "options": [
-            "piccolo",
-            "basso / corto",
-            "- Non male.",
-            "nuovo"
+            "cattivo",
+            "lungo / alto",
+            "vecchio / antico",
+            "bello / grazioso"
           ],
           "prompt": "malo"
         },
@@ -128,10 +128,10 @@
           "answer": "grande",
           "concept": "c:adjetivos.grande",
           "options": [
-            "lungo / alto",
-            "Bene.",
-            "- Non male.",
-            "grande"
+            "grande",
+            "basso / corto",
+            "giovane",
+            "brutto"
           ],
           "prompt": "grande"
         },
@@ -139,10 +139,10 @@
           "answer": "piccolo",
           "concept": "c:adjetivos.pequeno",
           "options": [
-            "- Non male.",
             "piccolo",
             "nuovo",
-            "vecchio (persona)"
+            "anziano (persona)",
+            "buono"
           ],
           "prompt": "pequeño"
         },
@@ -151,9 +151,9 @@
           "concept": "c:adjetivos.largo-alto",
           "options": [
             "lungo / alto",
-            "Bene.",
-            "giovani",
-            "bello / carino"
+            "vecchio / antico",
+            "bello / grazioso",
+            "cattivo"
           ],
           "prompt": "largo / alto"
         },
@@ -161,10 +161,10 @@
           "answer": "basso / corto",
           "concept": "c:adjetivos.bajo-corto",
           "options": [
-            "grande",
-            "lungo / alto",
             "basso / corto",
-            "antico / vecchio"
+            "giovane",
+            "brutto",
+            "grande"
           ],
           "prompt": "bajo / corto"
         },
@@ -172,35 +172,81 @@
           "answer": "nuovo",
           "concept": "c:adjetivos.nuevo",
           "options": [
-            "vecchio (persona)",
             "nuovo",
-            "brutto bruttino",
-            "basso / corto"
+            "anziano (persona)",
+            "buono",
+            "piccolo"
           ],
           "prompt": "nuevo"
         },
         {
-          "answer": "antico / vecchio",
+          "answer": "vecchio / antico",
           "concept": "c:adjetivos.viejo-antiguo",
           "options": [
-            "- Non male.",
-            "giovani",
-            "antico / vecchio",
-            "bello / carino"
+            "vecchio / antico",
+            "bello / grazioso",
+            "cattivo",
+            "lungo / alto"
           ],
           "prompt": "viejo / antiguo"
+        },
+        {
+          "answer": "giovane",
+          "concept": "c:adjetivos.joven",
+          "options": [
+            "giovane",
+            "brutto",
+            "grande",
+            "basso / corto"
+          ],
+          "prompt": "joven"
+        },
+        {
+          "answer": "anziano (persona)",
+          "concept": "c:adjetivos.viejo-persona",
+          "options": [
+            "anziano (persona)",
+            "buono",
+            "piccolo",
+            "nuovo"
+          ],
+          "prompt": "viejo (persona)"
+        },
+        {
+          "answer": "bello / grazioso",
+          "concept": "c:adjetivos.hermoso-bonito",
+          "options": [
+            "bello / grazioso",
+            "cattivo",
+            "lungo / alto",
+            "vecchio / antico"
+          ],
+          "prompt": "hermoso / bonito"
+        },
+        {
+          "answer": "brutto",
+          "concept": "c:adjetivos.feo",
+          "options": [
+            "brutto",
+            "grande",
+            "basso / corto",
+            "giovane"
+          ],
+          "prompt": "feo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "it": "Scegli la parola corretta"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Adjectives to describe size, character, state and qualities.",
-    "es": "Adjetivos para describir tamaño, carácter, estado y cualidades."
+    "es": "Adjetivos para describir tamaño, carácter, estado y cualidades.",
+    "it": "Aggettivi per descrivere dimensioni, carattere, stato e qualità."
   },
   "generator": "build_lessons",
   "id": "it-u14-l1",
@@ -217,6 +263,10 @@
     "es": [
       "Describir con adjetivos",
       "Opinar sobre cosas y personas"
+    ],
+    "it": [
+      "Descrivere usando gli aggettivi",
+      "Esprimere opinioni su cose e persone"
     ]
   },
   "tables": [
@@ -229,13 +279,13 @@
       "rows": [
         [
           "bueno",
-          "Good.",
-          "Bene."
+          "good",
+          "buono"
         ],
         [
           "malo",
           "bad",
-          "- Non male."
+          "cattivo"
         ],
         [
           "grande",
@@ -249,7 +299,7 @@
         ],
         [
           "largo / alto",
-          "long / high",
+          "long / tall",
           "lungo / alto"
         ],
         [
@@ -265,27 +315,27 @@
         [
           "viejo / antiguo",
           "old / ancient",
-          "antico / vecchio"
+          "vecchio / antico"
         ],
         [
           "joven",
           "young",
-          "giovani"
+          "giovane"
         ],
         [
           "viejo (persona)",
           "old (person)",
-          "vecchio (persona)"
+          "anziano (persona)"
         ],
         [
           "hermoso / bonito",
           "beautiful / pretty",
-          "bello / carino"
+          "bello / grazioso"
         ],
         [
           "feo",
           "ugly",
-          "brutto bruttino"
+          "brutto"
         ]
       ],
       "title": "es · en · it",
@@ -294,7 +344,8 @@
   ],
   "title": {
     "en": "Adjectives",
-    "es": "Los adjetivos"
+    "es": "Los adjetivos",
+    "it": "Gli aggettivi"
   },
   "unit": 14
 }
