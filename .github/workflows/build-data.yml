@@ -43,7 +43,8 @@ jobs:
             git fetch origin "$GITHUB_REF_NAME"
             git rebase "origin/$GITHUB_REF_NAME"
             python -m tools.check_all .
-            git add data
+            python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
+            git add data reports/lessons/coverage.md
             if ! git diff --cached --quiet; then
               case "$(git log -1 --pretty=%s)" in
                 "chore(data):"*) git commit --amend --no-edit ;;
