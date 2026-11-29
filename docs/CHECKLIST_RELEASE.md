@@ -22,7 +22,7 @@ Este checklist acompaña a [ROADMAP.md](ROADMAP.md). Actualizar casillas sólo c
 - [x] Lote 02: `u2-l1`, 12 idiomas × 3 campos.
 - [x] Lote 03: `u3-l1`, 12 idiomas × 3 campos.
 - [x] Lote 04: `u4-l1`, 12 idiomas × 3 campos.
-- [ ] Lotes 05–10: lecciones restantes de las unidades 1–10.
+- [x] Lote 05: `u5-l1`, 12 idiomas × 3 campos (metadatos únicamente; defectos semánticos registrados).\n- [ ] Lotes 06–10: lecciones restantes de las unidades 1–10.
 - [ ] Lotes 11–20: lecciones restantes de las unidades 11–20.
 - [ ] Verificar cobertura 12/12 de `title`, `objectives` y `explanation` para los 240 IDs.
 - [ ] Completar localización de diálogos y tablas.
