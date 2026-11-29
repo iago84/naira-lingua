@@ -14,12 +14,12 @@
 | Gallego (gl) | 1.980 | 54 | 1 | 2.035 |
 | Hindi (hi) | 0 | 0 | 2.035 | 2.035 |
 | Italiano (it) | 1.979 | 47 | 9 | 2.035 |
-| Japonés (ja) | 1.866 | 134 | 35 | 2.035 |
+| Japonés (ja) | 1.857 | 143 | 35 | 2.035 |
 | Portugués (pt) | 1.982 | 52 | 1 | 2.035 |
 | Suajili (sw) | 0 | 940 | 1.095 | 2.035 |
 | Urdu (ur) | 0 | 1 | 2.034 | 2.035 |
-| Chino simplificado (zh) | 1.820 | 180 | 35 | 2.035 |
-| **Total** | **15.569** | **1.562** | **7.289** | **24.420** |
+| Chino simplificado (zh) | 1.814 | 186 | 35 | 2.035 |
+| **Total** | **15.554** | **1.577** | **7.289** | **24.420** |
 
 Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial. Hindi y urdu tienen origen `legacy_v1` en prácticamente todos sus registros; se requiere revisión lingüística y cultural por muestreo antes de afirmar calidad nativa.
 
@@ -40,16 +40,17 @@ Los estados describen la procedencia/revisión registrada en el corpus; `verifie
 | 08 — Saludos heredados | 3 sw/ur | Auditoría de solo lectura; corpus preservado | [JSONL](batch-08-legacy-greetings-review.jsonl) · [Resumen](batch-08-legacy-greetings-review.md) |
 | 09 — Números europeos 0–19 | 114 de/en/fr/gl/it/pt | Propuestas; `needs_review` | [JSONL](batch-09-european-numbers-0-19.jsonl) · [Resumen](batch-09-european-numbers-0-19.md) |
 | 10 — Números europeos 20–39 | 120 de/en/fr/gl/it/pt | Propuestas; `needs_review` | [JSONL](batch-10-european-numbers-20-39.jsonl) · [Resumen](batch-10-european-numbers-20-39.md) |
+| 12 — Sustantivos abstractos ja/zh | 9 ja + 6 zh | Correcciones propuestas; `needs_review` | [Auditoría JSONL](batch-12-ja-zh-abstract-nouns.jsonl) |
 
 ### Recuento consolidado
 
-- **477 propuestas estáticas**: lotes 01–07, 09 y 10.
+- **492 propuestas estáticas**: lotes 01–07, 09, 10 y 12.
 - **3 observaciones de solo lectura**: lote 08; no modifican el corpus ni degradan registros `verified`.
-- **480 filas de auditoría/recomendación** en los diez lotes.
+- **495 filas de auditoría/recomendación** en los once lotes.
 - **3 placeholders japoneses** corregidos en un registro separado, todos en `needs_review`.
 - Las propuestas de ChatGPT no están certificadas por hablantes nativos y no deben promocionarse automáticamente a `verified`.
 
-La suma de los lotes 01–07, 09 y 10 es 477 (28 + 56 + 40 + 40 + 40 + 2 + 37 + 114 + 120). El lote 08 aporta tres observaciones adicionales, por lo que el total de filas de revisión/recomendación es 480.
+La suma de los lotes 01–07, 09, 10 y 12 es 492 (28 + 56 + 40 + 40 + 40 + 2 + 37 + 114 + 120 + 15). El lote 08 aporta tres observaciones adicionales, por lo que el total de filas de revisión/recomendación es 495.
 
 ## Prioridades editoriales pendientes
 
@@ -68,3 +69,7 @@ La suma de los lotes 01–07, 09 y 10 es 477 (28 + 56 + 40 + 40 + 40 + 2 + 37 + 
 - Las traducciones alternativas deben justificarse por contexto y modo de respuesta.
 - Ejecutar validación, pruebas y regeneración de `data/` después de cada lote.
 - No fusionar a `main` ni desplegar sin autorización explícita.
+
+
+### Actualización de inventario — 2026-11-29
+La tanda 12 cambió 9 registros japoneses y 6 chinos de `auto_imported` a `needs_review`, conservando los valores originales y la procedencia en el archivo JSONL de auditoría. El total estructural sigue siendo 24.420. Se actualizaron también las lecciones estáticas de unidad 20 y sus claves de respuesta/transliteraciones; no se regeneraron las 240 lecciones completas para evitar sobrescribir ejercicios manuales.
