@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:trabajo-y-profesiones.trabajo-labor",
-      "en": "work /",
+      "en": "work",
       "es": "trabajo / labor",
       "speaker": "A",
       "sw": "kazi"
@@ -26,21 +26,21 @@
       "en": "employment / work",
       "es": "empleo / trabajo",
       "speaker": "B",
-      "sw": "kazi"
+      "sw": "ajira"
     },
     {
       "concept": "c:trabajo-y-profesiones.profesion-oficio",
       "en": "profession / trade",
       "es": "profesión / oficio",
       "speaker": "A",
-      "sw": "utaalamu"
+      "sw": "taaluma / ufundi"
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
-      "en": "business / profession",
+      "en": "business / occupation",
       "es": "negocio / profesión",
       "speaker": "B",
-      "sw": "biashara"
+      "sw": "biashara / shughuli"
     },
     {
       "concept": "c:trabajo-y-profesiones.empresa-compania",
@@ -58,10 +58,10 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina-despacho",
-      "en": "office /",
+      "en": "office / study",
       "es": "oficina / despacho",
       "speaker": "A",
-      "sw": "ofisi"
+      "sw": "chumba cha kazi"
     },
     {
       "concept": "c:trabajo-y-profesiones.dueno-propietario",
@@ -72,28 +72,28 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.jefe-a",
-      "en": "Chief",
+      "en": "boss",
       "es": "jefe/a",
       "speaker": "A",
-      "sw": "mkuu"
+      "sw": "bosi"
     },
     {
       "concept": "c:trabajo-y-profesiones.empleado-a",
       "en": "employee",
       "es": "empleado/a",
       "speaker": "B",
-      "sw": "mfanyakazi / mwajiriwa"
+      "sw": "mfanyakazi"
     },
     {
       "concept": "c:trabajo-y-profesiones.colega",
-      "en": "- I'm sorry, buddy.",
+      "en": "colleague",
       "es": "colega",
       "speaker": "A",
-      "sw": "mfanyakazi mwenzake"
+      "sw": "mwenzako kazini"
     },
     {
       "concept": "c:trabajo-y-profesiones.equipo",
-      "en": "equipment",
+      "en": "team",
       "es": "equipo",
       "speaker": "B",
       "sw": "timu"
@@ -106,43 +106,43 @@
           "answer": "kazi",
           "concept": "c:trabajo-y-profesiones.trabajo-labor",
           "options": [
-            "timu",
-            "ofisi",
             "kazi",
-            "mkuu"
+            "biashara / shughuli",
+            "chumba cha kazi",
+            "mfanyakazi"
           ],
           "prompt": "trabajo / labor"
         },
         {
-          "answer": "kazi",
+          "answer": "ajira",
           "concept": "c:trabajo-y-profesiones.empleo-trabajo",
           "options": [
-            "kazi",
-            "mfanyakazi mwenzake",
+            "ajira",
+            "kampuni",
             "mmiliki",
-            "ofisi"
+            "mwenzako kazini"
           ],
           "prompt": "empleo / trabajo"
         },
         {
-          "answer": "utaalamu",
+          "answer": "taaluma / ufundi",
           "concept": "c:trabajo-y-profesiones.profesion-oficio",
           "options": [
-            "utaalamu",
-            "kazi",
-            "mmiliki",
+            "taaluma / ufundi",
+            "ofisi",
+            "bosi",
             "timu"
           ],
           "prompt": "profesión / oficio"
         },
         {
-          "answer": "biashara",
+          "answer": "biashara / shughuli",
           "concept": "c:trabajo-y-profesiones.negocio-profesion",
           "options": [
-            "kazi",
-            "mfanyakazi / mwajiriwa",
-            "mfanyakazi mwenzake",
-            "biashara"
+            "biashara / shughuli",
+            "chumba cha kazi",
+            "mfanyakazi",
+            "kazi"
           ],
           "prompt": "negocio / profesión"
         },
@@ -151,9 +151,9 @@
           "concept": "c:trabajo-y-profesiones.empresa-compania",
           "options": [
             "kampuni",
-            "utaalamu",
-            "mfanyakazi / mwajiriwa",
-            "kazi"
+            "mmiliki",
+            "mwenzako kazini",
+            "ajira"
           ],
           "prompt": "empresa / compañía"
         },
@@ -161,21 +161,21 @@
           "answer": "ofisi",
           "concept": "c:trabajo-y-profesiones.oficina",
           "options": [
-            "mmiliki",
             "ofisi",
-            "mkuu",
-            "mfanyakazi / mwajiriwa"
+            "bosi",
+            "timu",
+            "taaluma / ufundi"
           ],
           "prompt": "oficina"
         },
         {
-          "answer": "ofisi",
+          "answer": "chumba cha kazi",
           "concept": "c:trabajo-y-profesiones.oficina-despacho",
           "options": [
-            "ofisi",
-            "mkuu",
-            "timu",
-            "kazi"
+            "chumba cha kazi",
+            "mfanyakazi",
+            "kazi",
+            "biashara / shughuli"
           ],
           "prompt": "oficina / despacho"
         },
@@ -183,17 +183,62 @@
           "answer": "mmiliki",
           "concept": "c:trabajo-y-profesiones.dueno-propietario",
           "options": [
-            "timu",
-            "mfanyakazi / mwajiriwa",
             "mmiliki",
-            "mkuu"
+            "mwenzako kazini",
+            "ajira",
+            "kampuni"
           ],
           "prompt": "dueño / propietario"
+        },
+        {
+          "answer": "bosi",
+          "concept": "c:trabajo-y-profesiones.jefe-a",
+          "options": [
+            "bosi",
+            "timu",
+            "taaluma / ufundi",
+            "ofisi"
+          ],
+          "prompt": "jefe/a"
+        },
+        {
+          "answer": "mfanyakazi",
+          "concept": "c:trabajo-y-profesiones.empleado-a",
+          "options": [
+            "mfanyakazi",
+            "kazi",
+            "biashara / shughuli",
+            "chumba cha kazi"
+          ],
+          "prompt": "empleado/a"
+        },
+        {
+          "answer": "mwenzako kazini",
+          "concept": "c:trabajo-y-profesiones.colega",
+          "options": [
+            "mwenzako kazini",
+            "ajira",
+            "kampuni",
+            "mmiliki"
+          ],
+          "prompt": "colega"
+        },
+        {
+          "answer": "timu",
+          "concept": "c:trabajo-y-profesiones.equipo",
+          "options": [
+            "timu",
+            "taaluma / ufundi",
+            "ofisi",
+            "bosi"
+          ],
+          "prompt": "equipo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "sw": "Chagua neno sahihi"
       },
       "type": "choice"
     }
@@ -234,23 +279,23 @@
       "rows": [
         [
           "trabajo / labor",
-          "work /",
+          "work",
           "kazi"
         ],
         [
           "empleo / trabajo",
           "employment / work",
-          "kazi"
+          "ajira"
         ],
         [
           "profesión / oficio",
           "profession / trade",
-          "utaalamu"
+          "taaluma / ufundi"
         ],
         [
           "negocio / profesión",
-          "business / profession",
-          "biashara"
+          "business / occupation",
+          "biashara / shughuli"
         ],
         [
           "empresa / compañía",
@@ -264,8 +309,8 @@
         ],
         [
           "oficina / despacho",
-          "office /",
-          "ofisi"
+          "office / study",
+          "chumba cha kazi"
         ],
         [
           "dueño / propietario",
@@ -274,22 +319,22 @@
         ],
         [
           "jefe/a",
-          "Chief",
-          "mkuu"
+          "boss",
+          "bosi"
         ],
         [
           "empleado/a",
           "employee",
-          "mfanyakazi / mwajiriwa"
+          "mfanyakazi"
         ],
         [
           "colega",
-          "- I'm sorry, buddy.",
-          "mfanyakazi mwenzake"
+          "colleague",
+          "mwenzako kazini"
         ],
         [
           "equipo",
-          "equipment",
+          "team",
           "timu"
         ]
       ],
