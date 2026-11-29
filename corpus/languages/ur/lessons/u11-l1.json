@@ -19,7 +19,7 @@
       "en": "clothing",
       "es": "ropa",
       "speaker": "A",
-      "translit": "kapṛe",
+      "translit": "libās",
       "ur": "لباس"
     },
     {
@@ -27,7 +27,7 @@
       "en": "shirt",
       "es": "camisa",
       "speaker": "B",
-      "translit": "śarṭ",
+      "translit": "qamīṣ",
       "ur": "قمیص"
     },
     {
@@ -35,7 +35,7 @@
       "en": "T-shirt",
       "es": "camiseta",
       "speaker": "A",
-      "translit": "ṭī-śarṭ",
+      "translit": "ṭī-sharṭ",
       "ur": "ٹی شرٹ"
     },
     {
@@ -43,7 +43,7 @@
       "en": "trousers",
       "es": "pantalón",
       "speaker": "B",
-      "translit": "paiṇṭ",
+      "translit": "patlūn",
       "ur": "پتلون"
     },
     {
@@ -51,7 +51,7 @@
       "en": "jeans",
       "es": "vaqueros / jeans",
       "speaker": "A",
-      "translit": "jīns",
+      "translit": "jīnz",
       "ur": "جینز"
     },
     {
@@ -59,7 +59,7 @@
       "en": "shorts",
       "es": "pantalones cortos",
       "speaker": "B",
-      "translit": "śôrṭs",
+      "translit": "shārṭs",
       "ur": "شارٹس"
     },
     {
@@ -67,7 +67,7 @@
       "en": "skirt",
       "es": "falda",
       "speaker": "A",
-      "translit": "skarṭ",
+      "translit": "iskarṭ",
       "ur": "اسکرٹ"
     },
     {
@@ -75,7 +75,7 @@
       "en": "dress",
       "es": "vestido",
       "speaker": "B",
-      "translit": "ḍres",
+      "translit": "libās / frāk",
       "ur": "لباس / فراک"
     },
     {
@@ -91,7 +91,7 @@
       "en": "salwar kameez",
       "es": "salwar kameez",
       "speaker": "B",
-      "translit": "salvār kamīz",
+      "translit": "shalwār qamīz",
       "ur": "شلوار قمیض"
     },
     {
@@ -107,7 +107,7 @@
       "en": "pajamas",
       "es": "pijama",
       "speaker": "B",
-      "translit": "pāyjāmā",
+      "translit": "pājāmah",
       "ur": "پاجامہ"
     }
   ],
@@ -123,7 +123,14 @@
             "اسکرٹ",
             "شلوار قمیض"
           ],
-          "prompt": "ropa"
+          "prompt": "ropa",
+          "answerTranslit": "libās",
+          "optionTranslit": {
+            "لباس": "libās",
+            "پتلون": "patlūn",
+            "اسکرٹ": "iskarṭ",
+            "شلوار قمیض": "shalwār qamīz"
+          }
         },
         {
           "answer": "قمیص",
@@ -134,7 +141,14 @@
             "لباس / فراک",
             "کرتا"
           ],
-          "prompt": "camisa"
+          "prompt": "camisa",
+          "answerTranslit": "qamīṣ",
+          "optionTranslit": {
+            "قمیص": "qamīṣ",
+            "جینز": "jīnz",
+            "لباس / فراک": "libās / frāk",
+            "کرتا": "kurtā"
+          }
         },
         {
           "answer": "ٹی شرٹ",
@@ -145,7 +159,14 @@
             "ساڑی",
             "پاجامہ"
           ],
-          "prompt": "camiseta"
+          "prompt": "camiseta",
+          "answerTranslit": "ṭī-sharṭ",
+          "optionTranslit": {
+            "ٹی شرٹ": "ṭī-sharṭ",
+            "شارٹس": "shārṭs",
+            "ساڑی": "sāṛī",
+            "پاجامہ": "pājāmah"
+          }
         },
         {
           "answer": "پتلون",
@@ -156,7 +177,14 @@
             "شلوار قمیض",
             "لباس"
           ],
-          "prompt": "pantalón"
+          "prompt": "pantalón",
+          "answerTranslit": "patlūn",
+          "optionTranslit": {
+            "پتلون": "patlūn",
+            "اسکرٹ": "iskarṭ",
+            "شلوار قمیض": "shalwār qamīz",
+            "لباس": "libās"
+          }
         },
         {
           "answer": "جینز",
@@ -167,7 +195,14 @@
             "کرتا",
             "قمیص"
           ],
-          "prompt": "vaqueros / jeans"
+          "prompt": "vaqueros / jeans",
+          "answerTranslit": "jīnz",
+          "optionTranslit": {
+            "جینز": "jīnz",
+            "لباس / فراک": "libās / frāk",
+            "کرتا": "kurtā",
+            "قمیص": "qamīṣ"
+          }
         },
         {
           "answer": "شارٹس",
@@ -178,7 +213,14 @@
             "پاجامہ",
             "ٹی شرٹ"
           ],
-          "prompt": "pantalones cortos"
+          "prompt": "pantalones cortos",
+          "answerTranslit": "shārṭs",
+          "optionTranslit": {
+            "شارٹس": "shārṭs",
+            "ساڑی": "sāṛī",
+            "پاجامہ": "pājāmah",
+            "ٹی شرٹ": "ṭī-sharṭ"
+          }
         },
         {
           "answer": "اسکرٹ",
@@ -189,7 +231,14 @@
             "لباس",
             "پتلون"
           ],
-          "prompt": "falda"
+          "prompt": "falda",
+          "answerTranslit": "iskarṭ",
+          "optionTranslit": {
+            "اسکرٹ": "iskarṭ",
+            "شلوار قمیض": "shalwār qamīz",
+            "لباس": "libās",
+            "پتلون": "patlūn"
+          }
         },
         {
           "answer": "لباس / فراک",
@@ -200,7 +249,14 @@
             "قمیص",
             "جینز"
           ],
-          "prompt": "vestido"
+          "prompt": "vestido",
+          "answerTranslit": "libās / frāk",
+          "optionTranslit": {
+            "لباس / فراک": "libās / frāk",
+            "کرتا": "kurtā",
+            "قمیص": "qamīṣ",
+            "جینز": "jīnz"
+          }
         },
         {
           "answer": "ساڑی",
@@ -211,7 +267,14 @@
             "ٹی شرٹ",
             "شارٹس"
           ],
-          "prompt": "sari"
+          "prompt": "sari",
+          "answerTranslit": "sāṛī",
+          "optionTranslit": {
+            "ساڑی": "sāṛī",
+            "پاجامہ": "pājāmah",
+            "ٹی شرٹ": "ṭī-sharṭ",
+            "شارٹس": "shārṭs"
+          }
         },
         {
           "answer": "شلوار قمیض",
@@ -222,7 +285,14 @@
             "پتلون",
             "اسکرٹ"
           ],
-          "prompt": "salwar kameez"
+          "prompt": "salwar kameez",
+          "answerTranslit": "shalwār qamīz",
+          "optionTranslit": {
+            "شلوار قمیض": "shalwār qamīz",
+            "لباس": "libās",
+            "پتلون": "patlūn",
+            "اسکرٹ": "iskarṭ"
+          }
         },
         {
           "answer": "کرتا",
@@ -233,7 +303,14 @@
             "جینز",
             "لباس / فراک"
           ],
-          "prompt": "kurta"
+          "prompt": "kurta",
+          "answerTranslit": "kurtā",
+          "optionTranslit": {
+            "کرتا": "kurtā",
+            "قمیص": "qamīṣ",
+            "جینز": "jīnz",
+            "لباس / فراک": "libās / frāk"
+          }
         },
         {
           "answer": "پاجامہ",
@@ -244,7 +321,14 @@
             "شارٹس",
             "ساڑی"
           ],
-          "prompt": "pijama"
+          "prompt": "pijama",
+          "answerTranslit": "pājāmah",
+          "optionTranslit": {
+            "پاجامہ": "pājāmah",
+            "ٹی شرٹ": "ṭī-sharṭ",
+            "شارٹس": "shārṭs",
+            "ساڑی": "sāṛī"
+          }
         }
       ],
       "title": {
