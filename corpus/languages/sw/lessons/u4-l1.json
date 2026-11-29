@@ -19,7 +19,7 @@
       "en": "Family",
       "es": "familia",
       "speaker": "A",
-      "sw": "familia / jamaa"
+      "sw": "familia"
     },
     {
       "concept": "c:familia-y-personas.madre",
@@ -47,14 +47,14 @@
       "en": "child",
       "es": "hijo",
       "speaker": "A",
-      "sw": "mtoto wa kiume / mwana"
+      "sw": "mwana wa kiume"
     },
     {
       "concept": "c:familia-y-personas.hija",
       "en": "daughter",
       "es": "hija",
       "speaker": "B",
-      "sw": "mtoto wa kike / binti"
+      "sw": "mwana wa kike"
     },
     {
       "concept": "c:familia-y-personas.nino-a",
@@ -68,14 +68,14 @@
       "en": "brother",
       "es": "hermano",
       "speaker": "B",
-      "sw": "kaka / ndugu wa kiume"
+      "sw": "kaka"
     },
     {
       "concept": "c:familia-y-personas.hermana",
       "en": "sister",
       "es": "hermana",
       "speaker": "A",
-      "sw": "dada / ndugu wa kike"
+      "sw": "dada"
     },
     {
       "concept": "c:familia-y-personas.hermanos",
@@ -89,106 +89,150 @@
       "en": "paternal grandfather",
       "es": "abuelo paterno",
       "speaker": "A",
-      "sw": "babu"
+      "sw": "babu wa upande wa baba"
     },
     {
       "concept": "c:familia-y-personas.abuela-paterna",
       "en": "Father's grandmother",
       "es": "abuela paterna",
       "speaker": "B",
-      "sw": "bibi"
+      "sw": "bibi wa upande wa baba"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "familia / jamaa",
           "concept": "c:familia-y-personas.familia",
+          "prompt": "familia",
+          "answer": "familia",
           "options": [
-            "babu",
-            "mtoto",
-            "bibi",
-            "familia / jamaa"
-          ],
-          "prompt": "familia"
-        },
-        {
-          "answer": "mama",
-          "concept": "c:familia-y-personas.madre",
-          "options": [
-            "bibi",
-            "mtoto wa kike / binti",
-            "familia / jamaa",
-            "mama"
-          ],
-          "prompt": "madre"
-        },
-        {
-          "answer": "baba",
-          "concept": "c:familia-y-personas.padre",
-          "options": [
-            "babu",
-            "dada / ndugu wa kike",
+            "familia",
+            "mama",
             "baba",
-            "wazazi"
-          ],
-          "prompt": "padre"
+            "mtoto"
+          ]
         },
         {
-          "answer": "wazazi",
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "madre",
+          "answer": "mama",
+          "options": [
+            "mama",
+            "baba",
+            "mwana wa kike",
+            "dada"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.padre",
+          "prompt": "padre",
+          "answer": "baba",
+          "options": [
+            "baba",
+            "mama",
+            "kaka",
+            "babu wa upande wa baba"
+          ]
+        },
+        {
           "concept": "c:familia-y-personas.padres",
+          "prompt": "padres",
+          "answer": "wazazi",
           "options": [
-            "mtoto",
             "wazazi",
-            "familia / jamaa",
-            "mtoto wa kiume / mwana"
-          ],
-          "prompt": "padres"
-        },
-        {
-          "answer": "mtoto wa kiume / mwana",
-          "concept": "c:familia-y-personas.hijo",
-          "options": [
-            "mtoto wa kike / binti",
+            "familia",
             "ndugu",
-            "mama",
-            "mtoto wa kiume / mwana"
-          ],
-          "prompt": "hijo"
+            "mama"
+          ]
         },
         {
-          "answer": "mtoto wa kike / binti",
-          "concept": "c:familia-y-personas.hija",
+          "concept": "c:familia-y-personas.hijo",
+          "prompt": "hijo",
+          "answer": "mwana wa kiume",
           "options": [
-            "mtoto wa kike / binti",
-            "wazazi",
-            "mtoto wa kiume / mwana",
-            "bibi"
-          ],
-          "prompt": "hija"
+            "mwana wa kiume",
+            "mwana wa kike",
+            "mtoto",
+            "kaka"
+          ]
         },
         {
-          "answer": "mtoto",
+          "concept": "c:familia-y-personas.hija",
+          "prompt": "hija",
+          "answer": "mwana wa kike",
+          "options": [
+            "mwana wa kike",
+            "mwana wa kiume",
+            "dada",
+            "mtoto"
+          ]
+        },
+        {
           "concept": "c:familia-y-personas.nino-a",
+          "prompt": "niño/a",
+          "answer": "mtoto",
           "options": [
             "mtoto",
-            "dada / ndugu wa kike",
-            "babu",
-            "wazazi"
-          ],
-          "prompt": "niño/a"
+            "mwana wa kiume",
+            "mwana wa kike",
+            "mama"
+          ]
         },
         {
-          "answer": "kaka / ndugu wa kiume",
           "concept": "c:familia-y-personas.hermano",
+          "prompt": "hermano",
+          "answer": "kaka",
           "options": [
+            "kaka",
+            "dada",
+            "baba",
+            "ndugu"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermana",
+          "prompt": "hermana",
+          "answer": "dada",
+          "options": [
+            "dada",
+            "kaka",
             "mama",
-            "kaka / ndugu wa kiume",
-            "mtoto wa kiume / mwana",
-            "dada / ndugu wa kike"
-          ],
-          "prompt": "hermano"
+            "mwana wa kike"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermanos",
+          "prompt": "hermanos",
+          "answer": "ndugu",
+          "options": [
+            "ndugu",
+            "kaka",
+            "dada",
+            "wazazi"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "prompt": "abuelo paterno",
+          "answer": "babu wa upande wa baba",
+          "options": [
+            "babu wa upande wa baba",
+            "baba",
+            "bibi wa upande wa baba",
+            "mama"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuela-paterna",
+          "prompt": "abuela paterna",
+          "answer": "bibi wa upande wa baba",
+          "options": [
+            "bibi wa upande wa baba",
+            "mama",
+            "babu wa upande wa baba",
+            "mwana wa kike"
+          ]
         }
       ],
       "title": {
@@ -280,7 +324,7 @@
         [
           "familia",
           "Family",
-          "familia / jamaa"
+          "familia"
         ],
         [
           "madre",
@@ -300,12 +344,12 @@
         [
           "hijo",
           "child",
-          "mtoto wa kiume / mwana"
+          "mwana wa kiume"
         ],
         [
           "hija",
           "daughter",
-          "mtoto wa kike / binti"
+          "mwana wa kike"
         ],
         [
           "niño/a",
@@ -315,12 +359,12 @@
         [
           "hermano",
           "brother",
-          "kaka / ndugu wa kiume"
+          "kaka"
         ],
         [
           "hermana",
           "sister",
-          "dada / ndugu wa kike"
+          "dada"
         ],
         [
           "hermanos",
@@ -330,12 +374,12 @@
         [
           "abuelo paterno",
           "paternal grandfather",
-          "babu"
+          "babu wa upande wa baba"
         ],
         [
           "abuela paterna",
           "Father's grandmother",
-          "bibi"
+          "bibi wa upande wa baba"
         ]
       ],
       "title": "es · en · sw",
