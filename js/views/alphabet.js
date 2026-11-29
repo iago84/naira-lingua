@@ -158,11 +158,12 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
   let active = false;
   let answered = false;
   let revealed = false;
+  let completed = false;
   const mode = () => modeSelect.value;
   const current = () => deck[index];
   const uniqueGlyphs = [...new Set(deck.map((item) => item.glyph))];
 
-  function showFeedback(ok) {
+  function showFeedback(ok, selected = null) {
     answered = true;
     feedback.textContent = t(ok ? "alphabet.practice.correct" : "alphabet.practice.wrong");
     feedback.classList.toggle("is-correct", ok);
@@ -170,7 +171,7 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
     choices.querySelectorAll("button").forEach((button) => {
       button.disabled = true;
       if (button.dataset.choiceGlyph === current().glyph) button.classList.add("is-correct");
-      else if (button.dataset.choiceGlyph === answer.value) button.classList.add("is-wrong");
+      else if (button.dataset.choiceGlyph === selected) button.classList.add("is-wrong");
     });
     answer.disabled = true;
     check.disabled = true;
@@ -179,8 +180,11 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
 
   function paintChoices() {
     choices.replaceChildren();
-    const distractors = uniqueGlyphs.filter((value) => value !== current().glyph);
-    const candidates = [current().glyph, ...distractors.slice(index, index + 3)];
+    const candidates = [current().glyph];
+    for (let offset = 1; offset <= deck.length && candidates.length < 4; offset += 1) {
+      const candidate = deck[(index + offset) % deck.length].glyph;
+      if (!candidates.includes(candidate)) candidates.push(candidate);
+    }
     if (candidates.length < 2) {
       choices.textContent = t("alphabet.empty");
       return;
@@ -190,8 +194,9 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
       button.type = "button";
       button.className = "btn";
       button.dataset.choiceGlyph = value;
+      button.dir = alphabet.direction || "ltr";
       button.textContent = value;
-      button.addEventListener("click", () => showFeedback(value === current().glyph));
+      button.addEventListener("click", () => showFeedback(value === current().glyph, value));
       choices.append(button);
     });
   }
@@ -208,7 +213,7 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
     reading.textContent = item.reading || item.note || "";
     reading.hidden = selectedMode === "guided" || !reading.textContent;
     sectionLabel.textContent = item.section;
-    status.textContent = `${index + 1} / ${deck.length}`;
+    status.textContent = completed ? t("alphabet.practice.complete") : `${index + 1} / ${deck.length}`;
     reveal.hidden = selectedMode !== "guided";
     reveal.disabled = !active;
     audio.disabled = !active || !isTtsSupported();
@@ -255,7 +260,7 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
     index += 1;
     if (index >= deck.length) {
       index = 0;
-      status.textContent = t("alphabet.practice.complete");
+      completed = true;
     }
     paint();
   });
