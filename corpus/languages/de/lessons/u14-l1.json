@@ -16,8 +16,8 @@
   "dialogue": [
     {
       "concept": "c:adjetivos.bueno",
-      "de": "Gut.",
-      "en": "Good.",
+      "de": "gut",
+      "en": "good",
       "es": "bueno",
       "speaker": "A"
     },
@@ -44,8 +44,8 @@
     },
     {
       "concept": "c:adjetivos.largo-alto",
-      "de": "lang/hoch",
-      "en": "long / high",
+      "de": "lang / hoch",
+      "en": "long / tall",
       "es": "largo / alto",
       "speaker": "A"
     },
@@ -65,14 +65,14 @@
     },
     {
       "concept": "c:adjetivos.viejo-antiguo",
-      "de": "alt/alt",
+      "de": "alt / antik",
       "en": "old / ancient",
       "es": "viejo / antiguo",
       "speaker": "B"
     },
     {
       "concept": "c:adjetivos.joven",
-      "de": "Jung",
+      "de": "jung",
       "en": "young",
       "es": "joven",
       "speaker": "A"
@@ -86,14 +86,14 @@
     },
     {
       "concept": "c:adjetivos.hermoso-bonito",
-      "de": "schön/schön",
+      "de": "schön / hübsch",
       "en": "beautiful / pretty",
       "es": "hermoso / bonito",
       "speaker": "A"
     },
     {
       "concept": "c:adjetivos.feo",
-      "de": "Hässlich",
+      "de": "hässlich",
       "en": "ugly",
       "es": "feo",
       "speaker": "B"
@@ -103,13 +103,13 @@
     {
       "items": [
         {
-          "answer": "Gut.",
+          "answer": "gut",
           "concept": "c:adjetivos.bueno",
           "options": [
-            "Jung",
+            "gut",
+            "klein",
             "neu",
-            "niedrig / kurz",
-            "Gut."
+            "alt (Person)"
           ],
           "prompt": "bueno"
         },
@@ -117,10 +117,10 @@
           "answer": "schlecht",
           "concept": "c:adjetivos.malo",
           "options": [
-            "klein",
-            "niedrig / kurz",
             "schlecht",
-            "neu"
+            "lang / hoch",
+            "alt / antik",
+            "schön / hübsch"
           ],
           "prompt": "malo"
         },
@@ -128,10 +128,10 @@
           "answer": "groß",
           "concept": "c:adjetivos.grande",
           "options": [
-            "lang/hoch",
-            "Gut.",
-            "schlecht",
-            "groß"
+            "groß",
+            "niedrig / kurz",
+            "jung",
+            "hässlich"
           ],
           "prompt": "grande"
         },
@@ -139,21 +139,21 @@
           "answer": "klein",
           "concept": "c:adjetivos.pequeno",
           "options": [
-            "schlecht",
             "klein",
             "neu",
-            "alt (Person)"
+            "alt (Person)",
+            "gut"
           ],
           "prompt": "pequeño"
         },
         {
-          "answer": "lang/hoch",
+          "answer": "lang / hoch",
           "concept": "c:adjetivos.largo-alto",
           "options": [
-            "lang/hoch",
-            "Gut.",
-            "Jung",
-            "schön/schön"
+            "lang / hoch",
+            "alt / antik",
+            "schön / hübsch",
+            "schlecht"
           ],
           "prompt": "largo / alto"
         },
@@ -161,10 +161,10 @@
           "answer": "niedrig / kurz",
           "concept": "c:adjetivos.bajo-corto",
           "options": [
-            "groß",
-            "lang/hoch",
             "niedrig / kurz",
-            "alt/alt"
+            "jung",
+            "hässlich",
+            "groß"
           ],
           "prompt": "bajo / corto"
         },
@@ -172,28 +172,73 @@
           "answer": "neu",
           "concept": "c:adjetivos.nuevo",
           "options": [
-            "alt (Person)",
             "neu",
-            "Hässlich",
-            "niedrig / kurz"
+            "alt (Person)",
+            "gut",
+            "klein"
           ],
           "prompt": "nuevo"
         },
         {
-          "answer": "alt/alt",
+          "answer": "alt / antik",
           "concept": "c:adjetivos.viejo-antiguo",
           "options": [
+            "alt / antik",
+            "schön / hübsch",
             "schlecht",
-            "Jung",
-            "alt/alt",
-            "schön/schön"
+            "lang / hoch"
           ],
           "prompt": "viejo / antiguo"
+        },
+        {
+          "answer": "jung",
+          "concept": "c:adjetivos.joven",
+          "options": [
+            "jung",
+            "hässlich",
+            "groß",
+            "niedrig / kurz"
+          ],
+          "prompt": "joven"
+        },
+        {
+          "answer": "alt (Person)",
+          "concept": "c:adjetivos.viejo-persona",
+          "options": [
+            "alt (Person)",
+            "gut",
+            "klein",
+            "neu"
+          ],
+          "prompt": "viejo (persona)"
+        },
+        {
+          "answer": "schön / hübsch",
+          "concept": "c:adjetivos.hermoso-bonito",
+          "options": [
+            "schön / hübsch",
+            "schlecht",
+            "lang / hoch",
+            "alt / antik"
+          ],
+          "prompt": "hermoso / bonito"
+        },
+        {
+          "answer": "hässlich",
+          "concept": "c:adjetivos.feo",
+          "options": [
+            "hässlich",
+            "groß",
+            "niedrig / kurz",
+            "jung"
+          ],
+          "prompt": "feo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "de": "Wähle das richtige Wort"
       },
       "type": "choice"
     }
@@ -234,8 +279,8 @@
       "rows": [
         [
           "bueno",
-          "Good.",
-          "Gut."
+          "good",
+          "gut"
         ],
         [
           "malo",
@@ -254,8 +299,8 @@
         ],
         [
           "largo / alto",
-          "long / high",
-          "lang/hoch"
+          "long / tall",
+          "lang / hoch"
         ],
         [
           "bajo / corto",
@@ -270,12 +315,12 @@
         [
           "viejo / antiguo",
           "old / ancient",
-          "alt/alt"
+          "alt / antik"
         ],
         [
           "joven",
           "young",
-          "Jung"
+          "jung"
         ],
         [
           "viejo (persona)",
@@ -285,12 +330,12 @@
         [
           "hermoso / bonito",
           "beautiful / pretty",
-          "schön/schön"
+          "schön / hübsch"
         ],
         [
           "feo",
           "ugly",
-          "Hässlich"
+          "hässlich"
         ]
       ],
       "title": "es · en · de",
