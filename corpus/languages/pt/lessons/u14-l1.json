@@ -16,9 +16,9 @@
   "dialogue": [
     {
       "concept": "c:adjetivos.bueno",
-      "en": "Good.",
+      "en": "good",
       "es": "bueno",
-      "pt": "Óptimo.",
+      "pt": "bom",
       "speaker": "A"
     },
     {
@@ -44,9 +44,9 @@
     },
     {
       "concept": "c:adjetivos.largo-alto",
-      "en": "long / high",
+      "en": "long / tall",
       "es": "largo / alto",
-      "pt": "longo / alto",
+      "pt": "comprido / alto",
       "speaker": "A"
     },
     {
@@ -81,14 +81,14 @@
       "concept": "c:adjetivos.viejo-persona",
       "en": "old (person)",
       "es": "viejo (persona)",
-      "pt": "antigo (pessoa)",
+      "pt": "idoso (pessoa)",
       "speaker": "B"
     },
     {
       "concept": "c:adjetivos.hermoso-bonito",
       "en": "beautiful / pretty",
       "es": "hermoso / bonito",
-      "pt": "bonito / bonito",
+      "pt": "bonito / belo",
       "speaker": "A"
     },
     {
@@ -103,13 +103,13 @@
     {
       "items": [
         {
-          "answer": "Óptimo.",
+          "answer": "bom",
           "concept": "c:adjetivos.bueno",
           "options": [
-            "jovem",
+            "bom",
+            "pequeno",
             "novo",
-            "baixo / curto",
-            "Óptimo."
+            "idoso (pessoa)"
           ],
           "prompt": "bueno"
         },
@@ -117,10 +117,10 @@
           "answer": "mau",
           "concept": "c:adjetivos.malo",
           "options": [
-            "pequeno",
-            "baixo / curto",
             "mau",
-            "novo"
+            "comprido / alto",
+            "velho / antigo",
+            "bonito / belo"
           ],
           "prompt": "malo"
         },
@@ -128,10 +128,10 @@
           "answer": "grande",
           "concept": "c:adjetivos.grande",
           "options": [
-            "longo / alto",
-            "Óptimo.",
-            "mau",
-            "grande"
+            "grande",
+            "baixo / curto",
+            "jovem",
+            "feio"
           ],
           "prompt": "grande"
         },
@@ -139,21 +139,21 @@
           "answer": "pequeno",
           "concept": "c:adjetivos.pequeno",
           "options": [
-            "mau",
             "pequeno",
             "novo",
-            "antigo (pessoa)"
+            "idoso (pessoa)",
+            "bom"
           ],
           "prompt": "pequeño"
         },
         {
-          "answer": "longo / alto",
+          "answer": "comprido / alto",
           "concept": "c:adjetivos.largo-alto",
           "options": [
-            "longo / alto",
-            "Óptimo.",
-            "jovem",
-            "bonito / bonito"
+            "comprido / alto",
+            "velho / antigo",
+            "bonito / belo",
+            "mau"
           ],
           "prompt": "largo / alto"
         },
@@ -161,10 +161,10 @@
           "answer": "baixo / curto",
           "concept": "c:adjetivos.bajo-corto",
           "options": [
-            "grande",
-            "longo / alto",
             "baixo / curto",
-            "velho / antigo"
+            "jovem",
+            "feio",
+            "grande"
           ],
           "prompt": "bajo / corto"
         },
@@ -172,10 +172,10 @@
           "answer": "novo",
           "concept": "c:adjetivos.nuevo",
           "options": [
-            "antigo (pessoa)",
             "novo",
-            "feio",
-            "baixo / curto"
+            "idoso (pessoa)",
+            "bom",
+            "pequeno"
           ],
           "prompt": "nuevo"
         },
@@ -183,17 +183,62 @@
           "answer": "velho / antigo",
           "concept": "c:adjetivos.viejo-antiguo",
           "options": [
-            "mau",
-            "jovem",
             "velho / antigo",
-            "bonito / bonito"
+            "bonito / belo",
+            "mau",
+            "comprido / alto"
           ],
           "prompt": "viejo / antiguo"
+        },
+        {
+          "answer": "jovem",
+          "concept": "c:adjetivos.joven",
+          "options": [
+            "jovem",
+            "feio",
+            "grande",
+            "baixo / curto"
+          ],
+          "prompt": "joven"
+        },
+        {
+          "answer": "idoso (pessoa)",
+          "concept": "c:adjetivos.viejo-persona",
+          "options": [
+            "idoso (pessoa)",
+            "bom",
+            "pequeno",
+            "novo"
+          ],
+          "prompt": "viejo (persona)"
+        },
+        {
+          "answer": "bonito / belo",
+          "concept": "c:adjetivos.hermoso-bonito",
+          "options": [
+            "bonito / belo",
+            "mau",
+            "comprido / alto",
+            "velho / antigo"
+          ],
+          "prompt": "hermoso / bonito"
+        },
+        {
+          "answer": "feio",
+          "concept": "c:adjetivos.feo",
+          "options": [
+            "feio",
+            "grande",
+            "baixo / curto",
+            "jovem"
+          ],
+          "prompt": "feo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "pt": "Escolha a palavra correta"
       },
       "type": "choice"
     }
@@ -234,8 +279,8 @@
       "rows": [
         [
           "bueno",
-          "Good.",
-          "Óptimo."
+          "good",
+          "bom"
         ],
         [
           "malo",
@@ -254,8 +299,8 @@
         ],
         [
           "largo / alto",
-          "long / high",
-          "longo / alto"
+          "long / tall",
+          "comprido / alto"
         ],
         [
           "bajo / corto",
@@ -280,12 +325,12 @@
         [
           "viejo (persona)",
           "old (person)",
-          "antigo (pessoa)"
+          "idoso (pessoa)"
         ],
         [
           "hermoso / bonito",
           "beautiful / pretty",
-          "bonito / bonito"
+          "bonito / belo"
         ],
         [
           "feo",
