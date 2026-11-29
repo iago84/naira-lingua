@@ -22,10 +22,12 @@ export function renderStudy({ t, pairs, i, flipped, translit = true, src, tgt, s
   const actions = flipped
     ? `<div class="row rating-row"><button class="btn" title="Repasar" data-grade="1">${esc(t("study.review"))}</button><button class="btn" data-grade="3">Difícil</button><button class="btn primary" title="Ya la sabía" data-grade="4">${esc(t("study.knew"))}</button><button class="btn" data-grade="5">Fácil</button></div>`
     : `<p class="muted">${esc(t("study.flip"))}</p>`;
+  const forwardLabel = direction === "forward" ? `${src} → ${tgt}` : `${tgt} → ${src}`;
+  const reverseLabel = direction === "reverse" ? `${src} → ${tgt}` : `${tgt} → ${src}`;
   return page(t("study.title"), `
     <div class="study-direction" role="group" aria-label="Dirección de estudio">
-      <button type="button" class="btn" data-study-direction="forward" aria-pressed="${direction === "forward"}">${esc(src)} → ${esc(tgt)}</button>
-      <button type="button" class="btn" data-study-direction="reverse" aria-pressed="${direction === "reverse"}">${esc(tgt)} → ${esc(src)}</button>
+      <button type="button" class="btn" data-study-direction="forward" aria-pressed="${direction === "forward"}">${esc(forwardLabel)}</button>
+      <button type="button" class="btn" data-study-direction="reverse" aria-pressed="${direction === "reverse"}">${esc(reverseLabel)}</button>
     </div>
     <p class="muted">${i + 1} / ${pairs.length} · ${esc(src)} → ${esc(tgt)}</p>
     <div class="card flashcard" id="card" tabindex="0" role="button" aria-pressed="${flipped ? "true" : "false"}">${flipped ? back : front}</div>
