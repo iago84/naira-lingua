@@ -8,6 +8,8 @@ from . import common
 
 LESSON_REQUIRED = ("id", "lang", "unit", "lesson", "title", "dialogue", "tables")
 EXERCISE_TYPES = {"choice", "typing", "listening", "matching", "ordering"}
+CEFR_LEVELS = {"A1", "A2", "B1", "B2", "C1", "C2"}
+REVIEW_STATES = {"draft", "needs_review", "verified"}
 
 
 def _key(value):
@@ -31,6 +33,15 @@ def validate_lesson(
         isinstance(value, str) and value.strip() for value in lesson["title"].values()
     ):
         errors.append(f"lección {lesson_id}: title no contiene traducciones")
+
+    level = lesson.get("level")
+    if level and level not in CEFR_LEVELS:
+        errors.append(f"lección {lesson_id}: nivel CEFR inválido '{level}'")
+    level_review = lesson.get("level_review")
+    if level_review and level_review not in REVIEW_STATES:
+        errors.append(f"lección {lesson_id}: level_review inválido '{level_review}'")
+    if level and not level_review:
+        errors.append(f"lección {lesson_id}: nivel sin estado de revisión")
 
     concepts = lesson.get("concepts") or []
     if not isinstance(concepts, list):
