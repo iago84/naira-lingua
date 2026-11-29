@@ -56,6 +56,8 @@ def validate_lesson(
         prerequisites = []
     if lesson_id in prerequisites:
         errors.append(f"lección {lesson_id}: no puede ser prerrequisito de sí misma")
+    if len(prerequisites) != len(set(prerequisites)):
+        errors.append(f"lección {lesson_id}: prerequisites contiene duplicados")
     if known_lesson_ids is not None:
         for prerequisite in prerequisites:
             if prerequisite not in known_lesson_ids:
@@ -177,6 +179,37 @@ def validate_lesson(
     return errors
 
 
+def validate_prerequisite_graph(lessons: list[tuple[str, dict]]) -> list[str]:
+    """Detecta ciclos en los prerrequisitos dentro de cada idioma."""
+    graph = {}
+    for lang, lesson in lessons:
+        lesson_id = str(lesson.get("id") or "")
+        if lesson_id:
+            graph[(lang, lesson_id)] = [
+                (lang, str(value)) for value in (lesson.get("prerequisites") or [])
+            ]
+    visiting, visited, errors = set(), set(), []
+
+    def visit(node, trail):
+        if node in visiting:
+            cycle = trail[trail.index(node):] + [node] if node in trail else trail + [node]
+            rendered = " -> ".join(f"{lang}:{lesson_id}" for lang, lesson_id in cycle)
+            errors.append(f"ciclo de prerrequisitos: {rendered}")
+            return
+        if node in visited:
+            return
+        visiting.add(node)
+        for dependency in graph.get(node, []):
+            if dependency in graph:
+                visit(dependency, trail + [node])
+        visiting.remove(node)
+        visited.add(node)
+
+    for node in graph:
+        visit(node, [])
+    return errors
+
+
 def run(corpus_dir) -> int:
     root = Path(corpus_dir)
     langs_dir = root / "languages"
@@ -210,6 +243,7 @@ def run(corpus_dir) -> int:
 
     for lang, path, lesson in loaded:
         errors.extend(validate_lesson(lesson, known_concepts, ids_by_lang.get(lang, set())))
+    errors.extend(validate_prerequisite_graph([(lang, lesson) for lang, _, lesson in loaded]))
 
     for error in errors:
         print("ERROR:", error)
