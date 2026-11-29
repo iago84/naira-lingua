@@ -315,3 +315,10 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 - [x] Extended lesson validation to restrict CEFR values and require an explicit review state.
 - [x] Made newly generated lessons include provisional level metadata.
 - [ ] Confirm the branch build-data workflow has applied the migration to all 240 files and regenerated the coverage report. The currently visible report predates this migration; do not claim levels are already present until the generated corpus confirms it.
+
+
+### Flashcard hint controls — 2026-11-29
+- [x] Hide transliteration and IPA by default on the card face.
+- [x] Add independent user-triggered controls for transliteration and IPA.
+- [x] Keep native script as the primary card content and browser TTS as a separate audio action.
+- [x] Localize both hint controls across all 12 interface languages and add render tests.
