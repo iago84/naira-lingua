@@ -1,7 +1,7 @@
 # NAIRA LINGUA — Índice de revisión estática
 
 **Rama de trabajo:** `docs/naira-lingua-2-implementation-plan`  
-**Última actualización:** 2026-11-28
+**Última actualización:** 2026-11-29
 
 ## Inventario del corpus
 
@@ -21,41 +21,50 @@
 | Chino simplificado (zh) | 1.820 | 180 | 35 | 2.035 |
 | **Total** | **15.569** | **1.562** | **7.289** | **24.420** |
 
-Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial. Hindi y urdu tienen origen `legacy_v1` en prácticamente todos sus registros; se revisarán por muestreo antes de afirmar calidad nativa.
+Los estados describen la procedencia/revisión registrada en el corpus; `verified` no equivale por sí solo a certificación por hablante nativo. Español es el ancla editorial. Hindi y urdu tienen origen `legacy_v1` en prácticamente todos sus registros; se requiere revisión lingüística y cultural por muestreo antes de afirmar calidad nativa.
 
-**Después de los seis primeros lotes:** 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur; 24.420 registros siguen presentes y los IDs de concepto se conservan.
+**Inventario estructural:** 12 idiomas × 2.035 conceptos = 24.420 registros; 0 duplicados de concepto/idioma; 0 términos vacíos; 3 placeholders japoneses corregidos con trazabilidad; 0 lecturas ausentes en ja/zh/hi/ur en el snapshot inventariado. Este control no certifica semántica, naturalidad, registro ni pronunciación.
 
 ## Lotes
 
 | Lote | Cobertura | Estado | Evidencia |
 |---|---|---|---|
 | Placeholder japonés | 3 términos | Corregido; `needs_review` | [Informe de correcciones](2026-11-28-ja-placeholder-corrections.jsonl) |
-| 01 — Saludos y expresiones | 13 ja + 15 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-01-core-greetings.jsonl) · [Resumen](batch-01-core-greetings.md) |
-| 02 — Números 12–39 | 28 ja + 28 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-02-numbers-12-39.jsonl) · [Resumen](batch-02-numbers-12-39.md) |
-| 03 — Números 40–59 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-03-numbers-40-59.jsonl) · [Resumen](batch-03-numbers-40-59.md) |
-| 04 — Números 60–79 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-04-numbers-60-79.jsonl) · [Resumen](batch-04-numbers-60-79.md) |
-| 05 — Números 80–99 | 20 ja + 20 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-05-numbers-80-99.jsonl) · [Resumen](batch-05-numbers-80-99.md) |
-| 06 — Número 100 | 1 ja + 1 zh | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-06-number-100.jsonl) · [Resumen](batch-06-number-100.md) |
-| 07 — Saludos europeos | 37 de/en/fr/gl/it/pt | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-07-european-greetings.jsonl) · [Resumen](batch-07-european-greetings.md) |
-| 08 — Saludos heredados | 3 sw/ur | Auditoría de solo lectura; corpus preservado | [Observaciones JSONL](batch-08-legacy-greetings-review.jsonl) · [Resumen](batch-08-legacy-greetings-review.md) |
-| 09 — Números europeos 0–19 | 114 de/en/fr/gl/it/pt | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-09-european-numbers-0-19.jsonl) · [Resumen](batch-09-european-numbers-0-19.md) |
-| 10 — Números europeos 20–39 | 120 de/en/fr/gl/it/pt | Propuestas incorporadas; `needs_review` | [Auditoría JSONL](batch-10-european-numbers-20-39.jsonl) · [Resumen](batch-10-european-numbers-20-39.md) |
+| 01 — Saludos y expresiones | 13 ja + 15 zh | Propuestas; `needs_review` | [JSONL](batch-01-core-greetings.jsonl) · [Resumen](batch-01-core-greetings.md) |
+| 02 — Números 12–39 | 28 ja + 28 zh | Propuestas; `needs_review` | [JSONL](batch-02-numbers-12-39.jsonl) · [Resumen](batch-02-numbers-12-39.md) |
+| 03 — Números 40–59 | 20 ja + 20 zh | Propuestas; `needs_review` | [JSONL](batch-03-numbers-40-59.jsonl) · [Resumen](batch-03-numbers-40-59.md) |
+| 04 — Números 60–79 | 20 ja + 20 zh | Propuestas; `needs_review` | [JSONL](batch-04-numbers-60-79.jsonl) · [Resumen](batch-04-numbers-60-79.md) |
+| 05 — Números 80–99 | 20 ja + 20 zh | Propuestas; `needs_review` | [JSONL](batch-05-numbers-80-99.jsonl) · [Resumen](batch-05-numbers-80-99.md) |
+| 06 — Número 100 | 1 ja + 1 zh | Propuestas; `needs_review` | [JSONL](batch-06-number-100.jsonl) · [Resumen](batch-06-number-100.md) |
+| 07 — Saludos europeos | 37 de/en/fr/gl/it/pt | Propuestas; `needs_review` | [JSONL](batch-07-european-greetings.jsonl) · [Resumen](batch-07-european-greetings.md) |
+| 08 — Saludos heredados | 3 sw/ur | Auditoría de solo lectura; corpus preservado | [JSONL](batch-08-legacy-greetings-review.jsonl) · [Resumen](batch-08-legacy-greetings-review.md) |
+| 09 — Números europeos 0–19 | 114 de/en/fr/gl/it/pt | Propuestas; `needs_review` | [JSONL](batch-09-european-numbers-0-19.jsonl) · [Resumen](batch-09-european-numbers-0-19.md) |
+| 10 — Números europeos 20–39 | 120 de/en/fr/gl/it/pt | Propuestas; `needs_review` | [JSONL](batch-10-european-numbers-20-39.jsonl) · [Resumen](batch-10-european-numbers-20-39.md) |
 
-**Cobertura acumulada de lotes 01–03:** 124 propuestas ja/zh; 0 placeholders léxicos y 0 lecturas ausentes en ja/zh/hi/ur.
+### Recuento consolidado
 
-## Prioridades
+- **477 propuestas estáticas**: lotes 01–07, 09 y 10.
+- **3 observaciones de solo lectura**: lote 08; no modifican el corpus ni degradan registros `verified`.
+- **480 filas de auditoría/recomendación** en los diez lotes.
+- **3 placeholders japoneses** corregidos en un registro separado, todos en `needs_review`.
+- Las propuestas de ChatGPT no están certificadas por hablantes nativos y no deben promocionarse automáticamente a `verified`.
 
-1. Japonés y chino: revisar lotes de alta frecuencia; tienen el mayor volumen de entradas importadas automáticamente.
-2. Alemán, inglés, francés, gallego, italiano y portugués: auditar calidad semántica y naturalidad, no solo el estado de importación.
-3. Suajili: revisar los 940 registros marcados `needs_review` y los avisos de coincidencia con el ancla.
-4. Hindi y urdu: comprobar por muestreo la escritura, romanización, registro y procedencia heredada.
-5. Mantener el español como ancla, revisando ambigüedades conceptuales antes de propagar cambios.
+La suma de los lotes 01–07, 09 y 10 es 477 (28 + 56 + 40 + 40 + 40 + 2 + 37 + 114 + 120). El lote 08 aporta tres observaciones adicionales, por lo que el total de filas de revisión/recomendación es 480.
+
+## Prioridades editoriales pendientes
+
+1. Revisar la naturalidad y adecuación semántica de los 477 borradores por hablantes competentes/nativos antes de elevar su estado.
+2. Japonés y chino: revisar semántica, romanización, tonos, partículas, registro y contextos; las comprobaciones estructurales no bastan.
+3. Alemán, inglés, francés, gallego, italiano y portugués: comprobar variantes regionales, tratamiento formal/informal y concordancia.
+4. Suajili: revisar los 940 registros marcados `needs_review` y los avisos diagnósticos; no son errores confirmados.
+5. Hindi y urdu: comprobar por muestreo escritura, romanización, registro, Nastaliq/RTL y procedencia heredada.
+6. Mantener el español como ancla editorial, revisando ambigüedades conceptuales antes de propagar cambios.
 
 ## Política
 
 - No sobrescribir registros `verified` con propuestas no revisadas.
-- Toda propuesta generada por ChatGPT queda en `needs_review`.
-- Guardar valor original, propuesta, justificación, concept ID y estado en el JSONL del lote.
-- Las traducciones alternativas deben estar justificadas por contexto y modo de respuesta.
+- Toda propuesta asistida por IA queda en `needs_review`.
+- Guardar original, propuesta, justificación, concept ID y estado en el JSONL del lote.
+- Las traducciones alternativas deben justificarse por contexto y modo de respuesta.
 - Ejecutar validación, pruebas y regeneración de `data/` después de cada lote.
 - No fusionar a `main` ni desplegar sin autorización explícita.
