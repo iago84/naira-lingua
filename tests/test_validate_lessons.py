@@ -62,3 +62,14 @@ def test_unknown_concept_and_prerequisite_are_reported():
     )
     assert any("concepto desconocido" in error for error in errors)
     assert any("prerrequisito desconocido" in error for error in errors)
+
+
+def test_cefr_level_requires_allowed_value_and_review_status():
+    bad = dict(GOOD, level="C7", level_review="pending")
+    errors = validate_lessons.validate_lesson(bad)
+    assert any("nivel CEFR inválido" in error for error in errors)
+    assert any("level_review inválido" in error for error in errors)
+
+    missing_status = dict(GOOD, level="A1")
+    assert any("nivel sin estado de revisión" in error
+               for error in validate_lessons.validate_lesson(missing_status))
