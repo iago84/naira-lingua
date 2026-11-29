@@ -226,12 +226,7 @@ def _theme_concepts(concepts: list[dict], theme: dict) -> list[dict]:
 
 
 def _scaffold(theme: dict, lang: str):
-    """Título, objetivos y explicación de la temática, en el idioma pedido.
-
-    Sin traductor sólo incluye los idiomas redactados a mano (es/en). Con
-    traductor añade el idioma de la lección traduciendo desde español, de modo
-    que la explicación se entiende en el idioma de origen.
-    """
+    """Devuelve metadatos estáticos ya localizados, sin traducir ni inferir."""
     title = dict(theme["title"])
     objectives = {k: list(v) for k, v in theme["objectives"].items()}
     explanation = dict(theme["explanation"])
