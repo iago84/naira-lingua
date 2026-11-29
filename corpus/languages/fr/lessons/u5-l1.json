@@ -30,30 +30,30 @@
     },
     {
       "concept": "c:cuerpo-humano.cabello-pelo",
-      "en": "hair / hair-",
+      "en": "hair",
       "es": "cabello / pelo",
-      "fr": "cheveux / cheveux...",
+      "fr": "cheveux",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.cara-rostro",
-      "en": "face / side",
+      "en": "face",
       "es": "cara / rostro",
-      "fr": "face/face",
+      "fr": "visage",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.frente",
-      "en": "front",
+      "en": "forehead",
       "es": "frente",
-      "fr": "devant",
+      "fr": "front",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.ojo",
       "en": "eye",
       "es": "ojo",
-      "fr": "yeux",
+      "fr": "œil",
       "speaker": "B"
     },
     {
@@ -65,23 +65,23 @@
     },
     {
       "concept": "c:cuerpo-humano.ceja",
-      "en": "Beef",
+      "en": "eyebrow",
       "es": "ceja",
-      "fr": "Boeuf",
+      "fr": "sourcil",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.parpado-pestana",
-      "en": "eyelid / tab",
+      "en": "eyelid / eyelash",
       "es": "párpado / pestaña",
-      "fr": "paupière / onglet",
+      "fr": "paupière / cil",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.oreja-oido",
-      "en": "ear / ears",
+      "en": "ear",
       "es": "oreja / oído",
-      "fr": "oreille / oreilles",
+      "fr": "oreille",
       "speaker": "B"
     },
     {
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "corps",
           "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "cuerpo",
+          "answer": "corps",
           "options": [
-            "Boeuf",
             "corps",
-            "devant",
-            "oreille / oreilles"
-          ],
-          "prompt": "cuerpo"
+            "tête",
+            "front",
+            "sourcil"
+          ]
         },
         {
-          "answer": "tête",
           "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "cabeza",
+          "answer": "tête",
           "options": [
-            "yeux",
             "tête",
-            "bouche",
-            "Boeuf"
-          ],
-          "prompt": "cabeza"
+            "cheveux",
+            "œil",
+            "paupière / cil"
+          ]
         },
         {
-          "answer": "cheveux / cheveux...",
           "concept": "c:cuerpo-humano.cabello-pelo",
+          "prompt": "cabello / pelo",
+          "answer": "cheveux",
+          "options": [
+            "cheveux",
+            "visage",
+            "yeux",
+            "oreille"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cara-rostro",
+          "prompt": "cara / rostro",
+          "answer": "visage",
+          "options": [
+            "visage",
+            "front",
+            "sourcil",
+            "nez"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.frente",
+          "prompt": "frente",
+          "answer": "front",
+          "options": [
+            "front",
+            "œil",
+            "paupière / cil",
+            "bouche"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ojo",
+          "prompt": "ojo",
+          "answer": "œil",
+          "options": [
+            "œil",
+            "yeux",
+            "oreille",
+            "corps"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ojos",
+          "prompt": "ojos",
+          "answer": "yeux",
+          "options": [
+            "yeux",
+            "sourcil",
+            "nez",
+            "tête"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ceja",
+          "prompt": "ceja",
+          "answer": "sourcil",
+          "options": [
+            "sourcil",
+            "paupière / cil",
+            "bouche",
+            "cheveux"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.parpado-pestana",
+          "prompt": "párpado / pestaña",
+          "answer": "paupière / cil",
+          "options": [
+            "paupière / cil",
+            "oreille",
+            "corps",
+            "visage"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.oreja-oido",
+          "prompt": "oreja / oído",
+          "answer": "oreille",
+          "options": [
+            "oreille",
+            "nez",
+            "tête",
+            "front"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.nariz",
+          "prompt": "nariz",
+          "answer": "nez",
+          "options": [
+            "nez",
+            "bouche",
+            "cheveux",
+            "œil"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.boca",
+          "prompt": "boca",
+          "answer": "bouche",
           "options": [
             "bouche",
-            "paupière / onglet",
-            "cheveux / cheveux...",
-            "devant"
-          ],
-          "prompt": "cabello / pelo"
-        },
-        {
-          "answer": "face/face",
-          "concept": "c:cuerpo-humano.cara-rostro",
-          "options": [
             "corps",
-            "face/face",
-            "cheveux / cheveux...",
-            "Boeuf"
-          ],
-          "prompt": "cara / rostro"
-        },
-        {
-          "answer": "devant",
-          "concept": "c:cuerpo-humano.frente",
-          "options": [
-            "cheveux / cheveux...",
-            "devant",
-            "yeux",
-            "Boeuf"
-          ],
-          "prompt": "frente"
-        },
-        {
-          "answer": "yeux",
-          "concept": "c:cuerpo-humano.ojo",
-          "options": [
-            "devant",
-            "yeux",
-            "oreille / oreilles",
-            "tête"
-          ],
-          "prompt": "ojo"
-        },
-        {
-          "answer": "yeux",
-          "concept": "c:cuerpo-humano.ojos",
-          "options": [
-            "tête",
-            "corps",
-            "nez",
+            "visage",
             "yeux"
-          ],
-          "prompt": "ojos"
-        },
-        {
-          "answer": "Boeuf",
-          "concept": "c:cuerpo-humano.ceja",
-          "options": [
-            "Boeuf",
-            "devant",
-            "tête",
-            "oreille / oreilles"
-          ],
-          "prompt": "ceja"
+          ]
         }
       ],
       "title": {
@@ -289,23 +333,23 @@
         ],
         [
           "cabello / pelo",
-          "hair / hair-",
-          "cheveux / cheveux..."
+          "hair",
+          "cheveux"
         ],
         [
           "cara / rostro",
-          "face / side",
-          "face/face"
+          "face",
+          "visage"
         ],
         [
           "frente",
-          "front",
-          "devant"
+          "forehead",
+          "front"
         ],
         [
           "ojo",
           "eye",
-          "yeux"
+          "œil"
         ],
         [
           "ojos",
@@ -314,18 +358,18 @@
         ],
         [
           "ceja",
-          "Beef",
-          "Boeuf"
+          "eyebrow",
+          "sourcil"
         ],
         [
           "párpado / pestaña",
-          "eyelid / tab",
-          "paupière / onglet"
+          "eyelid / eyelash",
+          "paupière / cil"
         ],
         [
           "oreja / oído",
-          "ear / ears",
-          "oreille / oreilles"
+          "ear",
+          "oreille"
         ],
         [
           "nariz",
