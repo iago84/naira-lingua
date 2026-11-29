@@ -5,7 +5,7 @@ Idiomas: 12
 
 ## Resumen por idioma
 
-| Idioma | Lecciones | Con huecos | Sin título localizado | Sin objetivos localizados | Sin explicación localizada | Sin ejercicios | Sin nivel |
+| Idioma | Lecciones | Con huecos | Locales de título ausentes | Locales de objetivos ausentes | Locales de explicación ausentes | Lecciones sin ejercicios | Lecciones sin nivel |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | de | 20 | 20 | 200 | 200 | 200 | 0 | 20 |
 | en | 20 | 20 | 200 | 200 | 200 | 0 | 20 |
