@@ -57,7 +57,9 @@ test("renderStudy ofrece selector bidireccional y marca la dirección activa", (
 test("renderStudy keeps IPA hidden until its independent hint is requested", () => {
   const hidden = renderStudy({ t: tt, pairs: PAIRS, i: 0, flipped: false });
   assert.doesNotMatch(hidden, /ˈola/);
-  const visible = renderStudy({ t: tt, pairs: PAIRS, i: 0, flipped: false, showIPA: true });
-  assert.match(visible, /ˈola/);
-  assert.match(visible, /bɔ̃\.ʒuʁ/);
+  const visibleFront = renderStudy({ t: tt, pairs: PAIRS, i: 0, flipped: false, showIPA: true });
+  assert.match(visibleFront, /ˈola/);
+  assert.doesNotMatch(visibleFront, /bɔ̃\.ʒuʁ/);
+  const visibleBack = renderStudy({ t: tt, pairs: PAIRS, i: 0, flipped: true, showIPA: true });
+  assert.match(visibleBack, /bɔ̃\.ʒuʁ/);
 });
