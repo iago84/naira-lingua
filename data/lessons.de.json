@@ -5552,8 +5552,8 @@
     "dialogue": [
       {
         "concept": "c:casa-y-hogar.casa-hogar",
-        "de": "Home / Haus",
-        "en": "Home / home",
+        "de": "Zuhause / Heim",
+        "en": "home / household",
         "es": "casa / hogar",
         "speaker": "A"
       },
@@ -5573,7 +5573,7 @@
       },
       {
         "concept": "c:casa-y-hogar.habitacion-cuarto",
-        "de": "Zimmer/Schlafzimmer",
+        "de": "Zimmer / Schlafzimmer",
         "en": "room / bedroom",
         "es": "habitación / cuarto",
         "speaker": "B"
@@ -5594,9 +5594,9 @@
       },
       {
         "concept": "c:casa-y-hogar.cocina-habitacion",
-        "de": "Küche (Zimmer)",
-        "en": "kitchen (room)",
-        "es": "cocina (habitación)",
+        "de": "Küche",
+        "en": "kitchen",
+        "es": "cocina",
         "speaker": "A"
       },
       {
@@ -5608,7 +5608,7 @@
       },
       {
         "concept": "c:casa-y-hogar.inodoro-lavabo",
-        "de": "Toilette/Sink",
+        "de": "Toilette / Waschbecken",
         "en": "toilet / sink",
         "es": "inodoro / lavabo",
         "speaker": "A"
@@ -5622,7 +5622,7 @@
       },
       {
         "concept": "c:casa-y-hogar.techo-azotea",
-        "de": "Dach/Dach",
+        "de": "Dach / Dachterrasse",
         "en": "roof / rooftop",
         "es": "techo / azotea",
         "speaker": "A"
@@ -5639,13 +5639,13 @@
       {
         "items": [
           {
-            "answer": "Home / Haus",
+            "answer": "Zuhause / Heim",
             "concept": "c:casa-y-hogar.casa-hogar",
             "options": [
-              "Dach/Dach",
-              "Wohnzimmer",
-              "Wohnung",
-              "Home / Haus"
+              "Zuhause / Heim",
+              "Zimmer / Schlafzimmer",
+              "Küche",
+              "Balkon"
             ],
             "prompt": "casa / hogar"
           },
@@ -5653,10 +5653,10 @@
             "answer": "Gebäude / Haus",
             "concept": "c:casa-y-hogar.edificio-casa",
             "options": [
-              "Toilette/Sink",
               "Gebäude / Haus",
-              "Zimmer/Schlafzimmer",
-              "Balkon"
+              "Wohnzimmer",
+              "Badezimmer",
+              "Dach / Dachterrasse"
             ],
             "prompt": "edificio / casa"
           },
@@ -5664,21 +5664,21 @@
             "answer": "Wohnung",
             "concept": "c:casa-y-hogar.apartamento",
             "options": [
-              "Schlafzimmer",
               "Wohnung",
-              "Dach/Dach",
-              "Home / Haus"
+              "Schlafzimmer",
+              "Toilette / Waschbecken",
+              "Wand"
             ],
             "prompt": "apartamento"
           },
           {
-            "answer": "Zimmer/Schlafzimmer",
+            "answer": "Zimmer / Schlafzimmer",
             "concept": "c:casa-y-hogar.habitacion-cuarto",
             "options": [
-              "Zimmer/Schlafzimmer",
-              "Wand",
-              "Wohnzimmer",
-              "Badezimmer"
+              "Zimmer / Schlafzimmer",
+              "Küche",
+              "Balkon",
+              "Zuhause / Heim"
             ],
             "prompt": "habitación / cuarto"
           },
@@ -5686,10 +5686,10 @@
             "answer": "Wohnzimmer",
             "concept": "c:casa-y-hogar.sala-de-estar",
             "options": [
-              "Toilette/Sink",
-              "Schlafzimmer",
-              "Wand",
-              "Wohnzimmer"
+              "Wohnzimmer",
+              "Badezimmer",
+              "Dach / Dachterrasse",
+              "Gebäude / Haus"
             ],
             "prompt": "sala de estar"
           },
@@ -5698,45 +5698,109 @@
             "concept": "c:casa-y-hogar.dormitorio",
             "options": [
               "Schlafzimmer",
-              "Wohnung",
-              "Badezimmer",
-              "Wand"
+              "Toilette / Waschbecken",
+              "Wand",
+              "Wohnung"
             ],
             "prompt": "dormitorio"
           },
           {
-            "answer": "Küche (Zimmer)",
+            "answer": "Küche",
             "concept": "c:casa-y-hogar.cocina-habitacion",
             "options": [
-              "Dach/Dach",
-              "Küche (Zimmer)",
+              "Küche",
               "Balkon",
-              "Zimmer/Schlafzimmer"
+              "Zuhause / Heim",
+              "Zimmer / Schlafzimmer"
             ],
-            "prompt": "cocina (habitación)"
+            "prompt": "cocina"
           },
           {
             "answer": "Badezimmer",
             "concept": "c:casa-y-hogar.bano",
             "options": [
               "Badezimmer",
-              "Wand",
-              "Wohnzimmer",
-              "Dach/Dach"
+              "Dach / Dachterrasse",
+              "Gebäude / Haus",
+              "Wohnzimmer"
             ],
             "prompt": "baño"
+          },
+          {
+            "answer": "Toilette / Waschbecken",
+            "concept": "c:casa-y-hogar.inodoro-lavabo",
+            "options": [
+              "Toilette / Waschbecken",
+              "Wand",
+              "Wohnung",
+              "Schlafzimmer"
+            ],
+            "prompt": "inodoro / lavabo"
+          },
+          {
+            "answer": "Balkon",
+            "concept": "c:casa-y-hogar.balcon",
+            "options": [
+              "Balkon",
+              "Zuhause / Heim",
+              "Zimmer / Schlafzimmer",
+              "Küche"
+            ],
+            "prompt": "balcón"
+          },
+          {
+            "answer": "Dach / Dachterrasse",
+            "concept": "c:casa-y-hogar.techo-azotea",
+            "options": [
+              "Dach / Dachterrasse",
+              "Gebäude / Haus",
+              "Wohnzimmer",
+              "Badezimmer"
+            ],
+            "prompt": "techo / azotea"
+          },
+          {
+            "answer": "Wand",
+            "concept": "c:casa-y-hogar.pared",
+            "options": [
+              "Wand",
+              "Wohnung",
+              "Schlafzimmer",
+              "Toilette / Waschbecken"
+            ],
+            "prompt": "pared"
           }
         ],
         "title": {
+          "de": "Wähle das richtige Wort",
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "fr": "Choisis le mot correct",
+          "gl": "Escolle a palabra correcta",
+          "hi": "सही शब्द चुनें",
+          "it": "Scegli la parola corretta",
+          "ja": "正しい言葉を選びましょう",
+          "pt": "Escolha a palavra correta",
+          "sw": "Chagua neno sahihi",
+          "ur": "درست لفظ منتخب کریں",
+          "zh": "选择正确的词语"
         },
         "type": "choice"
       }
     ],
     "explanation": {
-      "en": "House vocabulary: rooms, furniture and everyday objects.",
-      "es": "Vocabulario de la casa: habitaciones, muebles y objetos cotidianos."
+      "de": "Gebäudeteile und Räume im Haus beschreiben.",
+      "en": "Learn vocabulary for a home, its rooms and basic building features.",
+      "es": "Aprende vocabulario de la vivienda, sus habitaciones y algunos elementos básicos del edificio.",
+      "fr": "Apprends le vocabulaire du logement, de ses pièces et de quelques éléments du bâtiment.",
+      "gl": "Aprende vocabulario da vivenda, das súas habitacións e dalgúns elementos básicos do edificio.",
+      "hi": "घर, उसके कमरों और इमारत के कुछ बुनियादी हिस्सों से जुड़े शब्द सीखें।",
+      "it": "Impara il vocabolario della casa, delle sue stanze e di alcuni elementi fondamentali dell'edificio.",
+      "ja": "家や部屋、建物の基本的な部分を表す語彙を学びます。",
+      "pt": "Aprenda vocabulário sobre a casa, as suas divisões e alguns elementos básicos do edifício.",
+      "sw": "Jifunze msamiati wa nyumba, vyumba vyake na sehemu za msingi za jengo.",
+      "ur": "گھر، اس کے کمروں اور عمارت کے بنیادی حصوں سے متعلق الفاظ سیکھیں۔",
+      "zh": "学习住宅、房间以及建筑基本部分的相关词汇。"
     },
     "generator": "build_lessons",
     "id": "de-u7-l1",
@@ -5746,13 +5810,42 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Teile und Räume eines Hauses benennen",
+        "Zwischen Räumen und Gebäudeteilen unterscheiden"
+      ],
       "en": [
-        "Name parts of the house",
-        "Describe household objects"
+        "Name common parts and rooms of a home"
       ],
       "es": [
-        "Nombrar partes de la casa",
-        "Describir objetos del hogar"
+        "Nombrar las partes y habitaciones habituales de una vivienda"
+      ],
+      "fr": [
+        "Nommer les parties et les pièces courantes d’un logement"
+      ],
+      "gl": [
+        "Nomear as partes e as habitacións habituais dunha vivenda"
+      ],
+      "hi": [
+        "घर के सामान्य हिस्सों और कमरों के नाम बताना"
+      ],
+      "it": [
+        "Nominare le parti e le stanze più comuni di un'abitazione"
+      ],
+      "ja": [
+        "家の一般的な部分や部屋の名前を言う"
+      ],
+      "pt": [
+        "Nomear as partes e as divisões mais comuns de uma habitação"
+      ],
+      "sw": [
+        "Kutaja sehemu na vyumba vya kawaida vya nyumba"
+      ],
+      "ur": [
+        "گھر کے عام حصوں اور کمروں کے نام بتانا"
+      ],
+      "zh": [
+        "说出住宅常见部分和房间的名称"
       ]
     },
     "tables": [
@@ -5765,8 +5858,8 @@
         "rows": [
           [
             "casa / hogar",
-            "Home / home",
-            "Home / Haus"
+            "home / household",
+            "Zuhause / Heim"
           ],
           [
             "edificio / casa",
@@ -5781,7 +5874,7 @@
           [
             "habitación / cuarto",
             "room / bedroom",
-            "Zimmer/Schlafzimmer"
+            "Zimmer / Schlafzimmer"
           ],
           [
             "sala de estar",
@@ -5794,9 +5887,9 @@
             "Schlafzimmer"
           ],
           [
-            "cocina (habitación)",
-            "kitchen (room)",
-            "Küche (Zimmer)"
+            "cocina",
+            "kitchen",
+            "Küche"
           ],
           [
             "baño",
@@ -5806,7 +5899,7 @@
           [
             "inodoro / lavabo",
             "toilet / sink",
-            "Toilette/Sink"
+            "Toilette / Waschbecken"
           ],
           [
             "balcón",
@@ -5816,7 +5909,7 @@
           [
             "techo / azotea",
             "roof / rooftop",
-            "Dach/Dach"
+            "Dach / Dachterrasse"
           ],
           [
             "pared",
@@ -5829,8 +5922,18 @@
       }
     ],
     "title": {
-      "en": "Home and household",
-      "es": "La casa y el hogar"
+      "de": "Haus und Räume",
+      "en": "Home and rooms",
+      "es": "La casa y sus habitaciones",
+      "fr": "La maison et ses pièces",
+      "gl": "A casa e as súas habitacións",
+      "hi": "घर और उसके कमरे",
+      "it": "La casa e le sue stanze",
+      "ja": "家と部屋",
+      "pt": "A casa e as suas divisões",
+      "sw": "Nyumba na vyumba vyake",
+      "ur": "گھر اور اس کے کمرے",
+      "zh": "住宅与房间"
     },
     "unit": 7
   },
