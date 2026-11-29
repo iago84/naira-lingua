@@ -16,252 +16,229 @@
   "dialogue": [
     {
       "concept": "c:trabajo-y-profesiones.trabajo-labor",
-      "en": "work /",
+      "en": "work",
       "es": "trabajo / labor",
-      "ja": "作品 /",
-      "speaker": "A",
-      "translit": "sakuhin /"
+      "ja": "仕事",
+      "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.empleo-trabajo",
       "en": "employment / work",
       "es": "empleo / trabajo",
-      "ja": "雇用・仕事",
-      "speaker": "B",
-      "translit": "koyou ・ shigoto"
+      "ja": "雇用 / 仕事",
+      "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.profesion-oficio",
       "en": "profession / trade",
       "es": "profesión / oficio",
-      "ja": "職業/貿易",
-      "speaker": "A",
-      "translit": "shokugyou / boueki"
+      "ja": "職業 / 専門職",
+      "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
-      "en": "business / profession",
+      "en": "business / occupation",
       "es": "negocio / profesión",
-      "ja": "業務・職業",
-      "speaker": "B",
-      "translit": "gyoumu ・ shokugyou"
+      "ja": "商売 / 事業",
+      "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.empresa-compania",
       "en": "company / enterprise",
       "es": "empresa / compañía",
-      "ja": "会社/企業",
-      "speaker": "A",
-      "translit": "kaisha / kigyou"
+      "ja": "会社 / 企業",
+      "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina",
       "en": "office",
       "es": "oficina",
-      "ja": "事務所案内",
-      "speaker": "B",
-      "translit": "jimusho annai"
+      "ja": "オフィス",
+      "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina-despacho",
-      "en": "office /",
+      "en": "office / study",
       "es": "oficina / despacho",
-      "ja": "事務所 /",
-      "speaker": "A",
-      "translit": "jimusho /"
+      "ja": "事務所 / 執務室",
+      "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.dueno-propietario",
       "en": "owner / proprietor",
       "es": "dueño / propietario",
-      "ja": "オーナー/プロピュータ",
-      "speaker": "B",
-      "translit": "oonaa / puropyuuta"
+      "ja": "所有者",
+      "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.jefe-a",
-      "en": "Chief",
+      "en": "boss",
       "es": "jefe/a",
-      "ja": "チーフ",
-      "speaker": "A",
-      "translit": "chiifu"
+      "ja": "上司",
+      "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.empleado-a",
       "en": "employee",
       "es": "empleado/a",
-      "ja": "社員雇用",
-      "speaker": "B",
-      "translit": "shain koyou"
+      "ja": "従業員",
+      "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.colega",
-      "en": "- I'm sorry, buddy.",
+      "en": "colleague",
       "es": "colega",
       "ja": "同僚",
-      "speaker": "A",
-      "translit": "douryou"
+      "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.equipo",
-      "en": "equipment",
+      "en": "team",
       "es": "equipo",
-      "ja": "設備機器",
-      "speaker": "B",
-      "translit": "setsubi kiki"
+      "ja": "チーム",
+      "speaker": "B"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "作品 /",
-          "answerTranslit": "sakuhin /",
+          "answer": "仕事",
           "concept": "c:trabajo-y-profesiones.trabajo-labor",
-          "optionTranslit": {
-            "事務所 /": "jimusho /",
-            "作品 /": "sakuhin /",
-            "社員雇用": "shain koyou",
-            "設備機器": "setsubi kiki"
-          },
           "options": [
-            "事務所 /",
-            "社員雇用",
-            "作品 /",
-            "設備機器"
+            "仕事",
+            "商売 / 事業",
+            "事務所 / 執務室",
+            "従業員"
           ],
           "prompt": "trabajo / labor"
         },
         {
-          "answer": "雇用・仕事",
-          "answerTranslit": "koyou ・ shigoto",
+          "answer": "雇用 / 仕事",
           "concept": "c:trabajo-y-profesiones.empleo-trabajo",
-          "optionTranslit": {
-            "事務所案内": "jimusho annai",
-            "会社/企業": "kaisha / kigyou",
-            "社員雇用": "shain koyou",
-            "雇用・仕事": "koyou ・ shigoto"
-          },
           "options": [
-            "雇用・仕事",
-            "社員雇用",
-            "事務所案内",
-            "会社/企業"
+            "雇用 / 仕事",
+            "会社 / 企業",
+            "所有者",
+            "同僚"
           ],
           "prompt": "empleo / trabajo"
         },
         {
-          "answer": "職業/貿易",
-          "answerTranslit": "shokugyou / boueki",
+          "answer": "職業 / 専門職",
           "concept": "c:trabajo-y-profesiones.profesion-oficio",
-          "optionTranslit": {
-            "事務所案内": "jimusho annai",
-            "作品 /": "sakuhin /",
-            "社員雇用": "shain koyou",
-            "職業/貿易": "shokugyou / boueki"
-          },
           "options": [
-            "職業/貿易",
-            "作品 /",
-            "事務所案内",
-            "社員雇用"
+            "職業 / 専門職",
+            "オフィス",
+            "上司",
+            "チーム"
           ],
           "prompt": "profesión / oficio"
         },
         {
-          "answer": "業務・職業",
-          "answerTranslit": "gyoumu ・ shokugyou",
+          "answer": "商売 / 事業",
           "concept": "c:trabajo-y-profesiones.negocio-profesion",
-          "optionTranslit": {
-            "チーフ": "chiifu",
-            "作品 /": "sakuhin /",
-            "業務・職業": "gyoumu ・ shokugyou",
-            "社員雇用": "shain koyou"
-          },
           "options": [
-            "作品 /",
-            "チーフ",
-            "社員雇用",
-            "業務・職業"
+            "商売 / 事業",
+            "事務所 / 執務室",
+            "従業員",
+            "仕事"
           ],
           "prompt": "negocio / profesión"
         },
         {
-          "answer": "会社/企業",
-          "answerTranslit": "kaisha / kigyou",
+          "answer": "会社 / 企業",
           "concept": "c:trabajo-y-profesiones.empresa-compania",
-          "optionTranslit": {
-            "オーナー/プロピュータ": "oonaa / puropyuuta",
-            "会社/企業": "kaisha / kigyou",
-            "作品 /": "sakuhin /",
-            "業務・職業": "gyoumu ・ shokugyou"
-          },
           "options": [
-            "会社/企業",
-            "業務・職業",
-            "オーナー/プロピュータ",
-            "作品 /"
+            "会社 / 企業",
+            "所有者",
+            "同僚",
+            "雇用 / 仕事"
           ],
           "prompt": "empresa / compañía"
         },
         {
-          "answer": "事務所案内",
-          "answerTranslit": "jimusho annai",
+          "answer": "オフィス",
           "concept": "c:trabajo-y-profesiones.oficina",
-          "optionTranslit": {
-            "オーナー/プロピュータ": "oonaa / puropyuuta",
-            "事務所 /": "jimusho /",
-            "事務所案内": "jimusho annai",
-            "設備機器": "setsubi kiki"
-          },
           "options": [
-            "オーナー/プロピュータ",
-            "事務所案内",
-            "設備機器",
-            "事務所 /"
+            "オフィス",
+            "上司",
+            "チーム",
+            "職業 / 専門職"
           ],
           "prompt": "oficina"
         },
         {
-          "answer": "事務所 /",
-          "answerTranslit": "jimusho /",
+          "answer": "事務所 / 執務室",
           "concept": "c:trabajo-y-profesiones.oficina-despacho",
-          "optionTranslit": {
-            "事務所 /": "jimusho /",
-            "事務所案内": "jimusho annai",
-            "作品 /": "sakuhin /",
-            "雇用・仕事": "koyou ・ shigoto"
-          },
           "options": [
-            "雇用・仕事",
-            "事務所 /",
-            "作品 /",
-            "事務所案内"
+            "事務所 / 執務室",
+            "従業員",
+            "仕事",
+            "商売 / 事業"
           ],
           "prompt": "oficina / despacho"
         },
         {
-          "answer": "オーナー/プロピュータ",
-          "answerTranslit": "oonaa / puropyuuta",
+          "answer": "所有者",
           "concept": "c:trabajo-y-profesiones.dueno-propietario",
-          "optionTranslit": {
-            "オーナー/プロピュータ": "oonaa / puropyuuta",
-            "事務所案内": "jimusho annai",
-            "社員雇用": "shain koyou",
-            "職業/貿易": "shokugyou / boueki"
-          },
           "options": [
-            "職業/貿易",
-            "事務所案内",
-            "オーナー/プロピュータ",
-            "社員雇用"
+            "所有者",
+            "同僚",
+            "雇用 / 仕事",
+            "会社 / 企業"
           ],
           "prompt": "dueño / propietario"
+        },
+        {
+          "answer": "上司",
+          "concept": "c:trabajo-y-profesiones.jefe-a",
+          "options": [
+            "上司",
+            "チーム",
+            "職業 / 専門職",
+            "オフィス"
+          ],
+          "prompt": "jefe/a"
+        },
+        {
+          "answer": "従業員",
+          "concept": "c:trabajo-y-profesiones.empleado-a",
+          "options": [
+            "従業員",
+            "仕事",
+            "商売 / 事業",
+            "事務所 / 執務室"
+          ],
+          "prompt": "empleado/a"
+        },
+        {
+          "answer": "同僚",
+          "concept": "c:trabajo-y-profesiones.colega",
+          "options": [
+            "同僚",
+            "雇用 / 仕事",
+            "会社 / 企業",
+            "所有者"
+          ],
+          "prompt": "colega"
+        },
+        {
+          "answer": "チーム",
+          "concept": "c:trabajo-y-profesiones.equipo",
+          "options": [
+            "チーム",
+            "職業 / 専門職",
+            "オフィス",
+            "上司"
+          ],
+          "prompt": "equipo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ja": "正しい言葉を選んでください"
       },
       "type": "choice"
     }
@@ -302,63 +279,63 @@
       "rows": [
         [
           "trabajo / labor",
-          "work /",
-          "作品 /"
+          "work",
+          "仕事"
         ],
         [
           "empleo / trabajo",
           "employment / work",
-          "雇用・仕事"
+          "雇用 / 仕事"
         ],
         [
           "profesión / oficio",
           "profession / trade",
-          "職業/貿易"
+          "職業 / 専門職"
         ],
         [
           "negocio / profesión",
-          "business / profession",
-          "業務・職業"
+          "business / occupation",
+          "商売 / 事業"
         ],
         [
           "empresa / compañía",
           "company / enterprise",
-          "会社/企業"
+          "会社 / 企業"
         ],
         [
           "oficina",
           "office",
-          "事務所案内"
+          "オフィス"
         ],
         [
           "oficina / despacho",
-          "office /",
-          "事務所 /"
+          "office / study",
+          "事務所 / 執務室"
         ],
         [
           "dueño / propietario",
           "owner / proprietor",
-          "オーナー/プロピュータ"
+          "所有者"
         ],
         [
           "jefe/a",
-          "Chief",
-          "チーフ"
+          "boss",
+          "上司"
         ],
         [
           "empleado/a",
           "employee",
-          "社員雇用"
+          "従業員"
         ],
         [
           "colega",
-          "- I'm sorry, buddy.",
+          "colleague",
           "同僚"
         ],
         [
           "equipo",
-          "equipment",
-          "設備機器"
+          "team",
+          "チーム"
         ]
       ],
       "title": "es · en · ja",
