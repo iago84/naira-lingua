@@ -1,19 +1,11 @@
-"""Genera lecciones uniformes para cada idioma del corpus.
+"""Genera lecciones uniformes desde el corpus y metadatos estáticos.
 
-Cada **temática** (unidad) cubre el mismo conjunto de conceptos en todas las
-lenguas —el cuerpo de la lección se construye desde el corpus, sin inventar
-contenido—, de modo que la matriz de relaciones encaja entre idiomas. El
-andamiaje pedagógico (título, objetivos y explicación) se redacta en español e
-inglés y, si se pasa un traductor (``--engine argo``), se traduce al idioma de
-cada lección: así la explicación se entiende siempre **en el idioma de origen**
-de la lección, sea cual sea el par de idiomas que use el estudiante.
-
-Es determinista e idempotente: mismo corpus y mismas traducciones ⇒ mismo JSON.
-El campo ``generator`` marca el origen automático de cada lección.
+El generador es determinista: no traduce, no llama a modelos ni usa servicios
+externos. Los títulos, objetivos y explicaciones se mantienen en el contenido
+localizado versionado del repositorio.
 """
 from __future__ import annotations
 import random
-import sys
 from pathlib import Path
 from . import common
 
@@ -345,11 +337,7 @@ def build_lesson(concepts, terms_by_lang, lang, theme) -> dict:
 
 
 def run(repo_dir, langs=None, themes=None) -> None:
-    """Genera todas las lecciones para todos los idiomas del corpus.
-
-    ``translate_for`` es ``(lang, texts) -> list[str]`` o ``None`` (sin
-    traducción del andamiaje). ``langs``/``themes`` permiten acotar el trabajo.
-    """
+    """Genera lecciones estáticas; langs/themes permiten acotar el trabajo."""
     repo = Path(repo_dir)
     concepts = common.read_jsonl(repo / "corpus" / "concepts.jsonl")
     langs_dir = repo / "corpus" / "languages"
