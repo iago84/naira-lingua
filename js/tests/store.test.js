@@ -61,3 +61,27 @@ test("persiste progreso de lección por par y restaura respuestas", () => {
   assert.equal(progress.completed, true);
   assert.equal(progress.answers["0-0"].selected, "こんにちは");
 });
+
+
+test("SRS persists direction-specific schedules and resets repetitions on content change", () => {
+  const storage = memoryStorage();
+  const store = createStore(storage);
+  const first = store.reviewCard("es", "ja", "c:hello", 4, 1000, "v1");
+  assert.equal(first.interval, 1);
+  assert.equal(first.contentVersion, "v1");
+  const second = store.reviewCard("es", "ja", "c:hello", 5, 86401000, "v1");
+  assert.equal(second.interval, 6);
+  assert.equal(second.repetitions, 2);
+
+  const revised = store.reviewCard("es", "ja", "c:hello", 3, 86401000 * 2, "v2");
+  assert.equal(revised.repetitions, 1);
+  assert.equal(revised.interval, 1);
+  assert.equal(revised.contentVersion, "v2");
+
+  store.reviewCard("ja", "es", "c:hello", 4, 2000, "v2");
+  assert.equal(store.getPair("ja", "es").schedules["c:hello"].contentVersion, "v2");
+  assert.equal(store.getPair("es", "ja").schedules["c:hello"].repetitions, 1);
+
+  const restored = createStore(storage);
+  assert.equal(restored.getPair("es", "ja").schedules["c:hello"].contentVersion, "v2");
+});
