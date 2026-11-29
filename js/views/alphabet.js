@@ -49,7 +49,7 @@ export function renderAlphabet({ t, lang, alphabet, uiLang }) {
           return `<td><button type="button" class="glyph" dir="${dir}"
             data-glyph="${esc(value)}" aria-label="${esc(value)}">${esc(value)}</button>${note}</td>`;
         }
-        return `<td dir="${dir}">${esc(value)}</td>`;
+        return `<td dir="${dir}">${esc(textFor(value, uiLang) || value)}</td>`;
       }).join("");
       return `<tr>${cells}</tr>`;
     }).join("");
