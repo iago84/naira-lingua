@@ -24,9 +24,10 @@ def test_audit_report_counts_lessons_per_language(tmp_path):
     lesson_dir = languages / "es" / "lessons"
     lesson_dir.mkdir(parents=True)
     (lesson_dir / "u1-l1.json").write_text(
-        '{"id":"es-u1-l1","lang":"es","unit":1,"lesson":1,"title":{"es":"Saludos"},"objectives":{"es":["Saludar"]},"explanation":{"es":"Base"},"dialogue":[{"speaker":"A","es":"Hola"}],"tables":[{"rows":[["hola"]]}],"exercises":[{"type":"choice","items":[{"prompt":"Hola"}]}],"level":"A1"}',
+        '{"id":"es-u1-l1","lang":"es","unit":1,"lesson":1,"title":{"es":"Saludos"},"objectives":{"es":["Saludar"]},"explanation":{"es":"Base"},"dialogue":[{"speaker":"A","es":"Hola"}],"tables":[{"rows":[["hola"]]}],"exercises":[{"type":"choice","items":[{"prompt":"Hola"}]}],"level":"A1","level_review":"needs_review"}',
         encoding="utf-8",
     )
     report = collect_report(tmp_path)
     assert report["total_lessons"] == 1
     assert report["by_language"]["es"]["lessons"] == 1
+    assert report["level_review"]["needs_review"] == 1
