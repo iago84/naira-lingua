@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import sys
+import unicodedata
 from pathlib import Path
 from . import common
 
@@ -10,7 +11,7 @@ EXERCISE_TYPES = {"choice", "typing", "listening", "matching", "ordering"}
 
 
 def _key(value):
-    return str(value or "").normalize("NFC").strip().casefold()
+    return unicodedata.normalize("NFC", str(value or "")).strip().casefold()
 
 
 def validate_lesson(
