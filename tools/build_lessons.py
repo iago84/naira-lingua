@@ -8,6 +8,7 @@ from __future__ import annotations
 import random
 from pathlib import Path
 from . import common
+from .apply_lesson_levels import LEVEL_BY_UNIT
 
 GLOSS_LANGS = ("es", "en")
 SPEAKERS = ["A", "B"]
@@ -328,6 +329,9 @@ def build_lesson(concepts, terms_by_lang, lang, theme) -> dict:
         "tables": [{"type": "vocabulary", "title": " · ".join(cols),
                     "columns": list(cols), "rows": table_rows}],
         "exercises": exercises, "concepts": used,
+        "level": LEVEL_BY_UNIT.get(theme["unit"]),
+        "level_review": "needs_review",
+        "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     }
 
 
