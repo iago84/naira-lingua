@@ -137,3 +137,10 @@ test("renderLesson normalizes NFC but preserves tone and accent distinctions", (
   assert.match(html, /data-correct="true" data-option-label="mā"/);
   assert.match(html, /data-correct="false" data-option-label="ma"/);
 });
+
+
+test("renderLesson labels provisional CEFR level as indicative", () => {
+  const lesson = { ...LESSON, level: "A1" };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /Nivel orientativo: A1/);
+});
