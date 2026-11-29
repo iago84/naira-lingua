@@ -53,21 +53,23 @@ def test_build_lesson_prefers_verified_term():
     assert lesson["dialogue"][0]["fr"] == "bonjour"
 
 
-def test_scaffolding_is_translated_to_lesson_language():
-    terms = {"es": [_term("c:g.hola", "es", "hola")],
-             "ja": [_term("c:g.hola", "ja", "こんにちは")]}
-    seen = {}
+def test_scaffolding_remains_static_without_external_translation():
+    terms = {
+        "es": [_term("c:g.hola", "es", "hola")],
+        "ja": [_term("c:g.hola", "ja", "こんにちは")],
+    }
+    lesson = build_lessons.build_lesson(CONCEPTS, terms, "ja", THEME)
+    assert lesson["title"] == {"es": "Saludos", "en": "Greetings"}
+    assert "ja" not in lesson["title"]
+    assert validate_lessons.validate_lesson(lesson) == []
 
-    def translate(texts):
-        seen["texts"] = list(texts)
-        return ["タイトル", "あいさつする", "きほん"]
 
-    lesson = build_lessons.build_lesson(CONCEPTS, terms, "ja", THEME,
-                                        translate=translate)
-    assert seen["texts"] == ["Saludos", "Saludar", "Básico"]
-    assert lesson["title"]["ja"] == "タイトル"
-    assert lesson["objectives"]["ja"] == ["あいさつする"]
-    assert lesson["explanation"]["ja"] == "きほん"
+def test_builder_has_no_external_translation_engine():
+    import inspect
+    source = inspect.getsource(build_lessons)
+    assert "ArgoTranslator" not in source
+    assert "--engine" not in source
+    assert "translate_for" not in source
 
 
 def test_themes_have_distinct_ids_and_scaffolding():
