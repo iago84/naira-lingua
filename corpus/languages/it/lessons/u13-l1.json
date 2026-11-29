@@ -16,44 +16,44 @@
   "dialogue": [
     {
       "concept": "c:verbos-comunes.ser-estar-haber",
-      "en": "be / are",
+      "en": "be",
       "es": "ser / estar / haber",
-      "it": "essere / sono",
+      "it": "essere / stare / esserci",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.hacer",
       "en": "do",
       "es": "hacer",
-      "it": "do",
+      "it": "fare",
       "speaker": "B"
     },
     {
       "concept": "c:verbos-comunes.ir",
       "en": "go",
       "es": "ir",
-      "it": "Vai.",
+      "it": "andare",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.venir",
-      "en": "Come",
+      "en": "come",
       "es": "venir",
-      "it": "Vieni.",
+      "it": "venire",
       "speaker": "B"
     },
     {
       "concept": "c:verbos-comunes.ver-mirar",
       "en": "see / watch",
       "es": "ver / mirar",
-      "it": "vedi / guarda",
+      "it": "vedere / guardare",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.oir-escuchar",
       "en": "hear / listen",
       "es": "oír / escuchar",
-      "it": "ascolta / Ascolta",
+      "it": "sentire / ascoltare",
       "speaker": "B"
     },
     {
@@ -67,7 +67,7 @@
       "concept": "c:verbos-comunes.decir",
       "en": "say",
       "es": "decir",
-      "it": "di dire",
+      "it": "dire",
       "speaker": "B"
     },
     {
@@ -81,21 +81,21 @@
       "concept": "c:verbos-comunes.contar-explicar",
       "en": "count / explain",
       "es": "contar / explicar",
-      "it": "conteggio / spiegazione",
+      "it": "contare / spiegare",
       "speaker": "B"
     },
     {
       "concept": "c:verbos-comunes.entender-comprender",
-      "en": "understand / comprehend",
+      "en": "understand",
       "es": "entender / comprender",
       "it": "capire / comprendere",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.saber-conocer",
-      "en": "know / understand",
+      "en": "know",
       "es": "saber / conocer",
-      "it": "conoscere / capire",
+      "it": "sapere / conoscere",
       "speaker": "B"
     }
   ],
@@ -103,68 +103,68 @@
     {
       "items": [
         {
-          "answer": "essere / sono",
+          "answer": "essere / stare / esserci",
           "concept": "c:verbos-comunes.ser-estar-haber",
           "options": [
-            "essere / sono",
-            "vedi / guarda",
-            "Vieni.",
-            "chiedere"
+            "essere / stare / esserci",
+            "venire",
+            "parlare / dire",
+            "contare / spiegare"
           ],
           "prompt": "ser / estar / haber"
         },
         {
-          "answer": "do",
+          "answer": "fare",
           "concept": "c:verbos-comunes.hacer",
           "options": [
-            "vedi / guarda",
-            "do",
-            "conteggio / spiegazione",
-            "di dire"
+            "fare",
+            "vedere / guardare",
+            "dire",
+            "capire / comprendere"
           ],
           "prompt": "hacer"
         },
         {
-          "answer": "Vai.",
+          "answer": "andare",
           "concept": "c:verbos-comunes.ir",
           "options": [
-            "Vai.",
-            "essere / sono",
-            "capire / comprendere",
-            "Vieni."
+            "andare",
+            "sentire / ascoltare",
+            "chiedere",
+            "sapere / conoscere"
           ],
           "prompt": "ir"
         },
         {
-          "answer": "Vieni.",
+          "answer": "venire",
           "concept": "c:verbos-comunes.venir",
           "options": [
-            "di dire",
-            "Vieni.",
-            "capire / comprendere",
-            "vedi / guarda"
+            "venire",
+            "parlare / dire",
+            "contare / spiegare",
+            "essere / stare / esserci"
           ],
           "prompt": "venir"
         },
         {
-          "answer": "vedi / guarda",
+          "answer": "vedere / guardare",
           "concept": "c:verbos-comunes.ver-mirar",
           "options": [
-            "vedi / guarda",
-            "parlare / dire",
-            "conoscere / capire",
-            "Vai."
+            "vedere / guardare",
+            "dire",
+            "capire / comprendere",
+            "fare"
           ],
           "prompt": "ver / mirar"
         },
         {
-          "answer": "ascolta / Ascolta",
+          "answer": "sentire / ascoltare",
           "concept": "c:verbos-comunes.oir-escuchar",
           "options": [
-            "ascolta / Ascolta",
+            "sentire / ascoltare",
             "chiedere",
-            "conteggio / spiegazione",
-            "capire / comprendere"
+            "sapere / conoscere",
+            "andare"
           ],
           "prompt": "oír / escuchar"
         },
@@ -172,28 +172,73 @@
           "answer": "parlare / dire",
           "concept": "c:verbos-comunes.hablar-decir",
           "options": [
-            "capire / comprendere",
             "parlare / dire",
-            "essere / sono",
-            "conoscere / capire"
+            "contare / spiegare",
+            "essere / stare / esserci",
+            "venire"
           ],
           "prompt": "hablar / decir"
         },
         {
-          "answer": "di dire",
+          "answer": "dire",
           "concept": "c:verbos-comunes.decir",
           "options": [
-            "Vai.",
-            "do",
-            "vedi / guarda",
-            "di dire"
+            "dire",
+            "capire / comprendere",
+            "fare",
+            "vedere / guardare"
           ],
           "prompt": "decir"
+        },
+        {
+          "answer": "chiedere",
+          "concept": "c:verbos-comunes.preguntar",
+          "options": [
+            "chiedere",
+            "sapere / conoscere",
+            "andare",
+            "sentire / ascoltare"
+          ],
+          "prompt": "preguntar"
+        },
+        {
+          "answer": "contare / spiegare",
+          "concept": "c:verbos-comunes.contar-explicar",
+          "options": [
+            "contare / spiegare",
+            "essere / stare / esserci",
+            "venire",
+            "parlare / dire"
+          ],
+          "prompt": "contar / explicar"
+        },
+        {
+          "answer": "capire / comprendere",
+          "concept": "c:verbos-comunes.entender-comprender",
+          "options": [
+            "capire / comprendere",
+            "fare",
+            "vedere / guardare",
+            "dire"
+          ],
+          "prompt": "entender / comprender"
+        },
+        {
+          "answer": "sapere / conoscere",
+          "concept": "c:verbos-comunes.saber-conocer",
+          "options": [
+            "sapere / conoscere",
+            "andare",
+            "sentire / ascoltare",
+            "chiedere"
+          ],
+          "prompt": "saber / conocer"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "it": "Scegli la parola corretta"
       },
       "type": "choice"
     }
@@ -234,33 +279,33 @@
       "rows": [
         [
           "ser / estar / haber",
-          "be / are",
-          "essere / sono"
+          "be",
+          "essere / stare / esserci"
         ],
         [
           "hacer",
           "do",
-          "do"
+          "fare"
         ],
         [
           "ir",
           "go",
-          "Vai."
+          "andare"
         ],
         [
           "venir",
-          "Come",
-          "Vieni."
+          "come",
+          "venire"
         ],
         [
           "ver / mirar",
           "see / watch",
-          "vedi / guarda"
+          "vedere / guardare"
         ],
         [
           "oír / escuchar",
           "hear / listen",
-          "ascolta / Ascolta"
+          "sentire / ascoltare"
         ],
         [
           "hablar / decir",
@@ -270,7 +315,7 @@
         [
           "decir",
           "say",
-          "di dire"
+          "dire"
         ],
         [
           "preguntar",
@@ -280,17 +325,17 @@
         [
           "contar / explicar",
           "count / explain",
-          "conteggio / spiegazione"
+          "contare / spiegare"
         ],
         [
           "entender / comprender",
-          "understand / comprehend",
+          "understand",
           "capire / comprendere"
         ],
         [
           "saber / conocer",
-          "know / understand",
-          "conoscere / capire"
+          "know",
+          "sapere / conoscere"
         ]
       ],
       "title": "es · en · it",
