@@ -7,11 +7,11 @@ Idiomas: 12
 
 | Idioma | Lecciones | Con huecos | Locales de título ausentes | Locales de objetivos ausentes | Locales de explicación ausentes | Lecciones sin ejercicios | Lecciones sin nivel |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| de | 20 | 19 | 190 | 190 | 190 | 0 | 0 |
-| en | 20 | 19 | 190 | 190 | 190 | 0 | 0 |
-| es | 20 | 19 | 190 | 190 | 190 | 0 | 0 |
-| fr | 20 | 19 | 190 | 190 | 190 | 0 | 0 |
-| gl | 20 | 19 | 190 | 190 | 190 | 0 | 0 |
+| de | 20 | 18 | 180 | 180 | 180 | 0 | 0 |
+| en | 20 | 18 | 180 | 180 | 180 | 0 | 0 |
+| es | 20 | 18 | 180 | 180 | 180 | 0 | 0 |
+| fr | 20 | 18 | 180 | 180 | 180 | 0 | 0 |
+| gl | 20 | 18 | 180 | 180 | 180 | 0 | 0 |
 | hi | 20 | 19 | 190 | 190 | 190 | 0 | 0 |
 | it | 20 | 19 | 190 | 190 | 190 | 0 | 0 |
 | ja | 20 | 19 | 190 | 190 | 190 | 0 | 0 |
