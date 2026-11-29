@@ -15,7 +15,7 @@ Revisión focalizada de la lección «Viajes, compras y servicios», centrada en
 - **Urdu — dinero:** se normalizó `پیسہ` a `paisā` y `نقد رقم` a `naqd raqam`.
 - **Urdu — rupia india:** se completó la transliteración de `بھارتی روپیہ` a `bhāratī rupayā`.
 
-Se sincronizaron las transliteraciones de diálogo, respuestas y opciones en las flashcards. Las formas escritas y las traducciones del vocabulario se mantienen.
+Se sincronizaron las transliteraciones de diálogo, respuestas y opciones en las flashcards. Además, se detectó que las flashcards japonesas y chinas carecían de los campos de romanización de respuesta y opciones; se completaron a partir de las transliteraciones ya existentes en el diálogo. Las formas escritas y las traducciones del vocabulario se mantienen.
 
 ## Validación
 
