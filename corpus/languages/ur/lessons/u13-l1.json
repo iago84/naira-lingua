@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:verbos-comunes.ser-estar-haber",
-      "en": "be / are",
+      "en": "be",
       "es": "ser / estar / haber",
       "speaker": "A",
       "translit": "honā",
@@ -40,7 +40,7 @@
     },
     {
       "concept": "c:verbos-comunes.venir",
-      "en": "Come",
+      "en": "come",
       "es": "venir",
       "speaker": "B",
       "translit": "aana",
@@ -60,7 +60,7 @@
       "es": "oír / escuchar",
       "speaker": "B",
       "translit": "sunnā",
-      "ur": "سُننا"
+      "ur": "سننا"
     },
     {
       "concept": "c:verbos-comunes.hablar-decir",
@@ -68,7 +68,7 @@
       "es": "hablar / decir",
       "speaker": "A",
       "translit": "kehna",
-      "ur": "کہنا"
+      "ur": "بولنا / کہنا"
     },
     {
       "concept": "c:verbos-comunes.decir",
@@ -92,11 +92,11 @@
       "es": "contar / explicar",
       "speaker": "B",
       "translit": "batānā",
-      "ur": "بتانا"
+      "ur": "گننا / سمجھانا"
     },
     {
       "concept": "c:verbos-comunes.entender-comprender",
-      "en": "understand / comprehend",
+      "en": "understand",
       "es": "entender / comprender",
       "speaker": "A",
       "translit": "samajhnā",
@@ -104,7 +104,7 @@
     },
     {
       "concept": "c:verbos-comunes.saber-conocer",
-      "en": "know / understand",
+      "en": "know",
       "es": "saber / conocer",
       "speaker": "B",
       "translit": "jaanna",
@@ -116,152 +116,141 @@
       "items": [
         {
           "answer": "ہونا",
-          "answerTranslit": "honā",
           "concept": "c:verbos-comunes.ser-estar-haber",
-          "optionTranslit": {
-            "آنا": "aana",
-            "بتانا": "batānā",
-            "دیکھنا": "dekhna",
-            "ہونا": "honā"
-          },
           "options": [
             "ہونا",
-            "دیکھنا",
             "آنا",
-            "بتانا"
+            "بولنا / کہنا",
+            "گننا / سمجھانا"
           ],
           "prompt": "ser / estar / haber"
         },
         {
           "answer": "کرنا",
-          "answerTranslit": "karna",
           "concept": "c:verbos-comunes.hacer",
-          "optionTranslit": {
-            "دیکھنا": "dekhna",
-            "سمجھنا": "samajhnā",
-            "پوچھنا": "pūchnā",
-            "کرنا": "karna"
-          },
           "options": [
-            "دیکھنا",
             "کرنا",
-            "سمجھنا",
-            "پوچھنا"
+            "دیکھنا",
+            "کہنا",
+            "سمجھنا"
           ],
           "prompt": "hacer"
         },
         {
           "answer": "جانا",
-          "answerTranslit": "jaana",
           "concept": "c:verbos-comunes.ir",
-          "optionTranslit": {
-            "آنا": "aana",
-            "جانا": "jaana",
-            "سمجھنا": "samajhnā",
-            "ہونا": "honā"
-          },
           "options": [
             "جانا",
-            "ہونا",
-            "سمجھنا",
-            "آنا"
+            "سننا",
+            "پوچھنا",
+            "جاننا"
           ],
           "prompt": "ir"
         },
         {
           "answer": "آنا",
-          "answerTranslit": "aana",
           "concept": "c:verbos-comunes.venir",
-          "optionTranslit": {
-            "آنا": "aana",
-            "جاننا": "jaanna",
-            "دیکھنا": "dekhna",
-            "پوچھنا": "pūchnā"
-          },
           "options": [
-            "پوچھنا",
             "آنا",
-            "جاننا",
-            "دیکھنا"
+            "بولنا / کہنا",
+            "گننا / سمجھانا",
+            "ہونا"
           ],
           "prompt": "venir"
         },
         {
           "answer": "دیکھنا",
-          "answerTranslit": "dekhna",
           "concept": "c:verbos-comunes.ver-mirar",
-          "optionTranslit": {
-            "جانا": "jaana",
-            "جاننا": "jaanna",
-            "دیکھنا": "dekhna",
-            "کہنا": "kehna"
-          },
           "options": [
             "دیکھنا",
             "کہنا",
-            "جاننا",
-            "جانا"
+            "سمجھنا",
+            "کرنا"
           ],
           "prompt": "ver / mirar"
         },
         {
-          "answer": "سُننا",
-          "answerTranslit": "sunnā",
+          "answer": "سننا",
           "concept": "c:verbos-comunes.oir-escuchar",
-          "optionTranslit": {
-            "بتانا": "batānā",
-            "سمجھنا": "samajhnā",
-            "سُننا": "sunnā",
-            "کرنا": "karna"
-          },
           "options": [
-            "کرنا",
-            "سمجھنا",
-            "بتانا",
-            "سُننا"
+            "سننا",
+            "پوچھنا",
+            "جاننا",
+            "جانا"
           ],
           "prompt": "oír / escuchar"
         },
         {
-          "answer": "کہنا",
-          "answerTranslit": "kehna",
+          "answer": "بولنا / کہنا",
           "concept": "c:verbos-comunes.hablar-decir",
-          "optionTranslit": {
-            "جاننا": "jaanna",
-            "پوچھنا": "pūchnā",
-            "کہنا": "kehna",
-            "ہونا": "honā"
-          },
           "options": [
+            "بولنا / کہنا",
+            "گننا / سمجھانا",
             "ہونا",
-            "جاننا",
-            "کہنا",
-            "پوچھنا"
+            "آنا"
           ],
           "prompt": "hablar / decir"
         },
         {
           "answer": "کہنا",
-          "answerTranslit": "kehna",
           "concept": "c:verbos-comunes.decir",
-          "optionTranslit": {
-            "جانا": "jaana",
-            "دیکھنا": "dekhna",
-            "کرنا": "karna",
-            "کہنا": "kehna"
-          },
           "options": [
+            "کہنا",
+            "سمجھنا",
+            "کرنا",
+            "دیکھنا"
+          ],
+          "prompt": "decir"
+        },
+        {
+          "answer": "پوچھنا",
+          "concept": "c:verbos-comunes.preguntar",
+          "options": [
+            "پوچھنا",
+            "جاننا",
             "جانا",
+            "سننا"
+          ],
+          "prompt": "preguntar"
+        },
+        {
+          "answer": "گننا / سمجھانا",
+          "concept": "c:verbos-comunes.contar-explicar",
+          "options": [
+            "گننا / سمجھانا",
+            "ہونا",
+            "آنا",
+            "بولنا / کہنا"
+          ],
+          "prompt": "contar / explicar"
+        },
+        {
+          "answer": "سمجھنا",
+          "concept": "c:verbos-comunes.entender-comprender",
+          "options": [
+            "سمجھنا",
             "کرنا",
             "دیکھنا",
             "کہنا"
           ],
-          "prompt": "decir"
+          "prompt": "entender / comprender"
+        },
+        {
+          "answer": "جاننا",
+          "concept": "c:verbos-comunes.saber-conocer",
+          "options": [
+            "جاننا",
+            "جانا",
+            "سننا",
+            "پوچھنا"
+          ],
+          "prompt": "saber / conocer"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ur": "درست لفظ منتخب کریں"
       },
       "type": "choice"
     }
@@ -302,7 +291,7 @@
       "rows": [
         [
           "ser / estar / haber",
-          "be / are",
+          "be",
           "ہونا"
         ],
         [
@@ -317,7 +306,7 @@
         ],
         [
           "venir",
-          "Come",
+          "come",
           "آنا"
         ],
         [
@@ -328,12 +317,12 @@
         [
           "oír / escuchar",
           "hear / listen",
-          "سُننا"
+          "سننا"
         ],
         [
           "hablar / decir",
           "speak / say",
-          "کہنا"
+          "بولنا / کہنا"
         ],
         [
           "decir",
@@ -348,16 +337,16 @@
         [
           "contar / explicar",
           "count / explain",
-          "بتانا"
+          "گننا / سمجھانا"
         ],
         [
           "entender / comprender",
-          "understand / comprehend",
+          "understand",
           "سمجھنا"
         ],
         [
           "saber / conocer",
-          "know / understand",
+          "know",
           "جاننا"
         ]
       ],
