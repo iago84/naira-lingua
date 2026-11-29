@@ -42,3 +42,11 @@ test("renderStudy oculta la transliteración si está desactivada", () => {
   const html = renderStudy({ t: tt, pairs: TL_PAIRS, i: 0, flipped: false, translit: false });
   assert.doesNotMatch(html, /konnichiwa/);
 });
+
+
+test("renderStudy ofrece selector bidireccional y marca la dirección activa", () => {
+  const html = renderStudy({ t: tt, pairs: PAIRS, i: 0, flipped: false, src: "es", tgt: "fr", direction: "reverse" });
+  assert.match(html, /data-study-direction="forward"/);
+  assert.match(html, /data-study-direction="reverse" aria-pressed="true"/);
+  assert.match(html, /fr → es/);
+});
