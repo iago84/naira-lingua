@@ -2,58 +2,807 @@
   "lang": "ja",
   "script": "japanese",
   "direction": "ltr",
-  "title": {"es": "Escritura japonesa: los kana", "en": "Japanese writing: the kana"},
+  "title": {
+    "es": "Escritura japonesa: los kana",
+    "en": "Japanese writing: the kana"
+  },
   "intro": {
     "es": "El japonés combina tres escrituras: hiragana (curvo, para gramática y palabras nativas), katakana (anguloso, para préstamos y nombres extranjeros) y kanji (caracteres de origen chino). Aquí tienes los dos silabarios básicos. Cada signo es una sílaba completa con la lectura en rōmaji.",
     "en": "Japanese mixes three scripts: hiragana (curved, for grammar and native words), katakana (angular, for loanwords and foreign names) and kanji (characters of Chinese origin). Here are the two basic syllabaries. Each sign is a full syllable with its rōmaji reading."
   },
   "sections": [
     {
-      "title": {"es": "Hiragana (ひらがな)", "en": "Hiragana (ひらがな)"},
+      "title": {
+        "es": "Hiragana (ひらがな)",
+        "en": "Hiragana (ひらがな)"
+      },
       "columns": [
-        {"key": "char", "label": {"es": "Signo", "en": "Glyph"}},
-        {"key": "translit", "label": {"es": "Lectura", "en": "Reading"}}
+        {
+          "key": "char",
+          "label": {
+            "es": "Signo",
+            "en": "Glyph"
+          }
+        },
+        {
+          "key": "translit",
+          "label": {
+            "es": "Lectura",
+            "en": "Reading"
+          }
+        }
       ],
       "items": [
-        {"char": "あ", "translit": "a"}, {"char": "い", "translit": "i"}, {"char": "う", "translit": "u"}, {"char": "え", "translit": "e"}, {"char": "お", "translit": "o"},
-        {"char": "か", "translit": "ka"}, {"char": "き", "translit": "ki"}, {"char": "く", "translit": "ku"}, {"char": "け", "translit": "ke"}, {"char": "こ", "translit": "ko"},
-        {"char": "さ", "translit": "sa"}, {"char": "し", "translit": "shi"}, {"char": "す", "translit": "su"}, {"char": "せ", "translit": "se"}, {"char": "そ", "translit": "so"},
-        {"char": "た", "translit": "ta"}, {"char": "ち", "translit": "chi"}, {"char": "つ", "translit": "tsu"}, {"char": "て", "translit": "te"}, {"char": "と", "translit": "to"},
-        {"char": "な", "translit": "na"}, {"char": "に", "translit": "ni"}, {"char": "ぬ", "translit": "nu"}, {"char": "ね", "translit": "ne"}, {"char": "の", "translit": "no"},
-        {"char": "は", "translit": "ha"}, {"char": "ひ", "translit": "hi"}, {"char": "ふ", "translit": "fu"}, {"char": "へ", "translit": "he"}, {"char": "ほ", "translit": "ho"},
-        {"char": "ま", "translit": "ma"}, {"char": "み", "translit": "mi"}, {"char": "む", "translit": "mu"}, {"char": "め", "translit": "me"}, {"char": "も", "translit": "mo"},
-        {"char": "や", "translit": "ya"}, {"char": "ゆ", "translit": "yu"}, {"char": "よ", "translit": "yo"},
-        {"char": "ら", "translit": "ra"}, {"char": "り", "translit": "ri"}, {"char": "る", "translit": "ru"}, {"char": "れ", "translit": "re"}, {"char": "ろ", "translit": "ro"},
-        {"char": "わ", "translit": "wa"}, {"char": "を", "translit": "o (wo)"}, {"char": "ん", "translit": "n"}
+        {
+          "char": "あ",
+          "translit": "a"
+        },
+        {
+          "char": "い",
+          "translit": "i"
+        },
+        {
+          "char": "う",
+          "translit": "u"
+        },
+        {
+          "char": "え",
+          "translit": "e"
+        },
+        {
+          "char": "お",
+          "translit": "o"
+        },
+        {
+          "char": "か",
+          "translit": "ka"
+        },
+        {
+          "char": "き",
+          "translit": "ki"
+        },
+        {
+          "char": "く",
+          "translit": "ku"
+        },
+        {
+          "char": "け",
+          "translit": "ke"
+        },
+        {
+          "char": "こ",
+          "translit": "ko"
+        },
+        {
+          "char": "さ",
+          "translit": "sa"
+        },
+        {
+          "char": "し",
+          "translit": "shi"
+        },
+        {
+          "char": "す",
+          "translit": "su"
+        },
+        {
+          "char": "せ",
+          "translit": "se"
+        },
+        {
+          "char": "そ",
+          "translit": "so"
+        },
+        {
+          "char": "た",
+          "translit": "ta"
+        },
+        {
+          "char": "ち",
+          "translit": "chi"
+        },
+        {
+          "char": "つ",
+          "translit": "tsu"
+        },
+        {
+          "char": "て",
+          "translit": "te"
+        },
+        {
+          "char": "と",
+          "translit": "to"
+        },
+        {
+          "char": "な",
+          "translit": "na"
+        },
+        {
+          "char": "に",
+          "translit": "ni"
+        },
+        {
+          "char": "ぬ",
+          "translit": "nu"
+        },
+        {
+          "char": "ね",
+          "translit": "ne"
+        },
+        {
+          "char": "の",
+          "translit": "no"
+        },
+        {
+          "char": "は",
+          "translit": "ha"
+        },
+        {
+          "char": "ひ",
+          "translit": "hi"
+        },
+        {
+          "char": "ふ",
+          "translit": "fu"
+        },
+        {
+          "char": "へ",
+          "translit": "he"
+        },
+        {
+          "char": "ほ",
+          "translit": "ho"
+        },
+        {
+          "char": "ま",
+          "translit": "ma"
+        },
+        {
+          "char": "み",
+          "translit": "mi"
+        },
+        {
+          "char": "む",
+          "translit": "mu"
+        },
+        {
+          "char": "め",
+          "translit": "me"
+        },
+        {
+          "char": "も",
+          "translit": "mo"
+        },
+        {
+          "char": "や",
+          "translit": "ya"
+        },
+        {
+          "char": "ゆ",
+          "translit": "yu"
+        },
+        {
+          "char": "よ",
+          "translit": "yo"
+        },
+        {
+          "char": "ら",
+          "translit": "ra"
+        },
+        {
+          "char": "り",
+          "translit": "ri"
+        },
+        {
+          "char": "る",
+          "translit": "ru"
+        },
+        {
+          "char": "れ",
+          "translit": "re"
+        },
+        {
+          "char": "ろ",
+          "translit": "ro"
+        },
+        {
+          "char": "わ",
+          "translit": "wa"
+        },
+        {
+          "char": "を",
+          "translit": "o (wo)"
+        },
+        {
+          "char": "ん",
+          "translit": "n"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "title": {
+        "es": "Katakana (カタカナ)",
+        "en": "Katakana (カタカナ)"
+      },
+      "columns": [
+        {
+          "key": "char",
+          "label": {
+            "es": "Signo",
+            "en": "Glyph"
+          }
+        },
+        {
+          "key": "translit",
+          "label": {
+            "es": "Lectura",
+            "en": "Reading"
+          }
+        }
+      ],
+      "items": [
+        {
+          "char": "ア",
+          "translit": "a"
+        },
+        {
+          "char": "イ",
+          "translit": "i"
+        },
+        {
+          "char": "ウ",
+          "translit": "u"
+        },
+        {
+          "char": "エ",
+          "translit": "e"
+        },
+        {
+          "char": "オ",
+          "translit": "o"
+        },
+        {
+          "char": "カ",
+          "translit": "ka"
+        },
+        {
+          "char": "キ",
+          "translit": "ki"
+        },
+        {
+          "char": "ク",
+          "translit": "ku"
+        },
+        {
+          "char": "ケ",
+          "translit": "ke"
+        },
+        {
+          "char": "コ",
+          "translit": "ko"
+        },
+        {
+          "char": "サ",
+          "translit": "sa"
+        },
+        {
+          "char": "シ",
+          "translit": "shi"
+        },
+        {
+          "char": "ス",
+          "translit": "su"
+        },
+        {
+          "char": "セ",
+          "translit": "se"
+        },
+        {
+          "char": "ソ",
+          "translit": "so"
+        },
+        {
+          "char": "タ",
+          "translit": "ta"
+        },
+        {
+          "char": "チ",
+          "translit": "chi"
+        },
+        {
+          "char": "ツ",
+          "translit": "tsu"
+        },
+        {
+          "char": "テ",
+          "translit": "te"
+        },
+        {
+          "char": "ト",
+          "translit": "to"
+        },
+        {
+          "char": "ナ",
+          "translit": "na"
+        },
+        {
+          "char": "ニ",
+          "translit": "ni"
+        },
+        {
+          "char": "ヌ",
+          "translit": "nu"
+        },
+        {
+          "char": "ネ",
+          "translit": "ne"
+        },
+        {
+          "char": "ノ",
+          "translit": "no"
+        },
+        {
+          "char": "ハ",
+          "translit": "ha"
+        },
+        {
+          "char": "ヒ",
+          "translit": "hi"
+        },
+        {
+          "char": "フ",
+          "translit": "fu"
+        },
+        {
+          "char": "ヘ",
+          "translit": "he"
+        },
+        {
+          "char": "ホ",
+          "translit": "ho"
+        },
+        {
+          "char": "マ",
+          "translit": "ma"
+        },
+        {
+          "char": "ミ",
+          "translit": "mi"
+        },
+        {
+          "char": "ム",
+          "translit": "mu"
+        },
+        {
+          "char": "メ",
+          "translit": "me"
+        },
+        {
+          "char": "モ",
+          "translit": "mo"
+        },
+        {
+          "char": "ヤ",
+          "translit": "ya"
+        },
+        {
+          "char": "ユ",
+          "translit": "yu"
+        },
+        {
+          "char": "ヨ",
+          "translit": "yo"
+        },
+        {
+          "char": "ラ",
+          "translit": "ra"
+        },
+        {
+          "char": "リ",
+          "translit": "ri"
+        },
+        {
+          "char": "ル",
+          "translit": "ru"
+        },
+        {
+          "char": "レ",
+          "translit": "re"
+        },
+        {
+          "char": "ロ",
+          "translit": "ro"
+        },
+        {
+          "char": "ワ",
+          "translit": "wa"
+        },
+        {
+          "char": "ヲ",
+          "translit": "o (wo)"
+        },
+        {
+          "char": "ン",
+          "translit": "n"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "title": {
+        "es": "Signos con dakuten (゛) y handakuten (゜)",
+        "en": "Dakuten (゛) and handakuten (゜) marks"
+      },
+      "columns": [
+        {
+          "key": "char",
+          "label": {
+            "es": "Signo",
+            "en": "Glyph"
+          }
+        },
+        {
+          "key": "translit",
+          "label": {
+            "es": "Lectura",
+            "en": "Reading"
+          }
+        }
+      ],
+      "items": [
+        {
+          "char": "が",
+          "translit": "ga"
+        },
+        {
+          "char": "ざ",
+          "translit": "za"
+        },
+        {
+          "char": "だ",
+          "translit": "da"
+        },
+        {
+          "char": "ば",
+          "translit": "ba"
+        },
+        {
+          "char": "ぱ",
+          "translit": "pa"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "order": 4,
+      "title": {
+        "es": "Dakuten y handakuten completos",
+        "en": "Complete dakuten and handakuten"
+      },
+      "columns": [
+        {
+          "key": "char",
+          "label": {
+            "es": "Signo",
+            "en": "Glyph"
+          }
+        },
+        {
+          "key": "translit",
+          "label": {
+            "es": "Lectura",
+            "en": "Reading"
+          }
+        }
+      ],
+      "items": [
+        {
+          "char": "が",
+          "translit": "ga"
+        },
+        {
+          "char": "ぎ",
+          "translit": "gi"
+        },
+        {
+          "char": "ぐ",
+          "translit": "gu"
+        },
+        {
+          "char": "げ",
+          "translit": "ge"
+        },
+        {
+          "char": "ご",
+          "translit": "go"
+        },
+        {
+          "char": "ざ",
+          "translit": "za"
+        },
+        {
+          "char": "じ",
+          "translit": "ji"
+        },
+        {
+          "char": "ず",
+          "translit": "zu"
+        },
+        {
+          "char": "ぜ",
+          "translit": "ze"
+        },
+        {
+          "char": "ぞ",
+          "translit": "zo"
+        },
+        {
+          "char": "だ",
+          "translit": "da"
+        },
+        {
+          "char": "ぢ",
+          "translit": "ji (raro)"
+        },
+        {
+          "char": "づ",
+          "translit": "zu (raro)"
+        },
+        {
+          "char": "で",
+          "translit": "de"
+        },
+        {
+          "char": "ど",
+          "translit": "do"
+        },
+        {
+          "char": "ば",
+          "translit": "ba"
+        },
+        {
+          "char": "び",
+          "translit": "bi"
+        },
+        {
+          "char": "ぶ",
+          "translit": "bu"
+        },
+        {
+          "char": "べ",
+          "translit": "be"
+        },
+        {
+          "char": "ぼ",
+          "translit": "bo"
+        },
+        {
+          "char": "ぱ",
+          "translit": "pa"
+        },
+        {
+          "char": "ぴ",
+          "translit": "pi"
+        },
+        {
+          "char": "ぷ",
+          "translit": "pu"
+        },
+        {
+          "char": "ぺ",
+          "translit": "pe"
+        },
+        {
+          "char": "ぽ",
+          "translit": "po"
+        }
       ]
     },
     {
-      "title": {"es": "Katakana (カタカナ)", "en": "Katakana (カタカナ)"},
+      "order": 5,
+      "title": {
+        "es": "Yōon: combinaciones con ゃ・ゅ・ょ",
+        "en": "Yōon: contracted kana combinations"
+      },
       "columns": [
-        {"key": "char", "label": {"es": "Signo", "en": "Glyph"}},
-        {"key": "translit", "label": {"es": "Lectura", "en": "Reading"}}
+        {
+          "key": "char",
+          "label": {
+            "es": "Combinación",
+            "en": "Combination"
+          }
+        },
+        {
+          "key": "translit",
+          "label": {
+            "es": "Lectura",
+            "en": "Reading"
+          }
+        }
       ],
       "items": [
-        {"char": "ア", "translit": "a"}, {"char": "イ", "translit": "i"}, {"char": "ウ", "translit": "u"}, {"char": "エ", "translit": "e"}, {"char": "オ", "translit": "o"},
-        {"char": "カ", "translit": "ka"}, {"char": "キ", "translit": "ki"}, {"char": "ク", "translit": "ku"}, {"char": "ケ", "translit": "ke"}, {"char": "コ", "translit": "ko"},
-        {"char": "サ", "translit": "sa"}, {"char": "シ", "translit": "shi"}, {"char": "ス", "translit": "su"}, {"char": "セ", "translit": "se"}, {"char": "ソ", "translit": "so"},
-        {"char": "タ", "translit": "ta"}, {"char": "チ", "translit": "chi"}, {"char": "ツ", "translit": "tsu"}, {"char": "テ", "translit": "te"}, {"char": "ト", "translit": "to"},
-        {"char": "ナ", "translit": "na"}, {"char": "ニ", "translit": "ni"}, {"char": "ヌ", "translit": "nu"}, {"char": "ネ", "translit": "ne"}, {"char": "ノ", "translit": "no"},
-        {"char": "ハ", "translit": "ha"}, {"char": "ヒ", "translit": "hi"}, {"char": "フ", "translit": "fu"}, {"char": "ヘ", "translit": "he"}, {"char": "ホ", "translit": "ho"},
-        {"char": "マ", "translit": "ma"}, {"char": "ミ", "translit": "mi"}, {"char": "ム", "translit": "mu"}, {"char": "メ", "translit": "me"}, {"char": "モ", "translit": "mo"},
-        {"char": "ヤ", "translit": "ya"}, {"char": "ユ", "translit": "yu"}, {"char": "ヨ", "translit": "yo"},
-        {"char": "ラ", "translit": "ra"}, {"char": "リ", "translit": "ri"}, {"char": "ル", "translit": "ru"}, {"char": "レ", "translit": "re"}, {"char": "ロ", "translit": "ro"},
-        {"char": "ワ", "translit": "wa"}, {"char": "ヲ", "translit": "o (wo)"}, {"char": "ン", "translit": "n"}
+        {
+          "char": "きゃ",
+          "translit": "kya"
+        },
+        {
+          "char": "きゅ",
+          "translit": "kyu"
+        },
+        {
+          "char": "きょ",
+          "translit": "kyo"
+        },
+        {
+          "char": "しゃ",
+          "translit": "sha"
+        },
+        {
+          "char": "しゅ",
+          "translit": "shu"
+        },
+        {
+          "char": "しょ",
+          "translit": "sho"
+        },
+        {
+          "char": "ちゃ",
+          "translit": "cha"
+        },
+        {
+          "char": "ちゅ",
+          "translit": "chu"
+        },
+        {
+          "char": "ちょ",
+          "translit": "cho"
+        },
+        {
+          "char": "にゃ",
+          "translit": "nya"
+        },
+        {
+          "char": "にゅ",
+          "translit": "nyu"
+        },
+        {
+          "char": "にょ",
+          "translit": "nyo"
+        },
+        {
+          "char": "ひゃ",
+          "translit": "hya"
+        },
+        {
+          "char": "ひゅ",
+          "translit": "hyu"
+        },
+        {
+          "char": "ひょ",
+          "translit": "hyo"
+        },
+        {
+          "char": "みゃ",
+          "translit": "mya"
+        },
+        {
+          "char": "みゅ",
+          "translit": "myu"
+        },
+        {
+          "char": "みょ",
+          "translit": "myo"
+        },
+        {
+          "char": "りゃ",
+          "translit": "rya"
+        },
+        {
+          "char": "りゅ",
+          "translit": "ryu"
+        },
+        {
+          "char": "りょ",
+          "translit": "ryo"
+        },
+        {
+          "char": "ぎゃ",
+          "translit": "gya"
+        },
+        {
+          "char": "ぎゅ",
+          "translit": "gyu"
+        },
+        {
+          "char": "ぎょ",
+          "translit": "gyo"
+        },
+        {
+          "char": "じゃ",
+          "translit": "ja"
+        },
+        {
+          "char": "じゅ",
+          "translit": "ju"
+        },
+        {
+          "char": "じょ",
+          "translit": "jo"
+        },
+        {
+          "char": "びゃ",
+          "translit": "bya"
+        },
+        {
+          "char": "びゅ",
+          "translit": "byu"
+        },
+        {
+          "char": "びょ",
+          "translit": "byo"
+        },
+        {
+          "char": "ぴゃ",
+          "translit": "pya"
+        },
+        {
+          "char": "ぴゅ",
+          "translit": "pyu"
+        },
+        {
+          "char": "ぴょ",
+          "translit": "pyo"
+        }
       ]
     },
     {
-      "title": {"es": "Signos con dakuten (゛) y handakuten (゜)", "en": "Dakuten (゛) and handakuten (゜) marks"},
+      "order": 6,
+      "title": {
+        "es": "Signos especiales: sokuon y vocal larga",
+        "en": "Special signs: sokuon and long vowel mark"
+      },
       "columns": [
-        {"key": "char", "label": {"es": "Signo", "en": "Glyph"}},
-        {"key": "translit", "label": {"es": "Lectura", "en": "Reading"}}
+        {
+          "key": "char",
+          "label": {
+            "es": "Signo",
+            "en": "Glyph"
+          }
+        },
+        {
+          "key": "translit",
+          "label": {
+            "es": "Función",
+            "en": "Function"
+          }
+        }
       ],
       "items": [
-        {"char": "が", "translit": "ga"}, {"char": "ざ", "translit": "za"}, {"char": "だ", "translit": "da"}, {"char": "ば", "translit": "ba"}, {"char": "ぱ", "translit": "pa"}
+        {
+          "char": "っ",
+          "translit": "sokuon: duplica la consonante siguiente; pausa breve"
+        },
+        {
+          "char": "ッ",
+          "translit": "sokuon katakana: duplica la consonante siguiente"
+        },
+        {
+          "char": "ー",
+          "translit": "marca la prolongación de la vocal anterior, especialmente en katakana"
+        },
+        {
+          "char": "ゃ",
+          "translit": "ya pequeña: combina con kana de i"
+        },
+        {
+          "char": "ゅ",
+          "translit": "yu pequeña: combina con kana de i"
+        },
+        {
+          "char": "ょ",
+          "translit": "yo pequeña: combina con kana de i"
+        }
       ]
     }
   ]
