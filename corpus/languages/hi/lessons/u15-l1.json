@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-      "en": "shopping / going for purchases",
+      "en": "shopping",
       "es": "compras / ir de compras",
       "hi": "खरीदारी",
       "speaker": "A",
@@ -50,15 +50,15 @@
       "concept": "c:viajes-compras-y-servicios.centro-comercial",
       "en": "shopping centre",
       "es": "centro comercial",
-      "hi": "मॉल",
+      "hi": "शॉपिंग मॉल",
       "speaker": "A",
       "translit": "môl"
     },
     {
       "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-      "en": "seller / tenderer",
+      "en": "seller / shop assistant",
       "es": "vendedor / tendero",
-      "hi": "दुकानदार",
+      "hi": "विक्रेता / दुकानदार",
       "speaker": "B",
       "translit": "dukāndār"
     },
@@ -66,7 +66,7 @@
       "concept": "c:viajes-compras-y-servicios.cliente-comprador",
       "en": "customer / buyer",
       "es": "cliente / comprador",
-      "hi": "ग्राहक",
+      "hi": "ग्राहक / खरीदार",
       "speaker": "A",
       "translit": "grāhak"
     },
@@ -90,13 +90,13 @@
       "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
       "en": "Indian rupee (INR)",
       "es": "rupia india (INR)",
-      "hi": "रुपया",
+      "hi": "भारतीय रुपया (INR)",
       "speaker": "B",
       "translit": "rupayā"
     },
     {
       "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-      "en": "cash / money in the form of",
+      "en": "cash",
       "es": "efectivo / dinero en efectivo",
       "hi": "नकद",
       "speaker": "A",
@@ -116,152 +116,141 @@
       "items": [
         {
           "answer": "खरीदारी",
-          "answerTranslit": "kharīdārī",
           "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-          "optionTranslit": {
-            "खरीदारी": "kharīdārī",
-            "ग्राहक": "grāhak",
-            "मॉल": "môl",
-            "सुपरमार्केट": "suparmārkeṭ"
-          },
           "options": [
-            "सुपरमार्केट",
-            "ग्राहक",
             "खरीदारी",
-            "मॉल"
+            "सुपरमार्केट",
+            "ग्राहक / खरीदार",
+            "भारतीय रुपया (INR)"
           ],
           "prompt": "compras / ir de compras"
         },
         {
           "answer": "दुकान",
-          "answerTranslit": "dukān",
           "concept": "c:viajes-compras-y-servicios.tienda",
-          "optionTranslit": {
-            "कार्ड": "kārḍ",
-            "दुकान": "dukān",
-            "दुकानदार": "dukāndār",
-            "नकद": "nakad"
-          },
           "options": [
-            "दुकानदार",
             "दुकान",
-            "कार्ड",
+            "शॉपिंग मॉल",
+            "कीमत",
             "नकद"
           ],
           "prompt": "tienda"
         },
         {
           "answer": "बाज़ार",
-          "answerTranslit": "bāzār",
           "concept": "c:viajes-compras-y-servicios.mercado",
-          "optionTranslit": {
-            "कार्ड": "kārḍ",
-            "दुकान": "dukān",
-            "बाज़ार": "bāzār",
-            "रुपया": "rupayā"
-          },
           "options": [
-            "रुपया",
-            "दुकान",
             "बाज़ार",
+            "विक्रेता / दुकानदार",
+            "पैसा",
             "कार्ड"
           ],
           "prompt": "mercado"
         },
         {
           "answer": "सुपरमार्केट",
-          "answerTranslit": "suparmārkeṭ",
           "concept": "c:viajes-compras-y-servicios.supermercado",
-          "optionTranslit": {
-            "कीमत": "kīmat",
-            "दुकान": "dukān",
-            "रुपया": "rupayā",
-            "सुपरमार्केट": "suparmārkeṭ"
-          },
           "options": [
-            "रुपया",
-            "कीमत",
-            "दुकान",
-            "सुपरमार्केट"
+            "सुपरमार्केट",
+            "ग्राहक / खरीदार",
+            "भारतीय रुपया (INR)",
+            "खरीदारी"
           ],
           "prompt": "supermercado"
         },
         {
-          "answer": "मॉल",
-          "answerTranslit": "môl",
+          "answer": "शॉपिंग मॉल",
           "concept": "c:viajes-compras-y-servicios.centro-comercial",
-          "optionTranslit": {
-            "दुकानदार": "dukāndār",
-            "बाज़ार": "bāzār",
-            "मॉल": "môl",
-            "सुपरमार्केट": "suparmārkeṭ"
-          },
           "options": [
-            "सुपरमार्केट",
-            "दुकानदार",
-            "मॉल",
-            "बाज़ार"
+            "शॉपिंग मॉल",
+            "कीमत",
+            "नकद",
+            "दुकान"
           ],
           "prompt": "centro comercial"
         },
         {
-          "answer": "दुकानदार",
-          "answerTranslit": "dukāndār",
+          "answer": "विक्रेता / दुकानदार",
           "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-          "optionTranslit": {
-            "खरीदारी": "kharīdārī",
-            "दुकानदार": "dukāndār",
-            "रुपया": "rupayā",
-            "सुपरमार्केट": "suparmārkeṭ"
-          },
           "options": [
-            "खरीदारी",
-            "रुपया",
-            "दुकानदार",
-            "सुपरमार्केट"
+            "विक्रेता / दुकानदार",
+            "पैसा",
+            "कार्ड",
+            "बाज़ार"
           ],
           "prompt": "vendedor / tendero"
         },
         {
-          "answer": "ग्राहक",
-          "answerTranslit": "grāhak",
+          "answer": "ग्राहक / खरीदार",
           "concept": "c:viajes-compras-y-servicios.cliente-comprador",
-          "optionTranslit": {
-            "कीमत": "kīmat",
-            "खरीदारी": "kharīdārī",
-            "ग्राहक": "grāhak",
-            "नकद": "nakad"
-          },
           "options": [
+            "ग्राहक / खरीदार",
+            "भारतीय रुपया (INR)",
             "खरीदारी",
-            "कीमत",
-            "नकद",
-            "ग्राहक"
+            "सुपरमार्केट"
           ],
           "prompt": "cliente / comprador"
         },
         {
           "answer": "कीमत",
-          "answerTranslit": "kīmat",
           "concept": "c:viajes-compras-y-servicios.precio",
-          "optionTranslit": {
-            "कीमत": "kīmat",
-            "खरीदारी": "kharīdārī",
-            "नकद": "nakad",
-            "पैसा": "paisā"
-          },
           "options": [
-            "पैसा",
+            "कीमत",
             "नकद",
-            "खरीदारी",
-            "कीमत"
+            "दुकान",
+            "शॉपिंग मॉल"
           ],
           "prompt": "precio"
+        },
+        {
+          "answer": "पैसा",
+          "concept": "c:viajes-compras-y-servicios.dinero",
+          "options": [
+            "पैसा",
+            "कार्ड",
+            "बाज़ार",
+            "विक्रेता / दुकानदार"
+          ],
+          "prompt": "dinero"
+        },
+        {
+          "answer": "भारतीय रुपया (INR)",
+          "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+          "options": [
+            "भारतीय रुपया (INR)",
+            "खरीदारी",
+            "सुपरमार्केट",
+            "ग्राहक / खरीदार"
+          ],
+          "prompt": "rupia india (INR)"
+        },
+        {
+          "answer": "नकद",
+          "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+          "options": [
+            "नकद",
+            "दुकान",
+            "शॉपिंग मॉल",
+            "कीमत"
+          ],
+          "prompt": "efectivo / dinero en efectivo"
+        },
+        {
+          "answer": "कार्ड",
+          "concept": "c:viajes-compras-y-servicios.tarjeta",
+          "options": [
+            "कार्ड",
+            "बाज़ार",
+            "विक्रेता / दुकानदार",
+            "पैसा"
+          ],
+          "prompt": "tarjeta"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "hi": "सही शब्द चुनें"
       },
       "type": "choice"
     }
@@ -302,7 +291,7 @@
       "rows": [
         [
           "compras / ir de compras",
-          "shopping / going for purchases",
+          "shopping",
           "खरीदारी"
         ],
         [
@@ -323,17 +312,17 @@
         [
           "centro comercial",
           "shopping centre",
-          "मॉल"
+          "शॉपिंग मॉल"
         ],
         [
           "vendedor / tendero",
-          "seller / tenderer",
-          "दुकानदार"
+          "seller / shop assistant",
+          "विक्रेता / दुकानदार"
         ],
         [
           "cliente / comprador",
           "customer / buyer",
-          "ग्राहक"
+          "ग्राहक / खरीदार"
         ],
         [
           "precio",
@@ -348,11 +337,11 @@
         [
           "rupia india (INR)",
           "Indian rupee (INR)",
-          "रुपया"
+          "भारतीय रुपया (INR)"
         ],
         [
           "efectivo / dinero en efectivo",
-          "cash / money in the form of",
+          "cash",
           "नकद"
         ],
         [
