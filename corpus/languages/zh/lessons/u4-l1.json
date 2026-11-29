@@ -27,7 +27,7 @@
       "en": "Mother",
       "es": "madre",
       "speaker": "B",
-      "translit": "mā mā",
+      "translit": "mā ma",
       "zh": "妈妈"
     },
     {
@@ -43,16 +43,16 @@
       "en": "parents",
       "es": "padres",
       "speaker": "B",
-      "translit": "fù mǔ qīn",
-      "zh": "父母亲"
+      "translit": "fù mǔ",
+      "zh": "父母"
     },
     {
       "concept": "c:familia-y-personas.hijo",
       "en": "child",
       "es": "hijo",
       "speaker": "A",
-      "translit": "ér tóng",
-      "zh": "儿童"
+      "translit": "ér zi",
+      "zh": "儿子"
     },
     {
       "concept": "c:familia-y-personas.hija",
@@ -67,39 +67,39 @@
       "en": "child",
       "es": "niño/a",
       "speaker": "A",
-      "translit": "ér tóng",
-      "zh": "儿童"
+      "translit": "hái zi",
+      "zh": "孩子"
     },
     {
       "concept": "c:familia-y-personas.hermano",
       "en": "brother",
       "es": "hermano",
       "speaker": "B",
-      "translit": "xiōng dì",
-      "zh": "兄弟"
+      "translit": "gē ge",
+      "zh": "哥哥"
     },
     {
       "concept": "c:familia-y-personas.hermana",
       "en": "sister",
       "es": "hermana",
       "speaker": "A",
-      "translit": "jiě mèi",
-      "zh": "姐妹"
+      "translit": "jiě jie",
+      "zh": "姐姐"
     },
     {
       "concept": "c:familia-y-personas.hermanos",
       "en": "brothers",
       "es": "hermanos",
       "speaker": "B",
-      "translit": "gē gē men",
-      "zh": "哥哥们"
+      "translit": "xiōng dì jiě mèi",
+      "zh": "兄弟姐妹"
     },
     {
       "concept": "c:familia-y-personas.abuelo-paterno",
       "en": "paternal grandfather",
       "es": "abuelo paterno",
       "speaker": "A",
-      "translit": "yé yé",
+      "translit": "yé ye",
       "zh": "爷爷"
     },
     {
@@ -107,156 +107,228 @@
       "en": "Father's grandmother",
       "es": "abuela paterna",
       "speaker": "B",
-      "translit": "fù qīn de wài pó",
-      "zh": "父亲的外婆"
+      "translit": "nǎi nai",
+      "zh": "奶奶"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "家庭",
-          "answerTranslit": "jiā tíng",
           "concept": "c:familia-y-personas.familia",
-          "optionTranslit": {
-            "兄弟": "xiōng dì",
-            "哥哥们": "gē gē men",
-            "家庭": "jiā tíng",
-            "父亲的外婆": "fù qīn de wài pó"
-          },
+          "prompt": "familia",
+          "answer": "家庭",
           "options": [
-            "哥哥们",
-            "兄弟",
-            "父亲的外婆",
-            "家庭"
+            "家庭",
+            "妈妈",
+            "父亲",
+            "孩子"
           ],
-          "prompt": "familia"
+          "answerTranslit": "jiā tíng",
+          "optionTranslit": {
+            "家庭": "jiā tíng",
+            "妈妈": "mā ma",
+            "父亲": "fù qīn",
+            "孩子": "hái zi"
+          }
         },
         {
-          "answer": "妈妈",
-          "answerTranslit": "mā mā",
           "concept": "c:familia-y-personas.madre",
-          "optionTranslit": {
-            "女儿": "nǚ ér",
-            "妈妈": "mā mā",
-            "家庭": "jiā tíng",
-            "父亲的外婆": "fù qīn de wài pó"
-          },
+          "prompt": "madre",
+          "answer": "妈妈",
           "options": [
-            "父亲的外婆",
+            "妈妈",
+            "父亲",
             "女儿",
+            "姐姐"
+          ],
+          "answerTranslit": "mā ma",
+          "optionTranslit": {
+            "妈妈": "mā ma",
+            "父亲": "fù qīn",
+            "女儿": "nǚ ér",
+            "姐姐": "jiě jie"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.padre",
+          "prompt": "padre",
+          "answer": "父亲",
+          "options": [
+            "父亲",
+            "妈妈",
+            "哥哥",
+            "爷爷"
+          ],
+          "answerTranslit": "fù qīn",
+          "optionTranslit": {
+            "父亲": "fù qīn",
+            "妈妈": "mā ma",
+            "哥哥": "gē ge",
+            "爷爷": "yé ye"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.padres",
+          "prompt": "padres",
+          "answer": "父母",
+          "options": [
+            "父母",
             "家庭",
+            "兄弟姐妹",
             "妈妈"
           ],
-          "prompt": "madre"
-        },
-        {
-          "answer": "父亲",
-          "answerTranslit": "fù qīn",
-          "concept": "c:familia-y-personas.padre",
+          "answerTranslit": "fù mǔ",
           "optionTranslit": {
-            "哥哥们": "gē gē men",
-            "父亲": "fù qīn",
-            "父亲的外婆": "fù qīn de wài pó",
-            "父母亲": "fù mǔ qīn"
-          },
-          "options": [
-            "父亲的外婆",
-            "哥哥们",
-            "父亲",
-            "父母亲"
-          ],
-          "prompt": "padre"
-        },
-        {
-          "answer": "父母亲",
-          "answerTranslit": "fù mǔ qīn",
-          "concept": "c:familia-y-personas.padres",
-          "optionTranslit": {
-            "儿童": "ér tóng",
-            "兄弟": "xiōng dì",
+            "父母": "fù mǔ",
             "家庭": "jiā tíng",
-            "父母亲": "fù mǔ qīn"
-          },
-          "options": [
-            "兄弟",
-            "父母亲",
-            "家庭",
-            "儿童"
-          ],
-          "prompt": "padres"
+            "兄弟姐妹": "xiōng dì jiě mèi",
+            "妈妈": "mā ma"
+          }
         },
         {
-          "answer": "儿童",
-          "answerTranslit": "ér tóng",
           "concept": "c:familia-y-personas.hijo",
-          "optionTranslit": {
-            "儿童": "ér tóng",
-            "女儿": "nǚ ér",
-            "妈妈": "mā mā",
-            "爷爷": "yé yé"
-          },
+          "prompt": "hijo",
+          "answer": "儿子",
           "options": [
+            "儿子",
             "女儿",
-            "爷爷",
-            "妈妈",
-            "儿童"
+            "孩子",
+            "哥哥"
           ],
-          "prompt": "hijo"
+          "answerTranslit": "ér zi",
+          "optionTranslit": {
+            "儿子": "ér zi",
+            "女儿": "nǚ ér",
+            "孩子": "hái zi",
+            "哥哥": "gē ge"
+          }
         },
         {
-          "answer": "女儿",
-          "answerTranslit": "nǚ ér",
           "concept": "c:familia-y-personas.hija",
-          "optionTranslit": {
-            "儿童": "ér tóng",
-            "女儿": "nǚ ér",
-            "妈妈": "mā mā",
-            "父母亲": "fù mǔ qīn"
-          },
+          "prompt": "hija",
+          "answer": "女儿",
           "options": [
-            "儿童",
             "女儿",
-            "妈妈",
-            "父母亲"
+            "儿子",
+            "姐姐",
+            "孩子"
           ],
-          "prompt": "hija"
+          "answerTranslit": "nǚ ér",
+          "optionTranslit": {
+            "女儿": "nǚ ér",
+            "儿子": "ér zi",
+            "姐姐": "jiě jie",
+            "孩子": "hái zi"
+          }
         },
         {
-          "answer": "儿童",
-          "answerTranslit": "ér tóng",
           "concept": "c:familia-y-personas.nino-a",
-          "optionTranslit": {
-            "儿童": "ér tóng",
-            "哥哥们": "gē gē men",
-            "父母亲": "fù mǔ qīn",
-            "爷爷": "yé yé"
-          },
+          "prompt": "niño/a",
+          "answer": "孩子",
           "options": [
-            "儿童",
-            "哥哥们",
-            "爷爷",
-            "父母亲"
+            "孩子",
+            "儿子",
+            "女儿",
+            "妈妈"
           ],
-          "prompt": "niño/a"
+          "answerTranslit": "hái zi",
+          "optionTranslit": {
+            "孩子": "hái zi",
+            "儿子": "ér zi",
+            "女儿": "nǚ ér",
+            "妈妈": "mā ma"
+          }
         },
         {
-          "answer": "兄弟",
-          "answerTranslit": "xiōng dì",
           "concept": "c:familia-y-personas.hermano",
-          "optionTranslit": {
-            "儿童": "ér tóng",
-            "兄弟": "xiōng dì",
-            "哥哥们": "gē gē men",
-            "妈妈": "mā mā"
-          },
+          "prompt": "hermano",
+          "answer": "哥哥",
           "options": [
-            "妈妈",
-            "兄弟",
-            "儿童",
-            "哥哥们"
+            "哥哥",
+            "姐姐",
+            "父亲",
+            "兄弟姐妹"
           ],
-          "prompt": "hermano"
+          "answerTranslit": "gē ge",
+          "optionTranslit": {
+            "哥哥": "gē ge",
+            "姐姐": "jiě jie",
+            "父亲": "fù qīn",
+            "兄弟姐妹": "xiōng dì jiě mèi"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hermana",
+          "prompt": "hermana",
+          "answer": "姐姐",
+          "options": [
+            "姐姐",
+            "哥哥",
+            "妈妈",
+            "女儿"
+          ],
+          "answerTranslit": "jiě jie",
+          "optionTranslit": {
+            "姐姐": "jiě jie",
+            "哥哥": "gē ge",
+            "妈妈": "mā ma",
+            "女儿": "nǚ ér"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hermanos",
+          "prompt": "hermanos",
+          "answer": "兄弟姐妹",
+          "options": [
+            "兄弟姐妹",
+            "哥哥",
+            "姐姐",
+            "父母"
+          ],
+          "answerTranslit": "xiōng dì jiě mèi",
+          "optionTranslit": {
+            "兄弟姐妹": "xiōng dì jiě mèi",
+            "哥哥": "gē ge",
+            "姐姐": "jiě jie",
+            "父母": "fù mǔ"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "prompt": "abuelo paterno",
+          "answer": "爷爷",
+          "options": [
+            "爷爷",
+            "父亲",
+            "奶奶",
+            "妈妈"
+          ],
+          "answerTranslit": "yé ye",
+          "optionTranslit": {
+            "爷爷": "yé ye",
+            "父亲": "fù qīn",
+            "奶奶": "nǎi nai",
+            "妈妈": "mā ma"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.abuela-paterna",
+          "prompt": "abuela paterna",
+          "answer": "奶奶",
+          "options": [
+            "奶奶",
+            "妈妈",
+            "爷爷",
+            "女儿"
+          ],
+          "answerTranslit": "nǎi nai",
+          "optionTranslit": {
+            "奶奶": "nǎi nai",
+            "妈妈": "mā ma",
+            "爷爷": "yé ye",
+            "女儿": "nǚ ér"
+          }
         }
       ],
       "title": {
@@ -363,12 +435,12 @@
         [
           "padres",
           "parents",
-          "父母亲"
+          "父母"
         ],
         [
           "hijo",
           "child",
-          "儿童"
+          "儿子"
         ],
         [
           "hija",
@@ -378,22 +450,22 @@
         [
           "niño/a",
           "child",
-          "儿童"
+          "孩子"
         ],
         [
           "hermano",
           "brother",
-          "兄弟"
+          "哥哥"
         ],
         [
           "hermana",
           "sister",
-          "姐妹"
+          "姐姐"
         ],
         [
           "hermanos",
           "brothers",
-          "哥哥们"
+          "兄弟姐妹"
         ],
         [
           "abuelo paterno",
@@ -403,7 +475,7 @@
         [
           "abuela paterna",
           "Father's grandmother",
-          "父亲的外婆"
+          "奶奶"
         ]
       ],
       "title": "es · en · zh",
