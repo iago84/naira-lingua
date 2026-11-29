@@ -33,6 +33,7 @@ test("buildPair solo incluye conceptos presentes en ambos idiomas", () => {
     concept: "c:saludos.hola", domain: "saludos", icon: "👋",
     gloss_es: "saludo", src: "hola", tgt: "salut",
     srcTranslit: "", tgtTranslit: "", srcIpa: "", tgtIpa: "",
+    contentVersion: JSON.stringify(["hola", "salut", "", "", "", ""]),
   });
 });
 
