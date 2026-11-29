@@ -98,9 +98,9 @@
       "concept": "c:adjetivos.hermoso-bonito",
       "en": "beautiful / pretty",
       "es": "hermoso / bonito",
-      "ja": "美しい / かわいい",
+      "ja": "美しい / きれい",
       "speaker": "A",
-      "translit": "utsukushii / kawaii"
+      "translit": "utsukushii / kirei"
     },
     {
       "concept": "c:adjetivos.feo",
@@ -123,7 +123,14 @@
             "新しい",
             "年配の (人)"
           ],
-          "prompt": "bueno"
+          "prompt": "bueno",
+          "answerTranslit": "yoi",
+          "optionTranslit": {
+            "良い": "yoi",
+            "小さい": "chiisai",
+            "新しい": "atarashii",
+            "年配の (人)": "nenpai no (hito)"
+          }
         },
         {
           "answer": "悪い",
@@ -132,9 +139,16 @@
             "悪い",
             "長い / 高い",
             "古い / 昔の",
-            "美しい / かわいい"
+            "美しい / きれい"
           ],
-          "prompt": "malo"
+          "prompt": "malo",
+          "answerTranslit": "warui",
+          "optionTranslit": {
+            "悪い": "warui",
+            "長い / 高い": "nagai / takai",
+            "古い / 昔の": "furui / inishie no",
+            "美しい / きれい": "utsukushii / kirei"
+          }
         },
         {
           "answer": "大きい",
@@ -145,7 +159,14 @@
             "若い",
             "醜い"
           ],
-          "prompt": "grande"
+          "prompt": "grande",
+          "answerTranslit": "ōkii",
+          "optionTranslit": {
+            "大きい": "ōkii",
+            "低い / 短い": "hikui / mijikai",
+            "若い": "wakai",
+            "醜い": "minikui"
+          }
         },
         {
           "answer": "小さい",
@@ -156,7 +177,14 @@
             "年配の (人)",
             "良い"
           ],
-          "prompt": "pequeño"
+          "prompt": "pequeño",
+          "answerTranslit": "chiisai",
+          "optionTranslit": {
+            "小さい": "chiisai",
+            "新しい": "atarashii",
+            "年配の (人)": "nenpai no (hito)",
+            "良い": "yoi"
+          }
         },
         {
           "answer": "長い / 高い",
@@ -164,10 +192,17 @@
           "options": [
             "長い / 高い",
             "古い / 昔の",
-            "美しい / かわいい",
+            "美しい / きれい",
             "悪い"
           ],
-          "prompt": "largo / alto"
+          "prompt": "largo / alto",
+          "answerTranslit": "nagai / takai",
+          "optionTranslit": {
+            "長い / 高い": "nagai / takai",
+            "古い / 昔の": "furui / inishie no",
+            "美しい / きれい": "utsukushii / kirei",
+            "悪い": "warui"
+          }
         },
         {
           "answer": "低い / 短い",
@@ -178,7 +213,14 @@
             "醜い",
             "大きい"
           ],
-          "prompt": "bajo / corto"
+          "prompt": "bajo / corto",
+          "answerTranslit": "hikui / mijikai",
+          "optionTranslit": {
+            "低い / 短い": "hikui / mijikai",
+            "若い": "wakai",
+            "醜い": "minikui",
+            "大きい": "ōkii"
+          }
         },
         {
           "answer": "新しい",
@@ -189,18 +231,32 @@
             "良い",
             "小さい"
           ],
-          "prompt": "nuevo"
+          "prompt": "nuevo",
+          "answerTranslit": "atarashii",
+          "optionTranslit": {
+            "新しい": "atarashii",
+            "年配の (人)": "nenpai no (hito)",
+            "良い": "yoi",
+            "小さい": "chiisai"
+          }
         },
         {
           "answer": "古い / 昔の",
           "concept": "c:adjetivos.viejo-antiguo",
           "options": [
             "古い / 昔の",
-            "美しい / かわいい",
+            "美しい / きれい",
             "悪い",
             "長い / 高い"
           ],
-          "prompt": "viejo / antiguo"
+          "prompt": "viejo / antiguo",
+          "answerTranslit": "furui / inishie no",
+          "optionTranslit": {
+            "古い / 昔の": "furui / inishie no",
+            "美しい / きれい": "utsukushii / kirei",
+            "悪い": "warui",
+            "長い / 高い": "nagai / takai"
+          }
         },
         {
           "answer": "若い",
@@ -211,7 +267,14 @@
             "大きい",
             "低い / 短い"
           ],
-          "prompt": "joven"
+          "prompt": "joven",
+          "answerTranslit": "wakai",
+          "optionTranslit": {
+            "若い": "wakai",
+            "醜い": "minikui",
+            "大きい": "ōkii",
+            "低い / 短い": "hikui / mijikai"
+          }
         },
         {
           "answer": "年配の (人)",
@@ -222,18 +285,32 @@
             "小さい",
             "新しい"
           ],
-          "prompt": "viejo (persona)"
+          "prompt": "viejo (persona)",
+          "answerTranslit": "nenpai no (hito)",
+          "optionTranslit": {
+            "年配の (人)": "nenpai no (hito)",
+            "良い": "yoi",
+            "小さい": "chiisai",
+            "新しい": "atarashii"
+          }
         },
         {
-          "answer": "美しい / かわいい",
+          "answer": "美しい / きれい",
           "concept": "c:adjetivos.hermoso-bonito",
           "options": [
-            "美しい / かわいい",
+            "美しい / きれい",
             "悪い",
             "長い / 高い",
             "古い / 昔の"
           ],
-          "prompt": "hermoso / bonito"
+          "prompt": "hermoso / bonito",
+          "answerTranslit": "utsukushii / kirei",
+          "optionTranslit": {
+            "美しい / きれい": "utsukushii / kirei",
+            "悪い": "warui",
+            "長い / 高い": "nagai / takai",
+            "古い / 昔の": "furui / inishie no"
+          }
         },
         {
           "answer": "醜い",
@@ -244,7 +321,14 @@
             "低い / 短い",
             "若い"
           ],
-          "prompt": "feo"
+          "prompt": "feo",
+          "answerTranslit": "minikui",
+          "optionTranslit": {
+            "醜い": "minikui",
+            "大きい": "ōkii",
+            "低い / 短い": "hikui / mijikai",
+            "若い": "wakai"
+          }
         }
       ],
       "title": {
@@ -387,7 +471,7 @@
         [
           "hermoso / bonito",
           "beautiful / pretty",
-          "美しい / かわいい"
+          "美しい / きれい"
         ],
         [
           "feo",
