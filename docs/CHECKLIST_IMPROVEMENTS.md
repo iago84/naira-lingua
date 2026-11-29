@@ -114,7 +114,10 @@ Informe generado: `reports/lessons/coverage.md`.
 ### Niveles CEFR
 - [x] Script idempotente de migración de niveles provisionales por unidad, con estado `needs_review`.
 - [x] Validador CEFR y estado de revisión.
-- [ ] Confirmar que la migración se aplicó a los 240 JSON y que el informe generado refleja 240 niveles provisionales; el reporte visible aún es anterior a la migración.
+- [x] Confirmar migración aplicada a los 240 JSON y reporte actualizado: 240 niveles provisionales con estado `needs_review`.
 
 
 - [x] Flashcards: transliteración e IPA ocultas por defecto y revelables por separado; TTS permanece independiente. Controles localizados en los 12 idiomas.
+
+
+**Última auditoría tras migración CEFR:** 240 lecciones, 12 idiomas, 240 niveles provisionales en `needs_review`, 0 niveles ausentes. Persisten los huecos de localización de títulos/objetivos/explicaciones (10 idiomas por lección) y la falta de variedad de ejercicios (240 grupos `choice`).
