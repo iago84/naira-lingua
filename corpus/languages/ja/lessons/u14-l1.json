@@ -16,252 +16,229 @@
   "dialogue": [
     {
       "concept": "c:adjetivos.bueno",
-      "en": "Good.",
+      "en": "good",
       "es": "bueno",
-      "ja": "おすすめ",
-      "speaker": "A",
-      "translit": "osusume"
+      "ja": "良い",
+      "speaker": "A"
     },
     {
       "concept": "c:adjetivos.malo",
       "en": "bad",
       "es": "malo",
-      "ja": "悪玉",
-      "speaker": "B",
-      "translit": "warudama"
+      "ja": "悪い",
+      "speaker": "B"
     },
     {
       "concept": "c:adjetivos.grande",
       "en": "large",
       "es": "grande",
-      "ja": "大きいです",
-      "speaker": "A",
-      "translit": "ookii desu"
+      "ja": "大きい",
+      "speaker": "A"
     },
     {
       "concept": "c:adjetivos.pequeno",
       "en": "small",
       "es": "pequeño",
-      "ja": "小さな小さめ",
-      "speaker": "B",
-      "translit": "chiisa na chiisa me"
+      "ja": "小さい",
+      "speaker": "B"
     },
     {
       "concept": "c:adjetivos.largo-alto",
-      "en": "long / high",
+      "en": "long / tall",
       "es": "largo / alto",
-      "ja": "長く/高く",
-      "speaker": "A",
-      "translit": "nagaku / takaku"
+      "ja": "長い / 高い",
+      "speaker": "A"
     },
     {
       "concept": "c:adjetivos.bajo-corto",
       "en": "low / short",
       "es": "bajo / corto",
-      "ja": "低い/不足分",
-      "speaker": "B",
-      "translit": "hikui / fusokubun"
+      "ja": "低い / 短い",
+      "speaker": "B"
     },
     {
       "concept": "c:adjetivos.nuevo",
       "en": "new",
       "es": "nuevo",
-      "ja": "新規登録",
-      "speaker": "A",
-      "translit": "shinkitouroku"
+      "ja": "新しい",
+      "speaker": "A"
     },
     {
       "concept": "c:adjetivos.viejo-antiguo",
       "en": "old / ancient",
       "es": "viejo / antiguo",
-      "ja": "古い/古代",
-      "speaker": "B",
-      "translit": "furui / kodai"
+      "ja": "古い / 昔の",
+      "speaker": "B"
     },
     {
       "concept": "c:adjetivos.joven",
       "en": "young",
       "es": "joven",
       "ja": "若い",
-      "speaker": "A",
-      "translit": "wakai"
+      "speaker": "A"
     },
     {
       "concept": "c:adjetivos.viejo-persona",
       "en": "old (person)",
       "es": "viejo (persona)",
-      "ja": "古い (人)",
-      "speaker": "B",
-      "translit": "furui ( nin )"
+      "ja": "年配の (人)",
+      "speaker": "B"
     },
     {
       "concept": "c:adjetivos.hermoso-bonito",
       "en": "beautiful / pretty",
       "es": "hermoso / bonito",
       "ja": "美しい / かわいい",
-      "speaker": "A",
-      "translit": "utsukushii / kawaii"
+      "speaker": "A"
     },
     {
       "concept": "c:adjetivos.feo",
       "en": "ugly",
       "es": "feo",
       "ja": "醜い",
-      "speaker": "B",
-      "translit": "minikui"
+      "speaker": "B"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "おすすめ",
-          "answerTranslit": "osusume",
+          "answer": "良い",
           "concept": "c:adjetivos.bueno",
-          "optionTranslit": {
-            "おすすめ": "osusume",
-            "低い/不足分": "hikui / fusokubun",
-            "新規登録": "shinkitouroku",
-            "若い": "wakai"
-          },
           "options": [
-            "若い",
-            "新規登録",
-            "低い/不足分",
-            "おすすめ"
+            "良い",
+            "小さい",
+            "新しい",
+            "年配の (人)"
           ],
           "prompt": "bueno"
         },
         {
-          "answer": "悪玉",
-          "answerTranslit": "warudama",
+          "answer": "悪い",
           "concept": "c:adjetivos.malo",
-          "optionTranslit": {
-            "低い/不足分": "hikui / fusokubun",
-            "小さな小さめ": "chiisa na chiisa me",
-            "悪玉": "warudama",
-            "新規登録": "shinkitouroku"
-          },
           "options": [
-            "小さな小さめ",
-            "低い/不足分",
-            "悪玉",
-            "新規登録"
+            "悪い",
+            "長い / 高い",
+            "古い / 昔の",
+            "美しい / かわいい"
           ],
           "prompt": "malo"
         },
         {
-          "answer": "大きいです",
-          "answerTranslit": "ookii desu",
+          "answer": "大きい",
           "concept": "c:adjetivos.grande",
-          "optionTranslit": {
-            "おすすめ": "osusume",
-            "大きいです": "ookii desu",
-            "悪玉": "warudama",
-            "長く/高く": "nagaku / takaku"
-          },
           "options": [
-            "長く/高く",
-            "おすすめ",
-            "悪玉",
-            "大きいです"
+            "大きい",
+            "低い / 短い",
+            "若い",
+            "醜い"
           ],
           "prompt": "grande"
         },
         {
-          "answer": "小さな小さめ",
-          "answerTranslit": "chiisa na chiisa me",
+          "answer": "小さい",
           "concept": "c:adjetivos.pequeno",
-          "optionTranslit": {
-            "古い (人)": "furui ( nin )",
-            "小さな小さめ": "chiisa na chiisa me",
-            "悪玉": "warudama",
-            "新規登録": "shinkitouroku"
-          },
           "options": [
-            "悪玉",
-            "小さな小さめ",
-            "新規登録",
-            "古い (人)"
+            "小さい",
+            "新しい",
+            "年配の (人)",
+            "良い"
           ],
           "prompt": "pequeño"
         },
         {
-          "answer": "長く/高く",
-          "answerTranslit": "nagaku / takaku",
+          "answer": "長い / 高い",
           "concept": "c:adjetivos.largo-alto",
-          "optionTranslit": {
-            "おすすめ": "osusume",
-            "美しい / かわいい": "utsukushii / kawaii",
-            "若い": "wakai",
-            "長く/高く": "nagaku / takaku"
-          },
           "options": [
-            "長く/高く",
-            "おすすめ",
-            "若い",
-            "美しい / かわいい"
+            "長い / 高い",
+            "古い / 昔の",
+            "美しい / かわいい",
+            "悪い"
           ],
           "prompt": "largo / alto"
         },
         {
-          "answer": "低い/不足分",
-          "answerTranslit": "hikui / fusokubun",
+          "answer": "低い / 短い",
           "concept": "c:adjetivos.bajo-corto",
-          "optionTranslit": {
-            "低い/不足分": "hikui / fusokubun",
-            "古い/古代": "furui / kodai",
-            "大きいです": "ookii desu",
-            "長く/高く": "nagaku / takaku"
-          },
           "options": [
-            "大きいです",
-            "長く/高く",
-            "低い/不足分",
-            "古い/古代"
+            "低い / 短い",
+            "若い",
+            "醜い",
+            "大きい"
           ],
           "prompt": "bajo / corto"
         },
         {
-          "answer": "新規登録",
-          "answerTranslit": "shinkitouroku",
+          "answer": "新しい",
           "concept": "c:adjetivos.nuevo",
-          "optionTranslit": {
-            "低い/不足分": "hikui / fusokubun",
-            "古い (人)": "furui ( nin )",
-            "新規登録": "shinkitouroku",
-            "醜い": "minikui"
-          },
           "options": [
-            "古い (人)",
-            "新規登録",
-            "醜い",
-            "低い/不足分"
+            "新しい",
+            "年配の (人)",
+            "良い",
+            "小さい"
           ],
           "prompt": "nuevo"
         },
         {
-          "answer": "古い/古代",
-          "answerTranslit": "furui / kodai",
+          "answer": "古い / 昔の",
           "concept": "c:adjetivos.viejo-antiguo",
-          "optionTranslit": {
-            "古い/古代": "furui / kodai",
-            "悪玉": "warudama",
-            "美しい / かわいい": "utsukushii / kawaii",
-            "若い": "wakai"
-          },
           "options": [
-            "悪玉",
-            "若い",
-            "古い/古代",
-            "美しい / かわいい"
+            "古い / 昔の",
+            "美しい / かわいい",
+            "悪い",
+            "長い / 高い"
           ],
           "prompt": "viejo / antiguo"
+        },
+        {
+          "answer": "若い",
+          "concept": "c:adjetivos.joven",
+          "options": [
+            "若い",
+            "醜い",
+            "大きい",
+            "低い / 短い"
+          ],
+          "prompt": "joven"
+        },
+        {
+          "answer": "年配の (人)",
+          "concept": "c:adjetivos.viejo-persona",
+          "options": [
+            "年配の (人)",
+            "良い",
+            "小さい",
+            "新しい"
+          ],
+          "prompt": "viejo (persona)"
+        },
+        {
+          "answer": "美しい / かわいい",
+          "concept": "c:adjetivos.hermoso-bonito",
+          "options": [
+            "美しい / かわいい",
+            "悪い",
+            "長い / 高い",
+            "古い / 昔の"
+          ],
+          "prompt": "hermoso / bonito"
+        },
+        {
+          "answer": "醜い",
+          "concept": "c:adjetivos.feo",
+          "options": [
+            "醜い",
+            "大きい",
+            "低い / 短い",
+            "若い"
+          ],
+          "prompt": "feo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ja": "正しい言葉を選んでください"
       },
       "type": "choice"
     }
@@ -302,43 +279,43 @@
       "rows": [
         [
           "bueno",
-          "Good.",
-          "おすすめ"
+          "good",
+          "良い"
         ],
         [
           "malo",
           "bad",
-          "悪玉"
+          "悪い"
         ],
         [
           "grande",
           "large",
-          "大きいです"
+          "大きい"
         ],
         [
           "pequeño",
           "small",
-          "小さな小さめ"
+          "小さい"
         ],
         [
           "largo / alto",
-          "long / high",
-          "長く/高く"
+          "long / tall",
+          "長い / 高い"
         ],
         [
           "bajo / corto",
           "low / short",
-          "低い/不足分"
+          "低い / 短い"
         ],
         [
           "nuevo",
           "new",
-          "新規登録"
+          "新しい"
         ],
         [
           "viejo / antiguo",
           "old / ancient",
-          "古い/古代"
+          "古い / 昔の"
         ],
         [
           "joven",
@@ -348,7 +325,7 @@
         [
           "viejo (persona)",
           "old (person)",
-          "古い (人)"
+          "年配の (人)"
         ],
         [
           "hermoso / bonito",
