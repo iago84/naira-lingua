@@ -19,95 +19,95 @@
       "en": "education",
       "es": "educación",
       "speaker": "A",
-      "translit": "śikṣā",
-      "ur": "شِکشا"
+      "translit": "taʿlīm",
+      "ur": "تعلیم"
     },
     {
       "concept": "c:educacion-y-aprendizaje.escuela",
       "en": "school",
       "es": "escuela",
       "speaker": "B",
-      "translit": "school / madrasa",
-      "ur": "اسکول / مدرسہ — escuela"
+      "translit": "iskūl",
+      "ur": "اسکول"
     },
     {
       "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
       "en": "class / classroom",
-      "es": "clase / aula / grado",
+      "es": "clase / aula",
       "speaker": "A",
-      "translit": "kakṣā",
-      "ur": "ککشا"
+      "translit": "jamāʿat / kamra-e-jamāʿat",
+      "ur": "جماعت / کمرۂ جماعت"
     },
     {
       "concept": "c:educacion-y-aprendizaje.leccion",
       "en": "lesson",
       "es": "lección",
       "speaker": "B",
-      "translit": "pāṭh",
-      "ur": "پاٹھ"
+      "translit": "sabaq",
+      "ur": "سبق"
     },
     {
       "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
       "en": "curriculum / course",
       "es": "plan de estudios / curso",
       "speaker": "A",
-      "translit": "pāṭhyakram",
-      "ur": "پاٹھیکرم"
+      "translit": "niṣāb / kors",
+      "ur": "نصاب / کورس"
     },
     {
       "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
       "en": "subject / topic",
-      "es": "materia / tema / asunto",
+      "es": "asignatura / tema",
       "speaker": "B",
-      "translit": "viṣay",
-      "ur": "وِشی"
+      "translit": "maẓmūn / maużūʿ",
+      "ur": "مضمون / موضوع"
     },
     {
       "concept": "c:educacion-y-aprendizaje.matematicas",
       "en": "mathematics",
       "es": "matemáticas",
       "speaker": "A",
-      "translit": "gaṇit",
-      "ur": "گنِت"
+      "translit": "riyāżī",
+      "ur": "ریاضی"
     },
     {
       "concept": "c:educacion-y-aprendizaje.ciencia",
       "en": "science",
       "es": "ciencia",
       "speaker": "B",
-      "translit": "vijñān",
-      "ur": "وِجنجان"
+      "translit": "sāins",
+      "ur": "سائنس"
     },
     {
       "concept": "c:educacion-y-aprendizaje.historia",
       "en": "history",
       "es": "historia",
       "speaker": "A",
-      "translit": "itihās",
-      "ur": "اِتِہاس"
+      "translit": "tārīkh",
+      "ur": "تاریخ"
     },
     {
       "concept": "c:educacion-y-aprendizaje.geografia",
       "en": "geography",
       "es": "geografía",
       "speaker": "B",
-      "translit": "bhūgol",
-      "ur": "بھوگول"
+      "translit": "jughrāfiyā",
+      "ur": "جغرافیہ"
     },
     {
       "concept": "c:educacion-y-aprendizaje.literatura",
       "en": "literature",
       "es": "literatura",
       "speaker": "A",
-      "translit": "sāhitya",
-      "ur": "ساہِتی"
+      "translit": "adab",
+      "ur": "ادب"
     },
     {
       "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-      "en": "language / tongue",
+      "en": "language",
       "es": "idioma / lengua",
       "speaker": "B",
-      "translit": "zubaan",
+      "translit": "zubān",
       "ur": "زبان"
     }
   ],
@@ -115,148 +115,220 @@
     {
       "items": [
         {
-          "answer": "شِکشا",
-          "answerTranslit": "śikṣā",
+          "answer": "تعلیم",
           "concept": "c:educacion-y-aprendizaje.educacion",
-          "optionTranslit": {
-            "زبان": "zubaan",
-            "شِکشا": "śikṣā",
-            "وِشی": "viṣay",
-            "پاٹھیکرم": "pāṭhyakram"
-          },
           "options": [
-            "وِشی",
-            "پاٹھیکرم",
-            "زبان",
-            "شِکشا"
+            "تعلیم",
+            "سبق",
+            "ریاضی",
+            "جغرافیہ"
           ],
-          "prompt": "educación"
+          "prompt": "educación",
+          "answerTranslit": "taʿlīm",
+          "optionTranslit": {
+            "تعلیم": "taʿlīm",
+            "سبق": "sabaq",
+            "ریاضی": "riyāżī",
+            "جغرافیہ": "jughrāfiyā"
+          }
         },
         {
-          "answer": "اسکول / مدرسہ — escuela",
-          "answerTranslit": "school / madrasa",
+          "answer": "اسکول",
           "concept": "c:educacion-y-aprendizaje.escuela",
-          "optionTranslit": {
-            "اسکول / مدرسہ — escuela": "school / madrasa",
-            "بھوگول": "bhūgol",
-            "وِشی": "viṣay",
-            "گنِت": "gaṇit"
-          },
           "options": [
-            "وِشی",
-            "بھوگول",
-            "گنِت",
-            "اسکول / مدرسہ — escuela"
+            "اسکول",
+            "نصاب / کورس",
+            "سائنس",
+            "ادب"
           ],
-          "prompt": "escuela"
+          "prompt": "escuela",
+          "answerTranslit": "iskūl",
+          "optionTranslit": {
+            "اسکول": "iskūl",
+            "نصاب / کورس": "niṣāb / kors",
+            "سائنس": "sāins",
+            "ادب": "adab"
+          }
         },
         {
-          "answer": "ککشا",
-          "answerTranslit": "kakṣā",
+          "answer": "جماعت / کمرۂ جماعت",
           "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
-          "optionTranslit": {
-            "اِتِہاس": "itihās",
-            "بھوگول": "bhūgol",
-            "وِشی": "viṣay",
-            "ککشا": "kakṣā"
-          },
           "options": [
-            "وِشی",
-            "بھوگول",
-            "اِتِہاس",
-            "ککشا"
+            "جماعت / کمرۂ جماعت",
+            "مضمون / موضوع",
+            "تاریخ",
+            "زبان"
           ],
-          "prompt": "clase / aula / grado"
+          "prompt": "clase / aula",
+          "answerTranslit": "jamāʿat / kamra-e-jamāʿat",
+          "optionTranslit": {
+            "جماعت / کمرۂ جماعت": "jamāʿat / kamra-e-jamāʿat",
+            "مضمون / موضوع": "maẓmūn / maużūʿ",
+            "تاریخ": "tārīkh",
+            "زبان": "zubān"
+          }
         },
         {
-          "answer": "پاٹھ",
-          "answerTranslit": "pāṭh",
+          "answer": "سبق",
           "concept": "c:educacion-y-aprendizaje.leccion",
-          "optionTranslit": {
-            "اِتِہاس": "itihās",
-            "زبان": "zubaan",
-            "وِشی": "viṣay",
-            "پاٹھ": "pāṭh"
-          },
           "options": [
-            "اِتِہاس",
-            "زبان",
-            "وِشی",
-            "پاٹھ"
+            "سبق",
+            "ریاضی",
+            "جغرافیہ",
+            "تعلیم"
           ],
-          "prompt": "lección"
+          "prompt": "lección",
+          "answerTranslit": "sabaq",
+          "optionTranslit": {
+            "سبق": "sabaq",
+            "ریاضی": "riyāżī",
+            "جغرافیہ": "jughrāfiyā",
+            "تعلیم": "taʿlīm"
+          }
         },
         {
-          "answer": "پاٹھیکرم",
-          "answerTranslit": "pāṭhyakram",
+          "answer": "نصاب / کورس",
           "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
-          "optionTranslit": {
-            "اسکول / مدرسہ — escuela": "school / madrasa",
-            "بھوگول": "bhūgol",
-            "پاٹھیکرم": "pāṭhyakram",
-            "گنِت": "gaṇit"
-          },
           "options": [
-            "اسکول / مدرسہ — escuela",
-            "بھوگول",
-            "گنِت",
-            "پاٹھیکرم"
+            "نصاب / کورس",
+            "سائنس",
+            "ادب",
+            "اسکول"
           ],
-          "prompt": "plan de estudios / curso"
+          "prompt": "plan de estudios / curso",
+          "answerTranslit": "niṣāb / kors",
+          "optionTranslit": {
+            "نصاب / کورس": "niṣāb / kors",
+            "سائنس": "sāins",
+            "ادب": "adab",
+            "اسکول": "iskūl"
+          }
         },
         {
-          "answer": "وِشی",
-          "answerTranslit": "viṣay",
+          "answer": "مضمون / موضوع",
           "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
-          "optionTranslit": {
-            "اسکول / مدرسہ — escuela": "school / madrasa",
-            "بھوگول": "bhūgol",
-            "ساہِتی": "sāhitya",
-            "وِشی": "viṣay"
-          },
           "options": [
-            "وِشی",
-            "اسکول / مدرسہ — escuela",
-            "بھوگول",
-            "ساہِتی"
+            "مضمون / موضوع",
+            "تاریخ",
+            "زبان",
+            "جماعت / کمرۂ جماعت"
           ],
-          "prompt": "materia / tema / asunto"
+          "prompt": "asignatura / tema",
+          "answerTranslit": "maẓmūn / maużūʿ",
+          "optionTranslit": {
+            "مضمون / موضوع": "maẓmūn / maużūʿ",
+            "تاریخ": "tārīkh",
+            "زبان": "zubān",
+            "جماعت / کمرۂ جماعت": "jamāʿat / kamra-e-jamāʿat"
+          }
         },
         {
-          "answer": "گنِت",
-          "answerTranslit": "gaṇit",
+          "answer": "ریاضی",
           "concept": "c:educacion-y-aprendizaje.matematicas",
-          "optionTranslit": {
-            "اسکول / مدرسہ — escuela": "school / madrasa",
-            "بھوگول": "bhūgol",
-            "زبان": "zubaan",
-            "گنِت": "gaṇit"
-          },
           "options": [
-            "زبان",
-            "بھوگول",
-            "گنِت",
-            "اسکول / مدرسہ — escuela"
+            "ریاضی",
+            "جغرافیہ",
+            "تعلیم",
+            "سبق"
           ],
-          "prompt": "matemáticas"
+          "prompt": "matemáticas",
+          "answerTranslit": "riyāżī",
+          "optionTranslit": {
+            "ریاضی": "riyāżī",
+            "جغرافیہ": "jughrāfiyā",
+            "تعلیم": "taʿlīm",
+            "سبق": "sabaq"
+          }
         },
         {
-          "answer": "وِجنجان",
-          "answerTranslit": "vijñān",
+          "answer": "سائنس",
           "concept": "c:educacion-y-aprendizaje.ciencia",
-          "optionTranslit": {
-            "زبان": "zubaan",
-            "شِکشا": "śikṣā",
-            "وِجنجان": "vijñān",
-            "گنِت": "gaṇit"
-          },
           "options": [
-            "شِکشا",
-            "گنِت",
-            "زبان",
-            "وِجنجان"
+            "سائنس",
+            "ادب",
+            "اسکول",
+            "نصاب / کورس"
           ],
-          "prompt": "ciencia"
+          "prompt": "ciencia",
+          "answerTranslit": "sāins",
+          "optionTranslit": {
+            "سائنس": "sāins",
+            "ادب": "adab",
+            "اسکول": "iskūl",
+            "نصاب / کورس": "niṣāb / kors"
+          }
+        },
+        {
+          "answer": "تاریخ",
+          "concept": "c:educacion-y-aprendizaje.historia",
+          "options": [
+            "تاریخ",
+            "زبان",
+            "جماعت / کمرۂ جماعت",
+            "مضمون / موضوع"
+          ],
+          "prompt": "historia",
+          "answerTranslit": "tārīkh",
+          "optionTranslit": {
+            "تاریخ": "tārīkh",
+            "زبان": "zubān",
+            "جماعت / کمرۂ جماعت": "jamāʿat / kamra-e-jamāʿat",
+            "مضمون / موضوع": "maẓmūn / maużūʿ"
+          }
+        },
+        {
+          "answer": "جغرافیہ",
+          "concept": "c:educacion-y-aprendizaje.geografia",
+          "options": [
+            "جغرافیہ",
+            "تعلیم",
+            "سبق",
+            "ریاضی"
+          ],
+          "prompt": "geografía",
+          "answerTranslit": "jughrāfiyā",
+          "optionTranslit": {
+            "جغرافیہ": "jughrāfiyā",
+            "تعلیم": "taʿlīm",
+            "سبق": "sabaq",
+            "ریاضی": "riyāżī"
+          }
+        },
+        {
+          "answer": "ادب",
+          "concept": "c:educacion-y-aprendizaje.literatura",
+          "options": [
+            "ادب",
+            "اسکول",
+            "نصاب / کورس",
+            "سائنس"
+          ],
+          "prompt": "literatura",
+          "answerTranslit": "adab",
+          "optionTranslit": {
+            "ادب": "adab",
+            "اسکول": "iskūl",
+            "نصاب / کورس": "niṣāb / kors",
+            "سائنس": "sāins"
+          }
+        },
+        {
+          "answer": "زبان",
+          "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+          "options": [
+            "زبان",
+            "جماعت / کمرۂ جماعت",
+            "مضمون / موضوع",
+            "تاریخ"
+          ],
+          "prompt": "idioma / lengua",
+          "answerTranslit": "zubān",
+          "optionTranslit": {
+            "زبان": "zubān",
+            "جماعت / کمرۂ جماعت": "jamāʿat / kamra-e-jamāʿat",
+            "مضمون / موضوع": "maẓmūn / maużūʿ",
+            "تاریخ": "tārīkh"
+          }
         }
       ],
       "title": {
@@ -267,8 +339,9 @@
     }
   ],
   "explanation": {
-    "en": "Words from school and learning.",
-    "es": "Palabras de la escuela y del aprendizaje."
+    "en": "Words for school, lessons, subjects and learning.",
+    "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+    "ur": "اسکول، اسباق، مضامین اور سیکھنے سے متعلق الفاظ۔"
   },
   "generator": "build_lessons",
   "id": "ur-u17-l1",
@@ -279,12 +352,16 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Talk about studies",
-      "Name school and its objects"
+      "Talk about education and studies",
+      "Name school subjects and places"
     ],
     "es": [
-      "Hablar de estudios",
-      "Nombrar la escuela y sus objetos"
+      "Hablar de educación y estudios",
+      "Nombrar asignaturas y espacios escolares"
+    ],
+    "ur": [
+      "تعلیم اور پڑھائی کے بارے میں بات کرنا",
+      "اسکول کے مضامین اور جگہوں کے نام بتانا"
     ]
   },
   "tables": [
@@ -298,61 +375,61 @@
         [
           "educación",
           "education",
-          "شِکشا"
+          "تعلیم"
         ],
         [
           "escuela",
           "school",
-          "اسکول / مدرسہ — escuela"
+          "اسکول"
         ],
         [
-          "clase / aula / grado",
+          "clase / aula",
           "class / classroom",
-          "ککشا"
+          "جماعت / کمرۂ جماعت"
         ],
         [
           "lección",
           "lesson",
-          "پاٹھ"
+          "سبق"
         ],
         [
           "plan de estudios / curso",
           "curriculum / course",
-          "پاٹھیکرم"
+          "نصاب / کورس"
         ],
         [
-          "materia / tema / asunto",
+          "asignatura / tema",
           "subject / topic",
-          "وِشی"
+          "مضمون / موضوع"
         ],
         [
           "matemáticas",
           "mathematics",
-          "گنِت"
+          "ریاضی"
         ],
         [
           "ciencia",
           "science",
-          "وِجنجان"
+          "سائنس"
         ],
         [
           "historia",
           "history",
-          "اِتِہاس"
+          "تاریخ"
         ],
         [
           "geografía",
           "geography",
-          "بھوگول"
+          "جغرافیہ"
         ],
         [
           "literatura",
           "literature",
-          "ساہِتی"
+          "ادب"
         ],
         [
           "idioma / lengua",
-          "language / tongue",
+          "language",
           "زبان"
         ]
       ],
@@ -362,7 +439,8 @@
   ],
   "title": {
     "en": "Education and learning",
-    "es": "La educación y el aprendizaje"
+    "es": "La educación y el aprendizaje",
+    "ur": "تعلیم اور سیکھنا"
   },
   "unit": 17
 }
