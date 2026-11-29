@@ -16,9 +16,9 @@
   "dialogue": [
     {
       "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-      "en": "shopping / going for purchases",
+      "en": "shopping",
       "es": "compras / ir de compras",
-      "gl": "Compra / Ir a compras",
+      "gl": "compras / ir de compras",
       "speaker": "A"
     },
     {
@@ -32,7 +32,7 @@
       "concept": "c:viajes-compras-y-servicios.mercado",
       "en": "market",
       "es": "mercado",
-      "gl": "Mercado",
+      "gl": "mercado",
       "speaker": "A"
     },
     {
@@ -46,21 +46,21 @@
       "concept": "c:viajes-compras-y-servicios.centro-comercial",
       "en": "shopping centre",
       "es": "centro comercial",
-      "gl": "Centro comercial",
+      "gl": "centro comercial",
       "speaker": "A"
     },
     {
       "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-      "en": "seller / tenderer",
+      "en": "seller / shop assistant",
       "es": "vendedor / tendero",
-      "gl": "vendedor / tenderer",
+      "gl": "vendedor / tendeiro",
       "speaker": "B"
     },
     {
       "concept": "c:viajes-compras-y-servicios.cliente-comprador",
       "en": "customer / buyer",
       "es": "cliente / comprador",
-      "gl": "Cliente / Comprador",
+      "gl": "cliente / comprador",
       "speaker": "A"
     },
     {
@@ -74,21 +74,21 @@
       "concept": "c:viajes-compras-y-servicios.dinero",
       "en": "money",
       "es": "dinero",
-      "gl": "Diñeiro",
+      "gl": "diñeiro",
       "speaker": "A"
     },
     {
       "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
       "en": "Indian rupee (INR)",
       "es": "rupia india (INR)",
-      "gl": "Rupia india (INR)",
+      "gl": "rupia india (INR)",
       "speaker": "B"
     },
     {
       "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-      "en": "cash / money in the form of",
+      "en": "cash",
       "es": "efectivo / dinero en efectivo",
-      "gl": "Diñeiro / diñeiro en forma de",
+      "gl": "efectivo",
       "speaker": "A"
     },
     {
@@ -103,13 +103,13 @@
     {
       "items": [
         {
-          "answer": "Compra / Ir a compras",
+          "answer": "compras / ir de compras",
           "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
           "options": [
+            "compras / ir de compras",
             "supermercado",
-            "Cliente / Comprador",
-            "Compra / Ir a compras",
-            "Centro comercial"
+            "cliente / comprador",
+            "rupia india (INR)"
           ],
           "prompt": "compras / ir de compras"
         },
@@ -117,20 +117,20 @@
           "answer": "tenda",
           "concept": "c:viajes-compras-y-servicios.tienda",
           "options": [
-            "vendedor / tenderer",
             "tenda",
-            "tarxeta",
-            "Diñeiro / diñeiro en forma de"
+            "centro comercial",
+            "prezo",
+            "efectivo"
           ],
           "prompt": "tienda"
         },
         {
-          "answer": "Mercado",
+          "answer": "mercado",
           "concept": "c:viajes-compras-y-servicios.mercado",
           "options": [
-            "Rupia india (INR)",
-            "tenda",
-            "Mercado",
+            "mercado",
+            "vendedor / tendeiro",
+            "diñeiro",
             "tarxeta"
           ],
           "prompt": "mercado"
@@ -139,43 +139,43 @@
           "answer": "supermercado",
           "concept": "c:viajes-compras-y-servicios.supermercado",
           "options": [
-            "Rupia india (INR)",
-            "prezo",
-            "tenda",
-            "supermercado"
+            "supermercado",
+            "cliente / comprador",
+            "rupia india (INR)",
+            "compras / ir de compras"
           ],
           "prompt": "supermercado"
         },
         {
-          "answer": "Centro comercial",
+          "answer": "centro comercial",
           "concept": "c:viajes-compras-y-servicios.centro-comercial",
           "options": [
-            "supermercado",
-            "vendedor / tenderer",
-            "Centro comercial",
-            "Mercado"
+            "centro comercial",
+            "prezo",
+            "efectivo",
+            "tenda"
           ],
           "prompt": "centro comercial"
         },
         {
-          "answer": "vendedor / tenderer",
+          "answer": "vendedor / tendeiro",
           "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
           "options": [
-            "Compra / Ir a compras",
-            "Rupia india (INR)",
-            "vendedor / tenderer",
-            "supermercado"
+            "vendedor / tendeiro",
+            "diñeiro",
+            "tarxeta",
+            "mercado"
           ],
           "prompt": "vendedor / tendero"
         },
         {
-          "answer": "Cliente / Comprador",
+          "answer": "cliente / comprador",
           "concept": "c:viajes-compras-y-servicios.cliente-comprador",
           "options": [
-            "Compra / Ir a compras",
-            "prezo",
-            "Diñeiro / diñeiro en forma de",
-            "Cliente / Comprador"
+            "cliente / comprador",
+            "rupia india (INR)",
+            "compras / ir de compras",
+            "supermercado"
           ],
           "prompt": "cliente / comprador"
         },
@@ -183,17 +183,62 @@
           "answer": "prezo",
           "concept": "c:viajes-compras-y-servicios.precio",
           "options": [
-            "Diñeiro",
-            "Diñeiro / diñeiro en forma de",
-            "Compra / Ir a compras",
-            "prezo"
+            "prezo",
+            "efectivo",
+            "tenda",
+            "centro comercial"
           ],
           "prompt": "precio"
+        },
+        {
+          "answer": "diñeiro",
+          "concept": "c:viajes-compras-y-servicios.dinero",
+          "options": [
+            "diñeiro",
+            "tarxeta",
+            "mercado",
+            "vendedor / tendeiro"
+          ],
+          "prompt": "dinero"
+        },
+        {
+          "answer": "rupia india (INR)",
+          "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+          "options": [
+            "rupia india (INR)",
+            "compras / ir de compras",
+            "supermercado",
+            "cliente / comprador"
+          ],
+          "prompt": "rupia india (INR)"
+        },
+        {
+          "answer": "efectivo",
+          "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+          "options": [
+            "efectivo",
+            "tenda",
+            "centro comercial",
+            "prezo"
+          ],
+          "prompt": "efectivo / dinero en efectivo"
+        },
+        {
+          "answer": "tarxeta",
+          "concept": "c:viajes-compras-y-servicios.tarjeta",
+          "options": [
+            "tarxeta",
+            "mercado",
+            "vendedor / tendeiro",
+            "diñeiro"
+          ],
+          "prompt": "tarjeta"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "gl": "Escolle a palabra correcta"
       },
       "type": "choice"
     }
@@ -234,8 +279,8 @@
       "rows": [
         [
           "compras / ir de compras",
-          "shopping / going for purchases",
-          "Compra / Ir a compras"
+          "shopping",
+          "compras / ir de compras"
         ],
         [
           "tienda",
@@ -245,7 +290,7 @@
         [
           "mercado",
           "market",
-          "Mercado"
+          "mercado"
         ],
         [
           "supermercado",
@@ -255,17 +300,17 @@
         [
           "centro comercial",
           "shopping centre",
-          "Centro comercial"
+          "centro comercial"
         ],
         [
           "vendedor / tendero",
-          "seller / tenderer",
-          "vendedor / tenderer"
+          "seller / shop assistant",
+          "vendedor / tendeiro"
         ],
         [
           "cliente / comprador",
           "customer / buyer",
-          "Cliente / Comprador"
+          "cliente / comprador"
         ],
         [
           "precio",
@@ -275,17 +320,17 @@
         [
           "dinero",
           "money",
-          "Diñeiro"
+          "diñeiro"
         ],
         [
           "rupia india (INR)",
           "Indian rupee (INR)",
-          "Rupia india (INR)"
+          "rupia india (INR)"
         ],
         [
           "efectivo / dinero en efectivo",
-          "cash / money in the form of",
-          "Diñeiro / diñeiro en forma de"
+          "cash",
+          "efectivo"
         ],
         [
           "tarjeta",
