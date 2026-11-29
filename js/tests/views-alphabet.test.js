@@ -66,8 +66,18 @@ test("renderAlphabet sin datos avisa", () => {
 
 test("renderAlphabet ofrece una práctica guiada de escritura", () => {
   const html = renderAlphabet({ t: tt, lang: "ja", alphabet: ALPHABET, uiLang: "es" });
-  assert.match(html, /Lección guiada/);
+  assert.match(html, /Tarjetas guiadas/);
   assert.match(html, /alphabetStudyStart/);
   assert.match(html, /alphabetStudyReveal/);
   assert.match(html, /alphabetStudyNext/);
+});
+
+
+test("renderAlphabet exposes guided, recognition and writing practice modes", () => {
+  const html = renderAlphabet({ t: tt, lang: "ja", alphabet: ALPHABET, uiLang: "es" });
+  assert.match(html, /value="guided"/);
+  assert.match(html, /value="identify"/);
+  assert.match(html, /value="write"/);
+  assert.match(html, /alphabetStudyChoices/);
+  assert.match(html, /alphabetStudyAnswer/);
 });

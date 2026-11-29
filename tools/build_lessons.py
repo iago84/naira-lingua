@@ -1,21 +1,14 @@
-"""Genera lecciones uniformes para cada idioma del corpus.
+"""Genera lecciones uniformes desde el corpus y metadatos estáticos.
 
-Cada **temática** (unidad) cubre el mismo conjunto de conceptos en todas las
-lenguas —el cuerpo de la lección se construye desde el corpus, sin inventar
-contenido—, de modo que la matriz de relaciones encaja entre idiomas. El
-andamiaje pedagógico (título, objetivos y explicación) se redacta en español e
-inglés y, si se pasa un traductor (``--engine argo``), se traduce al idioma de
-cada lección: así la explicación se entiende siempre **en el idioma de origen**
-de la lección, sea cual sea el par de idiomas que use el estudiante.
-
-Es determinista e idempotente: mismo corpus y mismas traducciones ⇒ mismo JSON.
-El campo ``generator`` marca el origen automático de cada lección.
+El generador es determinista: no traduce, no llama a modelos ni usa servicios
+externos. Los títulos, objetivos y explicaciones se mantienen en el contenido
+localizado versionado del repositorio.
 """
 from __future__ import annotations
 import random
-import sys
 from pathlib import Path
 from . import common
+from .apply_lesson_levels import LEVEL_BY_UNIT
 
 GLOSS_LANGS = ("es", "en")
 SPEAKERS = ["A", "B"]
@@ -233,26 +226,11 @@ def _theme_concepts(concepts: list[dict], theme: dict) -> list[dict]:
     return selected[:limit] if limit else selected
 
 
-def _scaffold(theme: dict, lang: str, translate=None):
-    """Título, objetivos y explicación de la temática, en el idioma pedido.
-
-    Sin traductor sólo incluye los idiomas redactados a mano (es/en). Con
-    traductor añade el idioma de la lección traduciendo desde español, de modo
-    que la explicación se entiende en el idioma de origen.
-    """
+def _scaffold(theme: dict, lang: str):
+    """Devuelve metadatos estáticos ya localizados, sin traducir ni inferir."""
     title = dict(theme["title"])
     objectives = {k: list(v) for k, v in theme["objectives"].items()}
     explanation = dict(theme["explanation"])
-    if translate is not None and lang not in title:
-        texts = ([title["es"]] + list(objectives["es"]) + [explanation["es"]])
-        try:
-            out = list(translate(texts))
-        except Exception:  # sin modelo para ese idioma: cae a es/en
-            out = []
-        if len(out) == len(texts):
-            title[lang] = out[0]
-            objectives[lang] = out[1:1 + len(objectives["es"])]
-            explanation[lang] = out[-1]
     return title, objectives, explanation
 
 
@@ -307,7 +285,7 @@ def _build_exercises(selected, index, lang, src="es"):
     }]
 
 
-def build_lesson(concepts, terms_by_lang, lang, theme, translate=None) -> dict:
+def build_lesson(concepts, terms_by_lang, lang, theme) -> dict:
     """Construye la lección de ``theme`` para el idioma ``lang`` desde el corpus."""
     selected = _theme_concepts(concepts, theme)
     index = {lg: _index(rows) for lg, rows in terms_by_lang.items()}
@@ -338,7 +316,7 @@ def build_lesson(concepts, terms_by_lang, lang, theme, translate=None) -> dict:
         table_rows.append(row)
         used.append(cid)
 
-    title, objectives, explanation = _scaffold(theme, lang, translate)
+    title, objectives, explanation = _scaffold(theme, lang)
     exercises = _build_exercises(selected, index, lang)
     return {
         "id": lesson_id(lang, theme), "lang": lang,
@@ -351,15 +329,14 @@ def build_lesson(concepts, terms_by_lang, lang, theme, translate=None) -> dict:
         "tables": [{"type": "vocabulary", "title": " · ".join(cols),
                     "columns": list(cols), "rows": table_rows}],
         "exercises": exercises, "concepts": used,
+        "level": LEVEL_BY_UNIT.get(theme["unit"]),
+        "level_review": "needs_review",
+        "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     }
 
 
-def run(repo_dir, translate_for=None, langs=None, themes=None) -> None:
-    """Genera todas las lecciones para todos los idiomas del corpus.
-
-    ``translate_for`` es ``(lang, texts) -> list[str]`` o ``None`` (sin
-    traducción del andamiaje). ``langs``/``themes`` permiten acotar el trabajo.
-    """
+def run(repo_dir, langs=None, themes=None, overwrite=False) -> None:
+    """Genera lecciones estáticas; langs/themes permiten acotar el trabajo."""
     repo = Path(repo_dir)
     concepts = common.read_jsonl(repo / "corpus" / "concepts.jsonl")
     langs_dir = repo / "corpus" / "languages"
@@ -368,38 +345,33 @@ def run(repo_dir, translate_for=None, langs=None, themes=None) -> None:
     terms_by_lang = {lg: common.read_jsonl(langs_dir / lg / "terms.jsonl")
                      for lg in langs}
     for lg in langs:
-        translate = (lambda texts, lg=lg: translate_for(lg, texts)) \
-            if translate_for else None
         written = 0
         for theme in themes:
-            lesson = build_lesson(concepts, terms_by_lang, lg, theme,
-                                  translate=translate)
+            lesson = build_lesson(concepts, terms_by_lang, lg, theme)
             if not lesson["dialogue"]:
                 continue
             path = langs_dir / lg / "lessons" / f"u{theme['unit']}-l{theme['lesson']}.json"
+            if path.exists() and not overwrite:
+                print(f"{lg}: preservada {path.name} (usa --overwrite para regenerar)")
+                continue
             common.write_json(path, lesson)
             written += 1
-        print(f"{lg}: {written} lecciones")
+        print(f"{lg}: {written} lecciones generadas")
 
 
 def main(argv=None) -> int:
-    import argparse, os
+    import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("repo", nargs="?", default=".")
-    parser.add_argument("--engine", choices=("none", "argo"),
-                        default=os.environ.get("LESSONS_ENGINE", "none"),
-                        help="traducción del andamiaje (título/objetivos/explicación)")
-    parser.add_argument("--source", default="es",
-                        help="idioma en que se redacta el andamiaje")
+    parser.add_argument("--overwrite", action="store_true",
+                        help="sobrescribe lecciones existentes; puede reemplazar ejercicios editados")
+    parser.add_argument("--langs", default="",
+                        help="idiomas separados por coma; vacío significa todos")
     args = parser.parse_args(argv)
-    translate_for = None
-    if args.engine == "argo":
-        from .argo_engine import ArgoTranslator
-        translator = ArgoTranslator(source=args.source)
-        translate_for = lambda lang, texts: translator.translate(texts, lang)
-    run(repo_dir=args.repo, translate_for=translate_for)
+    langs = [value.strip() for value in args.langs.split(",") if value.strip()] or None
+    run(repo_dir=args.repo, langs=langs, overwrite=args.overwrite)
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

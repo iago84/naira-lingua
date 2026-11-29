@@ -7,9 +7,9 @@ CONCEPTS = [
 ]
 
 TERMS = [
-    {"concept": "c:x", "lang": "fr", "term": "bonjour", "source": "manual",
+    {"concept": "c:x", "lang": "fr", "term": "bonjour", "script": "latin", "source": "manual",
      "license": "CC-BY-SA-4.0", "review": "verified"},
-    {"concept": "c:zzz", "lang": "fr", "term": "fantasma", "source": "manual",
+    {"concept": "c:zzz", "lang": "fr", "term": "fantasma", "script": "latin", "source": "manual",
      "license": "CC-BY-SA-4.0", "review": "nope"},
 ]
 
@@ -23,7 +23,7 @@ def test_terms_detects_unknown_concept_and_bad_review():
     assert any("review" in e for e in errs)
 
 def test_terms_ok():
-    ok = [{"concept": "c:x", "lang": "fr", "term": "bonjour", "source": "manual",
+    ok = [{"concept": "c:x", "lang": "fr", "term": "bonjour", "script": "latin", "source": "manual",
            "license": "CC-BY-SA-4.0", "review": "verified"}]
     assert validate.validate_terms(ok, concept_ids={"c:x"}) == []
 
@@ -31,3 +31,89 @@ def test_review_report_counts():
     rep = validate.review_report(TERMS)
     assert rep["verified"] == 1
     assert rep["otros"] == 1
+
+
+def test_terms_rejects_placeholder_and_punctuation_only_values():
+    rows = [
+        {"concept": "c:x", "lang": "fr", "term": "??", "script": "latin", "source": "manual",
+         "license": "CC-BY-SA-4.0", "review": "verified"},
+        {"concept": "c:x", "lang": "fr", "term": "!!!", "script": "latin", "source": "manual",
+         "license": "CC-BY-SA-4.0", "review": "verified"},
+    ]
+    errors = validate.validate_terms(rows, concept_ids={"c:x"})
+    assert sum("placeholder" in error for error in errors) == 2
+
+
+def test_terms_rejects_duplicate_concept_language_even_with_different_terms():
+    rows = [
+        {"concept": "c:x", "lang": "fr", "term": "bonjour", "script": "latin", "source": "manual",
+         "license": "CC-BY-SA-4.0", "review": "verified"},
+        {"concept": "c:x", "lang": "fr", "term": "salut", "script": "latin", "source": "manual",
+         "license": "CC-BY-SA-4.0", "review": "needs_review"},
+    ]
+    errors = validate.validate_terms(rows, concept_ids={"c:x"})
+    assert any("concept/lang duplicado" in error for error in errors)
+
+
+def test_non_latin_terms_require_valid_script_and_reading():
+    rows = [
+        {"concept": "c:x", "lang": "ja", "term": "こんにちは", "script": "latin",
+         "source": "manual", "license": "CC-BY-SA-4.0", "review": "verified"},
+        {"concept": "c:y", "lang": "zh", "term": "你好", "script": "han",
+         "translit": "", "source": "manual", "license": "CC-BY-SA-4.0",
+         "review": "verified"},
+    ]
+    errors = validate.validate_terms(rows, concept_ids={"c:x", "c:y"})
+    assert any("script" in error and "ja" in error for error in errors)
+    assert any("lectura" in error and "zh" in error for error in errors)
+
+
+def test_latin_terms_do_not_require_transliteration():
+    rows = [
+        {"concept": "c:x", "lang": "fr", "term": "bonjour", "script": "latin",
+         "translit": None, "source": "manual", "license": "CC-BY-SA-4.0",
+         "review": "verified"},
+        {"concept": "c:y", "lang": "fr", "term": "déjà vu", "script": "latin",
+         "translit": "déjà vu", "source": "manual", "license": "CC-BY-SA-4.0",
+         "review": "verified"},
+    ]
+    assert validate.validate_terms(rows, concept_ids={"c:x", "c:y"}) == []
+
+
+def test_linguistic_quality_fixture_flags_only_the_known_placeholder():
+    import json
+    from pathlib import Path
+
+    fixture = Path(__file__).parent / "fixtures" / "linguistic-quality" / "terms.jsonl"
+    rows = [json.loads(line) for line in fixture.read_text(encoding="utf-8").splitlines()]
+    concept_ids = {row["concept"] for row in rows}
+    errors = validate.validate_terms(rows, concept_ids=concept_ids)
+    assert len([error for error in errors if "placeholder" in error]) == 1
+    assert not [error for error in errors if "script inválido" in error]
+    assert not [error for error in errors if "lectura/transliteración" in error]
+
+
+def test_multilingual_schema_requires_script_and_non_latin_reading():
+    import json
+    from pathlib import Path
+
+    schema_path = Path(__file__).parents[1] / "schemas" / "multilingual-content.schema.json"
+    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    term_schema = schema["$defs"]["term"]
+    assert "script" in term_schema["required"]
+    conditions = term_schema["allOf"]
+    assert {item["if"]["properties"]["lang"]["const"] for item in conditions} == {
+        "ja", "zh", "hi", "ur"
+    }
+
+
+def test_hindi_and_urdu_term_script_policies_are_explicit():
+    rows = [
+        {"concept": "c:hi", "lang": "hi", "term": "नमस्ते", "script": "devanagari",
+         "translit": "namaste", "source": "manual", "license": "CC-BY-SA-4.0",
+         "review": "needs_review"},
+        {"concept": "c:ur", "lang": "ur", "term": "سلام", "script": "arabic",
+         "translit": "salaam", "source": "manual", "license": "CC-BY-SA-4.0",
+         "review": "needs_review"},
+    ]
+    assert validate.validate_terms(rows, concept_ids={"c:hi", "c:ur"}) == []

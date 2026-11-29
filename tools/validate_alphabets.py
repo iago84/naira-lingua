@@ -1,64 +1,150 @@
-"""Validación del contenido de alfabetos (``corpus/alphabets/*.json``)."""
+"""Validación de catálogos de escritura, lecturas y dirección."""
 from __future__ import annotations
+
 import sys
 from pathlib import Path
+
 from . import common
+from .translit import SCRIPT_BY_LANG
 
 REQUIRED = ("lang", "script", "direction", "title", "sections")
 DIRECTIONS = ("ltr", "rtl")
+DIRECTION_BY_LANG = {"ur": "rtl"}
+READING_KEYS = {"translit", "reading", "romaji", "pinyin", "ipa"}
+NON_LATIN_LANGS = {"ja", "zh", "hi", "ur"}
 
 
 def validate_alphabet(obj: dict, name: str = "") -> list[str]:
     errors = []
     tag = name or obj.get("lang", "?")
-    for f in REQUIRED:
-        if not obj.get(f):
-            errors.append(f"{tag}: falta '{f}'")
+    for field in REQUIRED:
+        if not obj.get(field):
+            errors.append(f"{tag}: falta '{field}'")
+
+    lang = obj.get("lang")
+    expected_script = SCRIPT_BY_LANG.get(lang)
+    if expected_script and obj.get("script") != expected_script:
+        errors.append(
+            f"{tag}: script inválido para {lang}: esperado '{expected_script}', "
+            f"recibido '{obj.get('script')}'"
+        )
+
+    expected_direction = DIRECTION_BY_LANG.get(lang, "ltr")
     if obj.get("direction") and obj["direction"] not in DIRECTIONS:
         errors.append(f"{tag}: direction inválida '{obj['direction']}'")
-    if not (obj.get("title") or {}).get("es"):
-        errors.append(f"{tag}: title sin 'es'")
-    for si, sec in enumerate(obj.get("sections") or []):
-        if not sec.get("items"):
-            errors.append(f"{tag}: sección[{si}] sin items")
+    elif obj.get("direction") and obj["direction"] != expected_direction:
+        errors.append(
+            f"{tag}: direction inválida para {lang}: "
+            f"esperado '{expected_direction}', recibido '{obj['direction']}'"
+        )
+
+    title = obj.get("title")
+    if not isinstance(title, (str, dict)) or not title:
+        errors.append(f"{tag}: title debe ser texto o mapa localizado")
+    elif isinstance(title, dict) and not any(
+        isinstance(value, str) and value.strip() for value in title.values()
+    ):
+        errors.append(f"{tag}: title sin traducciones")
+
+    sections = obj.get("sections") or []
+    if not isinstance(sections, list) or not sections:
+        errors.append(f"{tag}: sections debe contener al menos una sección")
+        sections = []
+
+    section_orders = []
+    for section_index, section in enumerate(sections):
+        if not isinstance(section, dict):
+            errors.append(f"{tag}: sección[{section_index}] no es un objeto")
             continue
-        keys = [c.get("key") for c in (sec.get("columns") or [])]
+        if not section.get("title"):
+            errors.append(f"{tag}: sección[{section_index}] sin título")
+        if "order" in section:
+            order = section["order"]
+            if not isinstance(order, int) or order < 0:
+                errors.append(f"{tag}: sección[{section_index}] order debe ser entero >= 0")
+            else:
+                section_orders.append(order)
+
+        items = section.get("items") or []
+        if not items:
+            errors.append(f"{tag}: sección[{section_index}] sin items")
+            continue
+        columns = section.get("columns") or []
+        keys = [column.get("key") for column in columns if isinstance(column, dict)]
         if not keys:
-            errors.append(f"{tag}: sección[{si}] sin columnas")
+            errors.append(f"{tag}: sección[{section_index}] sin columnas")
+
+        reading_keys = [key for key in keys if key in READING_KEYS]
+        if lang in NON_LATIN_LANGS and not reading_keys:
+            errors.append(
+                f"{tag}: sección[{section_index}] sin columna de lectura/romanización"
+            )
+
         seen = set()
-        for ii, it in enumerate(sec["items"]):
-            if not it.get("char"):
-                errors.append(f"{tag}: sección[{si}] item[{ii}] sin 'char'")
-            if it.get("char") in seen:
-                errors.append(f"{tag}: sección[{si}] char duplicado '{it['char']}'")
-            seen.add(it.get("char"))
-            for k in keys:
-                if k not in it:
-                    errors.append(f"{tag}: sección[{si}] item[{ii}] sin '{k}'")
+        for item_index, item in enumerate(items):
+            if not isinstance(item, dict):
+                errors.append(
+                    f"{tag}: sección[{section_index}] item[{item_index}] no es un objeto"
+                )
+                continue
+            glyph = item.get("char")
+            if not isinstance(glyph, str) or not glyph.strip():
+                errors.append(
+                    f"{tag}: sección[{section_index}] item[{item_index}] sin 'char'"
+                )
+            elif glyph in seen:
+                errors.append(
+                    f"{tag}: sección[{section_index}] char duplicado '{glyph}'"
+                )
+            seen.add(glyph)
+            for key in keys:
+                if key not in item:
+                    errors.append(
+                        f"{tag}: sección[{section_index}] item[{item_index}] sin '{key}'"
+                    )
+            for key in reading_keys:
+                value = item.get(key)
+                if not isinstance(value, str) or not value.strip():
+                    errors.append(
+                        f"{tag}: sección[{section_index}] item[{item_index}] sin lectura '{key}'"
+                    )
+
+    if section_orders and (
+        len(section_orders) != len(set(section_orders))
+        or section_orders != sorted(section_orders)
+    ):
+        errors.append(f"{tag}: section order debe ser único y ascendente")
     return errors
 
 
 def run(corpus_dir) -> int:
     corpus = Path(corpus_dir)
-    adir = corpus / "alphabets"
-    langs_dir = corpus / "languages"
-    known = {p.name for p in langs_dir.iterdir() if p.is_dir()} if langs_dir.exists() else set()
-    errors, n = [], 0
-    if not adir.exists():
+    alphabet_dir = corpus / "alphabets"
+    languages_dir = corpus / "languages"
+    known = {
+        path.name for path in languages_dir.iterdir() if path.is_dir()
+    } if languages_dir.exists() else set()
+    errors, count = [], 0
+    if not alphabet_dir.exists():
         print("alfabetos: carpeta ausente")
         return 1
-    for fp in sorted(adir.glob("*.json")):
-        obj = common.read_json(fp, default={})
-        n += 1
-        errors += validate_alphabet(obj, fp.stem)
-        if fp.stem != obj.get("lang"):
-            errors.append(f"{fp.stem}: 'lang' ({obj.get('lang')}) no coincide con el nombre del archivo")
+    for path in sorted(alphabet_dir.glob("*.json")):
+        obj = common.read_json(path, default={})
+        count += 1
+        errors.extend(validate_alphabet(obj, path.stem))
+        if path.stem != obj.get("lang"):
+            errors.append(
+                f"{path.stem}: 'lang' ({obj.get('lang')}) no coincide con el nombre del archivo"
+            )
         if known and obj.get("lang") not in known:
-            errors.append(f"{fp.stem}: idioma desconocido '{obj.get('lang')}'")
-    missing = known - {fp.stem for fp in adir.glob("*.json")}
-    print(f"alfabetos: {n} archivos" + (f" | faltan: {sorted(missing)}" if missing else ""))
-    for e in errors:
-        print("ERROR:", e)
+            errors.append(f"{path.stem}: idioma desconocido '{obj.get('lang')}'")
+    missing = known - {path.stem for path in alphabet_dir.glob("*.json")}
+    print(
+        f"alfabetos: {count} archivos"
+        + (f" | faltan: {sorted(missing)}" if missing else "")
+    )
+    for error in errors:
+        print("ERROR:", error)
     return 1 if errors else 0
 
 

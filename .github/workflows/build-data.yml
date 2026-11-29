@@ -6,7 +6,7 @@ name: Regenerar data/
 # contenido cambia de verdad.
 on:
   push:
-    branches: [main]
+    branches: [main, docs/naira-lingua-2-implementation-plan]
     paths:
       - "corpus/**"
       - "tools/**"
@@ -18,7 +18,7 @@ permissions:
 
 concurrency:
   group: build-data-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -34,17 +34,34 @@ jobs:
         with:
           python-version: "3.13"
 
-      - name: Validar corpus y compilar dataset
-        run: python -m tools.check_all .
-
-      - name: Commit data/ si cambió
+      - name: Compilar y publicar data con reintentos
         run: |
-          if [ -z "$(git status --porcelain data)" ]; then
-            echo "data/ sin cambios; nada que hacer."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git commit -m "chore(data): regenerar dataset [skip ci]"
-          git push
+          for attempt in 1 2 3 4 5; do
+            echo "Intento $attempt/5: sincronizar, validar y compilar"
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
+            python -m tools.apply_lesson_levels .
+            python -m tools.check_all .
+            python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
+            git add data reports/lessons/coverage.md corpus/languages/*/lessons/*.json
+            if ! git diff --cached --quiet; then
+              case "$(git log -1 --pretty=%s)" in
+                "chore(data):"*) git commit --amend --no-edit ;;
+                *) git commit -m "chore(data): regenerar dataset [skip ci]" ;;
+              esac
+            fi
+            if [ "$(git rev-list --count "origin/$GITHUB_REF_NAME"..HEAD)" -eq 0 ]; then
+              echo "No hay commits de data pendientes."
+              exit 0
+            fi
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Dataset publicado en $GITHUB_REF_NAME."
+              exit 0
+            fi
+            echo "La rama avanzó durante el build; se reintentará."
+            sleep 2
+          done
+          echo "No se pudo publicar data/ tras cinco intentos."
+          exit 1

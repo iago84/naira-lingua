@@ -117,3 +117,30 @@ test("renderLesson admite escritura, escucha, asociación y ordenación", () => 
   assert.match(html, /data-exercise-type="ordering"/);
   assert.match(html, /data-order-check/);
 });
+
+
+test("renderLesson normalizes NFC but preserves tone and accent distinctions", () => {
+  const lesson = {
+    ...LESSON,
+    exercises: [{
+      type: "choice",
+      title: { es: "Unicode" },
+      items: [
+        { prompt: "Acento", answer: "Cafe\u0301", options: ["Café", "Cafe"] },
+        { prompt: "Tono", answer: "mā", options: ["mā", "ma"] },
+      ],
+    }],
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /data-correct="true" data-option-label="Café"/);
+  assert.match(html, /data-correct="false" data-option-label="Cafe"/);
+  assert.match(html, /data-correct="true" data-option-label="mā"/);
+  assert.match(html, /data-correct="false" data-option-label="ma"/);
+});
+
+
+test("renderLesson labels provisional CEFR level as indicative", () => {
+  const lesson = { ...LESSON, level: "A1" };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /Nivel orientativo: A1/);
+});

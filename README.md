@@ -2,8 +2,8 @@
 
 **naira·lingua** es una plataforma web abierta para aprender cualquier idioma
 desde y hacia cualquier otro: flashcards, quiz, lecciones, diccionario y
-progreso. Es una **web estática** (vanilla JS, ES Modules, sin build), **PWA
-instalable y offline**. El código es **MIT** y el contenido **CC-BY-SA**.
+progreso. Es una **web estática** (vanilla JS, ES Modules), **PWA instalable y
+offline**. El código es **MIT** y el contenido **CC-BY-SA**.
 
 ## Estructura
 
@@ -33,6 +33,7 @@ Abre `http://localhost:8080/`.
 node --test js/tests/*.test.js
 python -m pytest tests -q
 python -m tools.check_all .
+python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
 ```
 
 ## Publicar en GitHub Pages
@@ -41,17 +42,31 @@ El sitio se sirve desde la rama `main` en la **raíz** del repositorio. `data/`
 debe estar **versionado** (Pages no ejecuta Python).
 
 El workflow [`.github/workflows/build-data.yml`](.github/workflows/build-data.yml)
-regenera `data/` automáticamente: cuando un push a `main` toca `corpus/` o
-`tools/`, valida el corpus y recompila el dataset, commiteando `data/` si cambió.
+regenera `data/` automáticamente: cuando un push a `main` o a la rama de implementación
+`docs/naira-lingua-2-implementation-plan` toca `corpus/` o `tools/`, valida el corpus y
+recompila el dataset, commiteando `data/` si cambió.
 La fecha del manifiesto es **determinista** (proviene del último commit que tocó
 `corpus/`), así que no se generan commits vacíos. También puede lanzarse a mano
 desde la pestaña *Actions* (`workflow_dispatch`).
 
 Para reproducir el resultado en local basta `python -m tools.check_all .`.
 
-## Revisión de transliteraciones
+## Revisión lingüística y editorial estática
 
-La auditoría lingüística es de solo lectura y puede exportar una cola de revisión en CSV o JSON:
+El corpus es la fuente de verdad. Las traducciones, explicaciones y ejercicios se
+preparan como contenido estático durante el trabajo editorial; la aplicación,
+el build y los validadores no llaman a modelos ni a servicios de traducción.
+
+El ciclo editorial distingue `draft`, `needs_review` y `verified`. Una
+propuesta generada con asistencia de IA no equivale a una revisión nativa y
+nunca se marca como verificada automáticamente. No se sobrescriben registros
+verificados sin revisión explícita.
+
+Consulta [docs/STATIC_EDITORIAL_WORKFLOW.md](docs/STATIC_EDITORIAL_WORKFLOW.md)
+para el procedimiento completo y [docs/LINGUISTIC_REVIEW.md](docs/LINGUISTIC_REVIEW.md)
+para interpretar la cola de auditoría de transliteraciones.
+
+La auditoría es de solo lectura y puede exportar una cola CSV o JSON:
 
 ```bash
 python -m tools.translit_audit corpus --format csv --output reports/transliteration-review.csv
@@ -59,8 +74,8 @@ python -m tools.translit_audit corpus --format json --output reports/translitera
 python -m tools.translit_audit corpus --langs ja,zh --format csv --output reports/transliteration-review-ja-zh.csv
 ```
 
-Consulta [docs/LINGUISTIC_REVIEW.md](docs/LINGUISTIC_REVIEW.md) para el significado de cada incidencia y el protocolo de revisión. Los registros pendientes no se consideran incorrectos automáticamente y las lecturas verificadas no se sobrescriben.
-
+Los registros pendientes no se consideran incorrectos automáticamente y las
+lecturas verificadas no se sobrescriben.
 
 ## Paquete JSON multilingüe
 
@@ -71,19 +86,19 @@ El build genera también `data/multilingual-content.json`, un único paquete con
 - alfabetos y sistemas de escritura;
 - códigos de todos los idiomas incluidos.
 
-La aplicación puede cargarlo con `createDataSource().loadMultilingualContent()`. Se conservan los JSON por idioma para compatibilidad. Esquema: [schemas/multilingual-content.schema.json](schemas/multilingual-content.schema.json).
+La aplicación puede cargarlo con `createDataSource().loadMultilingualContent()`.
+Se conservan los JSON por idioma para compatibilidad. Esquema:
+[schemas/multilingual-content.schema.json](schemas/multilingual-content.schema.json).
 
-## Revisión asistida por IA
 
-El revisor procesa términos, lecciones y alfabetos de los 12 idiomas. Compara los textos con los conceptos en español e inglés, comprueba el contexto entre idiomas y genera propuestas JSONL sin modificar el corpus.
+## Niveles curriculares provisionales
 
-Para ejecutarlo con LM Studio (servidor local OpenAI-compatible):
+La migración de niveles CEFR es explícita e idempotente. Ejecuta:
 
 ```bash
-export NAIRA_LLM_BASE_URL="http://127.0.0.1:1234/v1"
-export NAIRA_LLM_MODEL="nombre-del-modelo-cargado"
-export NAIRA_LLM_API_KEY="lm-studio"
-python -m tools.ai_content_review . --types concepts,terms,lessons,alphabets
+python -m tools.apply_lesson_levels .
+python -m tools.check_all .
+python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
 ```
 
-Por defecto, el resultado se guarda en `reports/ai-review/proposals.jsonl`. El proceso es reanudable y registra la versión original, el modelo, la confianza y la explicación. No aplica cambios automáticamente. Guía: [docs/AI_LINGUISTIC_REVIEW.md](docs/AI_LINGUISTIC_REVIEW.md).
+Los niveles se marcan `needs_review` porque son estimaciones editoriales por temática, no certificaciones CEFR. El script preserva niveles ya existentes.
