@@ -29,7 +29,7 @@ Este checklist acompaña a [ROADMAP.md](ROADMAP.md). Actualizar casillas sólo c
 - [x] Lote 09: `u9-l1`, metadatos estáticos, vocabulario, tablas y ejercicios corregidos en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-09.md`).
 - [x] Lote 10: `u10-l1`, metadatos estáticos, vocabulario, tablas y ejercicios corregidos en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-10.md`).
 - [ ] Lotes 11–20: lecciones restantes de las unidades 11–20.
-- [ ] Verificar cobertura 12/12 de `title`, `objectives` y `explanation` para los 240 IDs.
+- [ ] Verificar cobertura 12/12 de `title`, `objectives` y `explanation` para los 20 IDs de lección (240 archivos de idioma).
 - [x] U5-L1: corregir diálogos, tablas y vocabulario semántico en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/u5-l1-semantic-correction.md`).
 - [x] U6-L1: corregir vocabulario, tablas y ejercicios en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-06.md`).
 - [x] U7-L1: corregir traducciones defectuosas, transliteraciones y cobertura de ejercicios en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-07.md`).
