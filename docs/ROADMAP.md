@@ -2,7 +2,7 @@
 
 **Estado:** ejecución activa, no listo para producción  
 **Rama de integración:** lotes independientes → `main` mediante PR y merge commit  
-**Cobertura curricular:** 240 lecciones × 12 idiomas  
+**Cobertura curricular:** 20 lecciones distintas × 12 idiomas = 240 archivos de lección localizados  
 **Principio editorial:** contenido estático versionado; nunca traducir ni generar lecciones en tiempo de ejecución.
 
 ## Objetivo de producto
@@ -15,7 +15,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 - Práctica de alfabetos con tarjetas guiadas, reconocimiento y escritura.
 - Validadores de corpus, alfabetos y lecciones; auditoría de cobertura de 240 lecciones.
 - Niveles CEFR asignados como estimaciones provisionales: requieren revisión editorial.
-- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 10 de 240 lecciones para los 12 idiomas (120 archivos de idioma-lección; lotes 01–10).
+- Metadatos estáticos (`title`, `objectives`, `explanation`) completos en 10 de 20 lecciones distintas para los 12 idiomas (120 de 240 archivos de idioma-lección; lotes 01–10).
 - U5-L1 a U10-L1 han recibido correcciones semánticas de vocabulario, tablas y ejercicios en los 12 idiomas; siguen pendientes de revisión nativa. Evidencias: `reports/lessons/u5-l1-semantic-correction.md` y `reports/lessons/localization-batch-06.md` a `localization-batch-08.md`.
 - La localización asistida por IA permanece en `needs_review`; no equivale a validación nativa ni habilita release.
 
@@ -35,7 +35,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 ### Fase 1 — Localización estática de las 240 lecciones
 **Prioridad:** P0 · **Salida:** metadatos completos y contenido pedagógico localizado.
 
-- [ ] Completar `title`, `objectives` y `explanation` para las 230 lecciones restantes en los 12 idiomas.
+- [ ] Completar `title`, `objectives` y `explanation` para las 10 lecciones distintas restantes (120 archivos de idioma-lección).
 - [ ] Localizar también diálogos, tablas, instrucciones, feedback y opciones de ejercicios.
 - [ ] Comprobar que no queden claves ausentes ni textos de idioma equivocado.
 - [ ] Registrar cada lote, idiomas cubiertos, archivos y estado editorial.
@@ -87,7 +87,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 
 ## Criterios de aceptación global
 
-1. Los 240 IDs de lección tienen metadatos en los 12 idiomas.
+1. Los 20 IDs de lección tienen metadatos completos en los 12 idiomas (240 archivos de idioma-lección).
 2. Los textos pedagógicos y ejercicios no presentan huecos de localización críticos.
 3. Los cuatro tipos de práctica adicionales están realmente presentes en el corpus, no sólo soportados por el renderizador.
 4. No hay errores de validación ni regresiones en Python/JavaScript.
