@@ -6,7 +6,7 @@ Revisión editorial de los doce archivos de «Vocabulario adicional y frases út
 ## Resultado lingüístico
 - Se revisaron las doce versiones, con atención a los matices de los conceptos abstractos y a las formas de hindi, japonés, suajili, urdu y chino.
 - Se conservaron equivalencias válidas que pueden tener matices contextuales, como `uaminifu` para honestidad/confiabilidad en suajili y `真理` para verdad en chino.
-- Se corrigió japonés «injusticia»: `不正` (fraude/irregularidad) → `不公正` (injusticia/falta de equidad), alineando diálogo, tabla, respuesta, opciones y romanización `fukōsei` con el glosario canónico.
+- Se corrigió japonés «injusticia»: `不正` (fraude/irregularidad) → `不公正` (injusticia/falta de equidad), alineando diálogo, tabla, respuesta, opciones y romanización `fukousei` con el glosario canónico.
 - No se detectó una traducción inequívocamente incorrecta que justificase modificar el vocabulario en esta pasada.
 - No se introdujeron cambios léxicos especulativos.
 
