@@ -17,10 +17,12 @@
 
 - [x] **B-001 (base)** Validador de currículo para prerrequisitos, referencias de conceptos, tipos de ejercicio, distractores, claves y permutaciones de orden.
 - [x] **B-002 (instrumentación)** Auditor automático de cobertura por lección/idioma; genera `reports/lessons/coverage.md` en el workflow. La auditoría semántica y la corrección de huecos siguen pendientes.
-- [ ] **B-002** Auditar las 240 lecciones existentes antes de ampliar o regenerar contenido.
-- [ ] **B-003** Completar objetivos, explicaciones, diálogos, vocabulario, ejercicios y feedback.
-- [ ] **B-004** Localizar estáticamente metadatos de lección para los 12 idiomas.
-- [ ] **B-005** Validar claves, distractores, alternativas y progresión gramatical.
+- [x] **B-002** Auditar las 240 lecciones existentes y generar `reports/lessons/coverage.md`.
+  - Resultado: 20 lecciones por idioma; las 240 tienen diálogo, tabla y ejercicios, pero los 240 grupos de ejercicios son `choice`.
+  - Cada archivo carece de localizaciones de título, objetivos y explicación para 10 idiomas; faltan 20 metadatos de nivel por idioma (240 en total).
+- [ ] **B-003** Completar objetivos, explicaciones, diálogos, vocabulario, ejercicios y feedback. El motor admite cinco tipos, pero el corpus actual sólo contiene ejercicios `choice`; la variedad pedagógica y la revisión semántica siguen pendientes.
+- [ ] **B-004** Localizar estáticamente metadatos de lección para los 12 idiomas (10 idiomas de interfaz ausentes por cada una de las 240 lecciones).
+- [ ] **B-005** Validar claves, distractores, alternativas y progresión gramatical en todo el corpus; el validador ya comprueba estructura y claves, pero la revisión de progresión requiere trabajo editorial.
 
 ## Bloque C — Flashcards y repetición espaciada
 
@@ -98,3 +100,12 @@ Los informes y propuestas históricos que existan en `reports/ai-review/` se con
 - [x] Índice editorial reconciliado: 477 propuestas + 3 observaciones = 480 registros de revisión; tres placeholders japoneses en informe independiente.
 
 **Verificación pendiente antes de declarar release:** suites completas y build reproducible ejecutados sobre el HEAD final; auditoría de las 240 lecciones; cobertura completa de catálogos; smoke tests en navegador, responsive, accesibilidad y offline. Los cambios permanecen en la rama de trabajo y no están fusionados ni desplegados.
+
+
+### Resultado de auditoría curricular — 2026-11-29
+Informe generado: `reports/lessons/coverage.md`.
+- 240 lecciones: 20 por cada uno de los 12 idiomas.
+- 240 grupos de ejercicios, todos de tipo `choice`; no hay todavía ejercicios de `typing`, `listening`, `matching` u `ordering` en el corpus.
+- 200 localizaciones ausentes de título, 200 de objetivos y 200 de explicación por cada idioma de carpeta: cada lección sólo trae metadatos en español e inglés.
+- 20 lecciones por idioma carecen de nivel explícito.
+- Los 240 archivos tienen diálogo, tabla de vocabulario y al menos un grupo de ejercicios.
