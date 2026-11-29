@@ -4758,23 +4758,23 @@
       },
       {
         "concept": "c:cuerpo-humano.cabello-pelo",
-        "en": "hair / hair-",
+        "en": "hair",
         "es": "cabello / pelo",
-        "pt": "cabelo / cabelo -",
+        "pt": "cabelo / pelo",
         "speaker": "A"
       },
       {
         "concept": "c:cuerpo-humano.cara-rostro",
-        "en": "face / side",
+        "en": "face",
         "es": "cara / rostro",
-        "pt": "face / lado",
+        "pt": "rosto / face",
         "speaker": "B"
       },
       {
         "concept": "c:cuerpo-humano.frente",
-        "en": "front",
+        "en": "forehead",
         "es": "frente",
-        "pt": "frente",
+        "pt": "testa",
         "speaker": "A"
       },
       {
@@ -4793,23 +4793,23 @@
       },
       {
         "concept": "c:cuerpo-humano.ceja",
-        "en": "Beef",
+        "en": "eyebrow",
         "es": "ceja",
-        "pt": "Carne de bovino",
+        "pt": "sobrancelha",
         "speaker": "B"
       },
       {
         "concept": "c:cuerpo-humano.parpado-pestana",
-        "en": "eyelid / tab",
+        "en": "eyelid / eyelash",
         "es": "párpado / pestaña",
-        "pt": "pálpebra/ aba",
+        "pt": "pálpebra / cílios",
         "speaker": "A"
       },
       {
         "concept": "c:cuerpo-humano.oreja-oido",
-        "en": "ear / ears",
+        "en": "ear",
         "es": "oreja / oído",
-        "pt": "orelha / orelhas",
+        "pt": "orelha",
         "speaker": "B"
       },
       {
@@ -4834,10 +4834,10 @@
             "answer": "corpo",
             "concept": "c:cuerpo-humano.cuerpo",
             "options": [
-              "olhos",
               "corpo",
-              "frente",
-              "pálpebra/ aba"
+              "cabeça",
+              "testa",
+              "sobrancelha"
             ],
             "prompt": "cuerpo"
           },
@@ -4845,43 +4845,43 @@
             "answer": "cabeça",
             "concept": "c:cuerpo-humano.cabeza",
             "options": [
-              "olho",
               "cabeça",
-              "boca",
-              "olhos"
+              "cabelo / pelo",
+              "olho",
+              "pálpebra / cílios"
             ],
             "prompt": "cabeza"
           },
           {
-            "answer": "cabelo / cabelo -",
+            "answer": "cabelo / pelo",
             "concept": "c:cuerpo-humano.cabello-pelo",
             "options": [
-              "nariz",
-              "Carne de bovino",
-              "cabelo / cabelo -",
-              "frente"
+              "cabelo / pelo",
+              "rosto / face",
+              "olhos",
+              "orelha"
             ],
             "prompt": "cabello / pelo"
           },
           {
-            "answer": "face / lado",
+            "answer": "rosto / face",
             "concept": "c:cuerpo-humano.cara-rostro",
             "options": [
-              "corpo",
-              "face / lado",
-              "cabelo / cabelo -",
-              "olhos"
+              "rosto / face",
+              "testa",
+              "sobrancelha",
+              "nariz"
             ],
             "prompt": "cara / rostro"
           },
           {
-            "answer": "frente",
+            "answer": "testa",
             "concept": "c:cuerpo-humano.frente",
             "options": [
-              "cabelo / cabelo -",
-              "frente",
+              "testa",
               "olho",
-              "olhos"
+              "pálpebra / cílios",
+              "boca"
             ],
             "prompt": "frente"
           },
@@ -4889,10 +4889,10 @@
             "answer": "olho",
             "concept": "c:cuerpo-humano.ojo",
             "options": [
-              "frente",
               "olho",
-              "pálpebra/ aba",
-              "cabeça"
+              "olhos",
+              "orelha",
+              "corpo"
             ],
             "prompt": "ojo"
           },
@@ -4901,22 +4901,66 @@
             "concept": "c:cuerpo-humano.ojos",
             "options": [
               "olhos",
-              "orelha / orelhas",
-              "cabeça",
-              "nariz"
+              "sobrancelha",
+              "nariz",
+              "cabeça"
             ],
             "prompt": "ojos"
           },
           {
-            "answer": "Carne de bovino",
+            "answer": "sobrancelha",
             "concept": "c:cuerpo-humano.ceja",
             "options": [
-              "Carne de bovino",
-              "frente",
-              "cabeça",
-              "pálpebra/ aba"
+              "sobrancelha",
+              "pálpebra / cílios",
+              "boca",
+              "cabelo / pelo"
             ],
             "prompt": "ceja"
+          },
+          {
+            "answer": "pálpebra / cílios",
+            "concept": "c:cuerpo-humano.parpado-pestana",
+            "options": [
+              "pálpebra / cílios",
+              "orelha",
+              "corpo",
+              "rosto / face"
+            ],
+            "prompt": "párpado / pestaña"
+          },
+          {
+            "answer": "orelha",
+            "concept": "c:cuerpo-humano.oreja-oido",
+            "options": [
+              "orelha",
+              "nariz",
+              "cabeça",
+              "testa"
+            ],
+            "prompt": "oreja / oído"
+          },
+          {
+            "answer": "nariz",
+            "concept": "c:cuerpo-humano.nariz",
+            "options": [
+              "nariz",
+              "boca",
+              "cabelo / pelo",
+              "olho"
+            ],
+            "prompt": "nariz"
+          },
+          {
+            "answer": "boca",
+            "concept": "c:cuerpo-humano.boca",
+            "options": [
+              "boca",
+              "corpo",
+              "rosto / face",
+              "olhos"
+            ],
+            "prompt": "boca"
           }
         ],
         "title": {
@@ -5017,18 +5061,18 @@
           ],
           [
             "cabello / pelo",
-            "hair / hair-",
-            "cabelo / cabelo -"
+            "hair",
+            "cabelo / pelo"
           ],
           [
             "cara / rostro",
-            "face / side",
-            "face / lado"
+            "face",
+            "rosto / face"
           ],
           [
             "frente",
-            "front",
-            "frente"
+            "forehead",
+            "testa"
           ],
           [
             "ojo",
@@ -5042,18 +5086,18 @@
           ],
           [
             "ceja",
-            "Beef",
-            "Carne de bovino"
+            "eyebrow",
+            "sobrancelha"
           ],
           [
             "párpado / pestaña",
-            "eyelid / tab",
-            "pálpebra/ aba"
+            "eyelid / eyelash",
+            "pálpebra / cílios"
           ],
           [
             "oreja / oído",
-            "ear / ears",
-            "orelha / orelhas"
+            "ear",
+            "orelha"
           ],
           [
             "nariz",

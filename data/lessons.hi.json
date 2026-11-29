@@ -5779,7 +5779,7 @@
       },
       {
         "concept": "c:cuerpo-humano.cabello-pelo",
-        "en": "hair / hair-",
+        "en": "hair",
         "es": "cabello / pelo",
         "hi": "बाल",
         "speaker": "A",
@@ -5787,7 +5787,7 @@
       },
       {
         "concept": "c:cuerpo-humano.cara-rostro",
-        "en": "face / side",
+        "en": "face",
         "es": "cara / rostro",
         "hi": "चेहरा",
         "speaker": "B",
@@ -5795,7 +5795,7 @@
       },
       {
         "concept": "c:cuerpo-humano.frente",
-        "en": "front",
+        "en": "forehead",
         "es": "frente",
         "hi": "माथा",
         "speaker": "A",
@@ -5819,7 +5819,7 @@
       },
       {
         "concept": "c:cuerpo-humano.ceja",
-        "en": "Beef",
+        "en": "eyebrow",
         "es": "ceja",
         "hi": "भौंह",
         "speaker": "B",
@@ -5827,15 +5827,15 @@
       },
       {
         "concept": "c:cuerpo-humano.parpado-pestana",
-        "en": "eyelid / tab",
+        "en": "eyelid / eyelash",
         "es": "párpado / pestaña",
-        "hi": "पलक",
+        "hi": "पलक / बरौनियाँ",
         "speaker": "A",
-        "translit": "palak"
+        "translit": "palak / baroniyā̃"
       },
       {
         "concept": "c:cuerpo-humano.oreja-oido",
-        "en": "ear / ears",
+        "en": "ear",
         "es": "oreja / oído",
         "hi": "कान",
         "speaker": "B",
@@ -5866,16 +5866,16 @@
             "answerTranslit": "śarīr",
             "concept": "c:cuerpo-humano.cuerpo",
             "optionTranslit": {
-              "आँखें": "ā̃khẽ",
-              "पलक": "palak",
+              "भौंह": "bhaũh",
               "माथा": "māthā",
-              "शरीर": "śarīr"
+              "शरीर": "śarīr",
+              "सिर": "sir"
             },
             "options": [
-              "आँखें",
               "शरीर",
+              "सिर",
               "माथा",
-              "पलक"
+              "भौंह"
             ],
             "prompt": "cuerpo"
           },
@@ -5885,15 +5885,15 @@
             "concept": "c:cuerpo-humano.cabeza",
             "optionTranslit": {
               "आँख": "ā̃kh",
-              "आँखें": "ā̃khẽ",
-              "मुँह": "mũh",
+              "पलक / बरौनियाँ": "palak / baroniyā̃",
+              "बाल": "bāl",
               "सिर": "sir"
             },
             "options": [
-              "आँख",
               "सिर",
-              "मुँह",
-              "आँखें"
+              "बाल",
+              "आँख",
+              "पलक / बरौनियाँ"
             ],
             "prompt": "cabeza"
           },
@@ -5902,16 +5902,16 @@
             "answerTranslit": "bāl",
             "concept": "c:cuerpo-humano.cabello-pelo",
             "optionTranslit": {
-              "नाक": "nāk",
-              "बाल": "bāl",
-              "भौंह": "bhaũh",
-              "माथा": "māthā"
+              "आँखें": "ā̃khẽ",
+              "कान": "kān",
+              "चेहरा": "cehrā",
+              "बाल": "bāl"
             },
             "options": [
-              "नाक",
-              "भौंह",
               "बाल",
-              "माथा"
+              "चेहरा",
+              "आँखें",
+              "कान"
             ],
             "prompt": "cabello / pelo"
           },
@@ -5920,16 +5920,16 @@
             "answerTranslit": "cehrā",
             "concept": "c:cuerpo-humano.cara-rostro",
             "optionTranslit": {
-              "आँखें": "ā̃khẽ",
               "चेहरा": "cehrā",
-              "बाल": "bāl",
-              "शरीर": "śarīr"
+              "नाक": "nāk",
+              "भौंह": "bhaũh",
+              "माथा": "māthā"
             },
             "options": [
-              "शरीर",
               "चेहरा",
-              "बाल",
-              "आँखें"
+              "माथा",
+              "भौंह",
+              "नाक"
             ],
             "prompt": "cara / rostro"
           },
@@ -5939,15 +5939,15 @@
             "concept": "c:cuerpo-humano.frente",
             "optionTranslit": {
               "आँख": "ā̃kh",
-              "आँखें": "ā̃khẽ",
-              "बाल": "bāl",
-              "माथा": "māthā"
+              "पलक / बरौनियाँ": "palak / baroniyā̃",
+              "माथा": "māthā",
+              "मुँह": "mũh"
             },
             "options": [
-              "बाल",
               "माथा",
               "आँख",
-              "आँखें"
+              "पलक / बरौनियाँ",
+              "मुँह"
             ],
             "prompt": "frente"
           },
@@ -5957,15 +5957,15 @@
             "concept": "c:cuerpo-humano.ojo",
             "optionTranslit": {
               "आँख": "ā̃kh",
-              "पलक": "palak",
-              "माथा": "māthā",
-              "सिर": "sir"
+              "आँखें": "ā̃khẽ",
+              "कान": "kān",
+              "शरीर": "śarīr"
             },
             "options": [
-              "माथा",
               "आँख",
-              "पलक",
-              "सिर"
+              "आँखें",
+              "कान",
+              "शरीर"
             ],
             "prompt": "ojo"
           },
@@ -5975,15 +5975,15 @@
             "concept": "c:cuerpo-humano.ojos",
             "optionTranslit": {
               "आँखें": "ā̃khẽ",
-              "कान": "kān",
               "नाक": "nāk",
+              "भौंह": "bhaũh",
               "सिर": "sir"
             },
             "options": [
               "आँखें",
-              "कान",
-              "सिर",
-              "नाक"
+              "भौंह",
+              "नाक",
+              "सिर"
             ],
             "prompt": "ojos"
           },
@@ -5992,18 +5992,90 @@
             "answerTranslit": "bhaũh",
             "concept": "c:cuerpo-humano.ceja",
             "optionTranslit": {
-              "पलक": "palak",
+              "पलक / बरौनियाँ": "palak / baroniyā̃",
+              "बाल": "bāl",
               "भौंह": "bhaũh",
+              "मुँह": "mũh"
+            },
+            "options": [
+              "भौंह",
+              "पलक / बरौनियाँ",
+              "मुँह",
+              "बाल"
+            ],
+            "prompt": "ceja"
+          },
+          {
+            "answer": "पलक / बरौनियाँ",
+            "answerTranslit": "palak / baroniyā̃",
+            "concept": "c:cuerpo-humano.parpado-pestana",
+            "optionTranslit": {
+              "कान": "kān",
+              "चेहरा": "cehrā",
+              "पलक / बरौनियाँ": "palak / baroniyā̃",
+              "शरीर": "śarīr"
+            },
+            "options": [
+              "पलक / बरौनियाँ",
+              "कान",
+              "शरीर",
+              "चेहरा"
+            ],
+            "prompt": "párpado / pestaña"
+          },
+          {
+            "answer": "कान",
+            "answerTranslit": "kān",
+            "concept": "c:cuerpo-humano.oreja-oido",
+            "optionTranslit": {
+              "कान": "kān",
+              "नाक": "nāk",
               "माथा": "māthā",
               "सिर": "sir"
             },
             "options": [
-              "भौंह",
-              "माथा",
+              "कान",
+              "नाक",
               "सिर",
-              "पलक"
+              "माथा"
             ],
-            "prompt": "ceja"
+            "prompt": "oreja / oído"
+          },
+          {
+            "answer": "नाक",
+            "answerTranslit": "nāk",
+            "concept": "c:cuerpo-humano.nariz",
+            "optionTranslit": {
+              "आँख": "ā̃kh",
+              "नाक": "nāk",
+              "बाल": "bāl",
+              "मुँह": "mũh"
+            },
+            "options": [
+              "नाक",
+              "मुँह",
+              "बाल",
+              "आँख"
+            ],
+            "prompt": "nariz"
+          },
+          {
+            "answer": "मुँह",
+            "answerTranslit": "mũh",
+            "concept": "c:cuerpo-humano.boca",
+            "optionTranslit": {
+              "आँखें": "ā̃khẽ",
+              "चेहरा": "cehrā",
+              "मुँह": "mũh",
+              "शरीर": "śarīr"
+            },
+            "options": [
+              "मुँह",
+              "शरीर",
+              "चेहरा",
+              "आँखें"
+            ],
+            "prompt": "boca"
           }
         ],
         "title": {
@@ -6104,17 +6176,17 @@
           ],
           [
             "cabello / pelo",
-            "hair / hair-",
+            "hair",
             "बाल"
           ],
           [
             "cara / rostro",
-            "face / side",
+            "face",
             "चेहरा"
           ],
           [
             "frente",
-            "front",
+            "forehead",
             "माथा"
           ],
           [
@@ -6129,17 +6201,17 @@
           ],
           [
             "ceja",
-            "Beef",
+            "eyebrow",
             "भौंह"
           ],
           [
             "párpado / pestaña",
-            "eyelid / tab",
-            "पलक"
+            "eyelid / eyelash",
+            "पलक / बरौनियाँ"
           ],
           [
             "oreja / oído",
-            "ear / ears",
+            "ear",
             "कान"
           ],
           [

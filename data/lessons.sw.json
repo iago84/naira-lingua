@@ -4758,21 +4758,21 @@
       },
       {
         "concept": "c:cuerpo-humano.cabello-pelo",
-        "en": "hair / hair-",
+        "en": "hair",
         "es": "cabello / pelo",
         "speaker": "A",
         "sw": "nywele"
       },
       {
         "concept": "c:cuerpo-humano.cara-rostro",
-        "en": "face / side",
+        "en": "face",
         "es": "cara / rostro",
         "speaker": "B",
-        "sw": "uso / sura"
+        "sw": "uso"
       },
       {
         "concept": "c:cuerpo-humano.frente",
-        "en": "front",
+        "en": "forehead",
         "es": "frente",
         "speaker": "A",
         "sw": "paji la uso"
@@ -4793,21 +4793,21 @@
       },
       {
         "concept": "c:cuerpo-humano.ceja",
-        "en": "Beef",
+        "en": "eyebrow",
         "es": "ceja",
         "speaker": "B",
         "sw": "nyusi"
       },
       {
         "concept": "c:cuerpo-humano.parpado-pestana",
-        "en": "eyelid / tab",
+        "en": "eyelid / eyelash",
         "es": "párpado / pestaña",
         "speaker": "A",
-        "sw": "papumba"
+        "sw": "kope"
       },
       {
         "concept": "c:cuerpo-humano.oreja-oido",
-        "en": "ear / ears",
+        "en": "ear",
         "es": "oreja / oído",
         "speaker": "B",
         "sw": "sikio"
@@ -4824,7 +4824,7 @@
         "en": "mouth",
         "es": "boca",
         "speaker": "B",
-        "sw": "kinywa / mdomo"
+        "sw": "mdomo"
       }
     ],
     "exercises": [
@@ -4834,10 +4834,10 @@
             "answer": "mwili",
             "concept": "c:cuerpo-humano.cuerpo",
             "options": [
-              "macho",
               "mwili",
+              "kichwa",
               "paji la uso",
-              "papumba"
+              "nyusi"
             ],
             "prompt": "cuerpo"
           },
@@ -4845,10 +4845,10 @@
             "answer": "kichwa",
             "concept": "c:cuerpo-humano.cabeza",
             "options": [
-              "jicho",
               "kichwa",
-              "kinywa / mdomo",
-              "macho"
+              "nywele",
+              "jicho",
+              "kope"
             ],
             "prompt": "cabeza"
           },
@@ -4856,21 +4856,21 @@
             "answer": "nywele",
             "concept": "c:cuerpo-humano.cabello-pelo",
             "options": [
-              "pua",
-              "nyusi",
               "nywele",
-              "paji la uso"
+              "uso",
+              "macho",
+              "sikio"
             ],
             "prompt": "cabello / pelo"
           },
           {
-            "answer": "uso / sura",
+            "answer": "uso",
             "concept": "c:cuerpo-humano.cara-rostro",
             "options": [
-              "mwili",
-              "uso / sura",
-              "nywele",
-              "macho"
+              "uso",
+              "paji la uso",
+              "nyusi",
+              "pua"
             ],
             "prompt": "cara / rostro"
           },
@@ -4878,10 +4878,10 @@
             "answer": "paji la uso",
             "concept": "c:cuerpo-humano.frente",
             "options": [
-              "nywele",
               "paji la uso",
               "jicho",
-              "macho"
+              "kope",
+              "mdomo"
             ],
             "prompt": "frente"
           },
@@ -4889,10 +4889,10 @@
             "answer": "jicho",
             "concept": "c:cuerpo-humano.ojo",
             "options": [
-              "paji la uso",
               "jicho",
-              "papumba",
-              "kichwa"
+              "macho",
+              "sikio",
+              "mwili"
             ],
             "prompt": "ojo"
           },
@@ -4901,9 +4901,9 @@
             "concept": "c:cuerpo-humano.ojos",
             "options": [
               "macho",
-              "sikio",
-              "kichwa",
-              "pua"
+              "nyusi",
+              "pua",
+              "kichwa"
             ],
             "prompt": "ojos"
           },
@@ -4912,11 +4912,55 @@
             "concept": "c:cuerpo-humano.ceja",
             "options": [
               "nyusi",
-              "paji la uso",
-              "kichwa",
-              "papumba"
+              "kope",
+              "mdomo",
+              "nywele"
             ],
             "prompt": "ceja"
+          },
+          {
+            "answer": "kope",
+            "concept": "c:cuerpo-humano.parpado-pestana",
+            "options": [
+              "kope",
+              "sikio",
+              "mwili",
+              "uso"
+            ],
+            "prompt": "párpado / pestaña"
+          },
+          {
+            "answer": "sikio",
+            "concept": "c:cuerpo-humano.oreja-oido",
+            "options": [
+              "sikio",
+              "pua",
+              "kichwa",
+              "paji la uso"
+            ],
+            "prompt": "oreja / oído"
+          },
+          {
+            "answer": "pua",
+            "concept": "c:cuerpo-humano.nariz",
+            "options": [
+              "pua",
+              "mdomo",
+              "nywele",
+              "jicho"
+            ],
+            "prompt": "nariz"
+          },
+          {
+            "answer": "mdomo",
+            "concept": "c:cuerpo-humano.boca",
+            "options": [
+              "mdomo",
+              "mwili",
+              "uso",
+              "macho"
+            ],
+            "prompt": "boca"
           }
         ],
         "title": {
@@ -5017,17 +5061,17 @@
           ],
           [
             "cabello / pelo",
-            "hair / hair-",
+            "hair",
             "nywele"
           ],
           [
             "cara / rostro",
-            "face / side",
-            "uso / sura"
+            "face",
+            "uso"
           ],
           [
             "frente",
-            "front",
+            "forehead",
             "paji la uso"
           ],
           [
@@ -5042,17 +5086,17 @@
           ],
           [
             "ceja",
-            "Beef",
+            "eyebrow",
             "nyusi"
           ],
           [
             "párpado / pestaña",
-            "eyelid / tab",
-            "papumba"
+            "eyelid / eyelash",
+            "kope"
           ],
           [
             "oreja / oído",
-            "ear / ears",
+            "ear",
             "sikio"
           ],
           [
@@ -5063,7 +5107,7 @@
           [
             "boca",
             "mouth",
-            "kinywa / mdomo"
+            "mdomo"
           ]
         ],
         "title": "es · en · sw",
