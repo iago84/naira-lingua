@@ -794,28 +794,28 @@
         "concept": "c:ropa-y-accesorios.camiseta",
         "en": "T-shirt",
         "es": "camiseta",
-        "it": "T-shirt",
+        "it": "maglietta",
         "speaker": "A"
       },
       {
         "concept": "c:ropa-y-accesorios.pantalon",
-        "en": "Pants",
+        "en": "trousers",
         "es": "pantalón",
-        "it": "Pantaloni",
+        "it": "pantaloni",
         "speaker": "B"
       },
       {
         "concept": "c:ropa-y-accesorios.vaqueros-jeans",
-        "en": "jeans / jans",
+        "en": "jeans",
         "es": "vaqueros / jeans",
-        "it": "jeans / jans",
+        "it": "jeans",
         "speaker": "A"
       },
       {
         "concept": "c:ropa-y-accesorios.pantalones-cortos",
-        "en": "Short pants",
+        "en": "shorts",
         "es": "pantalones cortos",
-        "it": "Pantaloni corti",
+        "it": "pantaloncini",
         "speaker": "B"
       },
       {
@@ -827,30 +827,30 @@
       },
       {
         "concept": "c:ropa-y-accesorios.vestido",
-        "en": "dress up",
+        "en": "dress",
         "es": "vestido",
-        "it": "Vestire",
+        "it": "vestito",
         "speaker": "B"
       },
       {
         "concept": "c:ropa-y-accesorios.sari",
         "en": "sari",
         "es": "sari",
-        "it": "Sari",
+        "it": "sari",
         "speaker": "A"
       },
       {
         "concept": "c:ropa-y-accesorios.salwar-kameez",
         "en": "salwar kameez",
         "es": "salwar kameez",
-        "it": "Salwar kameez",
+        "it": "salwar kameez",
         "speaker": "B"
       },
       {
         "concept": "c:ropa-y-accesorios.kurta",
         "en": "kurta",
         "es": "kurta",
-        "it": "Kurta",
+        "it": "kurta",
         "speaker": "A"
       },
       {
@@ -868,10 +868,10 @@
             "answer": "abbigliamento",
             "concept": "c:ropa-y-accesorios.ropa",
             "options": [
-              "jeans / jans",
-              "Vestire",
-              "T-shirt",
-              "abbigliamento"
+              "abbigliamento",
+              "pantaloni",
+              "gonna",
+              "salwar kameez"
             ],
             "prompt": "ropa"
           },
@@ -880,53 +880,53 @@
             "concept": "c:ropa-y-accesorios.camisa",
             "options": [
               "camicia",
-              "Pantaloni corti",
-              "pigiama",
-              "Vestire"
+              "jeans",
+              "vestito",
+              "kurta"
             ],
             "prompt": "camisa"
           },
           {
-            "answer": "T-shirt",
+            "answer": "maglietta",
             "concept": "c:ropa-y-accesorios.camiseta",
             "options": [
-              "T-shirt",
-              "pigiama",
-              "Vestire",
-              "Kurta"
+              "maglietta",
+              "pantaloncini",
+              "sari",
+              "pigiama"
             ],
             "prompt": "camiseta"
           },
           {
-            "answer": "Pantaloni",
+            "answer": "pantaloni",
             "concept": "c:ropa-y-accesorios.pantalon",
             "options": [
-              "abbigliamento",
-              "Pantaloni",
-              "pigiama",
-              "Salwar kameez"
+              "pantaloni",
+              "gonna",
+              "salwar kameez",
+              "abbigliamento"
             ],
             "prompt": "pantalón"
           },
           {
-            "answer": "jeans / jans",
+            "answer": "jeans",
             "concept": "c:ropa-y-accesorios.vaqueros-jeans",
             "options": [
-              "Sari",
-              "T-shirt",
-              "jeans / jans",
-              "gonna"
+              "jeans",
+              "vestito",
+              "kurta",
+              "camicia"
             ],
             "prompt": "vaqueros / jeans"
           },
           {
-            "answer": "Pantaloni corti",
+            "answer": "pantaloncini",
             "concept": "c:ropa-y-accesorios.pantalones-cortos",
             "options": [
-              "T-shirt",
-              "Pantaloni corti",
-              "Pantaloni",
-              "Kurta"
+              "pantaloncini",
+              "sari",
+              "pigiama",
+              "maglietta"
             ],
             "prompt": "pantalones cortos"
           },
@@ -935,34 +935,80 @@
             "concept": "c:ropa-y-accesorios.falda",
             "options": [
               "gonna",
-              "Vestire",
-              "Sari",
-              "abbigliamento"
+              "salwar kameez",
+              "abbigliamento",
+              "pantaloni"
             ],
             "prompt": "falda"
           },
           {
-            "answer": "Vestire",
+            "answer": "vestito",
             "concept": "c:ropa-y-accesorios.vestido",
             "options": [
-              "abbigliamento",
-              "Vestire",
-              "pigiama",
-              "Pantaloni"
+              "vestito",
+              "kurta",
+              "camicia",
+              "jeans"
             ],
             "prompt": "vestido"
+          },
+          {
+            "answer": "sari",
+            "concept": "c:ropa-y-accesorios.sari",
+            "options": [
+              "sari",
+              "pigiama",
+              "maglietta",
+              "pantaloncini"
+            ],
+            "prompt": "sari"
+          },
+          {
+            "answer": "salwar kameez",
+            "concept": "c:ropa-y-accesorios.salwar-kameez",
+            "options": [
+              "salwar kameez",
+              "abbigliamento",
+              "pantaloni",
+              "gonna"
+            ],
+            "prompt": "salwar kameez"
+          },
+          {
+            "answer": "kurta",
+            "concept": "c:ropa-y-accesorios.kurta",
+            "options": [
+              "kurta",
+              "camicia",
+              "jeans",
+              "vestito"
+            ],
+            "prompt": "kurta"
+          },
+          {
+            "answer": "pigiama",
+            "concept": "c:ropa-y-accesorios.pijama",
+            "options": [
+              "pigiama",
+              "maglietta",
+              "pantaloncini",
+              "sari"
+            ],
+            "prompt": "pijama"
           }
         ],
         "title": {
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "it": "Scegli la parola corretta"
         },
         "type": "choice"
       }
     ],
     "explanation": {
       "en": "Clothes and accessories, with words useful for clothes shopping.",
-      "es": "Prendas y accesorios, con palabras útiles para comprar ropa."
+      "es": "Prendas y accesorios, con palabras útiles para comprar ropa.",
+      "it": "Capi di abbigliamento e accessori, con parole utili per fare acquisti."
     },
     "generator": "build_lessons",
     "id": "it-u11-l1",
@@ -979,6 +1025,10 @@
       "es": [
         "Nombrar prendas de ropa",
         "Ir de compras"
+      ],
+      "it": [
+        "Nominare i capi di abbigliamento",
+        "Fare acquisti"
       ]
     },
     "tables": [
@@ -1002,22 +1052,22 @@
           [
             "camiseta",
             "T-shirt",
-            "T-shirt"
+            "maglietta"
           ],
           [
             "pantalón",
-            "Pants",
-            "Pantaloni"
+            "trousers",
+            "pantaloni"
           ],
           [
             "vaqueros / jeans",
-            "jeans / jans",
-            "jeans / jans"
+            "jeans",
+            "jeans"
           ],
           [
             "pantalones cortos",
-            "Short pants",
-            "Pantaloni corti"
+            "shorts",
+            "pantaloncini"
           ],
           [
             "falda",
@@ -1026,23 +1076,23 @@
           ],
           [
             "vestido",
-            "dress up",
-            "Vestire"
+            "dress",
+            "vestito"
           ],
           [
             "sari",
             "sari",
-            "Sari"
+            "sari"
           ],
           [
             "salwar kameez",
             "salwar kameez",
-            "Salwar kameez"
+            "salwar kameez"
           ],
           [
             "kurta",
             "kurta",
-            "Kurta"
+            "kurta"
           ],
           [
             "pijama",
@@ -1056,7 +1106,8 @@
     ],
     "title": {
       "en": "Clothing and accessories",
-      "es": "La ropa y los accesorios"
+      "es": "La ropa y los accesorios",
+      "it": "Abbigliamento e accessori"
     },
     "unit": 11
   },
@@ -1078,28 +1129,28 @@
     "dialogue": [
       {
         "concept": "c:trabajo-y-profesiones.trabajo-labor",
-        "en": "work /",
+        "en": "work",
         "es": "trabajo / labor",
-        "it": "lavoro /",
+        "it": "lavoro",
         "speaker": "A"
       },
       {
         "concept": "c:trabajo-y-profesiones.empleo-trabajo",
         "en": "employment / work",
         "es": "empleo / trabajo",
-        "it": "occupazione / lavoro",
+        "it": "impiego / lavoro",
         "speaker": "B"
       },
       {
         "concept": "c:trabajo-y-profesiones.profesion-oficio",
         "en": "profession / trade",
         "es": "profesión / oficio",
-        "it": "professione / commercio",
+        "it": "professione / mestiere",
         "speaker": "A"
       },
       {
         "concept": "c:trabajo-y-profesiones.negocio-profesion",
-        "en": "business / profession",
+        "en": "business / occupation",
         "es": "negocio / profesión",
         "it": "attività / professione",
         "speaker": "B"
@@ -1120,23 +1171,23 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.oficina-despacho",
-        "en": "office /",
+        "en": "office / study",
         "es": "oficina / despacho",
-        "it": "ufficio /",
+        "it": "ufficio / studio",
         "speaker": "A"
       },
       {
         "concept": "c:trabajo-y-profesiones.dueno-propietario",
         "en": "owner / proprietor",
         "es": "dueño / propietario",
-        "it": "proprietario / titolare",
+        "it": "proprietario",
         "speaker": "B"
       },
       {
         "concept": "c:trabajo-y-profesiones.jefe-a",
-        "en": "Chief",
+        "en": "boss",
         "es": "jefe/a",
-        "it": "Capo",
+        "it": "capo",
         "speaker": "A"
       },
       {
@@ -1148,16 +1199,16 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.colega",
-        "en": "- I'm sorry, buddy.",
+        "en": "colleague",
         "es": "colega",
-        "it": "- Mi dispiace, amico.",
+        "it": "collega",
         "speaker": "A"
       },
       {
         "concept": "c:trabajo-y-profesiones.equipo",
-        "en": "equipment",
+        "en": "team",
         "es": "equipo",
-        "it": "attrezzature",
+        "it": "squadra",
         "speaker": "B"
       }
     ],
@@ -1165,35 +1216,35 @@
       {
         "items": [
           {
-            "answer": "lavoro /",
+            "answer": "lavoro",
             "concept": "c:trabajo-y-profesiones.trabajo-labor",
             "options": [
-              "ufficio /",
-              "dipendente",
-              "lavoro /",
-              "attrezzature"
+              "lavoro",
+              "attività / professione",
+              "ufficio / studio",
+              "dipendente"
             ],
             "prompt": "trabajo / labor"
           },
           {
-            "answer": "occupazione / lavoro",
+            "answer": "impiego / lavoro",
             "concept": "c:trabajo-y-profesiones.empleo-trabajo",
             "options": [
-              "occupazione / lavoro",
-              "dipendente",
-              "ufficio",
-              "azienda / impresa"
+              "impiego / lavoro",
+              "azienda / impresa",
+              "proprietario",
+              "collega"
             ],
             "prompt": "empleo / trabajo"
           },
           {
-            "answer": "professione / commercio",
+            "answer": "professione / mestiere",
             "concept": "c:trabajo-y-profesiones.profesion-oficio",
             "options": [
-              "professione / commercio",
-              "lavoro /",
+              "professione / mestiere",
               "ufficio",
-              "dipendente"
+              "capo",
+              "squadra"
             ],
             "prompt": "profesión / oficio"
           },
@@ -1201,10 +1252,10 @@
             "answer": "attività / professione",
             "concept": "c:trabajo-y-profesiones.negocio-profesion",
             "options": [
-              "lavoro /",
-              "Capo",
+              "attività / professione",
+              "ufficio / studio",
               "dipendente",
-              "attività / professione"
+              "lavoro"
             ],
             "prompt": "negocio / profesión"
           },
@@ -1213,9 +1264,9 @@
             "concept": "c:trabajo-y-profesiones.empresa-compania",
             "options": [
               "azienda / impresa",
-              "attività / professione",
-              "proprietario / titolare",
-              "lavoro /"
+              "proprietario",
+              "collega",
+              "impiego / lavoro"
             ],
             "prompt": "empresa / compañía"
           },
@@ -1223,46 +1274,92 @@
             "answer": "ufficio",
             "concept": "c:trabajo-y-profesiones.oficina",
             "options": [
-              "proprietario / titolare",
               "ufficio",
-              "attrezzature",
-              "ufficio /"
+              "capo",
+              "squadra",
+              "professione / mestiere"
             ],
             "prompt": "oficina"
           },
           {
-            "answer": "ufficio /",
+            "answer": "ufficio / studio",
             "concept": "c:trabajo-y-profesiones.oficina-despacho",
             "options": [
-              "occupazione / lavoro",
-              "ufficio /",
-              "lavoro /",
-              "ufficio"
+              "ufficio / studio",
+              "dipendente",
+              "lavoro",
+              "attività / professione"
             ],
             "prompt": "oficina / despacho"
           },
           {
-            "answer": "proprietario / titolare",
+            "answer": "proprietario",
             "concept": "c:trabajo-y-profesiones.dueno-propietario",
             "options": [
-              "professione / commercio",
-              "ufficio",
-              "proprietario / titolare",
-              "dipendente"
+              "proprietario",
+              "collega",
+              "impiego / lavoro",
+              "azienda / impresa"
             ],
             "prompt": "dueño / propietario"
+          },
+          {
+            "answer": "capo",
+            "concept": "c:trabajo-y-profesiones.jefe-a",
+            "options": [
+              "capo",
+              "squadra",
+              "professione / mestiere",
+              "ufficio"
+            ],
+            "prompt": "jefe/a"
+          },
+          {
+            "answer": "dipendente",
+            "concept": "c:trabajo-y-profesiones.empleado-a",
+            "options": [
+              "dipendente",
+              "lavoro",
+              "attività / professione",
+              "ufficio / studio"
+            ],
+            "prompt": "empleado/a"
+          },
+          {
+            "answer": "collega",
+            "concept": "c:trabajo-y-profesiones.colega",
+            "options": [
+              "collega",
+              "impiego / lavoro",
+              "azienda / impresa",
+              "proprietario"
+            ],
+            "prompt": "colega"
+          },
+          {
+            "answer": "squadra",
+            "concept": "c:trabajo-y-profesiones.equipo",
+            "options": [
+              "squadra",
+              "professione / mestiere",
+              "ufficio",
+              "capo"
+            ],
+            "prompt": "equipo"
           }
         ],
         "title": {
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "it": "Scegli la parola corretta"
         },
         "type": "choice"
       }
     ],
     "explanation": {
       "en": "Professions and words from the world of work.",
-      "es": "Profesiones y palabras del mundo laboral."
+      "es": "Profesiones y palabras del mundo laboral.",
+      "it": "Professioni e parole del mondo del lavoro."
     },
     "generator": "build_lessons",
     "id": "it-u12-l1",
@@ -1279,6 +1376,10 @@
       "es": [
         "Nombrar profesiones",
         "Hablar del trabajo"
+      ],
+      "it": [
+        "Nominare le professioni",
+        "Parlare del lavoro"
       ]
     },
     "tables": [
@@ -1291,22 +1392,22 @@
         "rows": [
           [
             "trabajo / labor",
-            "work /",
-            "lavoro /"
+            "work",
+            "lavoro"
           ],
           [
             "empleo / trabajo",
             "employment / work",
-            "occupazione / lavoro"
+            "impiego / lavoro"
           ],
           [
             "profesión / oficio",
             "profession / trade",
-            "professione / commercio"
+            "professione / mestiere"
           ],
           [
             "negocio / profesión",
-            "business / profession",
+            "business / occupation",
             "attività / professione"
           ],
           [
@@ -1321,18 +1422,18 @@
           ],
           [
             "oficina / despacho",
-            "office /",
-            "ufficio /"
+            "office / study",
+            "ufficio / studio"
           ],
           [
             "dueño / propietario",
             "owner / proprietor",
-            "proprietario / titolare"
+            "proprietario"
           ],
           [
             "jefe/a",
-            "Chief",
-            "Capo"
+            "boss",
+            "capo"
           ],
           [
             "empleado/a",
@@ -1341,13 +1442,13 @@
           ],
           [
             "colega",
-            "- I'm sorry, buddy.",
-            "- Mi dispiace, amico."
+            "colleague",
+            "collega"
           ],
           [
             "equipo",
-            "equipment",
-            "attrezzature"
+            "team",
+            "squadra"
           ]
         ],
         "title": "es · en · it",
@@ -1356,7 +1457,8 @@
     ],
     "title": {
       "en": "Work and professions",
-      "es": "El trabajo y las profesiones"
+      "es": "El trabajo y las profesiones",
+      "it": "Il lavoro e le professioni"
     },
     "unit": 12
   },
@@ -1378,44 +1480,44 @@
     "dialogue": [
       {
         "concept": "c:verbos-comunes.ser-estar-haber",
-        "en": "be / are",
+        "en": "be",
         "es": "ser / estar / haber",
-        "it": "essere / sono",
+        "it": "essere / stare / esserci",
         "speaker": "A"
       },
       {
         "concept": "c:verbos-comunes.hacer",
         "en": "do",
         "es": "hacer",
-        "it": "do",
+        "it": "fare",
         "speaker": "B"
       },
       {
         "concept": "c:verbos-comunes.ir",
         "en": "go",
         "es": "ir",
-        "it": "Vai.",
+        "it": "andare",
         "speaker": "A"
       },
       {
         "concept": "c:verbos-comunes.venir",
-        "en": "Come",
+        "en": "come",
         "es": "venir",
-        "it": "Vieni.",
+        "it": "venire",
         "speaker": "B"
       },
       {
         "concept": "c:verbos-comunes.ver-mirar",
         "en": "see / watch",
         "es": "ver / mirar",
-        "it": "vedi / guarda",
+        "it": "vedere / guardare",
         "speaker": "A"
       },
       {
         "concept": "c:verbos-comunes.oir-escuchar",
         "en": "hear / listen",
         "es": "oír / escuchar",
-        "it": "ascolta / Ascolta",
+        "it": "sentire / ascoltare",
         "speaker": "B"
       },
       {
@@ -1429,7 +1531,7 @@
         "concept": "c:verbos-comunes.decir",
         "en": "say",
         "es": "decir",
-        "it": "di dire",
+        "it": "dire",
         "speaker": "B"
       },
       {
@@ -1443,21 +1545,21 @@
         "concept": "c:verbos-comunes.contar-explicar",
         "en": "count / explain",
         "es": "contar / explicar",
-        "it": "conteggio / spiegazione",
+        "it": "contare / spiegare",
         "speaker": "B"
       },
       {
         "concept": "c:verbos-comunes.entender-comprender",
-        "en": "understand / comprehend",
+        "en": "understand",
         "es": "entender / comprender",
         "it": "capire / comprendere",
         "speaker": "A"
       },
       {
         "concept": "c:verbos-comunes.saber-conocer",
-        "en": "know / understand",
+        "en": "know",
         "es": "saber / conocer",
-        "it": "conoscere / capire",
+        "it": "sapere / conoscere",
         "speaker": "B"
       }
     ],
@@ -1465,68 +1567,68 @@
       {
         "items": [
           {
-            "answer": "essere / sono",
+            "answer": "essere / stare / esserci",
             "concept": "c:verbos-comunes.ser-estar-haber",
             "options": [
-              "essere / sono",
-              "vedi / guarda",
-              "Vieni.",
-              "chiedere"
+              "essere / stare / esserci",
+              "venire",
+              "parlare / dire",
+              "contare / spiegare"
             ],
             "prompt": "ser / estar / haber"
           },
           {
-            "answer": "do",
+            "answer": "fare",
             "concept": "c:verbos-comunes.hacer",
             "options": [
-              "vedi / guarda",
-              "do",
-              "conteggio / spiegazione",
-              "di dire"
+              "fare",
+              "vedere / guardare",
+              "dire",
+              "capire / comprendere"
             ],
             "prompt": "hacer"
           },
           {
-            "answer": "Vai.",
+            "answer": "andare",
             "concept": "c:verbos-comunes.ir",
             "options": [
-              "Vai.",
-              "essere / sono",
-              "capire / comprendere",
-              "Vieni."
+              "andare",
+              "sentire / ascoltare",
+              "chiedere",
+              "sapere / conoscere"
             ],
             "prompt": "ir"
           },
           {
-            "answer": "Vieni.",
+            "answer": "venire",
             "concept": "c:verbos-comunes.venir",
             "options": [
-              "di dire",
-              "Vieni.",
-              "capire / comprendere",
-              "vedi / guarda"
+              "venire",
+              "parlare / dire",
+              "contare / spiegare",
+              "essere / stare / esserci"
             ],
             "prompt": "venir"
           },
           {
-            "answer": "vedi / guarda",
+            "answer": "vedere / guardare",
             "concept": "c:verbos-comunes.ver-mirar",
             "options": [
-              "vedi / guarda",
-              "parlare / dire",
-              "conoscere / capire",
-              "Vai."
+              "vedere / guardare",
+              "dire",
+              "capire / comprendere",
+              "fare"
             ],
             "prompt": "ver / mirar"
           },
           {
-            "answer": "ascolta / Ascolta",
+            "answer": "sentire / ascoltare",
             "concept": "c:verbos-comunes.oir-escuchar",
             "options": [
-              "ascolta / Ascolta",
+              "sentire / ascoltare",
               "chiedere",
-              "conteggio / spiegazione",
-              "capire / comprendere"
+              "sapere / conoscere",
+              "andare"
             ],
             "prompt": "oír / escuchar"
           },
@@ -1534,35 +1636,81 @@
             "answer": "parlare / dire",
             "concept": "c:verbos-comunes.hablar-decir",
             "options": [
-              "capire / comprendere",
               "parlare / dire",
-              "essere / sono",
-              "conoscere / capire"
+              "contare / spiegare",
+              "essere / stare / esserci",
+              "venire"
             ],
             "prompt": "hablar / decir"
           },
           {
-            "answer": "di dire",
+            "answer": "dire",
             "concept": "c:verbos-comunes.decir",
             "options": [
-              "Vai.",
-              "do",
-              "vedi / guarda",
-              "di dire"
+              "dire",
+              "capire / comprendere",
+              "fare",
+              "vedere / guardare"
             ],
             "prompt": "decir"
+          },
+          {
+            "answer": "chiedere",
+            "concept": "c:verbos-comunes.preguntar",
+            "options": [
+              "chiedere",
+              "sapere / conoscere",
+              "andare",
+              "sentire / ascoltare"
+            ],
+            "prompt": "preguntar"
+          },
+          {
+            "answer": "contare / spiegare",
+            "concept": "c:verbos-comunes.contar-explicar",
+            "options": [
+              "contare / spiegare",
+              "essere / stare / esserci",
+              "venire",
+              "parlare / dire"
+            ],
+            "prompt": "contar / explicar"
+          },
+          {
+            "answer": "capire / comprendere",
+            "concept": "c:verbos-comunes.entender-comprender",
+            "options": [
+              "capire / comprendere",
+              "fare",
+              "vedere / guardare",
+              "dire"
+            ],
+            "prompt": "entender / comprender"
+          },
+          {
+            "answer": "sapere / conoscere",
+            "concept": "c:verbos-comunes.saber-conocer",
+            "options": [
+              "sapere / conoscere",
+              "andare",
+              "sentire / ascoltare",
+              "chiedere"
+            ],
+            "prompt": "saber / conocer"
           }
         ],
         "title": {
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "it": "Scegli la parola corretta"
         },
         "type": "choice"
       }
     ],
     "explanation": {
       "en": "The most frequent verbs, the base for building sentences.",
-      "es": "Los verbos más frecuentes, la base para formar frases."
+      "es": "Los verbos más frecuentes, la base para formar frases.",
+      "it": "I verbi più frequenti, la base per costruire le frasi."
     },
     "generator": "build_lessons",
     "id": "it-u13-l1",
@@ -1579,6 +1727,10 @@
       "es": [
         "Reconocer los verbos más usados",
         "Nombrar acciones del día a día"
+      ],
+      "it": [
+        "Riconoscere i verbi più usati",
+        "Nominare le azioni quotidiane"
       ]
     },
     "tables": [
@@ -1591,33 +1743,33 @@
         "rows": [
           [
             "ser / estar / haber",
-            "be / are",
-            "essere / sono"
+            "be",
+            "essere / stare / esserci"
           ],
           [
             "hacer",
             "do",
-            "do"
+            "fare"
           ],
           [
             "ir",
             "go",
-            "Vai."
+            "andare"
           ],
           [
             "venir",
-            "Come",
-            "Vieni."
+            "come",
+            "venire"
           ],
           [
             "ver / mirar",
             "see / watch",
-            "vedi / guarda"
+            "vedere / guardare"
           ],
           [
             "oír / escuchar",
             "hear / listen",
-            "ascolta / Ascolta"
+            "sentire / ascoltare"
           ],
           [
             "hablar / decir",
@@ -1627,7 +1779,7 @@
           [
             "decir",
             "say",
-            "di dire"
+            "dire"
           ],
           [
             "preguntar",
@@ -1637,17 +1789,17 @@
           [
             "contar / explicar",
             "count / explain",
-            "conteggio / spiegazione"
+            "contare / spiegare"
           ],
           [
             "entender / comprender",
-            "understand / comprehend",
+            "understand",
             "capire / comprendere"
           ],
           [
             "saber / conocer",
-            "know / understand",
-            "conoscere / capire"
+            "know",
+            "sapere / conoscere"
           ]
         ],
         "title": "es · en · it",
@@ -1656,7 +1808,8 @@
     ],
     "title": {
       "en": "Common verbs",
-      "es": "Los verbos comunes"
+      "es": "Los verbos comunes",
+      "it": "I verbi comuni"
     },
     "unit": 13
   },
@@ -1678,16 +1831,16 @@
     "dialogue": [
       {
         "concept": "c:adjetivos.bueno",
-        "en": "Good.",
+        "en": "good",
         "es": "bueno",
-        "it": "Bene.",
+        "it": "buono",
         "speaker": "A"
       },
       {
         "concept": "c:adjetivos.malo",
         "en": "bad",
         "es": "malo",
-        "it": "- Non male.",
+        "it": "cattivo",
         "speaker": "B"
       },
       {
@@ -1706,7 +1859,7 @@
       },
       {
         "concept": "c:adjetivos.largo-alto",
-        "en": "long / high",
+        "en": "long / tall",
         "es": "largo / alto",
         "it": "lungo / alto",
         "speaker": "A"
@@ -1729,35 +1882,35 @@
         "concept": "c:adjetivos.viejo-antiguo",
         "en": "old / ancient",
         "es": "viejo / antiguo",
-        "it": "antico / vecchio",
+        "it": "vecchio / antico",
         "speaker": "B"
       },
       {
         "concept": "c:adjetivos.joven",
         "en": "young",
         "es": "joven",
-        "it": "giovani",
+        "it": "giovane",
         "speaker": "A"
       },
       {
         "concept": "c:adjetivos.viejo-persona",
         "en": "old (person)",
         "es": "viejo (persona)",
-        "it": "vecchio (persona)",
+        "it": "anziano (persona)",
         "speaker": "B"
       },
       {
         "concept": "c:adjetivos.hermoso-bonito",
         "en": "beautiful / pretty",
         "es": "hermoso / bonito",
-        "it": "bello / carino",
+        "it": "bello / grazioso",
         "speaker": "A"
       },
       {
         "concept": "c:adjetivos.feo",
         "en": "ugly",
         "es": "feo",
-        "it": "brutto bruttino",
+        "it": "brutto",
         "speaker": "B"
       }
     ],
@@ -1765,24 +1918,24 @@
       {
         "items": [
           {
-            "answer": "Bene.",
+            "answer": "buono",
             "concept": "c:adjetivos.bueno",
             "options": [
-              "giovani",
+              "buono",
+              "piccolo",
               "nuovo",
-              "basso / corto",
-              "Bene."
+              "anziano (persona)"
             ],
             "prompt": "bueno"
           },
           {
-            "answer": "- Non male.",
+            "answer": "cattivo",
             "concept": "c:adjetivos.malo",
             "options": [
-              "piccolo",
-              "basso / corto",
-              "- Non male.",
-              "nuovo"
+              "cattivo",
+              "lungo / alto",
+              "vecchio / antico",
+              "bello / grazioso"
             ],
             "prompt": "malo"
           },
@@ -1790,10 +1943,10 @@
             "answer": "grande",
             "concept": "c:adjetivos.grande",
             "options": [
-              "lungo / alto",
-              "Bene.",
-              "- Non male.",
-              "grande"
+              "grande",
+              "basso / corto",
+              "giovane",
+              "brutto"
             ],
             "prompt": "grande"
           },
@@ -1801,10 +1954,10 @@
             "answer": "piccolo",
             "concept": "c:adjetivos.pequeno",
             "options": [
-              "- Non male.",
               "piccolo",
               "nuovo",
-              "vecchio (persona)"
+              "anziano (persona)",
+              "buono"
             ],
             "prompt": "pequeño"
           },
@@ -1813,9 +1966,9 @@
             "concept": "c:adjetivos.largo-alto",
             "options": [
               "lungo / alto",
-              "Bene.",
-              "giovani",
-              "bello / carino"
+              "vecchio / antico",
+              "bello / grazioso",
+              "cattivo"
             ],
             "prompt": "largo / alto"
           },
@@ -1823,10 +1976,10 @@
             "answer": "basso / corto",
             "concept": "c:adjetivos.bajo-corto",
             "options": [
-              "grande",
-              "lungo / alto",
               "basso / corto",
-              "antico / vecchio"
+              "giovane",
+              "brutto",
+              "grande"
             ],
             "prompt": "bajo / corto"
           },
@@ -1834,35 +1987,81 @@
             "answer": "nuovo",
             "concept": "c:adjetivos.nuevo",
             "options": [
-              "vecchio (persona)",
               "nuovo",
-              "brutto bruttino",
-              "basso / corto"
+              "anziano (persona)",
+              "buono",
+              "piccolo"
             ],
             "prompt": "nuevo"
           },
           {
-            "answer": "antico / vecchio",
+            "answer": "vecchio / antico",
             "concept": "c:adjetivos.viejo-antiguo",
             "options": [
-              "- Non male.",
-              "giovani",
-              "antico / vecchio",
-              "bello / carino"
+              "vecchio / antico",
+              "bello / grazioso",
+              "cattivo",
+              "lungo / alto"
             ],
             "prompt": "viejo / antiguo"
+          },
+          {
+            "answer": "giovane",
+            "concept": "c:adjetivos.joven",
+            "options": [
+              "giovane",
+              "brutto",
+              "grande",
+              "basso / corto"
+            ],
+            "prompt": "joven"
+          },
+          {
+            "answer": "anziano (persona)",
+            "concept": "c:adjetivos.viejo-persona",
+            "options": [
+              "anziano (persona)",
+              "buono",
+              "piccolo",
+              "nuovo"
+            ],
+            "prompt": "viejo (persona)"
+          },
+          {
+            "answer": "bello / grazioso",
+            "concept": "c:adjetivos.hermoso-bonito",
+            "options": [
+              "bello / grazioso",
+              "cattivo",
+              "lungo / alto",
+              "vecchio / antico"
+            ],
+            "prompt": "hermoso / bonito"
+          },
+          {
+            "answer": "brutto",
+            "concept": "c:adjetivos.feo",
+            "options": [
+              "brutto",
+              "grande",
+              "basso / corto",
+              "giovane"
+            ],
+            "prompt": "feo"
           }
         ],
         "title": {
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "it": "Scegli la parola corretta"
         },
         "type": "choice"
       }
     ],
     "explanation": {
       "en": "Adjectives to describe size, character, state and qualities.",
-      "es": "Adjetivos para describir tamaño, carácter, estado y cualidades."
+      "es": "Adjetivos para describir tamaño, carácter, estado y cualidades.",
+      "it": "Aggettivi per descrivere dimensioni, carattere, stato e qualità."
     },
     "generator": "build_lessons",
     "id": "it-u14-l1",
@@ -1879,6 +2078,10 @@
       "es": [
         "Describir con adjetivos",
         "Opinar sobre cosas y personas"
+      ],
+      "it": [
+        "Descrivere usando gli aggettivi",
+        "Esprimere opinioni su cose e persone"
       ]
     },
     "tables": [
@@ -1891,13 +2094,13 @@
         "rows": [
           [
             "bueno",
-            "Good.",
-            "Bene."
+            "good",
+            "buono"
           ],
           [
             "malo",
             "bad",
-            "- Non male."
+            "cattivo"
           ],
           [
             "grande",
@@ -1911,7 +2114,7 @@
           ],
           [
             "largo / alto",
-            "long / high",
+            "long / tall",
             "lungo / alto"
           ],
           [
@@ -1927,27 +2130,27 @@
           [
             "viejo / antiguo",
             "old / ancient",
-            "antico / vecchio"
+            "vecchio / antico"
           ],
           [
             "joven",
             "young",
-            "giovani"
+            "giovane"
           ],
           [
             "viejo (persona)",
             "old (person)",
-            "vecchio (persona)"
+            "anziano (persona)"
           ],
           [
             "hermoso / bonito",
             "beautiful / pretty",
-            "bello / carino"
+            "bello / grazioso"
           ],
           [
             "feo",
             "ugly",
-            "brutto bruttino"
+            "brutto"
           ]
         ],
         "title": "es · en · it",
@@ -1956,7 +2159,8 @@
     ],
     "title": {
       "en": "Adjectives",
-      "es": "Los adjetivos"
+      "es": "Los adjetivos",
+      "it": "Gli aggettivi"
     },
     "unit": 14
   },
@@ -1978,9 +2182,9 @@
     "dialogue": [
       {
         "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-        "en": "shopping / going for purchases",
+        "en": "shopping",
         "es": "compras / ir de compras",
-        "it": "shopping / andare per acquisti",
+        "it": "acquisti / fare shopping",
         "speaker": "A"
       },
       {
@@ -2013,9 +2217,9 @@
       },
       {
         "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-        "en": "seller / tenderer",
+        "en": "seller / shop assistant",
         "es": "vendedor / tendero",
-        "it": "venditore / offerente",
+        "it": "venditore / negoziante",
         "speaker": "B"
       },
       {
@@ -2036,28 +2240,28 @@
         "concept": "c:viajes-compras-y-servicios.dinero",
         "en": "money",
         "es": "dinero",
-        "it": "soldi",
+        "it": "denaro",
         "speaker": "A"
       },
       {
         "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
         "en": "Indian rupee (INR)",
         "es": "rupia india (INR)",
-        "it": "Rupia indiana (INR)",
+        "it": "rupia indiana (INR)",
         "speaker": "B"
       },
       {
         "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-        "en": "cash / money in the form of",
+        "en": "cash",
         "es": "efectivo / dinero en efectivo",
-        "it": "contanti / denaro sotto forma di",
+        "it": "contanti",
         "speaker": "A"
       },
       {
         "concept": "c:viajes-compras-y-servicios.tarjeta",
         "en": "card",
         "es": "tarjeta",
-        "it": "carta di credito",
+        "it": "carta",
         "speaker": "B"
       }
     ],
@@ -2065,13 +2269,13 @@
       {
         "items": [
           {
-            "answer": "shopping / andare per acquisti",
+            "answer": "acquisti / fare shopping",
             "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
             "options": [
+              "acquisti / fare shopping",
               "supermercato",
               "cliente / acquirente",
-              "shopping / andare per acquisti",
-              "centro commerciale"
+              "rupia indiana (INR)"
             ],
             "prompt": "compras / ir de compras"
           },
@@ -2079,10 +2283,10 @@
             "answer": "negozio",
             "concept": "c:viajes-compras-y-servicios.tienda",
             "options": [
-              "venditore / offerente",
               "negozio",
-              "carta di credito",
-              "contanti / denaro sotto forma di"
+              "centro commerciale",
+              "prezzo",
+              "contanti"
             ],
             "prompt": "tienda"
           },
@@ -2090,10 +2294,10 @@
             "answer": "mercato",
             "concept": "c:viajes-compras-y-servicios.mercado",
             "options": [
-              "Rupia indiana (INR)",
-              "negozio",
               "mercato",
-              "carta di credito"
+              "venditore / negoziante",
+              "denaro",
+              "carta"
             ],
             "prompt": "mercado"
           },
@@ -2101,10 +2305,10 @@
             "answer": "supermercato",
             "concept": "c:viajes-compras-y-servicios.supermercado",
             "options": [
-              "Rupia indiana (INR)",
-              "prezzo",
-              "negozio",
-              "supermercato"
+              "supermercato",
+              "cliente / acquirente",
+              "rupia indiana (INR)",
+              "acquisti / fare shopping"
             ],
             "prompt": "supermercado"
           },
@@ -2112,21 +2316,21 @@
             "answer": "centro commerciale",
             "concept": "c:viajes-compras-y-servicios.centro-comercial",
             "options": [
-              "supermercato",
-              "venditore / offerente",
               "centro commerciale",
-              "mercato"
+              "prezzo",
+              "contanti",
+              "negozio"
             ],
             "prompt": "centro comercial"
           },
           {
-            "answer": "venditore / offerente",
+            "answer": "venditore / negoziante",
             "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
             "options": [
-              "shopping / andare per acquisti",
-              "Rupia indiana (INR)",
-              "venditore / offerente",
-              "supermercato"
+              "venditore / negoziante",
+              "denaro",
+              "carta",
+              "mercato"
             ],
             "prompt": "vendedor / tendero"
           },
@@ -2134,10 +2338,10 @@
             "answer": "cliente / acquirente",
             "concept": "c:viajes-compras-y-servicios.cliente-comprador",
             "options": [
-              "shopping / andare per acquisti",
-              "prezzo",
-              "contanti / denaro sotto forma di",
-              "cliente / acquirente"
+              "cliente / acquirente",
+              "rupia indiana (INR)",
+              "acquisti / fare shopping",
+              "supermercato"
             ],
             "prompt": "cliente / comprador"
           },
@@ -2145,24 +2349,70 @@
             "answer": "prezzo",
             "concept": "c:viajes-compras-y-servicios.precio",
             "options": [
-              "soldi",
-              "contanti / denaro sotto forma di",
-              "shopping / andare per acquisti",
-              "prezzo"
+              "prezzo",
+              "contanti",
+              "negozio",
+              "centro commerciale"
             ],
             "prompt": "precio"
+          },
+          {
+            "answer": "denaro",
+            "concept": "c:viajes-compras-y-servicios.dinero",
+            "options": [
+              "denaro",
+              "carta",
+              "mercato",
+              "venditore / negoziante"
+            ],
+            "prompt": "dinero"
+          },
+          {
+            "answer": "rupia indiana (INR)",
+            "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+            "options": [
+              "rupia indiana (INR)",
+              "acquisti / fare shopping",
+              "supermercato",
+              "cliente / acquirente"
+            ],
+            "prompt": "rupia india (INR)"
+          },
+          {
+            "answer": "contanti",
+            "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+            "options": [
+              "contanti",
+              "negozio",
+              "centro commerciale",
+              "prezzo"
+            ],
+            "prompt": "efectivo / dinero en efectivo"
+          },
+          {
+            "answer": "carta",
+            "concept": "c:viajes-compras-y-servicios.tarjeta",
+            "options": [
+              "carta",
+              "mercato",
+              "venditore / negoziante",
+              "denaro"
+            ],
+            "prompt": "tarjeta"
           }
         ],
         "title": {
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "it": "Scegli la parola corretta"
         },
         "type": "choice"
       }
     ],
     "explanation": {
       "en": "Words to shop, pay and use services during a trip.",
-      "es": "Palabras para comprar, pagar y usar servicios durante un viaje."
+      "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
+      "it": "Parole utili per fare acquisti, pagare e usare servizi durante un viaggio."
     },
     "generator": "build_lessons",
     "id": "it-u15-l1",
@@ -2179,6 +2429,10 @@
       "es": [
         "Resolver compras y servicios",
         "Preguntar precios y horarios"
+      ],
+      "it": [
+        "Gestire acquisti e servizi",
+        "Chiedere prezzi e orari di apertura"
       ]
     },
     "tables": [
@@ -2191,8 +2445,8 @@
         "rows": [
           [
             "compras / ir de compras",
-            "shopping / going for purchases",
-            "shopping / andare per acquisti"
+            "shopping",
+            "acquisti / fare shopping"
           ],
           [
             "tienda",
@@ -2216,8 +2470,8 @@
           ],
           [
             "vendedor / tendero",
-            "seller / tenderer",
-            "venditore / offerente"
+            "seller / shop assistant",
+            "venditore / negoziante"
           ],
           [
             "cliente / comprador",
@@ -2232,22 +2486,22 @@
           [
             "dinero",
             "money",
-            "soldi"
+            "denaro"
           ],
           [
             "rupia india (INR)",
             "Indian rupee (INR)",
-            "Rupia indiana (INR)"
+            "rupia indiana (INR)"
           ],
           [
             "efectivo / dinero en efectivo",
-            "cash / money in the form of",
-            "contanti / denaro sotto forma di"
+            "cash",
+            "contanti"
           ],
           [
             "tarjeta",
             "card",
-            "carta di credito"
+            "carta"
           ]
         ],
         "title": "es · en · it",
@@ -2256,7 +2510,8 @@
     ],
     "title": {
       "en": "Travel, shopping and services",
-      "es": "Viajes, compras y servicios"
+      "es": "Viajes, compras y servicios",
+      "it": "Viaggi, acquisti e servizi"
     },
     "unit": 15
   },

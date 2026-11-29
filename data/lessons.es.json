@@ -748,19 +748,19 @@
       },
       {
         "concept": "c:ropa-y-accesorios.pantalon",
-        "en": "Pants",
+        "en": "trousers",
         "es": "pantalón",
         "speaker": "B"
       },
       {
         "concept": "c:ropa-y-accesorios.vaqueros-jeans",
-        "en": "jeans / jans",
+        "en": "jeans",
         "es": "vaqueros / jeans",
         "speaker": "A"
       },
       {
         "concept": "c:ropa-y-accesorios.pantalones-cortos",
-        "en": "Short pants",
+        "en": "shorts",
         "es": "pantalones cortos",
         "speaker": "B"
       },
@@ -772,7 +772,7 @@
       },
       {
         "concept": "c:ropa-y-accesorios.vestido",
-        "en": "dress up",
+        "en": "dress",
         "es": "vestido",
         "speaker": "B"
       },
@@ -808,10 +808,10 @@
             "answer": "ropa",
             "concept": "c:ropa-y-accesorios.ropa",
             "options": [
-              "vaqueros / jeans",
-              "vestido",
-              "camiseta",
-              "ropa"
+              "ropa",
+              "pantalón",
+              "falda",
+              "salwar kameez"
             ],
             "prompt": "ropa"
           },
@@ -820,9 +820,9 @@
             "concept": "c:ropa-y-accesorios.camisa",
             "options": [
               "camisa",
-              "pantalones cortos",
-              "pijama",
-              "vestido"
+              "vaqueros / jeans",
+              "vestido",
+              "kurta"
             ],
             "prompt": "camisa"
           },
@@ -831,9 +831,9 @@
             "concept": "c:ropa-y-accesorios.camiseta",
             "options": [
               "camiseta",
-              "pijama",
-              "vestido",
-              "kurta"
+              "pantalones cortos",
+              "sari",
+              "pijama"
             ],
             "prompt": "camiseta"
           },
@@ -841,10 +841,10 @@
             "answer": "pantalón",
             "concept": "c:ropa-y-accesorios.pantalon",
             "options": [
-              "ropa",
               "pantalón",
-              "pijama",
-              "salwar kameez"
+              "falda",
+              "salwar kameez",
+              "ropa"
             ],
             "prompt": "pantalón"
           },
@@ -852,10 +852,10 @@
             "answer": "vaqueros / jeans",
             "concept": "c:ropa-y-accesorios.vaqueros-jeans",
             "options": [
-              "sari",
-              "camiseta",
               "vaqueros / jeans",
-              "falda"
+              "vestido",
+              "kurta",
+              "camisa"
             ],
             "prompt": "vaqueros / jeans"
           },
@@ -863,10 +863,10 @@
             "answer": "pantalones cortos",
             "concept": "c:ropa-y-accesorios.pantalones-cortos",
             "options": [
-              "camiseta",
               "pantalones cortos",
-              "pantalón",
-              "kurta"
+              "sari",
+              "pijama",
+              "camiseta"
             ],
             "prompt": "pantalones cortos"
           },
@@ -875,9 +875,9 @@
             "concept": "c:ropa-y-accesorios.falda",
             "options": [
               "falda",
-              "vestido",
-              "sari",
-              "ropa"
+              "salwar kameez",
+              "ropa",
+              "pantalón"
             ],
             "prompt": "falda"
           },
@@ -885,12 +885,56 @@
             "answer": "vestido",
             "concept": "c:ropa-y-accesorios.vestido",
             "options": [
-              "ropa",
               "vestido",
-              "pijama",
-              "pantalón"
+              "kurta",
+              "camisa",
+              "vaqueros / jeans"
             ],
             "prompt": "vestido"
+          },
+          {
+            "answer": "sari",
+            "concept": "c:ropa-y-accesorios.sari",
+            "options": [
+              "sari",
+              "pijama",
+              "camiseta",
+              "pantalones cortos"
+            ],
+            "prompt": "sari"
+          },
+          {
+            "answer": "salwar kameez",
+            "concept": "c:ropa-y-accesorios.salwar-kameez",
+            "options": [
+              "salwar kameez",
+              "ropa",
+              "pantalón",
+              "falda"
+            ],
+            "prompt": "salwar kameez"
+          },
+          {
+            "answer": "kurta",
+            "concept": "c:ropa-y-accesorios.kurta",
+            "options": [
+              "kurta",
+              "camisa",
+              "vaqueros / jeans",
+              "vestido"
+            ],
+            "prompt": "kurta"
+          },
+          {
+            "answer": "pijama",
+            "concept": "c:ropa-y-accesorios.pijama",
+            "options": [
+              "pijama",
+              "camiseta",
+              "pantalones cortos",
+              "sari"
+            ],
+            "prompt": "pijama"
           }
         ],
         "title": {
@@ -942,15 +986,15 @@
           ],
           [
             "pantalón",
-            "Pants"
+            "trousers"
           ],
           [
             "vaqueros / jeans",
-            "jeans / jans"
+            "jeans"
           ],
           [
             "pantalones cortos",
-            "Short pants"
+            "shorts"
           ],
           [
             "falda",
@@ -958,7 +1002,7 @@
           ],
           [
             "vestido",
-            "dress up"
+            "dress"
           ],
           [
             "sari",
@@ -1005,7 +1049,7 @@
     "dialogue": [
       {
         "concept": "c:trabajo-y-profesiones.trabajo-labor",
-        "en": "work /",
+        "en": "work",
         "es": "trabajo / labor",
         "speaker": "A"
       },
@@ -1023,7 +1067,7 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.negocio-profesion",
-        "en": "business / profession",
+        "en": "business / occupation",
         "es": "negocio / profesión",
         "speaker": "B"
       },
@@ -1041,7 +1085,7 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.oficina-despacho",
-        "en": "office /",
+        "en": "office / study",
         "es": "oficina / despacho",
         "speaker": "A"
       },
@@ -1053,7 +1097,7 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.jefe-a",
-        "en": "Chief",
+        "en": "boss",
         "es": "jefe/a",
         "speaker": "A"
       },
@@ -1065,13 +1109,13 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.colega",
-        "en": "- I'm sorry, buddy.",
+        "en": "colleague",
         "es": "colega",
         "speaker": "A"
       },
       {
         "concept": "c:trabajo-y-profesiones.equipo",
-        "en": "equipment",
+        "en": "team",
         "es": "equipo",
         "speaker": "B"
       }
@@ -1083,10 +1127,10 @@
             "answer": "trabajo / labor",
             "concept": "c:trabajo-y-profesiones.trabajo-labor",
             "options": [
-              "oficina / despacho",
-              "empleado/a",
               "trabajo / labor",
-              "equipo"
+              "negocio / profesión",
+              "oficina / despacho",
+              "empleado/a"
             ],
             "prompt": "trabajo / labor"
           },
@@ -1095,9 +1139,9 @@
             "concept": "c:trabajo-y-profesiones.empleo-trabajo",
             "options": [
               "empleo / trabajo",
-              "empleado/a",
-              "oficina",
-              "empresa / compañía"
+              "empresa / compañía",
+              "dueño / propietario",
+              "colega"
             ],
             "prompt": "empleo / trabajo"
           },
@@ -1106,9 +1150,9 @@
             "concept": "c:trabajo-y-profesiones.profesion-oficio",
             "options": [
               "profesión / oficio",
-              "trabajo / labor",
               "oficina",
-              "empleado/a"
+              "jefe/a",
+              "equipo"
             ],
             "prompt": "profesión / oficio"
           },
@@ -1116,10 +1160,10 @@
             "answer": "negocio / profesión",
             "concept": "c:trabajo-y-profesiones.negocio-profesion",
             "options": [
-              "trabajo / labor",
-              "jefe/a",
+              "negocio / profesión",
+              "oficina / despacho",
               "empleado/a",
-              "negocio / profesión"
+              "trabajo / labor"
             ],
             "prompt": "negocio / profesión"
           },
@@ -1128,9 +1172,9 @@
             "concept": "c:trabajo-y-profesiones.empresa-compania",
             "options": [
               "empresa / compañía",
-              "negocio / profesión",
               "dueño / propietario",
-              "trabajo / labor"
+              "colega",
+              "empleo / trabajo"
             ],
             "prompt": "empresa / compañía"
           },
@@ -1138,10 +1182,10 @@
             "answer": "oficina",
             "concept": "c:trabajo-y-profesiones.oficina",
             "options": [
-              "dueño / propietario",
               "oficina",
+              "jefe/a",
               "equipo",
-              "oficina / despacho"
+              "profesión / oficio"
             ],
             "prompt": "oficina"
           },
@@ -1149,10 +1193,10 @@
             "answer": "oficina / despacho",
             "concept": "c:trabajo-y-profesiones.oficina-despacho",
             "options": [
-              "empleo / trabajo",
               "oficina / despacho",
+              "empleado/a",
               "trabajo / labor",
-              "oficina"
+              "negocio / profesión"
             ],
             "prompt": "oficina / despacho"
           },
@@ -1160,12 +1204,56 @@
             "answer": "dueño / propietario",
             "concept": "c:trabajo-y-profesiones.dueno-propietario",
             "options": [
-              "profesión / oficio",
-              "oficina",
               "dueño / propietario",
-              "empleado/a"
+              "colega",
+              "empleo / trabajo",
+              "empresa / compañía"
             ],
             "prompt": "dueño / propietario"
+          },
+          {
+            "answer": "jefe/a",
+            "concept": "c:trabajo-y-profesiones.jefe-a",
+            "options": [
+              "jefe/a",
+              "equipo",
+              "profesión / oficio",
+              "oficina"
+            ],
+            "prompt": "jefe/a"
+          },
+          {
+            "answer": "empleado/a",
+            "concept": "c:trabajo-y-profesiones.empleado-a",
+            "options": [
+              "empleado/a",
+              "trabajo / labor",
+              "negocio / profesión",
+              "oficina / despacho"
+            ],
+            "prompt": "empleado/a"
+          },
+          {
+            "answer": "colega",
+            "concept": "c:trabajo-y-profesiones.colega",
+            "options": [
+              "colega",
+              "empleo / trabajo",
+              "empresa / compañía",
+              "dueño / propietario"
+            ],
+            "prompt": "colega"
+          },
+          {
+            "answer": "equipo",
+            "concept": "c:trabajo-y-profesiones.equipo",
+            "options": [
+              "equipo",
+              "profesión / oficio",
+              "oficina",
+              "jefe/a"
+            ],
+            "prompt": "equipo"
           }
         ],
         "title": {
@@ -1205,7 +1293,7 @@
         "rows": [
           [
             "trabajo / labor",
-            "work /"
+            "work"
           ],
           [
             "empleo / trabajo",
@@ -1217,7 +1305,7 @@
           ],
           [
             "negocio / profesión",
-            "business / profession"
+            "business / occupation"
           ],
           [
             "empresa / compañía",
@@ -1229,7 +1317,7 @@
           ],
           [
             "oficina / despacho",
-            "office /"
+            "office / study"
           ],
           [
             "dueño / propietario",
@@ -1237,7 +1325,7 @@
           ],
           [
             "jefe/a",
-            "Chief"
+            "boss"
           ],
           [
             "empleado/a",
@@ -1245,11 +1333,11 @@
           ],
           [
             "colega",
-            "- I'm sorry, buddy."
+            "colleague"
           ],
           [
             "equipo",
-            "equipment"
+            "team"
           ]
         ],
         "title": "es · en",
@@ -1280,7 +1368,7 @@
     "dialogue": [
       {
         "concept": "c:verbos-comunes.ser-estar-haber",
-        "en": "be / are",
+        "en": "be",
         "es": "ser / estar / haber",
         "speaker": "A"
       },
@@ -1298,7 +1386,7 @@
       },
       {
         "concept": "c:verbos-comunes.venir",
-        "en": "Come",
+        "en": "come",
         "es": "venir",
         "speaker": "B"
       },
@@ -1340,13 +1428,13 @@
       },
       {
         "concept": "c:verbos-comunes.entender-comprender",
-        "en": "understand / comprehend",
+        "en": "understand",
         "es": "entender / comprender",
         "speaker": "A"
       },
       {
         "concept": "c:verbos-comunes.saber-conocer",
-        "en": "know / understand",
+        "en": "know",
         "es": "saber / conocer",
         "speaker": "B"
       }
@@ -1359,9 +1447,9 @@
             "concept": "c:verbos-comunes.ser-estar-haber",
             "options": [
               "ser / estar / haber",
-              "ver / mirar",
               "venir",
-              "preguntar"
+              "hablar / decir",
+              "contar / explicar"
             ],
             "prompt": "ser / estar / haber"
           },
@@ -1369,10 +1457,10 @@
             "answer": "hacer",
             "concept": "c:verbos-comunes.hacer",
             "options": [
-              "ver / mirar",
               "hacer",
-              "contar / explicar",
-              "decir"
+              "ver / mirar",
+              "decir",
+              "entender / comprender"
             ],
             "prompt": "hacer"
           },
@@ -1381,9 +1469,9 @@
             "concept": "c:verbos-comunes.ir",
             "options": [
               "ir",
-              "ser / estar / haber",
-              "entender / comprender",
-              "venir"
+              "oír / escuchar",
+              "preguntar",
+              "saber / conocer"
             ],
             "prompt": "ir"
           },
@@ -1391,10 +1479,10 @@
             "answer": "venir",
             "concept": "c:verbos-comunes.venir",
             "options": [
-              "decir",
               "venir",
-              "entender / comprender",
-              "ver / mirar"
+              "hablar / decir",
+              "contar / explicar",
+              "ser / estar / haber"
             ],
             "prompt": "venir"
           },
@@ -1403,9 +1491,9 @@
             "concept": "c:verbos-comunes.ver-mirar",
             "options": [
               "ver / mirar",
-              "hablar / decir",
-              "saber / conocer",
-              "ir"
+              "decir",
+              "entender / comprender",
+              "hacer"
             ],
             "prompt": "ver / mirar"
           },
@@ -1415,8 +1503,8 @@
             "options": [
               "oír / escuchar",
               "preguntar",
-              "contar / explicar",
-              "entender / comprender"
+              "saber / conocer",
+              "ir"
             ],
             "prompt": "oír / escuchar"
           },
@@ -1424,10 +1512,10 @@
             "answer": "hablar / decir",
             "concept": "c:verbos-comunes.hablar-decir",
             "options": [
-              "entender / comprender",
               "hablar / decir",
+              "contar / explicar",
               "ser / estar / haber",
-              "saber / conocer"
+              "venir"
             ],
             "prompt": "hablar / decir"
           },
@@ -1435,12 +1523,56 @@
             "answer": "decir",
             "concept": "c:verbos-comunes.decir",
             "options": [
+              "decir",
+              "entender / comprender",
+              "hacer",
+              "ver / mirar"
+            ],
+            "prompt": "decir"
+          },
+          {
+            "answer": "preguntar",
+            "concept": "c:verbos-comunes.preguntar",
+            "options": [
+              "preguntar",
+              "saber / conocer",
               "ir",
+              "oír / escuchar"
+            ],
+            "prompt": "preguntar"
+          },
+          {
+            "answer": "contar / explicar",
+            "concept": "c:verbos-comunes.contar-explicar",
+            "options": [
+              "contar / explicar",
+              "ser / estar / haber",
+              "venir",
+              "hablar / decir"
+            ],
+            "prompt": "contar / explicar"
+          },
+          {
+            "answer": "entender / comprender",
+            "concept": "c:verbos-comunes.entender-comprender",
+            "options": [
+              "entender / comprender",
               "hacer",
               "ver / mirar",
               "decir"
             ],
-            "prompt": "decir"
+            "prompt": "entender / comprender"
+          },
+          {
+            "answer": "saber / conocer",
+            "concept": "c:verbos-comunes.saber-conocer",
+            "options": [
+              "saber / conocer",
+              "ir",
+              "oír / escuchar",
+              "preguntar"
+            ],
+            "prompt": "saber / conocer"
           }
         ],
         "title": {
@@ -1480,7 +1612,7 @@
         "rows": [
           [
             "ser / estar / haber",
-            "be / are"
+            "be"
           ],
           [
             "hacer",
@@ -1492,7 +1624,7 @@
           ],
           [
             "venir",
-            "Come"
+            "come"
           ],
           [
             "ver / mirar",
@@ -1520,11 +1652,11 @@
           ],
           [
             "entender / comprender",
-            "understand / comprehend"
+            "understand"
           ],
           [
             "saber / conocer",
-            "know / understand"
+            "know"
           ]
         ],
         "title": "es · en",
@@ -1555,7 +1687,7 @@
     "dialogue": [
       {
         "concept": "c:adjetivos.bueno",
-        "en": "Good.",
+        "en": "good",
         "es": "bueno",
         "speaker": "A"
       },
@@ -1579,7 +1711,7 @@
       },
       {
         "concept": "c:adjetivos.largo-alto",
-        "en": "long / high",
+        "en": "long / tall",
         "es": "largo / alto",
         "speaker": "A"
       },
@@ -1633,10 +1765,10 @@
             "answer": "bueno",
             "concept": "c:adjetivos.bueno",
             "options": [
-              "joven",
+              "bueno",
+              "pequeño",
               "nuevo",
-              "bajo / corto",
-              "bueno"
+              "viejo (persona)"
             ],
             "prompt": "bueno"
           },
@@ -1644,10 +1776,10 @@
             "answer": "malo",
             "concept": "c:adjetivos.malo",
             "options": [
-              "pequeño",
-              "bajo / corto",
               "malo",
-              "nuevo"
+              "largo / alto",
+              "viejo / antiguo",
+              "hermoso / bonito"
             ],
             "prompt": "malo"
           },
@@ -1655,10 +1787,10 @@
             "answer": "grande",
             "concept": "c:adjetivos.grande",
             "options": [
-              "largo / alto",
-              "bueno",
-              "malo",
-              "grande"
+              "grande",
+              "bajo / corto",
+              "joven",
+              "feo"
             ],
             "prompt": "grande"
           },
@@ -1666,10 +1798,10 @@
             "answer": "pequeño",
             "concept": "c:adjetivos.pequeno",
             "options": [
-              "malo",
               "pequeño",
               "nuevo",
-              "viejo (persona)"
+              "viejo (persona)",
+              "bueno"
             ],
             "prompt": "pequeño"
           },
@@ -1678,9 +1810,9 @@
             "concept": "c:adjetivos.largo-alto",
             "options": [
               "largo / alto",
-              "bueno",
-              "joven",
-              "hermoso / bonito"
+              "viejo / antiguo",
+              "hermoso / bonito",
+              "malo"
             ],
             "prompt": "largo / alto"
           },
@@ -1688,10 +1820,10 @@
             "answer": "bajo / corto",
             "concept": "c:adjetivos.bajo-corto",
             "options": [
-              "grande",
-              "largo / alto",
               "bajo / corto",
-              "viejo / antiguo"
+              "joven",
+              "feo",
+              "grande"
             ],
             "prompt": "bajo / corto"
           },
@@ -1699,10 +1831,10 @@
             "answer": "nuevo",
             "concept": "c:adjetivos.nuevo",
             "options": [
-              "viejo (persona)",
               "nuevo",
-              "feo",
-              "bajo / corto"
+              "viejo (persona)",
+              "bueno",
+              "pequeño"
             ],
             "prompt": "nuevo"
           },
@@ -1710,12 +1842,56 @@
             "answer": "viejo / antiguo",
             "concept": "c:adjetivos.viejo-antiguo",
             "options": [
-              "malo",
-              "joven",
               "viejo / antiguo",
-              "hermoso / bonito"
+              "hermoso / bonito",
+              "malo",
+              "largo / alto"
             ],
             "prompt": "viejo / antiguo"
+          },
+          {
+            "answer": "joven",
+            "concept": "c:adjetivos.joven",
+            "options": [
+              "joven",
+              "feo",
+              "grande",
+              "bajo / corto"
+            ],
+            "prompt": "joven"
+          },
+          {
+            "answer": "viejo (persona)",
+            "concept": "c:adjetivos.viejo-persona",
+            "options": [
+              "viejo (persona)",
+              "bueno",
+              "pequeño",
+              "nuevo"
+            ],
+            "prompt": "viejo (persona)"
+          },
+          {
+            "answer": "hermoso / bonito",
+            "concept": "c:adjetivos.hermoso-bonito",
+            "options": [
+              "hermoso / bonito",
+              "malo",
+              "largo / alto",
+              "viejo / antiguo"
+            ],
+            "prompt": "hermoso / bonito"
+          },
+          {
+            "answer": "feo",
+            "concept": "c:adjetivos.feo",
+            "options": [
+              "feo",
+              "grande",
+              "bajo / corto",
+              "joven"
+            ],
+            "prompt": "feo"
           }
         ],
         "title": {
@@ -1755,7 +1931,7 @@
         "rows": [
           [
             "bueno",
-            "Good."
+            "good"
           ],
           [
             "malo",
@@ -1771,7 +1947,7 @@
           ],
           [
             "largo / alto",
-            "long / high"
+            "long / tall"
           ],
           [
             "bajo / corto",
@@ -1830,7 +2006,7 @@
     "dialogue": [
       {
         "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-        "en": "shopping / going for purchases",
+        "en": "shopping",
         "es": "compras / ir de compras",
         "speaker": "A"
       },
@@ -1860,7 +2036,7 @@
       },
       {
         "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-        "en": "seller / tenderer",
+        "en": "seller / shop assistant",
         "es": "vendedor / tendero",
         "speaker": "B"
       },
@@ -1890,7 +2066,7 @@
       },
       {
         "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-        "en": "cash / money in the form of",
+        "en": "cash",
         "es": "efectivo / dinero en efectivo",
         "speaker": "A"
       },
@@ -1908,10 +2084,10 @@
             "answer": "compras / ir de compras",
             "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
             "options": [
+              "compras / ir de compras",
               "supermercado",
               "cliente / comprador",
-              "compras / ir de compras",
-              "centro comercial"
+              "rupia india (INR)"
             ],
             "prompt": "compras / ir de compras"
           },
@@ -1919,9 +2095,9 @@
             "answer": "tienda",
             "concept": "c:viajes-compras-y-servicios.tienda",
             "options": [
-              "vendedor / tendero",
               "tienda",
-              "tarjeta",
+              "centro comercial",
+              "precio",
               "efectivo / dinero en efectivo"
             ],
             "prompt": "tienda"
@@ -1930,9 +2106,9 @@
             "answer": "mercado",
             "concept": "c:viajes-compras-y-servicios.mercado",
             "options": [
-              "rupia india (INR)",
-              "tienda",
               "mercado",
+              "vendedor / tendero",
+              "dinero",
               "tarjeta"
             ],
             "prompt": "mercado"
@@ -1941,10 +2117,10 @@
             "answer": "supermercado",
             "concept": "c:viajes-compras-y-servicios.supermercado",
             "options": [
+              "supermercado",
+              "cliente / comprador",
               "rupia india (INR)",
-              "precio",
-              "tienda",
-              "supermercado"
+              "compras / ir de compras"
             ],
             "prompt": "supermercado"
           },
@@ -1952,10 +2128,10 @@
             "answer": "centro comercial",
             "concept": "c:viajes-compras-y-servicios.centro-comercial",
             "options": [
-              "supermercado",
-              "vendedor / tendero",
               "centro comercial",
-              "mercado"
+              "precio",
+              "efectivo / dinero en efectivo",
+              "tienda"
             ],
             "prompt": "centro comercial"
           },
@@ -1963,10 +2139,10 @@
             "answer": "vendedor / tendero",
             "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
             "options": [
-              "compras / ir de compras",
-              "rupia india (INR)",
               "vendedor / tendero",
-              "supermercado"
+              "dinero",
+              "tarjeta",
+              "mercado"
             ],
             "prompt": "vendedor / tendero"
           },
@@ -1974,10 +2150,10 @@
             "answer": "cliente / comprador",
             "concept": "c:viajes-compras-y-servicios.cliente-comprador",
             "options": [
+              "cliente / comprador",
+              "rupia india (INR)",
               "compras / ir de compras",
-              "precio",
-              "efectivo / dinero en efectivo",
-              "cliente / comprador"
+              "supermercado"
             ],
             "prompt": "cliente / comprador"
           },
@@ -1985,12 +2161,56 @@
             "answer": "precio",
             "concept": "c:viajes-compras-y-servicios.precio",
             "options": [
-              "dinero",
+              "precio",
               "efectivo / dinero en efectivo",
-              "compras / ir de compras",
-              "precio"
+              "tienda",
+              "centro comercial"
             ],
             "prompt": "precio"
+          },
+          {
+            "answer": "dinero",
+            "concept": "c:viajes-compras-y-servicios.dinero",
+            "options": [
+              "dinero",
+              "tarjeta",
+              "mercado",
+              "vendedor / tendero"
+            ],
+            "prompt": "dinero"
+          },
+          {
+            "answer": "rupia india (INR)",
+            "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+            "options": [
+              "rupia india (INR)",
+              "compras / ir de compras",
+              "supermercado",
+              "cliente / comprador"
+            ],
+            "prompt": "rupia india (INR)"
+          },
+          {
+            "answer": "efectivo / dinero en efectivo",
+            "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+            "options": [
+              "efectivo / dinero en efectivo",
+              "tienda",
+              "centro comercial",
+              "precio"
+            ],
+            "prompt": "efectivo / dinero en efectivo"
+          },
+          {
+            "answer": "tarjeta",
+            "concept": "c:viajes-compras-y-servicios.tarjeta",
+            "options": [
+              "tarjeta",
+              "mercado",
+              "vendedor / tendero",
+              "dinero"
+            ],
+            "prompt": "tarjeta"
           }
         ],
         "title": {
@@ -2030,7 +2250,7 @@
         "rows": [
           [
             "compras / ir de compras",
-            "shopping / going for purchases"
+            "shopping"
           ],
           [
             "tienda",
@@ -2050,7 +2270,7 @@
           ],
           [
             "vendedor / tendero",
-            "seller / tenderer"
+            "seller / shop assistant"
           ],
           [
             "cliente / comprador",
@@ -2070,7 +2290,7 @@
           ],
           [
             "efectivo / dinero en efectivo",
-            "cash / money in the form of"
+            "cash"
           ],
           [
             "tarjeta",
