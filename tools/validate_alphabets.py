@@ -1,4 +1,4 @@
-"""Validación de catálogos de escritura y dirección."""
+"""Validación de catálogos de escritura, lecturas y dirección."""
 from __future__ import annotations
 
 import sys
@@ -10,6 +10,8 @@ from .translit import SCRIPT_BY_LANG
 REQUIRED = ("lang", "script", "direction", "title", "sections")
 DIRECTIONS = ("ltr", "rtl")
 DIRECTION_BY_LANG = {"ur": "rtl"}
+READING_KEYS = {"translit", "reading", "romaji", "pinyin", "ipa"}
+NON_LATIN_LANGS = {"ja", "zh", "hi", "ur"}
 
 
 def validate_alphabet(obj: dict, name: str = "") -> list[str]:
@@ -36,32 +38,82 @@ def validate_alphabet(obj: dict, name: str = "") -> list[str]:
             f"esperado '{expected_direction}', recibido '{obj['direction']}'"
         )
 
-    if not (obj.get("title") or {}).get("es"):
-        errors.append(f"{tag}: title sin 'es'")
+    title = obj.get("title")
+    if not isinstance(title, (str, dict)) or not title:
+        errors.append(f"{tag}: title debe ser texto o mapa localizado")
+    elif isinstance(title, dict) and not any(
+        isinstance(value, str) and value.strip() for value in title.values()
+    ):
+        errors.append(f"{tag}: title sin traducciones")
 
-    for section_index, section in enumerate(obj.get("sections") or []):
-        if not section.get("items"):
+    sections = obj.get("sections") or []
+    if not isinstance(sections, list) or not sections:
+        errors.append(f"{tag}: sections debe contener al menos una sección")
+        sections = []
+
+    section_orders = []
+    for section_index, section in enumerate(sections):
+        if not isinstance(section, dict):
+            errors.append(f"{tag}: sección[{section_index}] no es un objeto")
+            continue
+        if not section.get("title"):
+            errors.append(f"{tag}: sección[{section_index}] sin título")
+        if "order" in section:
+            order = section["order"]
+            if not isinstance(order, int) or order < 0:
+                errors.append(f"{tag}: sección[{section_index}] order debe ser entero >= 0")
+            else:
+                section_orders.append(order)
+
+        items = section.get("items") or []
+        if not items:
             errors.append(f"{tag}: sección[{section_index}] sin items")
             continue
-        keys = [column.get("key") for column in (section.get("columns") or [])]
+        columns = section.get("columns") or []
+        keys = [column.get("key") for column in columns if isinstance(column, dict)]
         if not keys:
             errors.append(f"{tag}: sección[{section_index}] sin columnas")
+
+        reading_keys = [key for key in keys if key in READING_KEYS]
+        if lang in NON_LATIN_LANGS and not reading_keys:
+            errors.append(
+                f"{tag}: sección[{section_index}] sin columna de lectura/romanización"
+            )
+
         seen = set()
-        for item_index, item in enumerate(section["items"]):
-            if not item.get("char"):
+        for item_index, item in enumerate(items):
+            if not isinstance(item, dict):
+                errors.append(
+                    f"{tag}: sección[{section_index}] item[{item_index}] no es un objeto"
+                )
+                continue
+            glyph = item.get("char")
+            if not isinstance(glyph, str) or not glyph.strip():
                 errors.append(
                     f"{tag}: sección[{section_index}] item[{item_index}] sin 'char'"
                 )
-            if item.get("char") in seen:
+            elif glyph in seen:
                 errors.append(
-                    f"{tag}: sección[{section_index}] char duplicado '{item['char']}'"
+                    f"{tag}: sección[{section_index}] char duplicado '{glyph}'"
                 )
-            seen.add(item.get("char"))
+            seen.add(glyph)
             for key in keys:
                 if key not in item:
                     errors.append(
                         f"{tag}: sección[{section_index}] item[{item_index}] sin '{key}'"
                     )
+            for key in reading_keys:
+                value = item.get(key)
+                if not isinstance(value, str) or not value.strip():
+                    errors.append(
+                        f"{tag}: sección[{section_index}] item[{item_index}] sin lectura '{key}'"
+                    )
+
+    if section_orders and (
+        len(section_orders) != len(set(section_orders))
+        or section_orders != sorted(section_orders)
+    ):
+        errors.append(f"{tag}: section order debe ser único y ascendente")
     return errors
 
 
