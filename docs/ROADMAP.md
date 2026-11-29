@@ -1,7 +1,7 @@
 # NAIRA LINGUA — Roadmap de producto y calidad
 
 **Estado:** ejecución activa, no listo para producción  
-**Rama de integración:** `docs/naira-lingua-2-implementation-plan` → `main`  
+**Rama de integración:** lotes independientes → `main` mediante PR y merge commit  
 **Cobertura curricular:** 240 lecciones × 12 idiomas  
 **Principio editorial:** contenido estático versionado; nunca traducir ni generar lecciones en tiempo de ejecución.
 
@@ -15,9 +15,9 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 - Práctica de alfabetos con tarjetas guiadas, reconocimiento y escritura.
 - Validadores de corpus, alfabetos y lecciones; auditoría de cobertura de 240 lecciones.
 - Niveles CEFR asignados como estimaciones provisionales: requieren revisión editorial.
-- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 4 de 240 lecciones para los 12 idiomas.
-- Se han detectado cinco fallos en la suite JavaScript del último CI conocido. Se han aplicado correcciones; la nueva ejecución debe confirmar el resultado.
-- No hay PR abierto en el momento de redactar este documento. No se debe integrar hasta validar CI y revisar la divergencia con `main`.
+- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 5 de 240 lecciones para los 12 idiomas (60 archivos de idioma-lección; lotes 01–05).
+- El lote 05 detectó corrupción semántica grave preexistente en U5-L1 (por ejemplo, `ceja` → `Beef`/`牛肉`); la lección no se considera lingüísticamente completa. Véase `reports/lessons/localization-batch-05.md`.
+- La localización asistida por IA permanece en `needs_review`; no equivale a validación nativa ni habilita release.
 
 ## Roadmap por fases
 
@@ -35,7 +35,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 ### Fase 1 — Localización estática de las 240 lecciones
 **Prioridad:** P0 · **Salida:** metadatos completos y contenido pedagógico localizado.
 
-- [ ] Completar `title`, `objectives` y `explanation` para las 236 lecciones restantes en los 12 idiomas.
+- [ ] Completar `title`, `objectives` y `explanation` para las 235 lecciones restantes en los 12 idiomas.
 - [ ] Localizar también diálogos, tablas, instrucciones, feedback y opciones de ejercicios.
 - [ ] Comprobar que no queden claves ausentes ni textos de idioma equivocado.
 - [ ] Registrar cada lote, idiomas cubiertos, archivos y estado editorial.
