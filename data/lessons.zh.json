@@ -7262,98 +7262,98 @@
     "dialogue": [
       {
         "concept": "c:tiempo-y-calendario.tiempo-hora",
-        "en": "time / hour",
+        "en": "time",
         "es": "tiempo / hora",
         "speaker": "A",
-        "translit": "shí jiān / xiǎo shí",
-        "zh": "时间/小时"
+        "translit": "shíjiān",
+        "zh": "时间"
       },
       {
         "concept": "c:tiempo-y-calendario.reloj-hora",
         "en": "clock / time",
         "es": "reloj / hora",
         "speaker": "B",
-        "translit": "shí zhōng / shí jiān",
-        "zh": "时钟/时间"
+        "translit": "zhōng / shízhōng",
+        "zh": "钟 / 时钟"
       },
       {
         "concept": "c:tiempo-y-calendario.minuto",
         "en": "minute",
         "es": "minuto",
         "speaker": "A",
-        "translit": "fēn zhōng",
+        "translit": "fēnzhōng",
         "zh": "分钟"
       },
       {
         "concept": "c:tiempo-y-calendario.segundo-tiempo",
-        "en": "second (time)",
-        "es": "segundo (tiempo)",
+        "en": "second (unit of time)",
+        "es": "segundo (unidad de tiempo)",
         "speaker": "B",
-        "translit": "dì èr cì ( shí jiān )",
-        "zh": "第二次(时间)"
+        "translit": "miǎo",
+        "zh": "秒"
       },
       {
         "concept": "c:tiempo-y-calendario.hora-duracion",
-        "en": "time (duration)",
+        "en": "hour (duration)",
         "es": "hora (duración)",
         "speaker": "A",
-        "translit": "shí jiān (  qī xiàn )",
-        "zh": "时间( 期限)"
+        "translit": "xiǎoshí / shícháng",
+        "zh": "小时"
       },
       {
         "concept": "c:tiempo-y-calendario.manana-temprano",
         "en": "morning",
-        "es": "mañana (temprano)",
+        "es": "mañana (por la mañana)",
         "speaker": "B",
-        "translit": "zǎo shàng",
-        "zh": "早上"
+        "translit": "zǎochén",
+        "zh": "早晨"
       },
       {
         "concept": "c:tiempo-y-calendario.mediodia-tarde",
         "en": "noon / afternoon",
         "es": "mediodía / tarde",
         "speaker": "A",
-        "translit": "zhōng wǔ / xià wǔ",
-        "zh": "中午/下午"
+        "translit": "zhōngwǔ / xiàwǔ",
+        "zh": "中午 / 下午"
       },
       {
         "concept": "c:tiempo-y-calendario.tarde-atardecer",
-        "en": "late / evening",
-        "es": "tarde / atardecer",
+        "en": "evening",
+        "es": "atardecer / noche",
         "speaker": "B",
-        "translit": "wǎn / wǎn shàng (  wǎn shàng )",
-        "zh": "晚/晚上( 晚上)"
+        "translit": "bàngwǎn",
+        "zh": "傍晚"
       },
       {
         "concept": "c:tiempo-y-calendario.noche",
         "en": "night",
         "es": "noche",
         "speaker": "A",
-        "translit": "wǎn shàng (  wǎn shàng )",
-        "zh": "晚上( 晚上)"
+        "translit": "yèwǎn",
+        "zh": "夜晚"
       },
       {
         "concept": "c:tiempo-y-calendario.medianoche",
         "en": "midnight",
         "es": "medianoche",
         "speaker": "B",
-        "translit": "wǔ yè shí fēn",
-        "zh": "午夜时分"
+        "translit": "wǔyè",
+        "zh": "午夜"
       },
       {
         "concept": "c:tiempo-y-calendario.dia",
         "en": "day",
         "es": "día",
         "speaker": "A",
-        "translit": "rì shù",
-        "zh": "日数"
+        "translit": "yìtiān",
+        "zh": "一天"
       },
       {
         "concept": "c:tiempo-y-calendario.hoy",
-        "en": "Today",
+        "en": "today",
         "es": "hoy",
         "speaker": "B",
-        "translit": "jīn tiān",
+        "translit": "jīntiān",
         "zh": "今天"
       }
     ],
@@ -7361,160 +7361,252 @@
       {
         "items": [
           {
-            "answer": "时间/小时",
-            "answerTranslit": "shí jiān / xiǎo shí",
+            "answer": "时间",
+            "answerTranslit": "shíjiān",
             "concept": "c:tiempo-y-calendario.tiempo-hora",
             "optionTranslit": {
-              "今天": "jīn tiān",
-              "分钟": "fēn zhōng",
-              "早上": "zǎo shàng",
-              "时间/小时": "shí jiān / xiǎo shí"
+              "中午 / 下午": "zhōngwǔ / xiàwǔ",
+              "午夜": "wǔyè",
+              "时间": "shíjiān",
+              "秒": "miǎo"
             },
             "options": [
-              "早上",
-              "今天",
-              "时间/小时",
-              "分钟"
+              "时间",
+              "秒",
+              "中午 / 下午",
+              "午夜"
             ],
             "prompt": "tiempo / hora"
           },
           {
-            "answer": "时钟/时间",
-            "answerTranslit": "shí zhōng / shí jiān",
+            "answer": "钟 / 时钟",
+            "answerTranslit": "zhōng / shízhōng",
             "concept": "c:tiempo-y-calendario.reloj-hora",
             "optionTranslit": {
-              "中午/下午": "zhōng wǔ / xià wǔ",
-              "午夜时分": "wǔ yè shí fēn",
-              "时钟/时间": "shí zhōng / shí jiān",
-              "晚上( 晚上)": "wǎn shàng (  wǎn shàng )"
+              "一天": "yìtiān",
+              "傍晚": "bàngwǎn",
+              "小时 / 时长": "xiǎoshí / shícháng",
+              "钟 / 时钟": "zhōng / shízhōng"
             },
             "options": [
-              "时钟/时间",
-              "中午/下午",
-              "晚上( 晚上)",
-              "午夜时分"
+              "钟 / 时钟",
+              "小时 / 时长",
+              "傍晚",
+              "一天"
             ],
             "prompt": "reloj / hora"
           },
           {
             "answer": "分钟",
-            "answerTranslit": "fēn zhōng",
+            "answerTranslit": "fēnzhōng",
             "concept": "c:tiempo-y-calendario.minuto",
             "optionTranslit": {
-              "中午/下午": "zhōng wǔ / xià wǔ",
-              "分钟": "fēn zhōng",
-              "日数": "rì shù",
-              "第二次(时间)": "dì èr cì ( shí jiān )"
+              "今天": "jīntiān",
+              "分钟": "fēnzhōng",
+              "夜晚": "yèwǎn",
+              "早晨": "zǎochén"
             },
             "options": [
-              "中午/下午",
-              "第二次(时间)",
               "分钟",
-              "日数"
+              "早晨",
+              "夜晚",
+              "今天"
             ],
             "prompt": "minuto"
           },
           {
-            "answer": "第二次(时间)",
-            "answerTranslit": "dì èr cì ( shí jiān )",
+            "answer": "秒",
+            "answerTranslit": "miǎo",
             "concept": "c:tiempo-y-calendario.segundo-tiempo",
             "optionTranslit": {
-              "午夜时分": "wǔ yè shí fēn",
-              "日数": "rì shù",
-              "晚上( 晚上)": "wǎn shàng (  wǎn shàng )",
-              "第二次(时间)": "dì èr cì ( shí jiān )"
+              "中午 / 下午": "zhōngwǔ / xiàwǔ",
+              "午夜": "wǔyè",
+              "时间": "shíjiān",
+              "秒": "miǎo"
             },
             "options": [
-              "第二次(时间)",
-              "晚上( 晚上)",
-              "午夜时分",
-              "日数"
+              "秒",
+              "中午 / 下午",
+              "午夜",
+              "时间"
             ],
-            "prompt": "segundo (tiempo)"
+            "prompt": "segundo (unidad de tiempo)"
           },
           {
-            "answer": "时间( 期限)",
-            "answerTranslit": "shí jiān (  qī xiàn )",
+            "answer": "小时",
+            "answerTranslit": "xiǎoshí",
             "concept": "c:tiempo-y-calendario.hora-duracion",
             "optionTranslit": {
-              "分钟": "fēn zhōng",
-              "时钟/时间": "shí zhōng / shí jiān",
-              "时间( 期限)": "shí jiān (  qī xiàn )",
-              "第二次(时间)": "dì èr cì ( shí jiān )"
+              "一天": "yìtiān",
+              "傍晚": "bàngwǎn",
+              "小时": "xiǎoshí",
+              "钟 / 时钟": "zhōng / shízhōng"
             },
             "options": [
-              "第二次(时间)",
-              "时钟/时间",
-              "时间( 期限)",
-              "分钟"
+              "小时",
+              "傍晚",
+              "一天",
+              "钟 / 时钟"
             ],
             "prompt": "hora (duración)"
           },
           {
-            "answer": "早上",
-            "answerTranslit": "zǎo shàng",
+            "answer": "早晨",
+            "answerTranslit": "zǎochén",
             "concept": "c:tiempo-y-calendario.manana-temprano",
             "optionTranslit": {
-              "中午/下午": "zhōng wǔ / xià wǔ",
-              "日数": "rì shù",
-              "早上": "zǎo shàng",
-              "时间/小时": "shí jiān / xiǎo shí"
+              "今天": "jīntiān",
+              "分钟": "fēnzhōng",
+              "夜晚": "yèwǎn",
+              "早晨": "zǎochén"
             },
             "options": [
-              "早上",
-              "日数",
-              "时间/小时",
-              "中午/下午"
+              "早晨",
+              "夜晚",
+              "今天",
+              "分钟"
             ],
-            "prompt": "mañana (temprano)"
+            "prompt": "mañana (por la mañana)"
           },
           {
-            "answer": "中午/下午",
-            "answerTranslit": "zhōng wǔ / xià wǔ",
+            "answer": "中午 / 下午",
+            "answerTranslit": "zhōngwǔ / xiàwǔ",
             "concept": "c:tiempo-y-calendario.mediodia-tarde",
             "optionTranslit": {
-              "中午/下午": "zhōng wǔ / xià wǔ",
-              "今天": "jīn tiān",
-              "分钟": "fēn zhōng",
-              "时间/小时": "shí jiān / xiǎo shí"
+              "中午 / 下午": "zhōngwǔ / xiàwǔ",
+              "午夜": "wǔyè",
+              "时间": "shíjiān",
+              "秒": "miǎo"
             },
             "options": [
-              "时间/小时",
-              "分钟",
-              "中午/下午",
-              "今天"
+              "中午 / 下午",
+              "午夜",
+              "时间",
+              "秒"
             ],
             "prompt": "mediodía / tarde"
           },
           {
-            "answer": "晚/晚上( 晚上)",
-            "answerTranslit": "wǎn / wǎn shàng (  wǎn shàng )",
+            "answer": "傍晚",
+            "answerTranslit": "bàngwǎn",
             "concept": "c:tiempo-y-calendario.tarde-atardecer",
             "optionTranslit": {
-              "中午/下午": "zhōng wǔ / xià wǔ",
-              "分钟": "fēn zhōng",
-              "时钟/时间": "shí zhōng / shí jiān",
-              "晚/晚上( 晚上)": "wǎn / wǎn shàng (  wǎn shàng )"
+              "一天": "yìtiān",
+              "傍晚": "bàngwǎn",
+              "小时 / 时长": "xiǎoshí / shícháng",
+              "钟 / 时钟": "zhōng / shízhōng"
             },
             "options": [
-              "时钟/时间",
-              "中午/下午",
-              "晚/晚上( 晚上)",
-              "分钟"
+              "傍晚",
+              "一天",
+              "钟 / 时钟",
+              "小时 / 时长"
             ],
-            "prompt": "tarde / atardecer"
+            "prompt": "atardecer / noche"
+          },
+          {
+            "answer": "夜晚",
+            "answerTranslit": "yèwǎn",
+            "concept": "c:tiempo-y-calendario.noche",
+            "optionTranslit": {
+              "今天": "jīntiān",
+              "分钟": "fēnzhōng",
+              "夜晚": "yèwǎn",
+              "早晨": "zǎochén"
+            },
+            "options": [
+              "夜晚",
+              "今天",
+              "分钟",
+              "早晨"
+            ],
+            "prompt": "noche"
+          },
+          {
+            "answer": "午夜",
+            "answerTranslit": "wǔyè",
+            "concept": "c:tiempo-y-calendario.medianoche",
+            "optionTranslit": {
+              "中午 / 下午": "zhōngwǔ / xiàwǔ",
+              "午夜": "wǔyè",
+              "时间": "shíjiān",
+              "秒": "miǎo"
+            },
+            "options": [
+              "午夜",
+              "时间",
+              "秒",
+              "中午 / 下午"
+            ],
+            "prompt": "medianoche"
+          },
+          {
+            "answer": "一天",
+            "answerTranslit": "yìtiān",
+            "concept": "c:tiempo-y-calendario.dia",
+            "optionTranslit": {
+              "一天": "yìtiān",
+              "傍晚": "bàngwǎn",
+              "小时 / 时长": "xiǎoshí / shícháng",
+              "钟 / 时钟": "zhōng / shízhōng"
+            },
+            "options": [
+              "一天",
+              "钟 / 时钟",
+              "小时 / 时长",
+              "傍晚"
+            ],
+            "prompt": "día"
+          },
+          {
+            "answer": "今天",
+            "answerTranslit": "jīntiān",
+            "concept": "c:tiempo-y-calendario.hoy",
+            "optionTranslit": {
+              "今天": "jīntiān",
+              "分钟": "fēnzhōng",
+              "夜晚": "yèwǎn",
+              "早晨": "zǎochén"
+            },
+            "options": [
+              "今天",
+              "分钟",
+              "早晨",
+              "夜晚"
+            ],
+            "prompt": "hoy"
           }
         ],
         "title": {
-          "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "de": "Wähle die richtige Übersetzung",
+          "en": "Choose the correct translation",
+          "es": "Elige la traducción correcta",
+          "fr": "Choisis la bonne traduction",
+          "gl": "Escolle a tradución correcta",
+          "hi": "सही अनुवाद चुनें",
+          "it": "Scegli la traduzione corretta",
+          "ja": "正しい訳を選びましょう",
+          "pt": "Escolha a tradução correta",
+          "sw": "Chagua tafsiri sahihi",
+          "ur": "درست ترجمہ منتخب کریں",
+          "zh": "选择正确的译文"
         },
         "type": "choice"
       }
     ],
     "explanation": {
-      "en": "Words to place actions in time: days, months and seasons.",
-      "es": "Palabras para situar acciones en el tiempo: días, meses y estaciones."
+      "de": "Lerne Wörter für Zeit, Uhr, Zeiteinheiten und Tageszeiten.",
+      "en": "Learn vocabulary for time, clocks, units of time and parts of the day.",
+      "es": "Aprende vocabulario para hablar del tiempo, el reloj, las unidades de duración y los distintos momentos del día.",
+      "fr": "Apprends le vocabulaire de l’heure, de l’horloge, des unités de temps et des moments de la journée.",
+      "gl": "Aprende vocabulario para falar do tempo, do reloxo, das unidades de duración e dos distintos momentos do día.",
+      "hi": "समय, घड़ी, समय की इकाइयों और दिन के अलग-अलग पहरों से जुड़े शब्द सीखें।",
+      "it": "Impara il vocabolario per parlare del tempo, dell’orologio, delle unità di durata e dei diversi momenti della giornata.",
+      "ja": "時間、時計、時間の単位、一日のさまざまな時間帯を表す語彙を学びます。",
+      "pt": "Aprenda vocabulário para falar do tempo, do relógio, das unidades de duração e dos diferentes momentos do dia.",
+      "sw": "Jifunze msamiati wa wakati, saa, vipimo vya muda na sehemu mbalimbali za siku.",
+      "ur": "وقت، گھڑی، وقت کی اکائیوں اور دن کے مختلف اوقات سے متعلق الفاظ سیکھیں۔",
+      "zh": "学习时间、时钟、时间单位以及一天中不同时段的相关词汇。"
     },
     "generator": "build_lessons",
     "id": "zh-u8-l1",
@@ -7524,13 +7616,42 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Über Zeitangaben und Tageszeiten sprechen"
+      ],
       "en": [
-        "Say days, months and seasons",
-        "Talk about dates"
+        "Talk about time and different times of day"
       ],
       "es": [
-        "Decir días, meses y estaciones",
-        "Hablar de fechas"
+        "Hablar de la hora, las unidades de tiempo y los momentos del día"
+      ],
+      "fr": [
+        "Parler de l’heure, des unités de temps et des moments de la journée"
+      ],
+      "gl": [
+        "Falar da hora, das unidades de tempo e dos momentos do día"
+      ],
+      "hi": [
+        "समय, समय की इकाइयों और दिन के अलग-अलग पहरों के बारे में बात करना"
+      ],
+      "it": [
+        "Parlare dell’ora, delle unità di tempo e dei momenti della giornata"
+      ],
+      "ja": [
+        "時刻、時間の単位、一日の時間帯について話す"
+      ],
+      "pt": [
+        "Falar sobre as horas, as unidades de tempo e os momentos do dia"
+      ],
+      "sw": [
+        "Kuzungumzia wakati, vipimo vya muda na nyakati za siku"
+      ],
+      "ur": [
+        "وقت، وقت کی اکائیوں اور دن کے مختلف اوقات کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "谈论时间、时间单位和一天中的不同时段",
+        "区分时间单位并辨认一天中的不同时段"
       ]
     },
     "tables": [
@@ -7543,13 +7664,13 @@
         "rows": [
           [
             "tiempo / hora",
-            "time / hour",
-            "时间/小时"
+            "time",
+            "时间"
           ],
           [
             "reloj / hora",
             "clock / time",
-            "时钟/时间"
+            "钟 / 时钟"
           ],
           [
             "minuto",
@@ -7557,48 +7678,48 @@
             "分钟"
           ],
           [
-            "segundo (tiempo)",
-            "second (time)",
-            "第二次(时间)"
+            "segundo (unidad de tiempo)",
+            "second (unit of time)",
+            "秒"
           ],
           [
             "hora (duración)",
-            "time (duration)",
-            "时间( 期限)"
+            "hour (duration)",
+            "小时"
           ],
           [
-            "mañana (temprano)",
+            "mañana (por la mañana)",
             "morning",
-            "早上"
+            "早晨"
           ],
           [
             "mediodía / tarde",
             "noon / afternoon",
-            "中午/下午"
+            "中午 / 下午"
           ],
           [
-            "tarde / atardecer",
-            "late / evening",
-            "晚/晚上( 晚上)"
+            "atardecer / noche",
+            "evening",
+            "傍晚"
           ],
           [
             "noche",
             "night",
-            "晚上( 晚上)"
+            "夜晚"
           ],
           [
             "medianoche",
             "midnight",
-            "午夜时分"
+            "午夜"
           ],
           [
             "día",
             "day",
-            "日数"
+            "一天"
           ],
           [
             "hoy",
-            "Today",
+            "today",
             "今天"
           ]
         ],
@@ -7607,8 +7728,18 @@
       }
     ],
     "title": {
-      "en": "Time and calendar",
-      "es": "El tiempo y el calendario"
+      "de": "Zeit und Tageszeiten",
+      "en": "Time and times of day",
+      "es": "La hora y los momentos del día",
+      "fr": "L’heure et les moments de la journée",
+      "gl": "A hora e os momentos do día",
+      "hi": "समय और दिन के अलग-अलग पहर",
+      "it": "L’ora e i momenti della giornata",
+      "ja": "時間と一日の時間帯",
+      "pt": "A hora e os momentos do dia",
+      "sw": "Wakati na nyakati za siku",
+      "ur": "وقت اور دن کے مختلف اوقات",
+      "zh": "时间与一天中的时段"
     },
     "unit": 8
   },
