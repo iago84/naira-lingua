@@ -109,3 +109,9 @@ Informe generado: `reports/lessons/coverage.md`.
 - 200 localizaciones ausentes de título, 200 de objetivos y 200 de explicación por cada idioma de carpeta: cada lección sólo trae metadatos en español e inglés.
 - 20 lecciones por idioma carecen de nivel explícito.
 - Los 240 archivos tienen diálogo, tabla de vocabulario y al menos un grupo de ejercicios.
+
+
+### Niveles CEFR
+- [x] Script idempotente de migración de niveles provisionales por unidad, con estado `needs_review`.
+- [x] Validador CEFR y estado de revisión.
+- [ ] Confirmar que la migración se aplicó a los 240 JSON y que el informe generado refleja 240 niveles provisionales; el reporte visible aún es anterior a la migración.
