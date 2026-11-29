@@ -926,6 +926,7 @@
             "translit": "au"
           }
         ],
+        "order": 1,
         "title": {
           "en": "Vowels (स्वर svar)",
           "es": "Vocales (स्वर svar)"
@@ -1082,6 +1083,7 @@
             "translit": "ha"
           }
         ],
+        "order": 2,
         "title": {
           "en": "Consonants (व्यंजन vyañjan)",
           "es": "Consonantes (व्यंजन vyañjan)"
@@ -1146,9 +1148,128 @@
             "translit": "9"
           }
         ],
+        "order": 3,
         "title": {
           "en": "Numerals (अंक aṅk)",
           "es": "Números (अंक aṅk)"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Sign",
+              "es": "Signo"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Value",
+              "es": "Valor"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "ा",
+            "translit": "ā: matra de आ"
+          },
+          {
+            "char": "ि",
+            "translit": "i: matra de इ (se escribe antes, se lee después)"
+          },
+          {
+            "char": "ी",
+            "translit": "ī: matra de ई"
+          },
+          {
+            "char": "ु",
+            "translit": "u: matra de उ"
+          },
+          {
+            "char": "ू",
+            "translit": "ū: matra de ऊ"
+          },
+          {
+            "char": "ृ",
+            "translit": "ṛ: matra de ऋ"
+          },
+          {
+            "char": "े",
+            "translit": "e: matra de ए"
+          },
+          {
+            "char": "ै",
+            "translit": "ai: matra de ऐ"
+          },
+          {
+            "char": "ो",
+            "translit": "o: matra de ओ"
+          },
+          {
+            "char": "ौ",
+            "translit": "au: matra de औ"
+          },
+          {
+            "char": "ॅ",
+            "translit": "ă: signo de vocal breve en préstamos"
+          },
+          {
+            "char": "ॉ",
+            "translit": "ŏ: signo de vocal abierta en préstamos"
+          }
+        ],
+        "order": 4,
+        "title": {
+          "en": "Vowel matras and signs",
+          "es": "Matras y signos vocálicos"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Sign",
+              "es": "Signo"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Function",
+              "es": "Función"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "्",
+            "translit": "virāma: elimina la vocal inherente"
+          },
+          {
+            "char": "ं",
+            "translit": "anusvāra: nasalización"
+          },
+          {
+            "char": "ँ",
+            "translit": "candrabindu: nasaliza la vocal"
+          },
+          {
+            "char": "ः",
+            "translit": "visarga: aspiración final"
+          },
+          {
+            "char": "़",
+            "translit": "nukta: modifica el valor de ciertas consonantes"
+          }
+        ],
+        "order": 5,
+        "title": {
+          "en": "Auxiliary signs and consonant control",
+          "es": "Signos auxiliares y consonante"
         }
       }
     ],
@@ -1492,6 +1613,7 @@
             "translit": "n"
           }
         ],
+        "order": 1,
         "title": {
           "en": "Hiragana (ひらがな)",
           "es": "Hiragana (ひらがな)"
@@ -1700,6 +1822,7 @@
             "translit": "n"
           }
         ],
+        "order": 2,
         "title": {
           "en": "Katakana (カタカナ)",
           "es": "Katakana (カタカナ)"
@@ -1744,9 +1867,341 @@
             "translit": "pa"
           }
         ],
+        "order": 3,
         "title": {
           "en": "Dakuten (゛) and handakuten (゜) marks",
           "es": "Signos con dakuten (゛) y handakuten (゜)"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Glyph",
+              "es": "Signo"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Reading",
+              "es": "Lectura"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "が",
+            "translit": "ga"
+          },
+          {
+            "char": "ぎ",
+            "translit": "gi"
+          },
+          {
+            "char": "ぐ",
+            "translit": "gu"
+          },
+          {
+            "char": "げ",
+            "translit": "ge"
+          },
+          {
+            "char": "ご",
+            "translit": "go"
+          },
+          {
+            "char": "ざ",
+            "translit": "za"
+          },
+          {
+            "char": "じ",
+            "translit": "ji"
+          },
+          {
+            "char": "ず",
+            "translit": "zu"
+          },
+          {
+            "char": "ぜ",
+            "translit": "ze"
+          },
+          {
+            "char": "ぞ",
+            "translit": "zo"
+          },
+          {
+            "char": "だ",
+            "translit": "da"
+          },
+          {
+            "char": "ぢ",
+            "translit": "ji (raro)"
+          },
+          {
+            "char": "づ",
+            "translit": "zu (raro)"
+          },
+          {
+            "char": "で",
+            "translit": "de"
+          },
+          {
+            "char": "ど",
+            "translit": "do"
+          },
+          {
+            "char": "ば",
+            "translit": "ba"
+          },
+          {
+            "char": "び",
+            "translit": "bi"
+          },
+          {
+            "char": "ぶ",
+            "translit": "bu"
+          },
+          {
+            "char": "べ",
+            "translit": "be"
+          },
+          {
+            "char": "ぼ",
+            "translit": "bo"
+          },
+          {
+            "char": "ぱ",
+            "translit": "pa"
+          },
+          {
+            "char": "ぴ",
+            "translit": "pi"
+          },
+          {
+            "char": "ぷ",
+            "translit": "pu"
+          },
+          {
+            "char": "ぺ",
+            "translit": "pe"
+          },
+          {
+            "char": "ぽ",
+            "translit": "po"
+          }
+        ],
+        "order": 4,
+        "title": {
+          "en": "Complete dakuten and handakuten",
+          "es": "Dakuten y handakuten completos"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Combination",
+              "es": "Combinación"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Reading",
+              "es": "Lectura"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "きゃ",
+            "translit": "kya"
+          },
+          {
+            "char": "きゅ",
+            "translit": "kyu"
+          },
+          {
+            "char": "きょ",
+            "translit": "kyo"
+          },
+          {
+            "char": "しゃ",
+            "translit": "sha"
+          },
+          {
+            "char": "しゅ",
+            "translit": "shu"
+          },
+          {
+            "char": "しょ",
+            "translit": "sho"
+          },
+          {
+            "char": "ちゃ",
+            "translit": "cha"
+          },
+          {
+            "char": "ちゅ",
+            "translit": "chu"
+          },
+          {
+            "char": "ちょ",
+            "translit": "cho"
+          },
+          {
+            "char": "にゃ",
+            "translit": "nya"
+          },
+          {
+            "char": "にゅ",
+            "translit": "nyu"
+          },
+          {
+            "char": "にょ",
+            "translit": "nyo"
+          },
+          {
+            "char": "ひゃ",
+            "translit": "hya"
+          },
+          {
+            "char": "ひゅ",
+            "translit": "hyu"
+          },
+          {
+            "char": "ひょ",
+            "translit": "hyo"
+          },
+          {
+            "char": "みゃ",
+            "translit": "mya"
+          },
+          {
+            "char": "みゅ",
+            "translit": "myu"
+          },
+          {
+            "char": "みょ",
+            "translit": "myo"
+          },
+          {
+            "char": "りゃ",
+            "translit": "rya"
+          },
+          {
+            "char": "りゅ",
+            "translit": "ryu"
+          },
+          {
+            "char": "りょ",
+            "translit": "ryo"
+          },
+          {
+            "char": "ぎゃ",
+            "translit": "gya"
+          },
+          {
+            "char": "ぎゅ",
+            "translit": "gyu"
+          },
+          {
+            "char": "ぎょ",
+            "translit": "gyo"
+          },
+          {
+            "char": "じゃ",
+            "translit": "ja"
+          },
+          {
+            "char": "じゅ",
+            "translit": "ju"
+          },
+          {
+            "char": "じょ",
+            "translit": "jo"
+          },
+          {
+            "char": "びゃ",
+            "translit": "bya"
+          },
+          {
+            "char": "びゅ",
+            "translit": "byu"
+          },
+          {
+            "char": "びょ",
+            "translit": "byo"
+          },
+          {
+            "char": "ぴゃ",
+            "translit": "pya"
+          },
+          {
+            "char": "ぴゅ",
+            "translit": "pyu"
+          },
+          {
+            "char": "ぴょ",
+            "translit": "pyo"
+          }
+        ],
+        "order": 5,
+        "title": {
+          "en": "Yōon: contracted kana combinations",
+          "es": "Yōon: combinaciones con ゃ・ゅ・ょ"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Glyph",
+              "es": "Signo"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Function",
+              "es": "Función"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "っ",
+            "translit": "sokuon: duplica la consonante siguiente; pausa breve"
+          },
+          {
+            "char": "ッ",
+            "translit": "sokuon katakana: duplica la consonante siguiente"
+          },
+          {
+            "char": "ー",
+            "translit": "marca la prolongación de la vocal anterior, especialmente en katakana"
+          },
+          {
+            "char": "ゃ",
+            "translit": "ya pequeña: combina con kana de i"
+          },
+          {
+            "char": "ゅ",
+            "translit": "yu pequeña: combina con kana de i"
+          },
+          {
+            "char": "ょ",
+            "translit": "yo pequeña: combina con kana de i"
+          }
+        ],
+        "order": 6,
+        "title": {
+          "en": "Special signs: sokuon and long vowel mark",
+          "es": "Signos especiales: sokuon y vocal larga"
         }
       }
     ],
@@ -2305,6 +2760,7 @@
             "translit": "ye barrī (e)"
           }
         ],
+        "order": 1,
         "title": {
           "en": "Alphabet (حروف تہجی)",
           "es": "Alfabeto (حروف تہجی)"
@@ -2349,9 +2805,112 @@
             "translit": "jazm: sin vocal"
           }
         ],
+        "order": 2,
         "title": {
           "en": "Vowels and diacritics (اِعراب)",
           "es": "Vocales y diacríticos (اِعراب)"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Form",
+              "es": "Forma"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Position",
+              "es": "Posición"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "ب",
+            "translit": "aislada: be"
+          },
+          {
+            "char": "بـ",
+            "translit": "inicial: se conecta con la letra siguiente"
+          },
+          {
+            "char": "ـبـ",
+            "translit": "medial: se conecta a ambos lados"
+          },
+          {
+            "char": "ـب",
+            "translit": "final: se conecta con la letra anterior"
+          }
+        ],
+        "order": 3,
+        "title": {
+          "en": "Contextual joining forms: ب",
+          "es": "Formas contextuales de conexión: ب"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Letter",
+              "es": "Letra"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Name",
+              "es": "Nombre"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "ا",
+            "translit": "alif"
+          },
+          {
+            "char": "د",
+            "translit": "dāl"
+          },
+          {
+            "char": "ڈ",
+            "translit": "ḍāl"
+          },
+          {
+            "char": "ذ",
+            "translit": "zāl"
+          },
+          {
+            "char": "ر",
+            "translit": "re"
+          },
+          {
+            "char": "ڑ",
+            "translit": "ṛe"
+          },
+          {
+            "char": "ز",
+            "translit": "ze"
+          },
+          {
+            "char": "ژ",
+            "translit": "zhe"
+          },
+          {
+            "char": "و",
+            "translit": "wāo"
+          }
+        ],
+        "order": 4,
+        "title": {
+          "en": "Letters that do not join to the following letter",
+          "es": "Letras que no se conectan con la letra siguiente"
         }
       }
     ],
@@ -2472,6 +3031,7 @@
             "translit": "s"
           }
         ],
+        "order": 1,
         "title": {
           "en": "Initials (声母 shēngmǔ)",
           "es": "Iniciales (声母 shēngmǔ)"
@@ -2560,6 +3120,7 @@
             "translit": "ar (sonido «er»)"
           }
         ],
+        "order": 2,
         "title": {
           "en": "Finals (韵母 yùnmǔ)",
           "es": "Finales (韵母 yùnmǔ)"
@@ -2604,9 +3165,152 @@
             "translit": "neutro: breve y suave"
           }
         ],
+        "order": 3,
         "title": {
           "en": "Tones (声调 shēngdiào)",
           "es": "Tonos (声调 shēngdiào)"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Pinyin final",
+              "es": "Final Pinyin"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Pronunciation guide",
+              "es": "Guía articulatoria"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "ia",
+            "translit": "i + a"
+          },
+          {
+            "char": "ie",
+            "translit": "i + e"
+          },
+          {
+            "char": "iao",
+            "translit": "i + ao"
+          },
+          {
+            "char": "iu",
+            "translit": "forma abreviada de iou"
+          },
+          {
+            "char": "ian",
+            "translit": "i + an"
+          },
+          {
+            "char": "in",
+            "translit": "i + n"
+          },
+          {
+            "char": "iang",
+            "translit": "i + ang"
+          },
+          {
+            "char": "ing",
+            "translit": "i + ng"
+          },
+          {
+            "char": "iong",
+            "translit": "i + ong"
+          },
+          {
+            "char": "ua",
+            "translit": "u + a"
+          },
+          {
+            "char": "uo",
+            "translit": "u + o"
+          },
+          {
+            "char": "uai",
+            "translit": "u + ai"
+          },
+          {
+            "char": "ui",
+            "translit": "forma abreviada de uei"
+          },
+          {
+            "char": "uan",
+            "translit": "u + an"
+          },
+          {
+            "char": "un",
+            "translit": "forma abreviada de uen"
+          },
+          {
+            "char": "uang",
+            "translit": "u + ang"
+          },
+          {
+            "char": "üe",
+            "translit": "ü + e"
+          },
+          {
+            "char": "üan",
+            "translit": "ü + an"
+          },
+          {
+            "char": "ün",
+            "translit": "ü + n"
+          },
+          {
+            "char": "ueng",
+            "translit": "final nasal poco frecuente"
+          }
+        ],
+        "order": 4,
+        "title": {
+          "en": "Additional compound and nasal finals",
+          "es": "Finales compuestas y nasales adicionales"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Example",
+              "es": "Ejemplo"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Rule",
+              "es": "Regla"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "nǐ hǎo → ní hǎo",
+            "translit": "两个 tercer tono seguidos: el primero se realiza como segundo tono"
+          },
+          {
+            "char": "yī + tone",
+            "translit": "一 (yī) cambia de tono según el tono de la sílaba siguiente"
+          },
+          {
+            "char": "bù + tone",
+            "translit": "不 (bù) suele cambiar a bú delante de una sílaba de cuarto tono"
+          }
+        ],
+        "order": 5,
+        "title": {
+          "en": "Tone changes: tone sandhi",
+          "es": "Cambios de tono: reglas de sandhi"
         }
       }
     ],
