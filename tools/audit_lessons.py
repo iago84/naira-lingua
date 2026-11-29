@@ -38,7 +38,6 @@ def audit_lesson(lesson: dict, ui_languages=UI_LANGUAGES) -> dict:
         gaps.append("level:missing")
 
     exercise_types = Counter()
-    level_review = Counter()
     exercise_items = 0
     for group in exercises:
         kind = group.get("type", "choice") if isinstance(group, dict) else "invalid"
@@ -77,6 +76,7 @@ def collect_report(repo_dir) -> dict:
     by_lang = defaultdict(Counter)
     global_gaps = Counter()
     exercise_types = Counter()
+    level_review = Counter()
     for item in lessons:
         lang = item["lang"]
         by_lang[lang]["lessons"] += 1
