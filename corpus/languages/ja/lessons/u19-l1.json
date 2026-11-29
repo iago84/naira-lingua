@@ -16,259 +16,332 @@
   "dialogue": [
     {
       "concept": "c:naturaleza-y-clima.naturaleza",
+      "ja": "自然",
       "en": "nature",
       "es": "naturaleza",
-      "ja": "自然と自然の",
       "speaker": "A",
-      "translit": "shizen to shizen no"
+      "translit": "shizen"
     },
     {
       "concept": "c:naturaleza-y-clima.arbol",
+      "ja": "木",
       "en": "tree",
       "es": "árbol",
-      "ja": "ツリー",
       "speaker": "B",
-      "translit": "tsurii"
+      "translit": "ki"
     },
     {
       "concept": "c:naturaleza-y-clima.planta",
+      "ja": "植物",
       "en": "plant",
       "es": "planta",
-      "ja": "プラント",
       "speaker": "A",
-      "translit": "puranto"
+      "translit": "shokubutsu"
     },
     {
       "concept": "c:naturaleza-y-clima.flor",
+      "ja": "花",
       "en": "flower",
       "es": "flor",
-      "ja": "フラワー",
       "speaker": "B",
-      "translit": "furawaa"
+      "translit": "hana"
     },
     {
       "concept": "c:naturaleza-y-clima.hoja",
+      "ja": "葉",
       "en": "leaf",
       "es": "hoja",
-      "ja": "リーフレット",
       "speaker": "A",
-      "translit": "riifuretto"
+      "translit": "ha"
     },
     {
       "concept": "c:naturaleza-y-clima.raiz",
+      "ja": "根",
       "en": "root",
       "es": "raíz",
-      "ja": "ルーティング",
       "speaker": "B",
-      "translit": "ruuteingu"
+      "translit": "ne"
     },
     {
       "concept": "c:naturaleza-y-clima.rama",
+      "ja": "枝",
       "en": "branch",
       "es": "rama",
-      "ja": "営業部",
       "speaker": "A",
-      "translit": "eigyoubu"
+      "translit": "eda"
     },
     {
       "concept": "c:naturaleza-y-clima.tronco-tallo",
+      "ja": "幹 / 茎",
       "en": "trunk / stem",
       "es": "tronco / tallo",
-      "ja": "トランク/茎",
       "speaker": "B",
-      "translit": "toranku / kuki"
+      "translit": "miki / kuki"
     },
     {
       "concept": "c:naturaleza-y-clima.semilla",
+      "ja": "種",
       "en": "seed",
       "es": "semilla",
-      "ja": "シード",
       "speaker": "A",
-      "translit": "shiido"
+      "translit": "tane"
     },
     {
       "concept": "c:naturaleza-y-clima.hierba-cesped",
-      "en": "grass / lawn",
+      "ja": "草",
+      "en": "grass",
       "es": "hierba / césped",
-      "ja": "草/芝生",
       "speaker": "B",
-      "translit": "kusa / shibafu"
+      "translit": "kusa"
     },
     {
       "concept": "c:naturaleza-y-clima.bosque-selva",
-      "en": "forest / jungle",
-      "es": "bosque / selva",
-      "ja": "森 /ジャングル",
+      "ja": "森",
+      "en": "forest",
+      "es": "bosque",
       "speaker": "A",
-      "translit": "mori / janguru"
+      "translit": "mori"
     },
     {
       "concept": "c:naturaleza-y-clima.montana",
+      "ja": "山",
       "en": "mountain",
       "es": "montaña",
-      "ja": "マウンテン",
       "speaker": "B",
-      "translit": "maunten"
+      "translit": "yama"
     }
   ],
   "exercises": [
     {
-      "items": [
-        {
-          "answer": "自然と自然の",
-          "answerTranslit": "shizen to shizen no",
-          "concept": "c:naturaleza-y-clima.naturaleza",
-          "optionTranslit": {
-            "シード": "shiido",
-            "プラント": "puranto",
-            "ルーティング": "ruuteingu",
-            "自然と自然の": "shizen to shizen no"
-          },
-          "options": [
-            "自然と自然の",
-            "シード",
-            "プラント",
-            "ルーティング"
-          ],
-          "prompt": "naturaleza"
-        },
-        {
-          "answer": "ツリー",
-          "answerTranslit": "tsurii",
-          "concept": "c:naturaleza-y-clima.arbol",
-          "optionTranslit": {
-            "ツリー": "tsurii",
-            "マウンテン": "maunten",
-            "営業部": "eigyoubu",
-            "自然と自然の": "shizen to shizen no"
-          },
-          "options": [
-            "マウンテン",
-            "ツリー",
-            "自然と自然の",
-            "営業部"
-          ],
-          "prompt": "árbol"
-        },
-        {
-          "answer": "プラント",
-          "answerTranslit": "puranto",
-          "concept": "c:naturaleza-y-clima.planta",
-          "optionTranslit": {
-            "シード": "shiido",
-            "ツリー": "tsurii",
-            "プラント": "puranto",
-            "草/芝生": "kusa / shibafu"
-          },
-          "options": [
-            "草/芝生",
-            "ツリー",
-            "シード",
-            "プラント"
-          ],
-          "prompt": "planta"
-        },
-        {
-          "answer": "フラワー",
-          "answerTranslit": "furawaa",
-          "concept": "c:naturaleza-y-clima.flor",
-          "optionTranslit": {
-            "トランク/茎": "toranku / kuki",
-            "フラワー": "furawaa",
-            "営業部": "eigyoubu",
-            "森 /ジャングル": "mori / janguru"
-          },
-          "options": [
-            "営業部",
-            "トランク/茎",
-            "森 /ジャングル",
-            "フラワー"
-          ],
-          "prompt": "flor"
-        },
-        {
-          "answer": "リーフレット",
-          "answerTranslit": "riifuretto",
-          "concept": "c:naturaleza-y-clima.hoja",
-          "optionTranslit": {
-            "シード": "shiido",
-            "ツリー": "tsurii",
-            "リーフレット": "riifuretto",
-            "草/芝生": "kusa / shibafu"
-          },
-          "options": [
-            "リーフレット",
-            "ツリー",
-            "シード",
-            "草/芝生"
-          ],
-          "prompt": "hoja"
-        },
-        {
-          "answer": "ルーティング",
-          "answerTranslit": "ruuteingu",
-          "concept": "c:naturaleza-y-clima.raiz",
-          "optionTranslit": {
-            "トランク/茎": "toranku / kuki",
-            "フラワー": "furawaa",
-            "ルーティング": "ruuteingu",
-            "営業部": "eigyoubu"
-          },
-          "options": [
-            "トランク/茎",
-            "フラワー",
-            "営業部",
-            "ルーティング"
-          ],
-          "prompt": "raíz"
-        },
-        {
-          "answer": "営業部",
-          "answerTranslit": "eigyoubu",
-          "concept": "c:naturaleza-y-clima.rama",
-          "optionTranslit": {
-            "プラント": "puranto",
-            "リーフレット": "riifuretto",
-            "営業部": "eigyoubu",
-            "草/芝生": "kusa / shibafu"
-          },
-          "options": [
-            "リーフレット",
-            "営業部",
-            "草/芝生",
-            "プラント"
-          ],
-          "prompt": "rama"
-        },
-        {
-          "answer": "トランク/茎",
-          "answerTranslit": "toranku / kuki",
-          "concept": "c:naturaleza-y-clima.tronco-tallo",
-          "optionTranslit": {
-            "シード": "shiido",
-            "トランク/茎": "toranku / kuki",
-            "リーフレット": "riifuretto",
-            "草/芝生": "kusa / shibafu"
-          },
-          "options": [
-            "トランク/茎",
-            "リーフレット",
-            "シード",
-            "草/芝生"
-          ],
-          "prompt": "tronco / tallo"
-        }
-      ],
+      "type": "choice",
       "title": {
         "en": "Choose the correct word",
         "es": "Elige la palabra correcta"
       },
-      "type": "choice"
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.naturaleza",
+          "prompt": "naturaleza",
+          "answer": "自然",
+          "options": [
+            "木",
+            "葉",
+            "種",
+            "自然"
+          ],
+          "answerTranslit": "shizen",
+          "optionTranslit": {
+            "木": "ki",
+            "葉": "ha",
+            "種": "tane",
+            "自然": "shizen"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.arbol",
+          "prompt": "árbol",
+          "answer": "木",
+          "options": [
+            "植物",
+            "根",
+            "草",
+            "木"
+          ],
+          "answerTranslit": "ki",
+          "optionTranslit": {
+            "植物": "shokubutsu",
+            "根": "ne",
+            "草": "kusa",
+            "木": "ki"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.planta",
+          "prompt": "planta",
+          "answer": "植物",
+          "options": [
+            "花",
+            "枝",
+            "森",
+            "植物"
+          ],
+          "answerTranslit": "shokubutsu",
+          "optionTranslit": {
+            "花": "hana",
+            "枝": "eda",
+            "森": "mori",
+            "植物": "shokubutsu"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.flor",
+          "prompt": "flor",
+          "answer": "花",
+          "options": [
+            "葉",
+            "幹 / 茎",
+            "山",
+            "花"
+          ],
+          "answerTranslit": "hana",
+          "optionTranslit": {
+            "葉": "ha",
+            "幹 / 茎": "miki / kuki",
+            "山": "yama",
+            "花": "hana"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.hoja",
+          "prompt": "hoja",
+          "answer": "葉",
+          "options": [
+            "根",
+            "種",
+            "自然",
+            "葉"
+          ],
+          "answerTranslit": "ha",
+          "optionTranslit": {
+            "根": "ne",
+            "種": "tane",
+            "自然": "shizen",
+            "葉": "ha"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.raiz",
+          "prompt": "raíz",
+          "answer": "根",
+          "options": [
+            "枝",
+            "草",
+            "木",
+            "根"
+          ],
+          "answerTranslit": "ne",
+          "optionTranslit": {
+            "枝": "eda",
+            "草": "kusa",
+            "木": "ki",
+            "根": "ne"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.rama",
+          "prompt": "rama",
+          "answer": "枝",
+          "options": [
+            "幹 / 茎",
+            "森",
+            "植物",
+            "枝"
+          ],
+          "answerTranslit": "eda",
+          "optionTranslit": {
+            "幹 / 茎": "miki / kuki",
+            "森": "mori",
+            "植物": "shokubutsu",
+            "枝": "eda"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.tronco-tallo",
+          "prompt": "tronco / tallo",
+          "answer": "幹 / 茎",
+          "options": [
+            "種",
+            "山",
+            "花",
+            "幹 / 茎"
+          ],
+          "answerTranslit": "miki / kuki",
+          "optionTranslit": {
+            "種": "tane",
+            "山": "yama",
+            "花": "hana",
+            "幹 / 茎": "miki / kuki"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.semilla",
+          "prompt": "semilla",
+          "answer": "種",
+          "options": [
+            "草",
+            "自然",
+            "葉",
+            "種"
+          ],
+          "answerTranslit": "tane",
+          "optionTranslit": {
+            "草": "kusa",
+            "自然": "shizen",
+            "葉": "ha",
+            "種": "tane"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.hierba-cesped",
+          "prompt": "hierba / césped",
+          "answer": "草",
+          "options": [
+            "森",
+            "木",
+            "根",
+            "草"
+          ],
+          "answerTranslit": "kusa",
+          "optionTranslit": {
+            "森": "mori",
+            "木": "ki",
+            "根": "ne",
+            "草": "kusa"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.bosque-selva",
+          "prompt": "bosque",
+          "answer": "森",
+          "options": [
+            "山",
+            "植物",
+            "枝",
+            "森"
+          ],
+          "answerTranslit": "mori",
+          "optionTranslit": {
+            "山": "yama",
+            "植物": "shokubutsu",
+            "枝": "eda",
+            "森": "mori"
+          }
+        },
+        {
+          "concept": "c:naturaleza-y-clima.montana",
+          "prompt": "montaña",
+          "answer": "山",
+          "options": [
+            "自然",
+            "花",
+            "幹 / 茎",
+            "山"
+          ],
+          "answerTranslit": "yama",
+          "optionTranslit": {
+            "自然": "shizen",
+            "花": "hana",
+            "幹 / 茎": "miki / kuki",
+            "山": "yama"
+          }
+        }
+      ]
     }
   ],
   "explanation": {
-    "en": "Nature, landscapes and weather to talk about the environment.",
-    "es": "Naturaleza, paisajes y clima para hablar del entorno."
+    "en": "Words for nature, plants and landscapes.",
+    "es": "Palabras para hablar de la naturaleza, las plantas y los paisajes.",
+    "ja": "自然、植物、風景について話すための語彙です。"
   },
   "generator": "build_lessons",
   "id": "ja-u19-l1",
@@ -279,16 +352,22 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Name natural elements",
-      "Talk about weather and seasons"
+      "Name elements of nature and parts of plants",
+      "Talk about forests and landscapes"
     ],
     "es": [
-      "Nombrar elementos naturales",
-      "Hablar del tiempo y las estaciones"
+      "Nombrar elementos de la naturaleza y partes de las plantas",
+      "Hablar de bosques y paisajes"
+    ],
+    "ja": [
+      "自然の要素や植物の部分の名前を言う",
+      "森や風景について話す"
     ]
   },
   "tables": [
     {
+      "type": "vocabulary",
+      "title": "es · en · ja",
       "columns": [
         "es",
         "en",
@@ -298,71 +377,70 @@
         [
           "naturaleza",
           "nature",
-          "自然と自然の"
+          "自然"
         ],
         [
           "árbol",
           "tree",
-          "ツリー"
+          "木"
         ],
         [
           "planta",
           "plant",
-          "プラント"
+          "植物"
         ],
         [
           "flor",
           "flower",
-          "フラワー"
+          "花"
         ],
         [
           "hoja",
           "leaf",
-          "リーフレット"
+          "葉"
         ],
         [
           "raíz",
           "root",
-          "ルーティング"
+          "根"
         ],
         [
           "rama",
           "branch",
-          "営業部"
+          "枝"
         ],
         [
           "tronco / tallo",
           "trunk / stem",
-          "トランク/茎"
+          "幹 / 茎"
         ],
         [
           "semilla",
           "seed",
-          "シード"
+          "種"
         ],
         [
           "hierba / césped",
-          "grass / lawn",
-          "草/芝生"
+          "grass",
+          "草"
         ],
         [
-          "bosque / selva",
-          "forest / jungle",
-          "森 /ジャングル"
+          "bosque",
+          "forest",
+          "森"
         ],
         [
           "montaña",
           "mountain",
-          "マウンテン"
+          "山"
         ]
-      ],
-      "title": "es · en · ja",
-      "type": "vocabulary"
+      ]
     }
   ],
   "title": {
-    "en": "Nature and weather",
-    "es": "La naturaleza y el clima"
+    "en": "Nature and climate",
+    "es": "Naturaleza y clima",
+    "ja": "自然と気候"
   },
   "unit": 19
 }
