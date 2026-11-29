@@ -27,8 +27,8 @@
 ## Bloque C — Flashcards y repetición espaciada
 
 - [x] **C-001** Dirección A→B y B→A con orientación pura, selector explícito y pruebas de no mutación.
-- [ ] **C-002** Ocultar respuesta, transliteración e IPA hasta que el usuario solicite revelado o pista.
-- [ ] **C-003** Mantener controles independientes para escritura nativa, transliteración y pronunciación.
+- [x] **C-002** Ocultar respuesta, transliteración e IPA por defecto; la respuesta se revela explícitamente y transliteración/IPA se activan mediante pistas independientes.
+- [x] **C-003** Mantener escritura nativa como respuesta primaria, controles independientes para transliteración e IPA y TTS como acción de audio.
 - [ ] **C-004** Normalizar Unicode sin eliminar tonos, vocales largas ni diacríticos significativos.
 - [x] **C-005 (parcial)** Cuatro calificaciones y evolución SRS probadas; queda pendiente la normalización/aceptación explícita de variantes en respuesta libre de flashcards.
 - [x] **C-006 (parcial)** Las tarjetas guardan versión derivada de término, transliteración e IPA; una revisión con contenido cambiado reinicia el intervalo de esa tarjeta. La migración/versionado del progreso de lecciones sigue pendiente.
@@ -115,3 +115,6 @@ Informe generado: `reports/lessons/coverage.md`.
 - [x] Script idempotente de migración de niveles provisionales por unidad, con estado `needs_review`.
 - [x] Validador CEFR y estado de revisión.
 - [ ] Confirmar que la migración se aplicó a los 240 JSON y que el informe generado refleja 240 niveles provisionales; el reporte visible aún es anterior a la migración.
+
+
+- [x] Flashcards: transliteración e IPA ocultas por defecto y revelables por separado; TTS permanece independiente. Controles localizados en los 12 idiomas.
