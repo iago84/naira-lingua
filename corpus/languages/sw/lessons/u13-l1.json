@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:verbos-comunes.ser-estar-haber",
-      "en": "be / are",
+      "en": "be",
       "es": "ser / estar / haber",
       "speaker": "A",
       "sw": "kuwa"
@@ -33,11 +33,11 @@
       "en": "go",
       "es": "ir",
       "speaker": "A",
-      "sw": "ir"
+      "sw": "kwenda"
     },
     {
       "concept": "c:verbos-comunes.venir",
-      "en": "Come",
+      "en": "come",
       "es": "venir",
       "speaker": "B",
       "sw": "kuja"
@@ -47,21 +47,21 @@
       "en": "see / watch",
       "es": "ver / mirar",
       "speaker": "A",
-      "sw": "kuona"
+      "sw": "kuona / kutazama"
     },
     {
       "concept": "c:verbos-comunes.oir-escuchar",
       "en": "hear / listen",
       "es": "oír / escuchar",
       "speaker": "B",
-      "sw": "kusikia"
+      "sw": "kusikia / kusikiliza"
     },
     {
       "concept": "c:verbos-comunes.hablar-decir",
       "en": "speak / say",
       "es": "hablar / decir",
       "speaker": "A",
-      "sw": "kuzungumza"
+      "sw": "kuzungumza / kusema"
     },
     {
       "concept": "c:verbos-comunes.decir",
@@ -82,21 +82,21 @@
       "en": "count / explain",
       "es": "contar / explicar",
       "speaker": "B",
-      "sw": "kueleza"
+      "sw": "kuhesabu / kueleza"
     },
     {
       "concept": "c:verbos-comunes.entender-comprender",
-      "en": "understand / comprehend",
+      "en": "understand",
       "es": "entender / comprender",
       "speaker": "A",
       "sw": "kuelewa"
     },
     {
       "concept": "c:verbos-comunes.saber-conocer",
-      "en": "know / understand",
+      "en": "know",
       "es": "saber / conocer",
       "speaker": "B",
-      "sw": "kujua"
+      "sw": "kujua / kufahamu"
     }
   ],
   "exercises": [
@@ -107,9 +107,9 @@
           "concept": "c:verbos-comunes.ser-estar-haber",
           "options": [
             "kuwa",
-            "kuona",
             "kuja",
-            "kuuliza"
+            "kuzungumza / kusema",
+            "kuhesabu / kueleza"
           ],
           "prompt": "ser / estar / haber"
         },
@@ -117,21 +117,21 @@
           "answer": "kufanya",
           "concept": "c:verbos-comunes.hacer",
           "options": [
-            "kuona",
             "kufanya",
-            "kueleza",
-            "kusema"
+            "kuona / kutazama",
+            "kusema",
+            "kuelewa"
           ],
           "prompt": "hacer"
         },
         {
-          "answer": "ir",
+          "answer": "kwenda",
           "concept": "c:verbos-comunes.ir",
           "options": [
-            "ir",
-            "kuwa",
-            "kuelewa",
-            "kuja"
+            "kwenda",
+            "kusikia / kusikiliza",
+            "kuuliza",
+            "kujua / kufahamu"
           ],
           "prompt": "ir"
         },
@@ -139,43 +139,43 @@
           "answer": "kuja",
           "concept": "c:verbos-comunes.venir",
           "options": [
-            "kusema",
             "kuja",
-            "kuelewa",
-            "kuona"
+            "kuzungumza / kusema",
+            "kuhesabu / kueleza",
+            "kuwa"
           ],
           "prompt": "venir"
         },
         {
-          "answer": "kuona",
+          "answer": "kuona / kutazama",
           "concept": "c:verbos-comunes.ver-mirar",
           "options": [
-            "kuona",
-            "kuzungumza",
-            "kujua",
-            "ir"
+            "kuona / kutazama",
+            "kusema",
+            "kuelewa",
+            "kufanya"
           ],
           "prompt": "ver / mirar"
         },
         {
-          "answer": "kusikia",
+          "answer": "kusikia / kusikiliza",
           "concept": "c:verbos-comunes.oir-escuchar",
           "options": [
-            "kusikia",
+            "kusikia / kusikiliza",
             "kuuliza",
-            "kueleza",
-            "kuelewa"
+            "kujua / kufahamu",
+            "kwenda"
           ],
           "prompt": "oír / escuchar"
         },
         {
-          "answer": "kuzungumza",
+          "answer": "kuzungumza / kusema",
           "concept": "c:verbos-comunes.hablar-decir",
           "options": [
-            "kuelewa",
-            "kuzungumza",
+            "kuzungumza / kusema",
+            "kuhesabu / kueleza",
             "kuwa",
-            "kujua"
+            "kuja"
           ],
           "prompt": "hablar / decir"
         },
@@ -183,17 +183,62 @@
           "answer": "kusema",
           "concept": "c:verbos-comunes.decir",
           "options": [
-            "ir",
+            "kusema",
+            "kuelewa",
             "kufanya",
-            "kuona",
-            "kusema"
+            "kuona / kutazama"
           ],
           "prompt": "decir"
+        },
+        {
+          "answer": "kuuliza",
+          "concept": "c:verbos-comunes.preguntar",
+          "options": [
+            "kuuliza",
+            "kujua / kufahamu",
+            "kwenda",
+            "kusikia / kusikiliza"
+          ],
+          "prompt": "preguntar"
+        },
+        {
+          "answer": "kuhesabu / kueleza",
+          "concept": "c:verbos-comunes.contar-explicar",
+          "options": [
+            "kuhesabu / kueleza",
+            "kuwa",
+            "kuja",
+            "kuzungumza / kusema"
+          ],
+          "prompt": "contar / explicar"
+        },
+        {
+          "answer": "kuelewa",
+          "concept": "c:verbos-comunes.entender-comprender",
+          "options": [
+            "kuelewa",
+            "kufanya",
+            "kuona / kutazama",
+            "kusema"
+          ],
+          "prompt": "entender / comprender"
+        },
+        {
+          "answer": "kujua / kufahamu",
+          "concept": "c:verbos-comunes.saber-conocer",
+          "options": [
+            "kujua / kufahamu",
+            "kwenda",
+            "kusikia / kusikiliza",
+            "kuuliza"
+          ],
+          "prompt": "saber / conocer"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "sw": "Chagua neno sahihi"
       },
       "type": "choice"
     }
@@ -234,7 +279,7 @@
       "rows": [
         [
           "ser / estar / haber",
-          "be / are",
+          "be",
           "kuwa"
         ],
         [
@@ -245,27 +290,27 @@
         [
           "ir",
           "go",
-          "ir"
+          "kwenda"
         ],
         [
           "venir",
-          "Come",
+          "come",
           "kuja"
         ],
         [
           "ver / mirar",
           "see / watch",
-          "kuona"
+          "kuona / kutazama"
         ],
         [
           "oír / escuchar",
           "hear / listen",
-          "kusikia"
+          "kusikia / kusikiliza"
         ],
         [
           "hablar / decir",
           "speak / say",
-          "kuzungumza"
+          "kuzungumza / kusema"
         ],
         [
           "decir",
@@ -280,17 +325,17 @@
         [
           "contar / explicar",
           "count / explain",
-          "kueleza"
+          "kuhesabu / kueleza"
         ],
         [
           "entender / comprender",
-          "understand / comprehend",
+          "understand",
           "kuelewa"
         ],
         [
           "saber / conocer",
-          "know / understand",
-          "kujua"
+          "know",
+          "kujua / kufahamu"
         ]
       ],
       "title": "es · en · sw",
