@@ -16,259 +16,351 @@
   "dialogue": [
     {
       "concept": "c:tiempo-y-calendario.tiempo-hora",
-      "en": "time / hour",
+      "en": "time",
       "es": "tiempo / hora",
+      "ur": "وقت",
       "speaker": "A",
-      "translit": "samay",
-      "ur": "سمی"
+      "translit": "waqt"
     },
     {
       "concept": "c:tiempo-y-calendario.reloj-hora",
       "en": "clock / time",
       "es": "reloj / hora",
+      "ur": "گھڑی / وقت",
       "speaker": "B",
-      "translit": "ghaṛī",
-      "ur": "گھڈی"
+      "translit": "ghaṛī"
     },
     {
       "concept": "c:tiempo-y-calendario.minuto",
       "en": "minute",
       "es": "minuto",
+      "ur": "منٹ",
       "speaker": "A",
-      "translit": "minaṭ",
-      "ur": "مِنٹ"
+      "translit": "minaṭ"
     },
     {
       "concept": "c:tiempo-y-calendario.segundo-tiempo",
-      "en": "second (time)",
-      "es": "segundo (tiempo)",
+      "en": "second (unit of time)",
+      "es": "segundo (unidad de tiempo)",
+      "ur": "سیکنڈ",
       "speaker": "B",
-      "translit": "sekaṇḍ",
-      "ur": "سےکںڈ"
+      "translit": "sekanḍ"
     },
     {
       "concept": "c:tiempo-y-calendario.hora-duracion",
-      "en": "time (duration)",
+      "en": "hour (duration)",
       "es": "hora (duración)",
+      "ur": "گھنٹہ",
       "speaker": "A",
-      "translit": "ghaṇṭā",
-      "ur": "گھںٹا"
+      "translit": "ghaṇṭā"
     },
     {
       "concept": "c:tiempo-y-calendario.manana-temprano",
       "en": "morning",
-      "es": "mañana (temprano)",
+      "es": "mañana (por la mañana)",
+      "ur": "صبح",
       "speaker": "B",
-      "translit": "subah",
-      "ur": "سُبہ"
+      "translit": "subah"
     },
     {
       "concept": "c:tiempo-y-calendario.mediodia-tarde",
       "en": "noon / afternoon",
       "es": "mediodía / tarde",
+      "ur": "دوپہر",
       "speaker": "A",
-      "translit": "dopahar",
-      "ur": "دوپہر — mediodía / tarde"
+      "translit": "dopahar"
     },
     {
       "concept": "c:tiempo-y-calendario.tarde-atardecer",
-      "en": "late / evening",
-      "es": "tarde / atardecer",
+      "en": "evening",
+      "es": "atardecer / noche",
+      "ur": "شام",
       "speaker": "B",
-      "translit": "śām",
-      "ur": "شام — tarde / atardecer"
+      "translit": "shaam"
     },
     {
       "concept": "c:tiempo-y-calendario.noche",
       "en": "night",
       "es": "noche",
+      "ur": "رات",
       "speaker": "A",
-      "translit": "rāt",
-      "ur": "رات — noche"
+      "translit": "raat"
     },
     {
       "concept": "c:tiempo-y-calendario.medianoche",
       "en": "midnight",
       "es": "medianoche",
+      "ur": "آدھی رات",
       "speaker": "B",
-      "translit": "ādhī rāt",
-      "ur": "آدھی رات"
+      "translit": "aadhi raat"
     },
     {
       "concept": "c:tiempo-y-calendario.dia",
       "en": "day",
       "es": "día",
+      "ur": "دن",
       "speaker": "A",
-      "translit": "din",
-      "ur": "دِن — día"
+      "translit": "din"
     },
     {
       "concept": "c:tiempo-y-calendario.hoy",
-      "en": "Today",
+      "en": "today",
       "es": "hoy",
+      "ur": "آج",
       "speaker": "B",
-      "translit": "aaj",
-      "ur": "آج — hoy"
+      "translit": "aaj"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "سمی",
-          "answerTranslit": "samay",
           "concept": "c:tiempo-y-calendario.tiempo-hora",
-          "optionTranslit": {
-            "آج — hoy": "aaj",
-            "سمی": "samay",
-            "سُبہ": "subah",
-            "مِنٹ": "minaṭ"
-          },
+          "prompt": "tiempo / hora",
+          "answer": "وقت",
           "options": [
-            "سُبہ",
-            "آج — hoy",
-            "سمی",
-            "مِنٹ"
-          ],
-          "prompt": "tiempo / hora"
-        },
-        {
-          "answer": "گھڈی",
-          "answerTranslit": "ghaṛī",
-          "concept": "c:tiempo-y-calendario.reloj-hora",
-          "optionTranslit": {
-            "آدھی رات": "ādhī rāt",
-            "دوپہر — mediodía / tarde": "dopahar",
-            "رات — noche": "rāt",
-            "گھڈی": "ghaṛī"
-          },
-          "options": [
-            "گھڈی",
-            "دوپہر — mediodía / tarde",
-            "رات — noche",
+            "وقت",
+            "سیکنڈ",
+            "دوپہر",
             "آدھی رات"
           ],
-          "prompt": "reloj / hora"
+          "answerTranslit": "waqt",
+          "optionTranslit": {
+            "وقت": "waqt",
+            "سیکنڈ": "sekanḍ",
+            "دوپہر": "dopahar",
+            "آدھی رات": "aadhi raat"
+          }
         },
         {
-          "answer": "مِنٹ",
-          "answerTranslit": "minaṭ",
+          "concept": "c:tiempo-y-calendario.reloj-hora",
+          "prompt": "reloj / hora",
+          "answer": "گھڑی / وقت",
+          "options": [
+            "گھڑی / وقت",
+            "گھنٹہ",
+            "شام",
+            "دن"
+          ],
+          "answerTranslit": "ghaṛī",
+          "optionTranslit": {
+            "گھڑی / وقت": "ghaṛī",
+            "گھنٹہ": "ghaṇṭā",
+            "شام": "shaam",
+            "دن": "din"
+          }
+        },
+        {
           "concept": "c:tiempo-y-calendario.minuto",
-          "optionTranslit": {
-            "دوپہر — mediodía / tarde": "dopahar",
-            "دِن — día": "din",
-            "سےکںڈ": "sekaṇḍ",
-            "مِنٹ": "minaṭ"
-          },
+          "prompt": "minuto",
+          "answer": "منٹ",
           "options": [
-            "دوپہر — mediodía / tarde",
-            "سےکںڈ",
-            "مِنٹ",
-            "دِن — día"
+            "منٹ",
+            "صبح",
+            "رات",
+            "آج"
           ],
-          "prompt": "minuto"
+          "answerTranslit": "minaṭ",
+          "optionTranslit": {
+            "منٹ": "minaṭ",
+            "صبح": "subah",
+            "رات": "raat",
+            "آج": "aaj"
+          }
         },
         {
-          "answer": "سےکںڈ",
-          "answerTranslit": "sekaṇḍ",
           "concept": "c:tiempo-y-calendario.segundo-tiempo",
-          "optionTranslit": {
-            "آدھی رات": "ādhī rāt",
-            "دِن — día": "din",
-            "رات — noche": "rāt",
-            "سےکںڈ": "sekaṇḍ"
-          },
+          "prompt": "segundo (unidad de tiempo)",
+          "answer": "سیکنڈ",
           "options": [
-            "سےکںڈ",
-            "رات — noche",
+            "سیکنڈ",
+            "دوپہر",
             "آدھی رات",
-            "دِن — día"
+            "وقت"
           ],
-          "prompt": "segundo (tiempo)"
+          "answerTranslit": "sekanḍ",
+          "optionTranslit": {
+            "سیکنڈ": "sekanḍ",
+            "دوپہر": "dopahar",
+            "آدھی رات": "aadhi raat",
+            "وقت": "waqt"
+          }
         },
         {
-          "answer": "گھںٹا",
-          "answerTranslit": "ghaṇṭā",
           "concept": "c:tiempo-y-calendario.hora-duracion",
-          "optionTranslit": {
-            "سےکںڈ": "sekaṇḍ",
-            "مِنٹ": "minaṭ",
-            "گھڈی": "ghaṛī",
-            "گھںٹا": "ghaṇṭā"
-          },
+          "prompt": "hora (duración)",
+          "answer": "گھنٹہ",
           "options": [
-            "سےکںڈ",
-            "گھڈی",
-            "گھںٹا",
-            "مِنٹ"
+            "گھنٹہ",
+            "شام",
+            "دن",
+            "گھڑی / وقت"
           ],
-          "prompt": "hora (duración)"
+          "answerTranslit": "ghaṇṭā",
+          "optionTranslit": {
+            "گھنٹہ": "ghaṇṭā",
+            "شام": "shaam",
+            "دن": "din",
+            "گھڑی / وقت": "ghaṛī"
+          }
         },
         {
-          "answer": "سُبہ",
-          "answerTranslit": "subah",
           "concept": "c:tiempo-y-calendario.manana-temprano",
-          "optionTranslit": {
-            "دوپہر — mediodía / tarde": "dopahar",
-            "دِن — día": "din",
-            "سمی": "samay",
-            "سُبہ": "subah"
-          },
+          "prompt": "mañana (por la mañana)",
+          "answer": "صبح",
           "options": [
-            "سُبہ",
-            "دِن — día",
-            "سمی",
-            "دوپہر — mediodía / tarde"
+            "صبح",
+            "رات",
+            "آج",
+            "منٹ"
           ],
-          "prompt": "mañana (temprano)"
+          "answerTranslit": "subah",
+          "optionTranslit": {
+            "صبح": "subah",
+            "رات": "raat",
+            "آج": "aaj",
+            "منٹ": "minaṭ"
+          }
         },
         {
-          "answer": "دوپہر — mediodía / tarde",
-          "answerTranslit": "dopahar",
           "concept": "c:tiempo-y-calendario.mediodia-tarde",
-          "optionTranslit": {
-            "آج — hoy": "aaj",
-            "دوپہر — mediodía / tarde": "dopahar",
-            "سمی": "samay",
-            "مِنٹ": "minaṭ"
-          },
+          "prompt": "mediodía / tarde",
+          "answer": "دوپہر",
           "options": [
-            "سمی",
-            "مِنٹ",
-            "دوپہر — mediodía / tarde",
-            "آج — hoy"
+            "دوپہر",
+            "آدھی رات",
+            "وقت",
+            "سیکنڈ"
           ],
-          "prompt": "mediodía / tarde"
+          "answerTranslit": "dopahar",
+          "optionTranslit": {
+            "دوپہر": "dopahar",
+            "آدھی رات": "aadhi raat",
+            "وقت": "waqt",
+            "سیکنڈ": "sekanḍ"
+          }
         },
         {
-          "answer": "شام — tarde / atardecer",
-          "answerTranslit": "śām",
           "concept": "c:tiempo-y-calendario.tarde-atardecer",
-          "optionTranslit": {
-            "دوپہر — mediodía / tarde": "dopahar",
-            "شام — tarde / atardecer": "śām",
-            "مِنٹ": "minaṭ",
-            "گھڈی": "ghaṛī"
-          },
+          "prompt": "atardecer / noche",
+          "answer": "شام",
           "options": [
-            "گھڈی",
-            "دوپہر — mediodía / tarde",
-            "شام — tarde / atardecer",
-            "مِنٹ"
+            "شام",
+            "دن",
+            "گھڑی / وقت",
+            "گھنٹہ"
           ],
-          "prompt": "tarde / atardecer"
+          "answerTranslit": "shaam",
+          "optionTranslit": {
+            "شام": "shaam",
+            "دن": "din",
+            "گھڑی / وقت": "ghaṛī",
+            "گھنٹہ": "ghaṇṭā"
+          }
+        },
+        {
+          "concept": "c:tiempo-y-calendario.noche",
+          "prompt": "noche",
+          "answer": "رات",
+          "options": [
+            "رات",
+            "آج",
+            "منٹ",
+            "صبح"
+          ],
+          "answerTranslit": "raat",
+          "optionTranslit": {
+            "رات": "raat",
+            "آج": "aaj",
+            "منٹ": "minaṭ",
+            "صبح": "subah"
+          }
+        },
+        {
+          "concept": "c:tiempo-y-calendario.medianoche",
+          "prompt": "medianoche",
+          "answer": "آدھی رات",
+          "options": [
+            "آدھی رات",
+            "وقت",
+            "سیکنڈ",
+            "دوپہر"
+          ],
+          "answerTranslit": "aadhi raat",
+          "optionTranslit": {
+            "آدھی رات": "aadhi raat",
+            "وقت": "waqt",
+            "سیکنڈ": "sekanḍ",
+            "دوپہر": "dopahar"
+          }
+        },
+        {
+          "concept": "c:tiempo-y-calendario.dia",
+          "prompt": "día",
+          "answer": "دن",
+          "options": [
+            "دن",
+            "گھڑی / وقت",
+            "گھنٹہ",
+            "شام"
+          ],
+          "answerTranslit": "din",
+          "optionTranslit": {
+            "دن": "din",
+            "گھڑی / وقت": "ghaṛī",
+            "گھنٹہ": "ghaṇṭā",
+            "شام": "shaam"
+          }
+        },
+        {
+          "concept": "c:tiempo-y-calendario.hoy",
+          "prompt": "hoy",
+          "answer": "آج",
+          "options": [
+            "آج",
+            "منٹ",
+            "صبح",
+            "رات"
+          ],
+          "answerTranslit": "aaj",
+          "optionTranslit": {
+            "آج": "aaj",
+            "منٹ": "minaṭ",
+            "صبح": "subah",
+            "رات": "raat"
+          }
         }
       ],
       "title": {
-        "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "de": "Wähle die richtige Übersetzung",
+        "en": "Choose the correct translation",
+        "es": "Elige la traducción correcta",
+        "fr": "Choisis la bonne traduction",
+        "gl": "Escolle a tradución correcta",
+        "hi": "सही अनुवाद चुनें",
+        "it": "Scegli la traduzione corretta",
+        "ja": "正しい訳を選びましょう",
+        "pt": "Escolha a tradução correta",
+        "sw": "Chagua tafsiri sahihi",
+        "ur": "درست ترجمہ منتخب کریں",
+        "zh": "选择正确的译文"
       },
       "type": "choice"
     }
   ],
   "explanation": {
-    "en": "Words to place actions in time: days, months and seasons.",
-    "es": "Palabras para situar acciones en el tiempo: días, meses y estaciones."
+    "de": "Lerne Wörter für Zeit, Uhr, Zeiteinheiten und Tageszeiten.",
+    "en": "Learn vocabulary for time, clocks, units of time and parts of the day.",
+    "es": "Aprende vocabulario para hablar del tiempo, el reloj, las unidades de duración y los distintos momentos del día.",
+    "fr": "Apprends le vocabulaire de l’heure, de l’horloge, des unités de temps et des moments de la journée.",
+    "gl": "Aprende vocabulario para falar do tempo, do reloxo, das unidades de duración e dos distintos momentos do día.",
+    "hi": "समय, घड़ी, समय की इकाइयों और दिन के अलग-अलग पहरों से जुड़े शब्द सीखें।",
+    "it": "Impara il vocabolario per parlare del tempo, dell’orologio, delle unità di durata e dei diversi momenti della giornata.",
+    "ja": "時間、時計、時間の単位、一日のさまざまな時間帯を表す語彙を学びます。",
+    "pt": "Aprenda vocabulário para falar do tempo, do relógio, das unidades de duração e dos diferentes momentos do dia.",
+    "sw": "Jifunze msamiati wa wakati, saa, vipimo vya muda na sehemu mbalimbali za siku.",
+    "ur": "وقت، گھڑی، وقت کی اکائیوں اور دن کے مختلف اوقات سے متعلق الفاظ سیکھیں۔",
+    "zh": "学习时间、时钟、时间单位以及一天中不同时段的相关词汇。"
   },
   "generator": "build_lessons",
   "id": "ur-u8-l1",
@@ -278,13 +370,41 @@
   "level_basis": "estimación editorial por temática; pendiente de validación curricular",
   "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Über Zeitangaben und Tageszeiten sprechen"
+    ],
     "en": [
-      "Say days, months and seasons",
-      "Talk about dates"
+      "Talk about time and different times of day"
     ],
     "es": [
-      "Decir días, meses y estaciones",
-      "Hablar de fechas"
+      "Hablar de la hora, las unidades de tiempo y los momentos del día"
+    ],
+    "fr": [
+      "Parler de l’heure, des unités de temps et des moments de la journée"
+    ],
+    "gl": [
+      "Falar da hora, das unidades de tempo e dos momentos do día"
+    ],
+    "hi": [
+      "समय, समय की इकाइयों और दिन के अलग-अलग पहरों के बारे में बात करना"
+    ],
+    "it": [
+      "Parlare dell’ora, delle unità di tempo e dei momenti della giornata"
+    ],
+    "ja": [
+      "時刻、時間の単位、一日の時間帯について話す"
+    ],
+    "pt": [
+      "Falar sobre as horas, as unidades de tempo e os momentos do dia"
+    ],
+    "sw": [
+      "Kuzungumzia wakati, vipimo vya muda na nyakati za siku"
+    ],
+    "ur": [
+      "وقت، وقت کی اکائیوں اور دن کے مختلف اوقات کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "谈论时间、时间单位和一天中的不同时段"
     ]
   },
   "tables": [
@@ -297,48 +417,48 @@
       "rows": [
         [
           "tiempo / hora",
-          "time / hour",
-          "سمی"
+          "time",
+          "وقت"
         ],
         [
           "reloj / hora",
           "clock / time",
-          "گھڈی"
+          "گھڑی / وقت"
         ],
         [
           "minuto",
           "minute",
-          "مِنٹ"
+          "منٹ"
         ],
         [
-          "segundo (tiempo)",
-          "second (time)",
-          "سےکںڈ"
+          "segundo (unidad de tiempo)",
+          "second (unit of time)",
+          "سیکنڈ"
         ],
         [
           "hora (duración)",
-          "time (duration)",
-          "گھںٹا"
+          "hour (duration)",
+          "گھنٹہ"
         ],
         [
-          "mañana (temprano)",
+          "mañana (por la mañana)",
           "morning",
-          "سُبہ"
+          "صبح"
         ],
         [
           "mediodía / tarde",
           "noon / afternoon",
-          "دوپہر — mediodía / tarde"
+          "دوپہر"
         ],
         [
-          "tarde / atardecer",
-          "late / evening",
-          "شام — tarde / atardecer"
+          "atardecer / noche",
+          "evening",
+          "شام"
         ],
         [
           "noche",
           "night",
-          "رات — noche"
+          "رات"
         ],
         [
           "medianoche",
@@ -348,12 +468,12 @@
         [
           "día",
           "day",
-          "دِن — día"
+          "دن"
         ],
         [
           "hoy",
-          "Today",
-          "آج — hoy"
+          "today",
+          "آج"
         ]
       ],
       "title": "es · en · ur",
@@ -361,8 +481,18 @@
     }
   ],
   "title": {
-    "en": "Time and calendar",
-    "es": "El tiempo y el calendario"
+    "de": "Zeit und Tageszeiten",
+    "en": "Time and times of day",
+    "es": "La hora y los momentos del día",
+    "fr": "L’heure et les moments de la journée",
+    "gl": "A hora e os momentos do día",
+    "hi": "समय और दिन के अलग-अलग पहर",
+    "it": "L’ora e i momenti della giornata",
+    "ja": "時間と一日の時間帯",
+    "pt": "A hora e os momentos do dia",
+    "sw": "Wakati na nyakati za siku",
+    "ur": "وقت اور دن کے مختلف اوقات",
+    "zh": "时间与一天中的时段"
   },
   "unit": 8
 }
