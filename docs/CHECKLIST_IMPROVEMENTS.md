@@ -9,13 +9,14 @@
 - [x] **A-001** Eliminar el revisor de modelos externos del flujo soportado y documentar el proceso editorial estático.
 - [x] **A-002** Mantener la auditoría de transliteraciones como herramienta determinista y de solo lectura.
 - [x] **A-003** Formalizar metadatos editoriales y validación lingüística por idioma.
-- [ ] **A-004** Inventariar términos ausentes, placeholders, duplicados y estados de revisión en los 12 idiomas.
+- [x] **A-004** Inventario estructural de 24.420 registros, duplicados, placeholders, lecturas y metadatos; véase `reports/static-review/2026-11-28-inventory.md`.
+- [ ] **A-005** Completar la revisión semántica y naturalidad de todos los idiomas; los lotes 01–10 suman 477 propuestas y 3 observaciones, todavía no certificadas por hablantes nativos.
 - [ ] **A-005** Revisar lotes lingüísticos priorizados; no sobrescribir registros verificados sin revisión.
 - [x] **A-006** Reconstruir datasets y comprobar IDs conceptuales y compatibilidad.
 
 ## Bloque B — Lecciones y progresión pedagógica
 
-- [ ] **B-001** Definir y validar contrato curricular, prerrequisitos y referencias de conceptos.
+- [x] **B-001 (base)** Validador de currículo para prerrequisitos, referencias de conceptos, tipos de ejercicio, distractores, claves y permutaciones de orden; falta auditar los 240 archivos y validar progresión pedagógica.
 - [ ] **B-002** Auditar las 240 lecciones existentes antes de ampliar o regenerar contenido.
 - [ ] **B-003** Completar objetivos, explicaciones, diálogos, vocabulario, ejercicios y feedback.
 - [ ] **B-004** Localizar estáticamente metadatos de lección para los 12 idiomas.
@@ -23,17 +24,17 @@
 
 ## Bloque C — Flashcards y repetición espaciada
 
-- [ ] **C-001** Corregir dirección A→B y B→A sin mutar los pares fuente.
+- [x] **C-001** Dirección A→B y B→A con orientación pura, selector explícito y pruebas de no mutación.
 - [ ] **C-002** Ocultar respuesta, transliteración e IPA hasta que el usuario solicite revelado o pista.
 - [ ] **C-003** Mantener controles independientes para escritura nativa, transliteración y pronunciación.
 - [ ] **C-004** Normalizar Unicode sin eliminar tonos, vocales largas ni diacríticos significativos.
-- [ ] **C-005** Verificar alternativas aceptadas, cuatro grados de recuerdo y evolución SRS.
-- [ ] **C-006** Versionar contenido y migrar progreso local sin pérdida silenciosa.
+- [x] **C-005 (parcial)** Cuatro calificaciones y evolución SRS probadas; queda pendiente la normalización/aceptación explícita de variantes en respuesta libre de flashcards.
+- [x] **C-006 (parcial)** Las tarjetas guardan versión derivada de término, transliteración e IPA; una revisión con contenido cambiado reinicia el intervalo de esa tarjeta. La migración/versionado del progreso de lecciones sigue pendiente.
 
 ## Bloque D — Escrituras, QA y preparación de entrega
 
-- [ ] **D-001** Completar práctica guiada de kana, Pinyin/tonos, Devanagari y urdu RTL.
-- [ ] **D-002** Validar orden de aprendizaje, lecturas, ejemplos y metadatos de escritura.
+- [x] **D-001 (motor base)** Práctica de tarjetas, reconocimiento y escritura; cobertura de datos incompleta en kana, Pinyin, matras y formas contextuales de urdu.
+- [x] **D-002 (base)** Validador de lectura/romanización obligatoria para escrituras no latinas y orden de secciones cuando se declara; falta completar y ordenar todos los catálogos.
 - [ ] **D-003** Ejecutar suites JS y Python y validación integral.
 - [ ] **D-004** Comprobar build reproducible y sincronización corpus/datasets.
 - [ ] **D-005** Probar los 12 idiomas, ambas direcciones, lecciones, diccionario y restauración del progreso.
@@ -82,3 +83,16 @@ Los informes y propuestas históricos que existan en `reports/ai-review/` se con
 - [x] **TASK-3 parcial — lote 09** 114 cardinales europeos (0–19) normalizados en de/en/fr/gl/it/pt; auditoría completa y CI satisfactorio.
 
 - [x] **TASK-3 parcial — lote 10** 120 cardinales europeos (20–39) normalizados en de/en/fr/gl/it/pt; auditoría y CI correctos.
+
+
+## Ejecución técnica — 2026-11-29
+
+- [x] Selector bidireccional de flashcards; el par fuente permanece inmutable y cada dirección mantiene su propio calendario SRS.
+- [x] Versionado del contenido de tarjetas con reinicio controlado del intervalo al cambiar el contenido; progreso anterior sin versión se conserva.
+- [x] Validador de lecciones ampliado: prerrequisitos, referencias de conceptos, duplicados, opciones, respuestas, asociaciones y secuencias.
+- [x] Validador de escrituras ampliado: títulos, columnas de lectura en ja/zh/hi/ur, valores de lectura y orden explícito de secciones.
+- [x] Práctica de escritura con tres modos: tarjetas guiadas, reconocimiento de signos y escritura a partir de lectura; controles localizados en los 12 idiomas.
+- [x] Corrección del control de commits pendientes en el workflow de regeneración: compara el contador numérico con cero.
+- [x] Índice editorial reconciliado: 477 propuestas + 3 observaciones = 480 registros de revisión; tres placeholders japoneses en informe independiente.
+
+**Verificación pendiente antes de declarar release:** suites completas y build reproducible ejecutados sobre el HEAD final; auditoría de las 240 lecciones; cobertura completa de catálogos; smoke tests en navegador, responsive, accesibilidad y offline. Los cambios permanecen en la rama de trabajo y no están fusionados ni desplegados.
