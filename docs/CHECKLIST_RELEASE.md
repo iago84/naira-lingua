@@ -26,13 +26,15 @@ Este checklist acompaña a [ROADMAP.md](ROADMAP.md). Actualizar casillas sólo c
 - [x] Lote 06: `u6-l1`, metadatos, vocabulario, tablas y ejercicios en 12 idiomas.
 - [x] Lote 07: `u7-l1`, metadatos, vocabulario, tablas y ejercicios corregidos en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-07.md`).
 - [x] Lote 08: `u8-l1`, corrección de enfoque, metadatos, vocabulario, tablas y ejercicios en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-08.md`).
-- [ ] Lotes 09–10: lecciones restantes de las unidades 1–10.
+- [x] Lote 09: `u9-l1`, metadatos estáticos, vocabulario, tablas y ejercicios corregidos en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-09.md`).
+- [ ] Lote 10: lección restante de la unidad 10.
 - [ ] Lotes 11–20: lecciones restantes de las unidades 11–20.
 - [ ] Verificar cobertura 12/12 de `title`, `objectives` y `explanation` para los 240 IDs.
 - [x] U5-L1: corregir diálogos, tablas y vocabulario semántico en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/u5-l1-semantic-correction.md`).
 - [x] U6-L1: corregir vocabulario, tablas y ejercicios en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-06.md`).
 - [x] U7-L1: corregir traducciones defectuosas, transliteraciones y cobertura de ejercicios en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-07.md`).
 - [x] U8-L1: alinear título/objetivos con el vocabulario real de tiempo y momentos del día; corregir traducciones, transliteraciones y ampliar práctica a 12 conceptos en 12 idiomas (véase `reports/lessons/localization-batch-08.md`).
+- [x] U9-L1: reconstruir vocabulario de animales, corregir errores semánticos graves y ampliar ejercicios a 12 conceptos en 12 idiomas; revisión nativa pendiente (véase `reports/lessons/localization-batch-09.md`).
 - [ ] Completar localización de diálogos y tablas.
 - [ ] Completar localización de enunciados, opciones, feedback y texto de apoyo.
 - [ ] Verificar RTL, Unicode, diacríticos, tonos y normalización NFC.
@@ -88,6 +90,7 @@ Este checklist acompaña a [ROADMAP.md](ROADMAP.md). Actualizar casillas sólo c
 
 ## Evidencias recientes
 
+- `reports/lessons/localization-batch-09.md`
 - `reports/lessons/localization-batch-08.md`
 - `reports/lessons/localization-batch-07.md`
 
