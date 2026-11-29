@@ -15,7 +15,8 @@
 
 ## Bloque B — Lecciones y progresión pedagógica
 
-- [x] **B-001 (base)** Validador de currículo para prerrequisitos, referencias de conceptos, tipos de ejercicio, distractores, claves y permutaciones de orden; falta auditar los 240 archivos y validar progresión pedagógica.
+- [x] **B-001 (base)** Validador de currículo para prerrequisitos, referencias de conceptos, tipos de ejercicio, distractores, claves y permutaciones de orden.
+- [x] **B-002 (instrumentación)** Auditor automático de cobertura por lección/idioma; genera `reports/lessons/coverage.md` en el workflow. La auditoría semántica y la corrección de huecos siguen pendientes.
 - [ ] **B-002** Auditar las 240 lecciones existentes antes de ampliar o regenerar contenido.
 - [ ] **B-003** Completar objetivos, explicaciones, diálogos, vocabulario, ejercicios y feedback.
 - [ ] **B-004** Localizar estáticamente metadatos de lección para los 12 idiomas.
@@ -32,7 +33,7 @@
 
 ## Bloque D — Escrituras, QA y preparación de entrega
 
-- [x] **D-001 (motor base)** Práctica de tarjetas, reconocimiento y escritura; cobertura de datos incompleta en kana, Pinyin, matras y formas contextuales de urdu.
+- [x] **D-001 (motor y primera expansión)** Práctica de tarjetas, reconocimiento y escritura; ampliados kana, Pinyin, matras y ejemplos contextuales de urdu. Pendiente revisión experta y cobertura avanzada completa.
 - [x] **D-002 (base)** Validador de lectura/romanización obligatoria para escrituras no latinas y orden de secciones cuando se declara; falta completar y ordenar todos los catálogos.
 - [ ] **D-003** Ejecutar suites JS y Python y validación integral.
 - [ ] **D-004** Comprobar build reproducible y sincronización corpus/datasets.
@@ -91,6 +92,8 @@ Los informes y propuestas históricos que existan en `reports/ai-review/` se con
 - [x] Validador de lecciones ampliado: prerrequisitos, referencias de conceptos, duplicados, opciones, respuestas, asociaciones y secuencias.
 - [x] Validador de escrituras ampliado: títulos, columnas de lectura en ja/zh/hi/ur, valores de lectura y orden explícito de secciones.
 - [x] Práctica de escritura con tres modos: tarjetas guiadas, reconocimiento de signos y escritura a partir de lectura; controles localizados en los 12 idiomas.
+- [x] Retirado el traductor Argos del generador de lecciones y su suite de tests; el build de lecciones queda estático y sin servicios externos.
+- [x] Añadido auditor automático de las 240 lecciones y reporte Markdown generado por CI/build-data.
 - [x] Corrección del control de commits pendientes en el workflow de regeneración: compara el contador numérico con cero.
 - [x] Índice editorial reconciliado: 477 propuestas + 3 observaciones = 480 registros de revisión; tres placeholders japoneses en informe independiente.
 
