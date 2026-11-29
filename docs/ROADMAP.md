@@ -15,8 +15,8 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 - Práctica de alfabetos con tarjetas guiadas, reconocimiento y escritura.
 - Validadores de corpus, alfabetos y lecciones; auditoría de cobertura de 240 lecciones.
 - Niveles CEFR asignados como estimaciones provisionales: requieren revisión editorial.
-- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 7 de 240 lecciones para los 12 idiomas (84 archivos de idioma-lección; lotes 01–07).
-- U5-L1, U6-L1 y U7-L1 han recibido correcciones de vocabulario, tablas y ejercicios en los 12 idiomas; siguen pendientes de revisión nativa. Evidencias: `reports/lessons/u5-l1-semantic-correction.md`, `reports/lessons/localization-batch-06.md` y `reports/lessons/localization-batch-07.md`.
+- Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 8 de 240 lecciones para los 12 idiomas (96 archivos de idioma-lección; lotes 01–08).
+- U5-L1, U6-L1, U7-L1 y U8-L1 han recibido correcciones semánticas de vocabulario, tablas y ejercicios en los 12 idiomas; siguen pendientes de revisión nativa. Evidencias: `reports/lessons/u5-l1-semantic-correction.md` y `reports/lessons/localization-batch-06.md` a `localization-batch-08.md`.
 - La localización asistida por IA permanece en `needs_review`; no equivale a validación nativa ni habilita release.
 
 ## Roadmap por fases
@@ -35,7 +35,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 ### Fase 1 — Localización estática de las 240 lecciones
 **Prioridad:** P0 · **Salida:** metadatos completos y contenido pedagógico localizado.
 
-- [ ] Completar `title`, `objectives` y `explanation` para las 233 lecciones restantes en los 12 idiomas.
+- [ ] Completar `title`, `objectives` y `explanation` para las 232 lecciones restantes en los 12 idiomas.
 - [ ] Localizar también diálogos, tablas, instrucciones, feedback y opciones de ejercicios.
 - [ ] Comprobar que no queden claves ausentes ni textos de idioma equivocado.
 - [ ] Registrar cada lote, idiomas cubiertos, archivos y estado editorial.
