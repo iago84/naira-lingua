@@ -314,7 +314,7 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 - [x] Added an idempotent migration that assigns topic-based provisional A1/A2/B1 levels to lesson units and marks every estimate `needs_review`.
 - [x] Extended lesson validation to restrict CEFR values and require an explicit review state.
 - [x] Made newly generated lessons include provisional level metadata.
-- [ ] Confirm the branch build-data workflow has applied the migration to all 240 files and regenerated the coverage report. The currently visible report predates this migration; do not claim levels are already present until the generated corpus confirms it.
+- [x] Confirmed the branch build-data workflow applied provisional CEFR metadata to all 240 lesson files and regenerated the coverage report: 240 levels are present and all remain `needs_review`.
 
 
 ### Flashcard hint controls — 2026-11-29
@@ -322,3 +322,10 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 - [x] Add independent user-triggered controls for transliteration and IPA.
 - [x] Keep native script as the primary card content and browser TTS as a separate audio action.
 - [x] Localize both hint controls across all 12 interface languages and add render tests.
+
+
+### Verified generated-data state — 2026-11-29
+- [x] The generated manifest contains all 12 languages and 20 lessons per language (240 total).
+- [x] The coverage report confirms zero missing levels after the CEFR migration; all 240 levels remain provisional in `needs_review`.
+- [x] The four writing-system catalogs are compiled: Japanese 5 sections, Chinese 5, Hindi 5, Urdu 4.
+- [ ] The remaining release work is localized lesson metadata, additional authored exercise types, full semantic review, full automated test evidence and final browser/offline QA.
