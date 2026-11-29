@@ -16,18 +16,16 @@
   "dialogue": [
     {
       "concept": "c:adjetivos.bueno",
-      "en": "Good.",
+      "en": "good",
       "es": "bueno",
       "speaker": "A",
-      "translit": "bù cuò 。",
-      "zh": "不错。"
+      "zh": "好"
     },
     {
       "concept": "c:adjetivos.malo",
       "en": "bad",
       "es": "malo",
       "speaker": "B",
-      "translit": "huài",
       "zh": "坏"
     },
     {
@@ -35,79 +33,69 @@
       "en": "large",
       "es": "grande",
       "speaker": "A",
-      "translit": "dà kuài",
-      "zh": "大块"
+      "zh": "大"
     },
     {
       "concept": "c:adjetivos.pequeno",
       "en": "small",
       "es": "pequeño",
       "speaker": "B",
-      "translit": "xiǎo shù",
-      "zh": "小数"
+      "zh": "小"
     },
     {
       "concept": "c:adjetivos.largo-alto",
-      "en": "long / high",
+      "en": "long / tall",
       "es": "largo / alto",
       "speaker": "A",
-      "translit": "zhǎng / gāo",
-      "zh": "长/高"
+      "zh": "长 / 高"
     },
     {
       "concept": "c:adjetivos.bajo-corto",
       "en": "low / short",
       "es": "bajo / corto",
       "speaker": "B",
-      "translit": "dī /  duǎn shù",
-      "zh": "低/ 短数"
+      "zh": "低 / 短"
     },
     {
       "concept": "c:adjetivos.nuevo",
       "en": "new",
       "es": "nuevo",
       "speaker": "A",
-      "translit": "xīn jiàn ( N)",
-      "zh": "新建( N)"
+      "zh": "新的"
     },
     {
       "concept": "c:adjetivos.viejo-antiguo",
       "en": "old / ancient",
       "es": "viejo / antiguo",
       "speaker": "B",
-      "translit": "jiù / gǔ",
-      "zh": "旧/古"
+      "zh": "旧的 / 古老的"
     },
     {
       "concept": "c:adjetivos.joven",
       "en": "young",
       "es": "joven",
       "speaker": "A",
-      "translit": "nián qīng",
-      "zh": "年轻"
+      "zh": "年轻的"
     },
     {
       "concept": "c:adjetivos.viejo-persona",
       "en": "old (person)",
       "es": "viejo (persona)",
       "speaker": "B",
-      "translit": "jiù (  rén )",
-      "zh": "旧( 人)"
+      "zh": "年长的 (人)"
     },
     {
       "concept": "c:adjetivos.hermoso-bonito",
       "en": "beautiful / pretty",
       "es": "hermoso / bonito",
       "speaker": "A",
-      "translit": "měi lì xiàng mào",
-      "zh": "美丽相貌"
+      "zh": "美丽 / 漂亮"
     },
     {
       "concept": "c:adjetivos.feo",
       "en": "ugly",
       "es": "feo",
       "speaker": "B",
-      "translit": "chǒu",
       "zh": "丑"
     }
   ],
@@ -115,153 +103,142 @@
     {
       "items": [
         {
-          "answer": "不错。",
-          "answerTranslit": "bù cuò 。",
+          "answer": "好",
           "concept": "c:adjetivos.bueno",
-          "optionTranslit": {
-            "不错。": "bù cuò 。",
-            "低/ 短数": "dī /  duǎn shù",
-            "年轻": "nián qīng",
-            "新建( N)": "xīn jiàn ( N)"
-          },
           "options": [
-            "年轻",
-            "新建( N)",
-            "低/ 短数",
-            "不错。"
+            "好",
+            "小",
+            "新的",
+            "年长的 (人)"
           ],
           "prompt": "bueno"
         },
         {
           "answer": "坏",
-          "answerTranslit": "huài",
           "concept": "c:adjetivos.malo",
-          "optionTranslit": {
-            "低/ 短数": "dī /  duǎn shù",
-            "坏": "huài",
-            "小数": "xiǎo shù",
-            "新建( N)": "xīn jiàn ( N)"
-          },
           "options": [
-            "小数",
-            "低/ 短数",
             "坏",
-            "新建( N)"
+            "长 / 高",
+            "旧的 / 古老的",
+            "美丽 / 漂亮"
           ],
           "prompt": "malo"
         },
         {
-          "answer": "大块",
-          "answerTranslit": "dà kuài",
+          "answer": "大",
           "concept": "c:adjetivos.grande",
-          "optionTranslit": {
-            "不错。": "bù cuò 。",
-            "坏": "huài",
-            "大块": "dà kuài",
-            "长/高": "zhǎng / gāo"
-          },
           "options": [
-            "长/高",
-            "不错。",
-            "坏",
-            "大块"
+            "大",
+            "低 / 短",
+            "年轻的",
+            "丑"
           ],
           "prompt": "grande"
         },
         {
-          "answer": "小数",
-          "answerTranslit": "xiǎo shù",
+          "answer": "小",
           "concept": "c:adjetivos.pequeno",
-          "optionTranslit": {
-            "坏": "huài",
-            "小数": "xiǎo shù",
-            "新建( N)": "xīn jiàn ( N)",
-            "旧( 人)": "jiù (  rén )"
-          },
           "options": [
-            "坏",
-            "小数",
-            "新建( N)",
-            "旧( 人)"
+            "小",
+            "新的",
+            "年长的 (人)",
+            "好"
           ],
           "prompt": "pequeño"
         },
         {
-          "answer": "长/高",
-          "answerTranslit": "zhǎng / gāo",
+          "answer": "长 / 高",
           "concept": "c:adjetivos.largo-alto",
-          "optionTranslit": {
-            "不错。": "bù cuò 。",
-            "年轻": "nián qīng",
-            "美丽相貌": "měi lì xiàng mào",
-            "长/高": "zhǎng / gāo"
-          },
           "options": [
-            "长/高",
-            "不错。",
-            "年轻",
-            "美丽相貌"
+            "长 / 高",
+            "旧的 / 古老的",
+            "美丽 / 漂亮",
+            "坏"
           ],
           "prompt": "largo / alto"
         },
         {
-          "answer": "低/ 短数",
-          "answerTranslit": "dī /  duǎn shù",
+          "answer": "低 / 短",
           "concept": "c:adjetivos.bajo-corto",
-          "optionTranslit": {
-            "低/ 短数": "dī /  duǎn shù",
-            "大块": "dà kuài",
-            "旧/古": "jiù / gǔ",
-            "长/高": "zhǎng / gāo"
-          },
           "options": [
-            "大块",
-            "长/高",
-            "低/ 短数",
-            "旧/古"
+            "低 / 短",
+            "年轻的",
+            "丑",
+            "大"
           ],
           "prompt": "bajo / corto"
         },
         {
-          "answer": "新建( N)",
-          "answerTranslit": "xīn jiàn ( N)",
+          "answer": "新的",
           "concept": "c:adjetivos.nuevo",
-          "optionTranslit": {
-            "丑": "chǒu",
-            "低/ 短数": "dī /  duǎn shù",
-            "新建( N)": "xīn jiàn ( N)",
-            "旧( 人)": "jiù (  rén )"
-          },
           "options": [
-            "旧( 人)",
-            "新建( N)",
-            "丑",
-            "低/ 短数"
+            "新的",
+            "年长的 (人)",
+            "好",
+            "小"
           ],
           "prompt": "nuevo"
         },
         {
-          "answer": "旧/古",
-          "answerTranslit": "jiù / gǔ",
+          "answer": "旧的 / 古老的",
           "concept": "c:adjetivos.viejo-antiguo",
-          "optionTranslit": {
-            "坏": "huài",
-            "年轻": "nián qīng",
-            "旧/古": "jiù / gǔ",
-            "美丽相貌": "měi lì xiàng mào"
-          },
           "options": [
+            "旧的 / 古老的",
+            "美丽 / 漂亮",
             "坏",
-            "年轻",
-            "旧/古",
-            "美丽相貌"
+            "长 / 高"
           ],
           "prompt": "viejo / antiguo"
+        },
+        {
+          "answer": "年轻的",
+          "concept": "c:adjetivos.joven",
+          "options": [
+            "年轻的",
+            "丑",
+            "大",
+            "低 / 短"
+          ],
+          "prompt": "joven"
+        },
+        {
+          "answer": "年长的 (人)",
+          "concept": "c:adjetivos.viejo-persona",
+          "options": [
+            "年长的 (人)",
+            "好",
+            "小",
+            "新的"
+          ],
+          "prompt": "viejo (persona)"
+        },
+        {
+          "answer": "美丽 / 漂亮",
+          "concept": "c:adjetivos.hermoso-bonito",
+          "options": [
+            "美丽 / 漂亮",
+            "坏",
+            "长 / 高",
+            "旧的 / 古老的"
+          ],
+          "prompt": "hermoso / bonito"
+        },
+        {
+          "answer": "丑",
+          "concept": "c:adjetivos.feo",
+          "options": [
+            "丑",
+            "大",
+            "低 / 短",
+            "年轻的"
+          ],
+          "prompt": "feo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "zh": "选择正确的词语"
       },
       "type": "choice"
     }
@@ -302,8 +279,8 @@
       "rows": [
         [
           "bueno",
-          "Good.",
-          "不错。"
+          "good",
+          "好"
         ],
         [
           "malo",
@@ -313,47 +290,47 @@
         [
           "grande",
           "large",
-          "大块"
+          "大"
         ],
         [
           "pequeño",
           "small",
-          "小数"
+          "小"
         ],
         [
           "largo / alto",
-          "long / high",
-          "长/高"
+          "long / tall",
+          "长 / 高"
         ],
         [
           "bajo / corto",
           "low / short",
-          "低/ 短数"
+          "低 / 短"
         ],
         [
           "nuevo",
           "new",
-          "新建( N)"
+          "新的"
         ],
         [
           "viejo / antiguo",
           "old / ancient",
-          "旧/古"
+          "旧的 / 古老的"
         ],
         [
           "joven",
           "young",
-          "年轻"
+          "年轻的"
         ],
         [
           "viejo (persona)",
           "old (person)",
-          "旧( 人)"
+          "年长的 (人)"
         ],
         [
           "hermoso / bonito",
           "beautiful / pretty",
-          "美丽相貌"
+          "美丽 / 漂亮"
         ],
         [
           "feo",
