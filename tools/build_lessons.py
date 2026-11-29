@@ -331,7 +331,7 @@ def build_lesson(concepts, terms_by_lang, lang, theme) -> dict:
     }
 
 
-def run(repo_dir, langs=None, themes=None) -> None:
+def run(repo_dir, langs=None, themes=None, overwrite=False) -> None:
     """Genera lecciones estáticas; langs/themes permiten acotar el trabajo."""
     repo = Path(repo_dir)
     concepts = common.read_jsonl(repo / "corpus" / "concepts.jsonl")
@@ -347,20 +347,25 @@ def run(repo_dir, langs=None, themes=None) -> None:
             if not lesson["dialogue"]:
                 continue
             path = langs_dir / lg / "lessons" / f"u{theme['unit']}-l{theme['lesson']}.json"
+            if path.exists() and not overwrite:
+                print(f"{lg}: preservada {path.name} (usa --overwrite para regenerar)")
+                continue
             common.write_json(path, lesson)
             written += 1
-        print(f"{lg}: {written} lecciones")
+        print(f"{lg}: {written} lecciones generadas")
 
 
 def main(argv=None) -> int:
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("repo", nargs="?", default=".")
+    parser.add_argument("--overwrite", action="store_true",
+                        help="sobrescribe lecciones existentes; puede reemplazar ejercicios editados")
     parser.add_argument("--langs", default="",
                         help="idiomas separados por coma; vacío significa todos")
     args = parser.parse_args(argv)
     langs = [value.strip() for value in args.langs.split(",") if value.strip()] or None
-    run(repo_dir=args.repo, langs=langs)
+    run(repo_dir=args.repo, langs=langs, overwrite=args.overwrite)
     return 0
 
 
