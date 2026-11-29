@@ -27,7 +27,7 @@
       "en": "Mother",
       "es": "madre",
       "speaker": "B",
-      "translit": "maan / waalida",
+      "translit": "mā̃ / wālida",
       "ur": "ماں / والدہ"
     },
     {
@@ -35,7 +35,7 @@
       "en": "Father",
       "es": "padre",
       "speaker": "A",
-      "translit": "baap / waalid",
+      "translit": "bāp / wālid",
       "ur": "باپ / والد"
     },
     {
@@ -43,15 +43,15 @@
       "en": "parents",
       "es": "padres",
       "speaker": "B",
-      "translit": "mātā-pitā",
-      "ur": "ماتا-پِتا"
+      "translit": "wālidain",
+      "ur": "والدین"
     },
     {
       "concept": "c:familia-y-personas.hijo",
       "en": "child",
       "es": "hijo",
       "speaker": "A",
-      "translit": "beta",
+      "translit": "beṭā",
       "ur": "بیٹا"
     },
     {
@@ -59,7 +59,7 @@
       "en": "daughter",
       "es": "hija",
       "speaker": "B",
-      "translit": "beti",
+      "translit": "beṭī",
       "ur": "بیٹی"
     },
     {
@@ -68,14 +68,14 @@
       "es": "niño/a",
       "speaker": "A",
       "translit": "baccā",
-      "ur": "بچچا"
+      "ur": "بچہ"
     },
     {
       "concept": "c:familia-y-personas.hermano",
       "en": "brother",
       "es": "hermano",
       "speaker": "B",
-      "translit": "bhaai",
+      "translit": "bhāī",
       "ur": "بھائی"
     },
     {
@@ -91,8 +91,8 @@
       "en": "brothers",
       "es": "hermanos",
       "speaker": "B",
-      "translit": "bhāī-bahan",
-      "ur": "بھاای-بہن"
+      "translit": "bahan bhāī",
+      "ur": "بہن بھائی"
     },
     {
       "concept": "c:familia-y-personas.abuelo-paterno",
@@ -115,148 +115,220 @@
     {
       "items": [
         {
-          "answer": "خاندان",
-          "answerTranslit": "khaandaan",
           "concept": "c:familia-y-personas.familia",
-          "optionTranslit": {
-            "بچچا": "baccā",
-            "خاندان": "khaandaan",
-            "دادا": "dādā",
-            "دادی": "dādī"
-          },
+          "prompt": "familia",
+          "answer": "خاندان",
           "options": [
-            "دادا",
-            "بچچا",
-            "دادی",
-            "خاندان"
-          ],
-          "prompt": "familia"
-        },
-        {
-          "answer": "ماں / والدہ",
-          "answerTranslit": "maan / waalida",
-          "concept": "c:familia-y-personas.madre",
-          "optionTranslit": {
-            "بیٹی": "beti",
-            "خاندان": "khaandaan",
-            "دادی": "dādī",
-            "ماں / والدہ": "maan / waalida"
-          },
-          "options": [
-            "دادی",
-            "بیٹی",
             "خاندان",
-            "ماں / والدہ"
-          ],
-          "prompt": "madre"
-        },
-        {
-          "answer": "باپ / والد",
-          "answerTranslit": "baap / waalid",
-          "concept": "c:familia-y-personas.padre",
-          "optionTranslit": {
-            "باپ / والد": "baap / waalid",
-            "بہن": "bahan",
-            "دادا": "dādā",
-            "ماتا-پِتا": "mātā-pitā"
-          },
-          "options": [
-            "دادا",
-            "بہن",
+            "ماں / والدہ",
             "باپ / والد",
-            "ماتا-پِتا"
+            "بچہ"
           ],
-          "prompt": "padre"
-        },
-        {
-          "answer": "ماتا-پِتا",
-          "answerTranslit": "mātā-pitā",
-          "concept": "c:familia-y-personas.padres",
+          "answerTranslit": "khaandaan",
           "optionTranslit": {
-            "بچچا": "baccā",
-            "بیٹا": "beta",
             "خاندان": "khaandaan",
-            "ماتا-پِتا": "mātā-pitā"
-          },
-          "options": [
-            "بچچا",
-            "ماتا-پِتا",
-            "خاندان",
-            "بیٹا"
-          ],
-          "prompt": "padres"
+            "ماں / والدہ": "mā̃ / wālida",
+            "باپ / والد": "bāp / wālid",
+            "بچہ": "baccā"
+          }
         },
         {
-          "answer": "بیٹا",
-          "answerTranslit": "beta",
-          "concept": "c:familia-y-personas.hijo",
-          "optionTranslit": {
-            "بھاای-بہن": "bhāī-bahan",
-            "بیٹا": "beta",
-            "بیٹی": "beti",
-            "ماں / والدہ": "maan / waalida"
-          },
-          "options": [
-            "بیٹی",
-            "بھاای-بہن",
-            "ماں / والدہ",
-            "بیٹا"
-          ],
-          "prompt": "hijo"
-        },
-        {
-          "answer": "بیٹی",
-          "answerTranslit": "beti",
-          "concept": "c:familia-y-personas.hija",
-          "optionTranslit": {
-            "بیٹا": "beta",
-            "بیٹی": "beti",
-            "دادی": "dādī",
-            "ماتا-پِتا": "mātā-pitā"
-          },
-          "options": [
-            "بیٹی",
-            "ماتا-پِتا",
-            "بیٹا",
-            "دادی"
-          ],
-          "prompt": "hija"
-        },
-        {
-          "answer": "بچچا",
-          "answerTranslit": "baccā",
-          "concept": "c:familia-y-personas.nino-a",
-          "optionTranslit": {
-            "بچچا": "baccā",
-            "بہن": "bahan",
-            "دادا": "dādā",
-            "ماتا-پِتا": "mātā-pitā"
-          },
-          "options": [
-            "بچچا",
-            "بہن",
-            "دادا",
-            "ماتا-پِتا"
-          ],
-          "prompt": "niño/a"
-        },
-        {
-          "answer": "بھائی",
-          "answerTranslit": "bhaai",
-          "concept": "c:familia-y-personas.hermano",
-          "optionTranslit": {
-            "بھائی": "bhaai",
-            "بہن": "bahan",
-            "بیٹا": "beta",
-            "ماں / والدہ": "maan / waalida"
-          },
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "madre",
+          "answer": "ماں / والدہ",
           "options": [
             "ماں / والدہ",
-            "بھائی",
-            "بیٹا",
+            "باپ / والد",
+            "بیٹی",
             "بہن"
           ],
-          "prompt": "hermano"
+          "answerTranslit": "mā̃ / wālida",
+          "optionTranslit": {
+            "ماں / والدہ": "mā̃ / wālida",
+            "باپ / والد": "bāp / wālid",
+            "بیٹی": "beṭī",
+            "بہن": "bahan"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.padre",
+          "prompt": "padre",
+          "answer": "باپ / والد",
+          "options": [
+            "باپ / والد",
+            "ماں / والدہ",
+            "بھائی",
+            "دادا"
+          ],
+          "answerTranslit": "bāp / wālid",
+          "optionTranslit": {
+            "باپ / والد": "bāp / wālid",
+            "ماں / والدہ": "mā̃ / wālida",
+            "بھائی": "bhāī",
+            "دادا": "dādā"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.padres",
+          "prompt": "padres",
+          "answer": "والدین",
+          "options": [
+            "والدین",
+            "خاندان",
+            "بہن بھائی",
+            "ماں / والدہ"
+          ],
+          "answerTranslit": "wālidain",
+          "optionTranslit": {
+            "والدین": "wālidain",
+            "خاندان": "khaandaan",
+            "بہن بھائی": "bahan bhāī",
+            "ماں / والدہ": "mā̃ / wālida"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hijo",
+          "prompt": "hijo",
+          "answer": "بیٹا",
+          "options": [
+            "بیٹا",
+            "بیٹی",
+            "بچہ",
+            "بھائی"
+          ],
+          "answerTranslit": "beṭā",
+          "optionTranslit": {
+            "بیٹا": "beṭā",
+            "بیٹی": "beṭī",
+            "بچہ": "baccā",
+            "بھائی": "bhāī"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hija",
+          "prompt": "hija",
+          "answer": "بیٹی",
+          "options": [
+            "بیٹی",
+            "بیٹا",
+            "بہن",
+            "بچہ"
+          ],
+          "answerTranslit": "beṭī",
+          "optionTranslit": {
+            "بیٹی": "beṭī",
+            "بیٹا": "beṭā",
+            "بہن": "bahan",
+            "بچہ": "baccā"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.nino-a",
+          "prompt": "niño/a",
+          "answer": "بچہ",
+          "options": [
+            "بچہ",
+            "بیٹا",
+            "بیٹی",
+            "ماں / والدہ"
+          ],
+          "answerTranslit": "baccā",
+          "optionTranslit": {
+            "بچہ": "baccā",
+            "بیٹا": "beṭā",
+            "بیٹی": "beṭī",
+            "ماں / والدہ": "mā̃ / wālida"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hermano",
+          "prompt": "hermano",
+          "answer": "بھائی",
+          "options": [
+            "بھائی",
+            "بہن",
+            "باپ / والد",
+            "بہن بھائی"
+          ],
+          "answerTranslit": "bhāī",
+          "optionTranslit": {
+            "بھائی": "bhāī",
+            "بہن": "bahan",
+            "باپ / والد": "bāp / wālid",
+            "بہن بھائی": "bahan bhāī"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hermana",
+          "prompt": "hermana",
+          "answer": "بہن",
+          "options": [
+            "بہن",
+            "بھائی",
+            "ماں / والدہ",
+            "بیٹی"
+          ],
+          "answerTranslit": "bahan",
+          "optionTranslit": {
+            "بہن": "bahan",
+            "بھائی": "bhāī",
+            "ماں / والدہ": "mā̃ / wālida",
+            "بیٹی": "beṭī"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hermanos",
+          "prompt": "hermanos",
+          "answer": "بہن بھائی",
+          "options": [
+            "بہن بھائی",
+            "بھائی",
+            "بہن",
+            "والدین"
+          ],
+          "answerTranslit": "bahan bhāī",
+          "optionTranslit": {
+            "بہن بھائی": "bahan bhāī",
+            "بھائی": "bhāī",
+            "بہن": "bahan",
+            "والدین": "wālidain"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "prompt": "abuelo paterno",
+          "answer": "دادا",
+          "options": [
+            "دادا",
+            "باپ / والد",
+            "دادی",
+            "ماں / والدہ"
+          ],
+          "answerTranslit": "dādā",
+          "optionTranslit": {
+            "دادا": "dādā",
+            "باپ / والد": "bāp / wālid",
+            "دادی": "dādī",
+            "ماں / والدہ": "mā̃ / wālida"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.abuela-paterna",
+          "prompt": "abuela paterna",
+          "answer": "دادی",
+          "options": [
+            "دادی",
+            "ماں / والدہ",
+            "دادا",
+            "بیٹی"
+          ],
+          "answerTranslit": "dādī",
+          "optionTranslit": {
+            "دادی": "dādī",
+            "ماں / والدہ": "mā̃ / wālida",
+            "دادا": "dādā",
+            "بیٹی": "beṭī"
+          }
         }
       ],
       "title": {
@@ -363,7 +435,7 @@
         [
           "padres",
           "parents",
-          "ماتا-پِتا"
+          "والدین"
         ],
         [
           "hijo",
@@ -378,7 +450,7 @@
         [
           "niño/a",
           "child",
-          "بچچا"
+          "بچہ"
         ],
         [
           "hermano",
@@ -393,7 +465,7 @@
         [
           "hermanos",
           "brothers",
-          "بھاای-بہن"
+          "بہن بھائی"
         ],
         [
           "abuelo paterno",
