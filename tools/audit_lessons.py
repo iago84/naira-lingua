@@ -38,6 +38,7 @@ def audit_lesson(lesson: dict, ui_languages=UI_LANGUAGES) -> dict:
         gaps.append("level:missing")
 
     exercise_types = Counter()
+    level_review = Counter()
     exercise_items = 0
     for group in exercises:
         kind = group.get("type", "choice") if isinstance(group, dict) else "invalid"
@@ -50,6 +51,8 @@ def audit_lesson(lesson: dict, ui_languages=UI_LANGUAGES) -> dict:
         "lang": lesson.get("lang", ""),
         "unit": lesson.get("unit"),
         "lesson": lesson.get("lesson"),
+        "level": lesson.get("level"),
+        "level_review": lesson.get("level_review"),
         "gaps": gaps,
         "exercise_types": dict(exercise_types),
         "exercise_items": exercise_items,
@@ -83,6 +86,8 @@ def collect_report(repo_dir) -> dict:
             by_lang[lang][f"missing_{key}"] += 1
             global_gaps[key] += 1
         exercise_types.update(item["exercise_types"])
+        if item.get("level_review"):
+            level_review.update([item["level_review"]])
 
     return {
         "schema_version": 1,
@@ -91,6 +96,7 @@ def collect_report(repo_dir) -> dict:
         "by_language": {lang: dict(counts) for lang, counts in sorted(by_lang.items())},
         "global_gaps": dict(sorted(global_gaps.items())),
         "exercise_groups_by_type": dict(sorted(exercise_types.items())),
+        "level_review": dict(sorted(level_review.items())),
         "lessons": lessons,
     }
 
@@ -120,6 +126,9 @@ def render_markdown(report: dict) -> str:
             lines.append(f"- {kind}: {count} grupos")
     else:
         lines.append("- No hay grupos de ejercicios.")
+    lines += ["", "## Estado de revisión de niveles", ""]
+    for state, count in report.get("level_review", {}).items():
+        lines.append(f"- {state}: {count} lecciones")
     lines += [
         "",
         "## Interpretación",
