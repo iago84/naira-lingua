@@ -16,28 +16,28 @@
   "dialogue": [
     {
       "concept": "c:trabajo-y-profesiones.trabajo-labor",
-      "en": "work /",
+      "en": "work",
       "es": "trabajo / labor",
-      "it": "lavoro /",
+      "it": "lavoro",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.empleo-trabajo",
       "en": "employment / work",
       "es": "empleo / trabajo",
-      "it": "occupazione / lavoro",
+      "it": "impiego / lavoro",
       "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.profesion-oficio",
       "en": "profession / trade",
       "es": "profesión / oficio",
-      "it": "professione / commercio",
+      "it": "professione / mestiere",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
-      "en": "business / profession",
+      "en": "business / occupation",
       "es": "negocio / profesión",
       "it": "attività / professione",
       "speaker": "B"
@@ -58,23 +58,23 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina-despacho",
-      "en": "office /",
+      "en": "office / study",
       "es": "oficina / despacho",
-      "it": "ufficio /",
+      "it": "ufficio / studio",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.dueno-propietario",
       "en": "owner / proprietor",
       "es": "dueño / propietario",
-      "it": "proprietario / titolare",
+      "it": "proprietario",
       "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.jefe-a",
-      "en": "Chief",
+      "en": "boss",
       "es": "jefe/a",
-      "it": "Capo",
+      "it": "capo",
       "speaker": "A"
     },
     {
@@ -86,16 +86,16 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.colega",
-      "en": "- I'm sorry, buddy.",
+      "en": "colleague",
       "es": "colega",
-      "it": "- Mi dispiace, amico.",
+      "it": "collega",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.equipo",
-      "en": "equipment",
+      "en": "team",
       "es": "equipo",
-      "it": "attrezzature",
+      "it": "squadra",
       "speaker": "B"
     }
   ],
@@ -103,35 +103,35 @@
     {
       "items": [
         {
-          "answer": "lavoro /",
+          "answer": "lavoro",
           "concept": "c:trabajo-y-profesiones.trabajo-labor",
           "options": [
-            "ufficio /",
-            "dipendente",
-            "lavoro /",
-            "attrezzature"
+            "lavoro",
+            "attività / professione",
+            "ufficio / studio",
+            "dipendente"
           ],
           "prompt": "trabajo / labor"
         },
         {
-          "answer": "occupazione / lavoro",
+          "answer": "impiego / lavoro",
           "concept": "c:trabajo-y-profesiones.empleo-trabajo",
           "options": [
-            "occupazione / lavoro",
-            "dipendente",
-            "ufficio",
-            "azienda / impresa"
+            "impiego / lavoro",
+            "azienda / impresa",
+            "proprietario",
+            "collega"
           ],
           "prompt": "empleo / trabajo"
         },
         {
-          "answer": "professione / commercio",
+          "answer": "professione / mestiere",
           "concept": "c:trabajo-y-profesiones.profesion-oficio",
           "options": [
-            "professione / commercio",
-            "lavoro /",
+            "professione / mestiere",
             "ufficio",
-            "dipendente"
+            "capo",
+            "squadra"
           ],
           "prompt": "profesión / oficio"
         },
@@ -139,10 +139,10 @@
           "answer": "attività / professione",
           "concept": "c:trabajo-y-profesiones.negocio-profesion",
           "options": [
-            "lavoro /",
-            "Capo",
+            "attività / professione",
+            "ufficio / studio",
             "dipendente",
-            "attività / professione"
+            "lavoro"
           ],
           "prompt": "negocio / profesión"
         },
@@ -151,9 +151,9 @@
           "concept": "c:trabajo-y-profesiones.empresa-compania",
           "options": [
             "azienda / impresa",
-            "attività / professione",
-            "proprietario / titolare",
-            "lavoro /"
+            "proprietario",
+            "collega",
+            "impiego / lavoro"
           ],
           "prompt": "empresa / compañía"
         },
@@ -161,39 +161,84 @@
           "answer": "ufficio",
           "concept": "c:trabajo-y-profesiones.oficina",
           "options": [
-            "proprietario / titolare",
             "ufficio",
-            "attrezzature",
-            "ufficio /"
+            "capo",
+            "squadra",
+            "professione / mestiere"
           ],
           "prompt": "oficina"
         },
         {
-          "answer": "ufficio /",
+          "answer": "ufficio / studio",
           "concept": "c:trabajo-y-profesiones.oficina-despacho",
           "options": [
-            "occupazione / lavoro",
-            "ufficio /",
-            "lavoro /",
-            "ufficio"
+            "ufficio / studio",
+            "dipendente",
+            "lavoro",
+            "attività / professione"
           ],
           "prompt": "oficina / despacho"
         },
         {
-          "answer": "proprietario / titolare",
+          "answer": "proprietario",
           "concept": "c:trabajo-y-profesiones.dueno-propietario",
           "options": [
-            "professione / commercio",
-            "ufficio",
-            "proprietario / titolare",
-            "dipendente"
+            "proprietario",
+            "collega",
+            "impiego / lavoro",
+            "azienda / impresa"
           ],
           "prompt": "dueño / propietario"
+        },
+        {
+          "answer": "capo",
+          "concept": "c:trabajo-y-profesiones.jefe-a",
+          "options": [
+            "capo",
+            "squadra",
+            "professione / mestiere",
+            "ufficio"
+          ],
+          "prompt": "jefe/a"
+        },
+        {
+          "answer": "dipendente",
+          "concept": "c:trabajo-y-profesiones.empleado-a",
+          "options": [
+            "dipendente",
+            "lavoro",
+            "attività / professione",
+            "ufficio / studio"
+          ],
+          "prompt": "empleado/a"
+        },
+        {
+          "answer": "collega",
+          "concept": "c:trabajo-y-profesiones.colega",
+          "options": [
+            "collega",
+            "impiego / lavoro",
+            "azienda / impresa",
+            "proprietario"
+          ],
+          "prompt": "colega"
+        },
+        {
+          "answer": "squadra",
+          "concept": "c:trabajo-y-profesiones.equipo",
+          "options": [
+            "squadra",
+            "professione / mestiere",
+            "ufficio",
+            "capo"
+          ],
+          "prompt": "equipo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "it": "Scegli la parola corretta"
       },
       "type": "choice"
     }
@@ -234,22 +279,22 @@
       "rows": [
         [
           "trabajo / labor",
-          "work /",
-          "lavoro /"
+          "work",
+          "lavoro"
         ],
         [
           "empleo / trabajo",
           "employment / work",
-          "occupazione / lavoro"
+          "impiego / lavoro"
         ],
         [
           "profesión / oficio",
           "profession / trade",
-          "professione / commercio"
+          "professione / mestiere"
         ],
         [
           "negocio / profesión",
-          "business / profession",
+          "business / occupation",
           "attività / professione"
         ],
         [
@@ -264,18 +309,18 @@
         ],
         [
           "oficina / despacho",
-          "office /",
-          "ufficio /"
+          "office / study",
+          "ufficio / studio"
         ],
         [
           "dueño / propietario",
           "owner / proprietor",
-          "proprietario / titolare"
+          "proprietario"
         ],
         [
           "jefe/a",
-          "Chief",
-          "Capo"
+          "boss",
+          "capo"
         ],
         [
           "empleado/a",
@@ -284,13 +329,13 @@
         ],
         [
           "colega",
-          "- I'm sorry, buddy.",
-          "- Mi dispiace, amico."
+          "colleague",
+          "collega"
         ],
         [
           "equipo",
-          "equipment",
-          "attrezzature"
+          "team",
+          "squadra"
         ]
       ],
       "title": "es · en · it",
