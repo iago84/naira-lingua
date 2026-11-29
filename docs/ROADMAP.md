@@ -16,7 +16,7 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 - Validadores de corpus, alfabetos y lecciones; auditoría de cobertura de 240 lecciones.
 - Niveles CEFR asignados como estimaciones provisionales: requieren revisión editorial.
 - Metadatos estáticos (`title`, `objectives`, `explanation`) localizados en 5 de 240 lecciones para los 12 idiomas (60 archivos de idioma-lección; lotes 01–05).
-- El lote 05 detectó corrupción semántica grave preexistente en U5-L1 (por ejemplo, `ceja` → `Beef`/`牛肉`); la lección no se considera lingüísticamente completa. Véase `reports/lessons/localization-batch-05.md`.
+- La revisión de U5-L1 detectó corrupción semántica grave (`ceja` → `Beef`/`牛肉`); se corrigieron los 12 vocabularios y los 12 ejercicios en una rama de seguimiento. Sigue pendiente revisión nativa; véase `reports/lessons/u5-l1-semantic-correction.md`.
 - La localización asistida por IA permanece en `needs_review`; no equivale a validación nativa ni habilita release.
 
 ## Roadmap por fases
