@@ -15,7 +15,10 @@ Revisión editorial de los doce archivos de «Los animales». Se comprobaron los
    - Ahora: `阉牛 / 公牛` (buey / toro).
    - Se sincronizó el pinyin: `yānniú / gōngniú`.
 
-3. **Japonés — búfalo**
+3. **Japonés — transliteración de flashcard**
+   - Se añadió la romanización que faltaba para la respuesta correcta de buey/toro en el mapa de transliteraciones de opciones.
+
+4. **Japonés — búfalo**
    - Se corrigió la romanización `sui gyū` a `suigyū` para `水牛`.
 
 Los cambios se sincronizaron en diálogo, tabla y flashcards.
