@@ -5,20 +5,20 @@ import { speakText, isTtsSupported } from "../services/tts.js";
 import { readingInfo } from "../core/reading.js";
 import { orientPairs } from "../pairs.js";
 
-export function renderStudy({ t, pairs, i, flipped, translit = true, src, tgt, schedule = null, direction = "forward" }) {
+export function renderStudy({ t, pairs, i, flipped, translit = true, src, tgt, schedule = null, direction = "forward", showTransliteration = false, showIPA = false }) {
   if (!pairs?.length) {
     return page(t("study.title"), `<p class="muted">${esc(t("study.empty"))}</p><a class="btn" href="${toHash("pick")}">${esc(t("pick.title"))}</a>`);
   }
   const card = pairs[i];
-  const on = translit !== false;
+  const on = translit !== false && showTransliteration;
   const audio = (value, lang) => isTtsSupported()
     ? `<button class="audio-btn" type="button" data-speak="${esc(value)}" data-lang="${esc(lang)}" aria-label="Escuchar ${esc(value)}">🔊</button>`
     : "";
   const reading = (value, lang) => value
     ? `<div class="reading-line"><span class="translit">${esc(value)}</span><small>${esc(readingInfo(lang).label)}</small></div>`
     : "";
-  const front = `<div class="term" dir="auto">${esc(card.src)} ${audio(card.src, src)}</div>${reading(on ? translitFor(card.src, card.srcTranslit) : "", src)}${card.srcIpa ? `<div class="sub">${esc(card.srcIpa)}</div>` : ""}<div class="sub">${esc(card.icon)} ${esc(card.domain)}</div>`;
-  const back = `<div class="term" dir="auto">${esc(card.tgt)} ${audio(card.tgt, tgt)}</div>${reading(on ? translitFor(card.tgt, card.tgtTranslit) : "", tgt)}${card.tgtIpa ? `<div class="sub">${esc(card.tgtIpa)}</div>` : ""}`;
+  const front = `<div class="term" dir="auto">${esc(card.src)} ${audio(card.src, src)}</div>${reading(on ? translitFor(card.src, card.srcTranslit) : "", src)}${showIPA && card.srcIpa ? `<div class="sub ipa">${esc(card.srcIpa)}</div>` : ""}<div class="sub">${esc(card.icon)} ${esc(card.domain)}</div>`;
+  const back = `<div class="term" dir="auto">${esc(card.tgt)} ${audio(card.tgt, tgt)}</div>${reading(on ? translitFor(card.tgt, card.tgtTranslit) : "", tgt)}${showIPA && card.tgtIpa ? `<div class="sub ipa">${esc(card.tgtIpa)}</div>` : ""}`;
   const actions = flipped
     ? `<div class="row rating-row"><button class="btn" title="Repasar" data-grade="1">${esc(t("study.review"))}</button><button class="btn" data-grade="3">Difícil</button><button class="btn primary" title="Ya la sabía" data-grade="4">${esc(t("study.knew"))}</button><button class="btn" data-grade="5">Fácil</button></div>`
     : `<p class="muted">${esc(t("study.flip"))}</p>`;
@@ -31,6 +31,10 @@ export function renderStudy({ t, pairs, i, flipped, translit = true, src, tgt, s
     </div>
     <p class="muted">${i + 1} / ${pairs.length} · ${esc(src)} → ${esc(tgt)}</p>
     <div class="card flashcard" id="card" tabindex="0" role="button" aria-pressed="${flipped ? "true" : "false"}">${flipped ? back : front}</div>
+    <div class="study-hints" role="group" aria-label="Pistas de pronunciación">
+      <button type="button" class="btn" data-study-hint="transliteration" aria-pressed="${showTransliteration}" ${translit === false ? "disabled" : ""}>${esc(t("study.showTranslit"))}</button>
+      <button type="button" class="btn" data-study-hint="ipa" aria-pressed="${showIPA}">${esc(t("study.showIpa"))}</button>
+    </div>
     ${actions}
     <p class="muted">${schedule ? `Próximo repaso: ${schedule.interval} día(s) · facilidad ${schedule.ease}` : ""}</p>`);
 }
@@ -39,6 +43,8 @@ export function mountStudy(root, { pairs, store, src, tgt, t, translit = true })
   let direction = "forward";
   let idx = 0;
   let flipped = false;
+  let showTransliteration = false;
+  let showIPA = false;
   let last = null;
 
   const activeLanguages = () => direction === "reverse"
@@ -58,6 +64,7 @@ export function mountStudy(root, { pairs, store, src, tgt, t, translit = true })
     root.innerHTML = renderStudy({
       t, pairs: list, i: idx, flipped, translit,
       src: langs.src, tgt: langs.tgt, schedule: last, direction,
+      showTransliteration, showIPA,
     });
     const card = root.querySelector("#card");
     card?.addEventListener("click", () => { flipped = !flipped; draw(); });
@@ -67,6 +74,13 @@ export function mountStudy(root, { pairs, store, src, tgt, t, translit = true })
         flipped = !flipped;
         draw();
       }
+    });
+    root.querySelectorAll("[data-study-hint]").forEach((button) => {
+      button.addEventListener("click", () => {
+        if (button.dataset.studyHint === "transliteration") showTransliteration = !showTransliteration;
+        if (button.dataset.studyHint === "ipa") showIPA = !showIPA;
+        draw();
+      });
     });
     root.querySelectorAll("[data-study-direction]").forEach((button) => {
       button.addEventListener("click", () => {
