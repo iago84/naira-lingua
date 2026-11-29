@@ -230,11 +230,13 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
 
   start.addEventListener("click", () => {
     active = true;
+    completed = false;
     index = 0;
     paint();
   });
   modeSelect.addEventListener("change", () => {
     active = false;
+    completed = false;
     index = 0;
     paint();
   });
