@@ -16,191 +16,236 @@
   "dialogue": [
     {
       "concept": "c:naturaleza-y-clima.naturaleza",
+      "sw": "asili",
       "en": "nature",
       "es": "naturaleza",
-      "speaker": "A",
-      "sw": "asili / mazingira"
+      "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.arbol",
+      "sw": "mti",
       "en": "tree",
       "es": "árbol",
-      "speaker": "B",
-      "sw": "mti"
+      "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.planta",
+      "sw": "mmea",
       "en": "plant",
       "es": "planta",
-      "speaker": "A",
-      "sw": "mmea"
+      "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.flor",
+      "sw": "ua",
       "en": "flower",
       "es": "flor",
-      "speaker": "B",
-      "sw": "ua / maua"
+      "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.hoja",
+      "sw": "jani",
       "en": "leaf",
       "es": "hoja",
-      "speaker": "A",
-      "sw": "jani / majani"
+      "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.raiz",
+      "sw": "mzizi",
       "en": "root",
       "es": "raíz",
-      "speaker": "B",
-      "sw": "mzizi"
+      "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.rama",
+      "sw": "tawi",
       "en": "branch",
       "es": "rama",
-      "speaker": "A",
-      "sw": "tawi / matawi"
+      "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.tronco-tallo",
+      "sw": "shina",
       "en": "trunk / stem",
       "es": "tronco / tallo",
-      "speaker": "B",
-      "sw": "mzizi"
+      "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.semilla",
+      "sw": "mbegu",
       "en": "seed",
       "es": "semilla",
-      "speaker": "A",
-      "sw": "mbegu / punje"
+      "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.hierba-cesped",
-      "en": "grass / lawn",
+      "sw": "nyasi",
+      "en": "grass",
       "es": "hierba / césped",
-      "speaker": "B",
-      "sw": "nyasi"
+      "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.bosque-selva",
-      "en": "forest / jungle",
-      "es": "bosque / selva",
-      "speaker": "A",
-      "sw": "msitu"
+      "sw": "msitu",
+      "en": "forest",
+      "es": "bosque",
+      "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.montana",
+      "sw": "mlima",
       "en": "mountain",
       "es": "montaña",
-      "speaker": "B",
-      "sw": "mlima"
+      "speaker": "B"
     }
   ],
   "exercises": [
     {
-      "items": [
-        {
-          "answer": "asili / mazingira",
-          "concept": "c:naturaleza-y-clima.naturaleza",
-          "options": [
-            "asili / mazingira",
-            "nyasi",
-            "mmea",
-            "mzizi"
-          ],
-          "prompt": "naturaleza"
-        },
-        {
-          "answer": "mti",
-          "concept": "c:naturaleza-y-clima.arbol",
-          "options": [
-            "asili / mazingira",
-            "mti",
-            "jani / majani",
-            "tawi / matawi"
-          ],
-          "prompt": "árbol"
-        },
-        {
-          "answer": "mmea",
-          "concept": "c:naturaleza-y-clima.planta",
-          "options": [
-            "msitu",
-            "mti",
-            "nyasi",
-            "mmea"
-          ],
-          "prompt": "planta"
-        },
-        {
-          "answer": "ua / maua",
-          "concept": "c:naturaleza-y-clima.flor",
-          "options": [
-            "tawi / matawi",
-            "mbegu / punje",
-            "mlima",
-            "ua / maua"
-          ],
-          "prompt": "flor"
-        },
-        {
-          "answer": "jani / majani",
-          "concept": "c:naturaleza-y-clima.hoja",
-          "options": [
-            "msitu",
-            "nyasi",
-            "mti",
-            "jani / majani"
-          ],
-          "prompt": "hoja"
-        },
-        {
-          "answer": "mzizi",
-          "concept": "c:naturaleza-y-clima.raiz",
-          "options": [
-            "mbegu / punje",
-            "ua / maua",
-            "tawi / matawi",
-            "mzizi"
-          ],
-          "prompt": "raíz"
-        },
-        {
-          "answer": "tawi / matawi",
-          "concept": "c:naturaleza-y-clima.rama",
-          "options": [
-            "mmea",
-            "tawi / matawi",
-            "jani / majani",
-            "msitu"
-          ],
-          "prompt": "rama"
-        },
-        {
-          "answer": "mzizi",
-          "concept": "c:naturaleza-y-clima.tronco-tallo",
-          "options": [
-            "jani / majani",
-            "nyasi",
-            "mzizi",
-            "mti"
-          ],
-          "prompt": "tronco / tallo"
-        }
-      ],
+      "type": "choice",
       "title": {
         "en": "Choose the correct word",
         "es": "Elige la palabra correcta"
       },
-      "type": "choice"
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.naturaleza",
+          "prompt": "naturaleza",
+          "answer": "asili",
+          "options": [
+            "mti",
+            "jani",
+            "mbegu",
+            "asili"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.arbol",
+          "prompt": "árbol",
+          "answer": "mti",
+          "options": [
+            "mmea",
+            "mzizi",
+            "nyasi",
+            "mti"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.planta",
+          "prompt": "planta",
+          "answer": "mmea",
+          "options": [
+            "ua",
+            "tawi",
+            "msitu",
+            "mmea"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.flor",
+          "prompt": "flor",
+          "answer": "ua",
+          "options": [
+            "jani",
+            "shina",
+            "mlima",
+            "ua"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.hoja",
+          "prompt": "hoja",
+          "answer": "jani",
+          "options": [
+            "mzizi",
+            "mbegu",
+            "asili",
+            "jani"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.raiz",
+          "prompt": "raíz",
+          "answer": "mzizi",
+          "options": [
+            "tawi",
+            "nyasi",
+            "mti",
+            "mzizi"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.rama",
+          "prompt": "rama",
+          "answer": "tawi",
+          "options": [
+            "shina",
+            "msitu",
+            "mmea",
+            "tawi"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.tronco-tallo",
+          "prompt": "tronco / tallo",
+          "answer": "shina",
+          "options": [
+            "mbegu",
+            "mlima",
+            "ua",
+            "shina"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.semilla",
+          "prompt": "semilla",
+          "answer": "mbegu",
+          "options": [
+            "nyasi",
+            "asili",
+            "jani",
+            "mbegu"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.hierba-cesped",
+          "prompt": "hierba / césped",
+          "answer": "nyasi",
+          "options": [
+            "msitu",
+            "mti",
+            "mzizi",
+            "nyasi"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.bosque-selva",
+          "prompt": "bosque",
+          "answer": "msitu",
+          "options": [
+            "mlima",
+            "mmea",
+            "tawi",
+            "msitu"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.montana",
+          "prompt": "montaña",
+          "answer": "mlima",
+          "options": [
+            "asili",
+            "ua",
+            "shina",
+            "mlima"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {
-    "en": "Nature, landscapes and weather to talk about the environment.",
-    "es": "Naturaleza, paisajes y clima para hablar del entorno."
+    "en": "Words for nature, plants and landscapes.",
+    "es": "Palabras para hablar de la naturaleza, las plantas y los paisajes.",
+    "sw": "Maneno ya kuzungumzia asili, mimea na mandhari."
   },
   "generator": "build_lessons",
   "id": "sw-u19-l1",
@@ -211,16 +256,22 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Name natural elements",
-      "Talk about weather and seasons"
+      "Name elements of nature and parts of plants",
+      "Talk about forests and landscapes"
     ],
     "es": [
-      "Nombrar elementos naturales",
-      "Hablar del tiempo y las estaciones"
+      "Nombrar elementos de la naturaleza y partes de las plantas",
+      "Hablar de bosques y paisajes"
+    ],
+    "sw": [
+      "Kutaja vitu vya asili na sehemu za mimea",
+      "Kuzungumzia misitu na mandhari"
     ]
   },
   "tables": [
     {
+      "type": "vocabulary",
+      "title": "es · en · sw",
       "columns": [
         "es",
         "en",
@@ -230,7 +281,7 @@
         [
           "naturaleza",
           "nature",
-          "asili / mazingira"
+          "asili"
         ],
         [
           "árbol",
@@ -245,12 +296,12 @@
         [
           "flor",
           "flower",
-          "ua / maua"
+          "ua"
         ],
         [
           "hoja",
           "leaf",
-          "jani / majani"
+          "jani"
         ],
         [
           "raíz",
@@ -260,26 +311,26 @@
         [
           "rama",
           "branch",
-          "tawi / matawi"
+          "tawi"
         ],
         [
           "tronco / tallo",
           "trunk / stem",
-          "mzizi"
+          "shina"
         ],
         [
           "semilla",
           "seed",
-          "mbegu / punje"
+          "mbegu"
         ],
         [
           "hierba / césped",
-          "grass / lawn",
+          "grass",
           "nyasi"
         ],
         [
-          "bosque / selva",
-          "forest / jungle",
+          "bosque",
+          "forest",
           "msitu"
         ],
         [
@@ -287,14 +338,13 @@
           "mountain",
           "mlima"
         ]
-      ],
-      "title": "es · en · sw",
-      "type": "vocabulary"
+      ]
     }
   ],
   "title": {
-    "en": "Nature and weather",
-    "es": "La naturaleza y el clima"
+    "en": "Nature and climate",
+    "es": "Naturaleza y clima",
+    "sw": "Asili na hali ya hewa"
   },
   "unit": 19
 }
