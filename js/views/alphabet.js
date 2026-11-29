@@ -189,10 +189,12 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
       choices.textContent = t("alphabet.empty");
       return;
     }
-    candidates.forEach((value) => {
+    const shift = index % candidates.length;
+    const orderedCandidates = [...candidates.slice(shift), ...candidates.slice(0, shift)];
+    orderedCandidates.forEach((value) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.className = "btn";
+      button.className = "btn lesson-option";
       button.dataset.choiceGlyph = value;
       button.dir = alphabet.direction || "ltr";
       button.textContent = value;
@@ -259,6 +261,7 @@ export function mountAlphabet(root, alphabet = null, t = (key) => key) {
   });
   next.addEventListener("click", () => {
     if (!active || next.disabled) return;
+    completed = false;
     index += 1;
     if (index >= deck.length) {
       index = 0;
