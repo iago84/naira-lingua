@@ -50,7 +50,7 @@ jobs:
                 *) git commit -m "chore(data): regenerar dataset [skip ci]" ;;
               esac
             fi
-            if [ -z "$(git rev-list --count "origin/$GITHUB_REF_NAME"..HEAD)" ]; then
+            if [ "$(git rev-list --count "origin/$GITHUB_REF_NAME"..HEAD)" -eq 0 ]; then
               echo "No hay commits de data pendientes."
               exit 0
             fi
