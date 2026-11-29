@@ -19,6 +19,8 @@ def test_build_writes_manifest_and_language_files(tmp_path):
     assert manifest["concepts"] == 1
     assert "fr" in manifest["languages"]
     assert (tmp_path / "data" / "terms.fr.json").exists()
+    assert manifest["multilingual_content"] == "multilingual-content.json"
+    assert (tmp_path / "data" / "multilingual-content.json").exists()
 
 
 def test_build_generated_is_deterministic(tmp_path, monkeypatch):

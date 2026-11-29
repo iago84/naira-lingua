@@ -1,12 +1,2 @@
-// js/router.js
-export function parseHash(hash) {
-  const raw = String(hash || "").replace(/^#\/?/, "");
-  const parts = raw.split("/").filter(Boolean);
-  if (parts.length === 0) return { name: "home", param: null };
-  return { name: parts[0], param: parts.slice(1).join("/") || null };
-}
-
-export function toHash(name, param) {
-  if (name === "home") return "#/";
-  return "#/" + name + (param ? "/" + param : "");
-}
+export function parseHash(hash){const raw=String(hash||"").replace(/^#\/?/,"");const[path,queryString=""]=raw.split("?",2);const parts=path.split("/").filter(Boolean);const query=Object.fromEntries(new URLSearchParams(queryString));if(!parts.length)return{name:"home",param:null,query};return{name:parts[0],param:parts.slice(1).join("/")||null,query};}
+export function toHash(name,param,query={}){if(name==="home")return"#/";const qs=new URLSearchParams(Object.entries(query).filter(([,v])=>v!=null&&v!=="")).toString();return"#/"+name+(param?"/"+encodeURIComponent(param):"")+(qs?"?"+qs:"");}

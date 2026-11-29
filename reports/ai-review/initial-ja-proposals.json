@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "language": "ja",
+  "reference_languages": [
+    "es",
+    "en"
+  ],
+  "generated_by": "GPT-6 assistant multilingual review",
+  "generated_at": "2026-11-28",
+  "purpose": "Initial AI proposals for clearly defective Japanese greeting translations",
+  "corpus_modified": false,
+  "proposals": [
+    {
+      "id": "term:ja:c:saludos-y-expresiones.bienvenido-a",
+      "content_type": "term",
+      "lang": "ja",
+      "verdict": "major_issue",
+      "confidence": 0.99,
+      "issues": [
+        {
+          "code": "semantic-mistranslation",
+          "severity": "critical",
+          "explanation": "おすすめ means recommendation/recommended item, not welcome."
+        }
+      ],
+      "proposed_record": {
+        "concept": "c:saludos-y-expresiones.bienvenido-a",
+        "lang": "ja",
+        "license": "CC-BY-SA-4.0",
+        "review": "needs_review",
+        "reviewer": "ai-assisted-proposal",
+        "script": "japanese",
+        "source": "ai_model",
+        "source_ref": "AI semantic review 2026-11-28",
+        "term": "ようこそ",
+        "translit": "yōkoso"
+      },
+      "rationale": "ようこそ is the natural standalone Japanese welcome expression. The Spanish gender variants bienvenido/bienvenida do not need separate grammatical forms here.",
+      "reviewer": "assistant-ai",
+      "model": "GPT-6",
+      "review_status": "proposal_only",
+      "corpus_modified": false
+    },
+    {
+      "id": "term:ja:c:saludos-y-expresiones.como-esta-usted",
+      "content_type": "term",
+      "lang": "ja",
+      "verdict": "major_issue",
+      "confidence": 0.99,
+      "issues": [
+        {
+          "code": "semantic-mistranslation",
+          "severity": "critical",
+          "explanation": "あなたは何ですか means what are you?; it is not asking how someone is."
+        }
+      ],
+      "proposed_record": {
+        "concept": "c:saludos-y-expresiones.como-esta-usted",
+        "lang": "ja",
+        "license": "CC-BY-SA-4.0",
+        "review": "needs_review",
+        "reviewer": "ai-assisted-proposal",
+        "script": "japanese",
+        "source": "ai_model",
+        "source_ref": "AI semantic review 2026-11-28",
+        "term": "お元気ですか？",
+        "translit": "ogenki desu ka?"
+      },
+      "rationale": "お元気ですか is a natural polite question asking how someone is. It is suitable for the usted/formal register.",
+      "reviewer": "assistant-ai",
+      "model": "GPT-6",
+      "review_status": "proposal_only",
+      "corpus_modified": false
+    },
+    {
+      "id": "term:ja:c:saludos-y-expresiones.como-estas",
+      "content_type": "term",
+      "lang": "ja",
+      "verdict": "major_issue",
+      "confidence": 0.98,
+      "issues": [
+        {
+          "code": "semantic-mistranslation",
+          "severity": "critical",
+          "explanation": "あなたは何ですか means what are you?; it is not asking how someone is."
+        }
+      ],
+      "proposed_record": {
+        "concept": "c:saludos-y-expresiones.como-estas",
+        "lang": "ja",
+        "license": "CC-BY-SA-4.0",
+        "review": "needs_review",
+        "reviewer": "ai-assisted-proposal",
+        "script": "japanese",
+        "source": "ai_model",
+        "source_ref": "AI semantic review 2026-11-28",
+        "term": "元気？",
+        "translit": "genki?"
+      },
+      "rationale": "元気？ is a natural casual Japanese equivalent. A less casual alternative is 元気ですか？; keep register distinct from the formal concept.",
+      "reviewer": "assistant-ai",
+      "model": "GPT-6",
+      "review_status": "proposal_only",
+      "corpus_modified": false
+    },
+    {
+      "id": "term:ja:c:saludos-y-expresiones.si-respetuoso",
+      "content_type": "term",
+      "lang": "ja",
+      "verdict": "major_issue",
+      "confidence": 0.97,
+      "issues": [
+        {
+          "code": "unnatural-expression",
+          "severity": "high",
+          "explanation": "はい(敬称略) means something like yes (honorific title omitted), not a respectful yes."
+        }
+      ],
+      "proposed_record": {
+        "concept": "c:saludos-y-expresiones.si-respetuoso",
+        "lang": "ja",
+        "license": "CC-BY-SA-4.0",
+        "review": "needs_review",
+        "reviewer": "ai-assisted-proposal",
+        "script": "japanese",
+        "source": "ai_model",
+        "source_ref": "AI semantic review 2026-11-28",
+        "term": "はい",
+        "translit": "hai"
+      },
+      "rationale": "はい is the normal polite affirmative. Japanese politeness is expressed by context and sentence form rather than an artificial honorific suffix on this word.",
+      "reviewer": "assistant-ai",
+      "model": "GPT-6",
+      "review_status": "proposal_only",
+      "corpus_modified": false
+    },
+    {
+      "id": "term:ja:c:saludos-y-expresiones.no-respetuoso",
+      "content_type": "term",
+      "lang": "ja",
+      "verdict": "major_issue",
+      "confidence": 0.97,
+      "issues": [
+        {
+          "code": "semantic-mistranslation",
+          "severity": "critical",
+          "explanation": "不敬(尊敬) is contradictory and does not mean a polite no."
+        }
+      ],
+      "proposed_record": {
+        "concept": "c:saludos-y-expresiones.no-respetuoso",
+        "lang": "ja",
+        "license": "CC-BY-SA-4.0",
+        "review": "needs_review",
+        "reviewer": "ai-assisted-proposal",
+        "script": "japanese",
+        "source": "ai_model",
+        "source_ref": "AI semantic review 2026-11-28",
+        "term": "いいえ",
+        "translit": "iie"
+      },
+      "rationale": "いいえ is the standard polite negative response. There is no separate standalone honorific equivalent of Spanish 'no respetuoso'; additional politeness is conveyed by a fuller sentence. The teaching note should explain this distinction.",
+      "reviewer": "assistant-ai",
+      "model": "GPT-6",
+      "review_status": "proposal_only",
+      "corpus_modified": false
+    },
+    {
+      "id": "term:ja:c:saludos-y-expresiones.muy-buenos-dias",
+      "content_type": "term",
+      "lang": "ja",
+      "verdict": "minor_issue",
+      "confidence": 0.94,
+      "issues": [
+        {
+          "code": "literal-not-idiomatic",
+          "severity": "medium",
+          "explanation": "とても良い朝 is a literal phrase meaning a very good morning, not a natural greeting."
+        }
+      ],
+      "proposed_record": {
+        "concept": "c:saludos-y-expresiones.muy-buenos-dias",
+        "lang": "ja",
+        "license": "CC-BY-SA-4.0",
+        "review": "needs_review",
+        "reviewer": "ai-assisted-proposal",
+        "script": "japanese",
+        "source": "ai_model",
+        "source_ref": "AI semantic review 2026-11-28",
+        "term": "おはようございます",
+        "translit": "ohayō gozaimasu"
+      },
+      "rationale": "Japanese does not normally intensify this greeting by literally saying 'very'. おはようございます is the natural polite greeting; distinguish this as a contextual equivalent, not a literal one.",
+      "reviewer": "assistant-ai",
+      "model": "GPT-6",
+      "review_status": "proposal_only",
+      "corpus_modified": false
+    }
+  ]
+}

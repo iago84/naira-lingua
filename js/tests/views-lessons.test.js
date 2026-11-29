@@ -32,7 +32,7 @@ test("renderLessonList avisa si está vacío", () => {
   assert.match(html, /no hay lecciones/i);
 });
 
-test("renderLesson muestra ejercicios y marca la respuesta", () => {
+test("renderLesson presenta ejercicios interactivos sin revelar la respuesta", () => {
   const lesson = {
     ...LESSON,
     exercises: [{
@@ -46,7 +46,9 @@ test("renderLesson muestra ejercicios y marca la respuesta", () => {
   assert.match(html, /Ejercicios/);
   assert.match(html, /rojo/);
   assert.match(html, /rouge/);
-  assert.match(html, /respuesta/);
+  assert.match(html, /lesson-option/);
+  assert.match(html, /data-correct="true"/);
+  assert.doesNotMatch(html, /— Respuesta/);
 });
 
 test("renderLesson sin ejercicios no muestra la sección", () => {
@@ -57,24 +59,61 @@ test("renderLesson sin ejercicios no muestra la sección", () => {
 const LESSON_TL = {
   ...LESSON,
   lang: "ja",
-  dialogue: [{ speaker: "A", ja: "こんにちは", translit: "konnichiha", es: "¡Hola!" }],
+  dialogue: [{ speaker: "A", ja: "こんにちは", translit: "konnichiwa", es: "¡Hola!" }],
   exercises: [{
     type: "choice",
     title: { es: "Elige" },
     items: [{ concept: "c:x", prompt: "hola", answer: "こんにちは",
               options: ["こんにちは", "さようなら"],
-              optionTranslit: { "こんにちは": "konnichiha", "さようなら": "sayounara" } }],
+              optionTranslit: { "こんにちは": "konnichiwa", "さようなら": "sayōnara" } }],
   }],
 };
 
 test("renderLesson muestra transliteración en diálogo y ejercicios", () => {
   const html = renderLesson({ t: tt, lesson: LESSON_TL, uiLang: "es", srcLang: "es", translit: true });
-  assert.match(html, /konnichiha/);
-  assert.match(html, /sayounara/);
+  assert.match(html, /konnichiwa/);
+  assert.match(html, /sayōnara/);
 });
 
 test("renderLesson omite la transliteración si está desactivada", () => {
   const html = renderLesson({ t: tt, lesson: LESSON_TL, uiLang: "es", srcLang: "es", translit: false });
-  assert.doesNotMatch(html, /konnichiha/);
-  assert.doesNotMatch(html, /sayounara/);
+  assert.doesNotMatch(html, /konnichiwa/);
+  assert.doesNotMatch(html, /sayōnara/);
+});
+
+test("renderLesson presenta objetivos antes de la práctica", () => {
+  const lesson = {
+    ...LESSON,
+    objectives: { es: ["Saludar", "Despedirse"] },
+    explanation: { es: "Practica expresiones cotidianas." },
+    exercises: [{ title: { es: "Practica" }, items: [{ prompt: "hola", answer: "bonjour", options: ["bonjour", "salut"] }] }],
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /Objetivos/);
+  assert.match(html, /Saludar/);
+  assert.ok(html.indexOf("Objetivos") < html.indexOf("Diálogo"));
+  assert.match(html, /data-lesson-stage="practice"/);
+  assert.match(html, /lessonCompletion/);
+});
+
+
+test("renderLesson admite escritura, escucha, asociación y ordenación", () => {
+  const lesson = {
+    ...LESSON,
+    exercises: [
+      { type: "typing", title: { es: "Escribe" }, items: [{ prompt: "Traduce hola", answer: "bonjour", answers: ["bonjour", "salut"] }] },
+      { type: "listening", title: { es: "Escucha" }, items: [{ instruction: "Identifica el saludo", audioText: "Bonjour", audioLang: "fr", answer: "saludo", options: ["saludo", "despedida"] }] },
+      { type: "matching", title: { es: "Relaciona" }, items: [{ pairs: [{ left: "hola", right: "bonjour" }, { left: "adiós", right: "au revoir" }] }] },
+      { type: "ordering", title: { es: "Ordena" }, items: [{ tokens: ["soir", "Bonsoir", "!"], answer: ["Bonsoir", "soir", "!"] }] },
+    ],
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /data-exercise-type="typing"/);
+  assert.match(html, /data-typing-check/);
+  assert.match(html, /data-exercise-type="listening"/);
+  assert.match(html, /Texto de apoyo/);
+  assert.match(html, /data-exercise-type="matching"/);
+  assert.match(html, /data-matching-check/);
+  assert.match(html, /data-exercise-type="ordering"/);
+  assert.match(html, /data-order-check/);
 });

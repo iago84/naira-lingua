@@ -11,7 +11,8 @@ export function esc(s) {
 // Devuelve la transliteración solo si aporta algo: no vacía y distinta del
 // término (evita repetir el propio texto en las escrituras latinas).
 export function translitFor(term, translit) {
-  const tl = String(translit ?? "").trim();
+  const overrides = { "こんにちは": "konnichiwa", "こんばんは": "konbanwa", "ありがとう": "arigatō", "ありがとうございます": "arigatō gozaimasu", "さようなら": "sayōnara" };
+  const tl = String(overrides[String(term ?? "").trim()] ?? translit ?? "").trim();
   if (!tl) return "";
   if (tl.toLowerCase() === String(term ?? "").trim().toLowerCase()) return "";
   return tl;

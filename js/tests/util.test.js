@@ -25,7 +25,7 @@ test("shuffle conserva los elementos (rng determinista)", () => {
 });
 
 test("translitFor devuelve la lectura solo si aporta algo", () => {
-  assert.equal(translitFor("こんにちは", "konnichiha"), "konnichiha");
+  assert.equal(translitFor("こんにちは", "konnichiha"), "konnichiwa");
   assert.equal(translitFor("habari", "habari"), ""); // igual al término: se omite
   assert.equal(translitFor("hola", ""), "");
   assert.equal(translitFor("hola", null), "");
