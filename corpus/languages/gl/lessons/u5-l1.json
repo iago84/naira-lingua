@@ -25,35 +25,35 @@
       "concept": "c:cuerpo-humano.cabeza",
       "en": "head",
       "es": "cabeza",
-      "gl": "Cabeza",
+      "gl": "cabeza",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.cabello-pelo",
-      "en": "hair / hair-",
+      "en": "hair",
       "es": "cabello / pelo",
       "gl": "cabelo / pelo",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.cara-rostro",
-      "en": "face / side",
+      "en": "face",
       "es": "cara / rostro",
-      "gl": "cara / lado",
+      "gl": "cara / rostro",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.frente",
-      "en": "front",
+      "en": "forehead",
       "es": "frente",
-      "gl": "Fronte",
+      "gl": "fronte",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.ojo",
       "en": "eye",
       "es": "ojo",
-      "gl": "Ollo",
+      "gl": "ollo",
       "speaker": "B"
     },
     {
@@ -65,23 +65,23 @@
     },
     {
       "concept": "c:cuerpo-humano.ceja",
-      "en": "Beef",
+      "en": "eyebrow",
       "es": "ceja",
-      "gl": "Beef",
+      "gl": "cella",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.parpado-pestana",
-      "en": "eyelid / tab",
+      "en": "eyelid / eyelash",
       "es": "párpado / pestaña",
-      "gl": "Pista / tabla",
+      "gl": "pálpebra / pestana",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.oreja-oido",
-      "en": "ear / ears",
+      "en": "ear",
       "es": "oreja / oído",
-      "gl": "orellas / oídos",
+      "gl": "orella",
       "speaker": "B"
     },
     {
@@ -95,7 +95,7 @@
       "concept": "c:cuerpo-humano.boca",
       "en": "mouth",
       "es": "boca",
-      "gl": "Boca",
+      "gl": "boca",
       "speaker": "B"
     }
   ],
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "corpo",
           "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "cuerpo",
+          "answer": "corpo",
+          "options": [
+            "corpo",
+            "cabeza",
+            "fronte",
+            "cella"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "cabeza",
+          "answer": "cabeza",
+          "options": [
+            "cabeza",
+            "cabelo / pelo",
+            "ollo",
+            "pálpebra / pestana"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabello-pelo",
+          "prompt": "cabello / pelo",
+          "answer": "cabelo / pelo",
+          "options": [
+            "cabelo / pelo",
+            "cara / rostro",
+            "ollos",
+            "orella"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cara-rostro",
+          "prompt": "cara / rostro",
+          "answer": "cara / rostro",
+          "options": [
+            "cara / rostro",
+            "fronte",
+            "cella",
+            "nariz"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.frente",
+          "prompt": "frente",
+          "answer": "fronte",
+          "options": [
+            "fronte",
+            "ollo",
+            "pálpebra / pestana",
+            "boca"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ojo",
+          "prompt": "ojo",
+          "answer": "ollo",
+          "options": [
+            "ollo",
+            "ollos",
+            "orella",
+            "corpo"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ojos",
+          "prompt": "ojos",
+          "answer": "ollos",
           "options": [
             "ollos",
-            "corpo",
-            "Fronte",
-            "Pista / tabla"
-          ],
-          "prompt": "cuerpo"
+            "cella",
+            "nariz",
+            "cabeza"
+          ]
         },
         {
-          "answer": "Cabeza",
-          "concept": "c:cuerpo-humano.cabeza",
+          "concept": "c:cuerpo-humano.ceja",
+          "prompt": "ceja",
+          "answer": "cella",
           "options": [
-            "Ollo",
-            "Cabeza",
-            "Boca",
-            "ollos"
-          ],
-          "prompt": "cabeza"
+            "cella",
+            "pálpebra / pestana",
+            "boca",
+            "cabelo / pelo"
+          ]
         },
         {
-          "answer": "cabelo / pelo",
-          "concept": "c:cuerpo-humano.cabello-pelo",
+          "concept": "c:cuerpo-humano.parpado-pestana",
+          "prompt": "párpado / pestaña",
+          "answer": "pálpebra / pestana",
+          "options": [
+            "pálpebra / pestana",
+            "orella",
+            "corpo",
+            "cara / rostro"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.oreja-oido",
+          "prompt": "oreja / oído",
+          "answer": "orella",
+          "options": [
+            "orella",
+            "nariz",
+            "cabeza",
+            "fronte"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.nariz",
+          "prompt": "nariz",
+          "answer": "nariz",
           "options": [
             "nariz",
-            "Beef",
+            "boca",
             "cabelo / pelo",
-            "Fronte"
-          ],
-          "prompt": "cabello / pelo"
+            "ollo"
+          ]
         },
         {
-          "answer": "cara / lado",
-          "concept": "c:cuerpo-humano.cara-rostro",
+          "concept": "c:cuerpo-humano.boca",
+          "prompt": "boca",
+          "answer": "boca",
           "options": [
+            "boca",
             "corpo",
-            "cara / lado",
-            "cabelo / pelo",
+            "cara / rostro",
             "ollos"
-          ],
-          "prompt": "cara / rostro"
-        },
-        {
-          "answer": "Fronte",
-          "concept": "c:cuerpo-humano.frente",
-          "options": [
-            "cabelo / pelo",
-            "Fronte",
-            "Ollo",
-            "ollos"
-          ],
-          "prompt": "frente"
-        },
-        {
-          "answer": "Ollo",
-          "concept": "c:cuerpo-humano.ojo",
-          "options": [
-            "Fronte",
-            "Ollo",
-            "Pista / tabla",
-            "Cabeza"
-          ],
-          "prompt": "ojo"
-        },
-        {
-          "answer": "ollos",
-          "concept": "c:cuerpo-humano.ojos",
-          "options": [
-            "ollos",
-            "orellas / oídos",
-            "Cabeza",
-            "nariz"
-          ],
-          "prompt": "ojos"
-        },
-        {
-          "answer": "Beef",
-          "concept": "c:cuerpo-humano.ceja",
-          "options": [
-            "Beef",
-            "Fronte",
-            "Cabeza",
-            "Pista / tabla"
-          ],
-          "prompt": "ceja"
+          ]
         }
       ],
       "title": {
@@ -285,27 +329,27 @@
         [
           "cabeza",
           "head",
-          "Cabeza"
+          "cabeza"
         ],
         [
           "cabello / pelo",
-          "hair / hair-",
+          "hair",
           "cabelo / pelo"
         ],
         [
           "cara / rostro",
-          "face / side",
-          "cara / lado"
+          "face",
+          "cara / rostro"
         ],
         [
           "frente",
-          "front",
-          "Fronte"
+          "forehead",
+          "fronte"
         ],
         [
           "ojo",
           "eye",
-          "Ollo"
+          "ollo"
         ],
         [
           "ojos",
@@ -314,18 +358,18 @@
         ],
         [
           "ceja",
-          "Beef",
-          "Beef"
+          "eyebrow",
+          "cella"
         ],
         [
           "párpado / pestaña",
-          "eyelid / tab",
-          "Pista / tabla"
+          "eyelid / eyelash",
+          "pálpebra / pestana"
         ],
         [
           "oreja / oído",
-          "ear / ears",
-          "orellas / oídos"
+          "ear",
+          "orella"
         ],
         [
           "nariz",
@@ -335,7 +379,7 @@
         [
           "boca",
           "mouth",
-          "Boca"
+          "boca"
         ]
       ],
       "title": "es · en · gl",

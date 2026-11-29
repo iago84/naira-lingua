@@ -30,22 +30,22 @@
     },
     {
       "concept": "c:cuerpo-humano.cabello-pelo",
-      "de": "Haare/Haare-",
-      "en": "hair / hair-",
+      "de": "Haare",
+      "en": "hair",
       "es": "cabello / pelo",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.cara-rostro",
-      "de": "Fläche/Seite",
-      "en": "face / side",
+      "de": "Gesicht",
+      "en": "face",
       "es": "cara / rostro",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.frente",
-      "de": "vorn",
-      "en": "front",
+      "de": "Stirn",
+      "en": "forehead",
       "es": "frente",
       "speaker": "A"
     },
@@ -65,22 +65,22 @@
     },
     {
       "concept": "c:cuerpo-humano.ceja",
-      "de": "Rindfleisch",
-      "en": "Beef",
+      "de": "Augenbraue",
+      "en": "eyebrow",
       "es": "ceja",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.parpado-pestana",
-      "de": "Augenlid/Tab",
-      "en": "eyelid / tab",
+      "de": "Augenlid / Wimper",
+      "en": "eyelid / eyelash",
       "es": "párpado / pestaña",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.oreja-oido",
-      "de": "Ohr/Ohren",
-      "en": "ear / ears",
+      "de": "Ohr",
+      "en": "ear",
       "es": "oreja / oído",
       "speaker": "B"
     },
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "Körper",
           "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "cuerpo",
+          "answer": "Körper",
           "options": [
-            "Augen",
             "Körper",
-            "vorn",
-            "Augenlid/Tab"
-          ],
-          "prompt": "cuerpo"
+            "Kopf",
+            "Stirn",
+            "Augenbraue"
+          ]
         },
         {
-          "answer": "Kopf",
           "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "cabeza",
+          "answer": "Kopf",
+          "options": [
+            "Kopf",
+            "Haare",
+            "Auge",
+            "Augenlid / Wimper"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabello-pelo",
+          "prompt": "cabello / pelo",
+          "answer": "Haare",
+          "options": [
+            "Haare",
+            "Gesicht",
+            "Augen",
+            "Ohr"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cara-rostro",
+          "prompt": "cara / rostro",
+          "answer": "Gesicht",
+          "options": [
+            "Gesicht",
+            "Stirn",
+            "Augenbraue",
+            "Nase"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.frente",
+          "prompt": "frente",
+          "answer": "Stirn",
+          "options": [
+            "Stirn",
+            "Auge",
+            "Augenlid / Wimper",
+            "Mund"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ojo",
+          "prompt": "ojo",
+          "answer": "Auge",
           "options": [
             "Auge",
-            "Kopf",
-            "Mund",
-            "Augen"
-          ],
-          "prompt": "cabeza"
+            "Augen",
+            "Ohr",
+            "Körper"
+          ]
         },
         {
-          "answer": "Haare/Haare-",
-          "concept": "c:cuerpo-humano.cabello-pelo",
+          "concept": "c:cuerpo-humano.ojos",
+          "prompt": "ojos",
+          "answer": "Augen",
+          "options": [
+            "Augen",
+            "Augenbraue",
+            "Nase",
+            "Kopf"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ceja",
+          "prompt": "ceja",
+          "answer": "Augenbraue",
+          "options": [
+            "Augenbraue",
+            "Augenlid / Wimper",
+            "Mund",
+            "Haare"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.parpado-pestana",
+          "prompt": "párpado / pestaña",
+          "answer": "Augenlid / Wimper",
+          "options": [
+            "Augenlid / Wimper",
+            "Ohr",
+            "Körper",
+            "Gesicht"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.oreja-oido",
+          "prompt": "oreja / oído",
+          "answer": "Ohr",
+          "options": [
+            "Ohr",
+            "Nase",
+            "Kopf",
+            "Stirn"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.nariz",
+          "prompt": "nariz",
+          "answer": "Nase",
           "options": [
             "Nase",
-            "Rindfleisch",
-            "Haare/Haare-",
-            "vorn"
-          ],
-          "prompt": "cabello / pelo"
+            "Mund",
+            "Haare",
+            "Auge"
+          ]
         },
         {
-          "answer": "Fläche/Seite",
-          "concept": "c:cuerpo-humano.cara-rostro",
+          "concept": "c:cuerpo-humano.boca",
+          "prompt": "boca",
+          "answer": "Mund",
           "options": [
+            "Mund",
             "Körper",
-            "Fläche/Seite",
-            "Haare/Haare-",
+            "Gesicht",
             "Augen"
-          ],
-          "prompt": "cara / rostro"
-        },
-        {
-          "answer": "vorn",
-          "concept": "c:cuerpo-humano.frente",
-          "options": [
-            "Haare/Haare-",
-            "vorn",
-            "Auge",
-            "Augen"
-          ],
-          "prompt": "frente"
-        },
-        {
-          "answer": "Auge",
-          "concept": "c:cuerpo-humano.ojo",
-          "options": [
-            "vorn",
-            "Auge",
-            "Augenlid/Tab",
-            "Kopf"
-          ],
-          "prompt": "ojo"
-        },
-        {
-          "answer": "Augen",
-          "concept": "c:cuerpo-humano.ojos",
-          "options": [
-            "Augen",
-            "Ohr/Ohren",
-            "Kopf",
-            "Nase"
-          ],
-          "prompt": "ojos"
-        },
-        {
-          "answer": "Rindfleisch",
-          "concept": "c:cuerpo-humano.ceja",
-          "options": [
-            "Rindfleisch",
-            "vorn",
-            "Kopf",
-            "Augenlid/Tab"
-          ],
-          "prompt": "ceja"
+          ]
         }
       ],
       "title": {
@@ -289,18 +333,18 @@
         ],
         [
           "cabello / pelo",
-          "hair / hair-",
-          "Haare/Haare-"
+          "hair",
+          "Haare"
         ],
         [
           "cara / rostro",
-          "face / side",
-          "Fläche/Seite"
+          "face",
+          "Gesicht"
         ],
         [
           "frente",
-          "front",
-          "vorn"
+          "forehead",
+          "Stirn"
         ],
         [
           "ojo",
@@ -314,18 +358,18 @@
         ],
         [
           "ceja",
-          "Beef",
-          "Rindfleisch"
+          "eyebrow",
+          "Augenbraue"
         ],
         [
           "párpado / pestaña",
-          "eyelid / tab",
-          "Augenlid/Tab"
+          "eyelid / eyelash",
+          "Augenlid / Wimper"
         ],
         [
           "oreja / oído",
-          "ear / ears",
-          "Ohr/Ohren"
+          "ear",
+          "Ohr"
         ],
         [
           "nariz",

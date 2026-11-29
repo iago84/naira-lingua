@@ -30,30 +30,30 @@
     },
     {
       "concept": "c:cuerpo-humano.cabello-pelo",
-      "en": "hair / hair-",
+      "en": "hair",
       "es": "cabello / pelo",
-      "it": "capelli / peli",
+      "it": "capelli",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.cara-rostro",
-      "en": "face / side",
+      "en": "face",
       "es": "cara / rostro",
-      "it": "faccia / lato",
+      "it": "viso / faccia",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.frente",
-      "en": "front",
+      "en": "forehead",
       "es": "frente",
-      "it": "anteriore",
+      "it": "fronte",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.ojo",
       "en": "eye",
       "es": "ojo",
-      "it": "occhio occhi",
+      "it": "occhio",
       "speaker": "B"
     },
     {
@@ -65,23 +65,23 @@
     },
     {
       "concept": "c:cuerpo-humano.ceja",
-      "en": "Beef",
+      "en": "eyebrow",
       "es": "ceja",
-      "it": "Beef",
+      "it": "sopracciglio",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.parpado-pestana",
-      "en": "eyelid / tab",
+      "en": "eyelid / eyelash",
       "es": "párpado / pestaña",
-      "it": "palpebra / scheda",
+      "it": "palpebra / ciglia",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.oreja-oido",
-      "en": "ear / ears",
+      "en": "ear",
       "es": "oreja / oído",
-      "it": "orecchio / orecchie",
+      "it": "orecchio",
       "speaker": "B"
     },
     {
@@ -95,7 +95,7 @@
       "concept": "c:cuerpo-humano.boca",
       "en": "mouth",
       "es": "boca",
-      "it": "bocca di bocca",
+      "it": "bocca",
       "speaker": "B"
     }
   ],
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "corpo",
           "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "cuerpo",
+          "answer": "corpo",
+          "options": [
+            "corpo",
+            "testa",
+            "fronte",
+            "sopracciglio"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "cabeza",
+          "answer": "testa",
+          "options": [
+            "testa",
+            "capelli",
+            "occhio",
+            "palpebra / ciglia"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabello-pelo",
+          "prompt": "cabello / pelo",
+          "answer": "capelli",
+          "options": [
+            "capelli",
+            "viso / faccia",
+            "occhi",
+            "orecchio"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cara-rostro",
+          "prompt": "cara / rostro",
+          "answer": "viso / faccia",
+          "options": [
+            "viso / faccia",
+            "fronte",
+            "sopracciglio",
+            "naso"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.frente",
+          "prompt": "frente",
+          "answer": "fronte",
+          "options": [
+            "fronte",
+            "occhio",
+            "palpebra / ciglia",
+            "bocca"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ojo",
+          "prompt": "ojo",
+          "answer": "occhio",
+          "options": [
+            "occhio",
+            "occhi",
+            "orecchio",
+            "corpo"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ojos",
+          "prompt": "ojos",
+          "answer": "occhi",
           "options": [
             "occhi",
-            "corpo",
-            "anteriore",
-            "palpebra / scheda"
-          ],
-          "prompt": "cuerpo"
+            "sopracciglio",
+            "naso",
+            "testa"
+          ]
         },
         {
-          "answer": "testa",
-          "concept": "c:cuerpo-humano.cabeza",
+          "concept": "c:cuerpo-humano.ceja",
+          "prompt": "ceja",
+          "answer": "sopracciglio",
           "options": [
-            "occhio occhi",
-            "testa",
-            "bocca di bocca",
-            "occhi"
-          ],
-          "prompt": "cabeza"
+            "sopracciglio",
+            "palpebra / ciglia",
+            "bocca",
+            "capelli"
+          ]
         },
         {
-          "answer": "capelli / peli",
-          "concept": "c:cuerpo-humano.cabello-pelo",
+          "concept": "c:cuerpo-humano.parpado-pestana",
+          "prompt": "párpado / pestaña",
+          "answer": "palpebra / ciglia",
+          "options": [
+            "palpebra / ciglia",
+            "orecchio",
+            "corpo",
+            "viso / faccia"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.oreja-oido",
+          "prompt": "oreja / oído",
+          "answer": "orecchio",
+          "options": [
+            "orecchio",
+            "naso",
+            "testa",
+            "fronte"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.nariz",
+          "prompt": "nariz",
+          "answer": "naso",
           "options": [
             "naso",
-            "Beef",
-            "capelli / peli",
-            "anteriore"
-          ],
-          "prompt": "cabello / pelo"
+            "bocca",
+            "capelli",
+            "occhio"
+          ]
         },
         {
-          "answer": "faccia / lato",
-          "concept": "c:cuerpo-humano.cara-rostro",
+          "concept": "c:cuerpo-humano.boca",
+          "prompt": "boca",
+          "answer": "bocca",
           "options": [
+            "bocca",
             "corpo",
-            "faccia / lato",
-            "capelli / peli",
+            "viso / faccia",
             "occhi"
-          ],
-          "prompt": "cara / rostro"
-        },
-        {
-          "answer": "anteriore",
-          "concept": "c:cuerpo-humano.frente",
-          "options": [
-            "capelli / peli",
-            "anteriore",
-            "occhio occhi",
-            "occhi"
-          ],
-          "prompt": "frente"
-        },
-        {
-          "answer": "occhio occhi",
-          "concept": "c:cuerpo-humano.ojo",
-          "options": [
-            "anteriore",
-            "occhio occhi",
-            "palpebra / scheda",
-            "testa"
-          ],
-          "prompt": "ojo"
-        },
-        {
-          "answer": "occhi",
-          "concept": "c:cuerpo-humano.ojos",
-          "options": [
-            "occhi",
-            "orecchio / orecchie",
-            "testa",
-            "naso"
-          ],
-          "prompt": "ojos"
-        },
-        {
-          "answer": "Beef",
-          "concept": "c:cuerpo-humano.ceja",
-          "options": [
-            "Beef",
-            "anteriore",
-            "testa",
-            "palpebra / scheda"
-          ],
-          "prompt": "ceja"
+          ]
         }
       ],
       "title": {
@@ -289,23 +333,23 @@
         ],
         [
           "cabello / pelo",
-          "hair / hair-",
-          "capelli / peli"
+          "hair",
+          "capelli"
         ],
         [
           "cara / rostro",
-          "face / side",
-          "faccia / lato"
+          "face",
+          "viso / faccia"
         ],
         [
           "frente",
-          "front",
-          "anteriore"
+          "forehead",
+          "fronte"
         ],
         [
           "ojo",
           "eye",
-          "occhio occhi"
+          "occhio"
         ],
         [
           "ojos",
@@ -314,18 +358,18 @@
         ],
         [
           "ceja",
-          "Beef",
-          "Beef"
+          "eyebrow",
+          "sopracciglio"
         ],
         [
           "párpado / pestaña",
-          "eyelid / tab",
-          "palpebra / scheda"
+          "eyelid / eyelash",
+          "palpebra / ciglia"
         ],
         [
           "oreja / oído",
-          "ear / ears",
-          "orecchio / orecchie"
+          "ear",
+          "orecchio"
         ],
         [
           "nariz",
@@ -335,7 +379,7 @@
         [
           "boca",
           "mouth",
-          "bocca di bocca"
+          "bocca"
         ]
       ],
       "title": "es · en · it",
