@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:trabajo-y-profesiones.trabajo-labor",
-      "en": "work /",
+      "en": "work",
       "es": "trabajo / labor",
       "speaker": "A",
       "translit": "kām",
@@ -28,7 +28,7 @@
       "es": "empleo / trabajo",
       "speaker": "B",
       "translit": "naukrī",
-      "ur": "نوکری"
+      "ur": "ملازمت"
     },
     {
       "concept": "c:trabajo-y-profesiones.profesion-oficio",
@@ -36,15 +36,15 @@
       "es": "profesión / oficio",
       "speaker": "A",
       "translit": "peśā",
-      "ur": "پےشا"
+      "ur": "پیشہ / ہنر"
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
-      "en": "business / profession",
+      "en": "business / occupation",
       "es": "negocio / profesión",
       "speaker": "B",
       "translit": "vyavsāy",
-      "ur": "ویوسای"
+      "ur": "کاروبار / پیشہ"
     },
     {
       "concept": "c:trabajo-y-profesiones.empresa-compania",
@@ -52,7 +52,7 @@
       "es": "empresa / compañía",
       "speaker": "A",
       "translit": "kampanī",
-      "ur": "کںپنی"
+      "ur": "کمپنی"
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina",
@@ -60,15 +60,15 @@
       "es": "oficina",
       "speaker": "B",
       "translit": "kāryālay",
-      "ur": "کاریالی — oficina"
+      "ur": "دفتر"
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina-despacho",
-      "en": "office /",
+      "en": "office / study",
       "es": "oficina / despacho",
       "speaker": "A",
       "translit": "daftar",
-      "ur": "دپھتر"
+      "ur": "دفتر / کام کا کمرہ"
     },
     {
       "concept": "c:trabajo-y-profesiones.dueno-propietario",
@@ -76,15 +76,15 @@
       "es": "dueño / propietario",
       "speaker": "B",
       "translit": "mālik",
-      "ur": "مالِک"
+      "ur": "مالک"
     },
     {
       "concept": "c:trabajo-y-profesiones.jefe-a",
-      "en": "Chief",
+      "en": "boss",
       "es": "jefe/a",
       "speaker": "A",
       "translit": "bôs",
-      "ur": "باس — jefe/a"
+      "ur": "افسر / باس"
     },
     {
       "concept": "c:trabajo-y-profesiones.empleado-a",
@@ -92,23 +92,23 @@
       "es": "empleado/a",
       "speaker": "B",
       "translit": "karmacārī",
-      "ur": "کرمچاری"
+      "ur": "ملازم"
     },
     {
       "concept": "c:trabajo-y-profesiones.colega",
-      "en": "- I'm sorry, buddy.",
+      "en": "colleague",
       "es": "colega",
       "speaker": "A",
       "translit": "sahkarmī",
-      "ur": "سہکرمی"
+      "ur": "ساتھی کارکن"
     },
     {
       "concept": "c:trabajo-y-profesiones.equipo",
-      "en": "equipment",
+      "en": "team",
       "es": "equipo",
       "speaker": "B",
       "translit": "ṭīm",
-      "ur": "ٹیم — equipo"
+      "ur": "ٹیم"
     }
   ],
   "exercises": [
@@ -116,152 +116,141 @@
       "items": [
         {
           "answer": "کام",
-          "answerTranslit": "kām",
           "concept": "c:trabajo-y-profesiones.trabajo-labor",
-          "optionTranslit": {
-            "دپھتر": "daftar",
-            "ٹیم — equipo": "ṭīm",
-            "کام": "kām",
-            "کرمچاری": "karmacārī"
-          },
           "options": [
-            "دپھتر",
-            "کرمچاری",
             "کام",
-            "ٹیم — equipo"
+            "کاروبار / پیشہ",
+            "دفتر / کام کا کمرہ",
+            "ملازم"
           ],
           "prompt": "trabajo / labor"
         },
         {
-          "answer": "نوکری",
-          "answerTranslit": "naukrī",
+          "answer": "ملازمت",
           "concept": "c:trabajo-y-profesiones.empleo-trabajo",
-          "optionTranslit": {
-            "نوکری": "naukrī",
-            "کاریالی — oficina": "kāryālay",
-            "کرمچاری": "karmacārī",
-            "کںپنی": "kampanī"
-          },
           "options": [
-            "نوکری",
-            "کرمچاری",
-            "کاریالی — oficina",
-            "کںپنی"
+            "ملازمت",
+            "کمپنی",
+            "مالک",
+            "ساتھی کارکن"
           ],
           "prompt": "empleo / trabajo"
         },
         {
-          "answer": "پےشا",
-          "answerTranslit": "peśā",
+          "answer": "پیشہ / ہنر",
           "concept": "c:trabajo-y-profesiones.profesion-oficio",
-          "optionTranslit": {
-            "پےشا": "peśā",
-            "کاریالی — oficina": "kāryālay",
-            "کام": "kām",
-            "کرمچاری": "karmacārī"
-          },
           "options": [
-            "پےشا",
-            "کام",
-            "کاریالی — oficina",
-            "کرمچاری"
+            "پیشہ / ہنر",
+            "دفتر",
+            "افسر / باس",
+            "ٹیم"
           ],
           "prompt": "profesión / oficio"
         },
         {
-          "answer": "ویوسای",
-          "answerTranslit": "vyavsāy",
+          "answer": "کاروبار / پیشہ",
           "concept": "c:trabajo-y-profesiones.negocio-profesion",
-          "optionTranslit": {
-            "باس — jefe/a": "bôs",
-            "ویوسای": "vyavsāy",
-            "کام": "kām",
-            "کرمچاری": "karmacārī"
-          },
           "options": [
-            "کام",
-            "باس — jefe/a",
-            "کرمچاری",
-            "ویوسای"
+            "کاروبار / پیشہ",
+            "دفتر / کام کا کمرہ",
+            "ملازم",
+            "کام"
           ],
           "prompt": "negocio / profesión"
         },
         {
-          "answer": "کںپنی",
-          "answerTranslit": "kampanī",
+          "answer": "کمپنی",
           "concept": "c:trabajo-y-profesiones.empresa-compania",
-          "optionTranslit": {
-            "مالِک": "mālik",
-            "ویوسای": "vyavsāy",
-            "کام": "kām",
-            "کںپنی": "kampanī"
-          },
           "options": [
-            "کںپنی",
-            "ویوسای",
-            "مالِک",
-            "کام"
+            "کمپنی",
+            "مالک",
+            "ساتھی کارکن",
+            "ملازمت"
           ],
           "prompt": "empresa / compañía"
         },
         {
-          "answer": "کاریالی — oficina",
-          "answerTranslit": "kāryālay",
+          "answer": "دفتر",
           "concept": "c:trabajo-y-profesiones.oficina",
-          "optionTranslit": {
-            "دپھتر": "daftar",
-            "مالِک": "mālik",
-            "ٹیم — equipo": "ṭīm",
-            "کاریالی — oficina": "kāryālay"
-          },
           "options": [
-            "مالِک",
-            "کاریالی — oficina",
-            "ٹیم — equipo",
-            "دپھتر"
+            "دفتر",
+            "افسر / باس",
+            "ٹیم",
+            "پیشہ / ہنر"
           ],
           "prompt": "oficina"
         },
         {
-          "answer": "دپھتر",
-          "answerTranslit": "daftar",
+          "answer": "دفتر / کام کا کمرہ",
           "concept": "c:trabajo-y-profesiones.oficina-despacho",
-          "optionTranslit": {
-            "دپھتر": "daftar",
-            "نوکری": "naukrī",
-            "کاریالی — oficina": "kāryālay",
-            "کام": "kām"
-          },
           "options": [
-            "نوکری",
-            "دپھتر",
+            "دفتر / کام کا کمرہ",
+            "ملازم",
             "کام",
-            "کاریالی — oficina"
+            "کاروبار / پیشہ"
           ],
           "prompt": "oficina / despacho"
         },
         {
-          "answer": "مالِک",
-          "answerTranslit": "mālik",
+          "answer": "مالک",
           "concept": "c:trabajo-y-profesiones.dueno-propietario",
-          "optionTranslit": {
-            "مالِک": "mālik",
-            "پےشا": "peśā",
-            "کاریالی — oficina": "kāryālay",
-            "کرمچاری": "karmacārī"
-          },
           "options": [
-            "پےشا",
-            "کاریالی — oficina",
-            "مالِک",
-            "کرمچاری"
+            "مالک",
+            "ساتھی کارکن",
+            "ملازمت",
+            "کمپنی"
           ],
           "prompt": "dueño / propietario"
+        },
+        {
+          "answer": "افسر / باس",
+          "concept": "c:trabajo-y-profesiones.jefe-a",
+          "options": [
+            "افسر / باس",
+            "ٹیم",
+            "پیشہ / ہنر",
+            "دفتر"
+          ],
+          "prompt": "jefe/a"
+        },
+        {
+          "answer": "ملازم",
+          "concept": "c:trabajo-y-profesiones.empleado-a",
+          "options": [
+            "ملازم",
+            "کام",
+            "کاروبار / پیشہ",
+            "دفتر / کام کا کمرہ"
+          ],
+          "prompt": "empleado/a"
+        },
+        {
+          "answer": "ساتھی کارکن",
+          "concept": "c:trabajo-y-profesiones.colega",
+          "options": [
+            "ساتھی کارکن",
+            "ملازمت",
+            "کمپنی",
+            "مالک"
+          ],
+          "prompt": "colega"
+        },
+        {
+          "answer": "ٹیم",
+          "concept": "c:trabajo-y-profesiones.equipo",
+          "options": [
+            "ٹیم",
+            "پیشہ / ہنر",
+            "دفتر",
+            "افسر / باس"
+          ],
+          "prompt": "equipo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ur": "درست لفظ منتخب کریں"
       },
       "type": "choice"
     }
@@ -302,63 +291,63 @@
       "rows": [
         [
           "trabajo / labor",
-          "work /",
+          "work",
           "کام"
         ],
         [
           "empleo / trabajo",
           "employment / work",
-          "نوکری"
+          "ملازمت"
         ],
         [
           "profesión / oficio",
           "profession / trade",
-          "پےشا"
+          "پیشہ / ہنر"
         ],
         [
           "negocio / profesión",
-          "business / profession",
-          "ویوسای"
+          "business / occupation",
+          "کاروبار / پیشہ"
         ],
         [
           "empresa / compañía",
           "company / enterprise",
-          "کںپنی"
+          "کمپنی"
         ],
         [
           "oficina",
           "office",
-          "کاریالی — oficina"
+          "دفتر"
         ],
         [
           "oficina / despacho",
-          "office /",
-          "دپھتر"
+          "office / study",
+          "دفتر / کام کا کمرہ"
         ],
         [
           "dueño / propietario",
           "owner / proprietor",
-          "مالِک"
+          "مالک"
         ],
         [
           "jefe/a",
-          "Chief",
-          "باس — jefe/a"
+          "boss",
+          "افسر / باس"
         ],
         [
           "empleado/a",
           "employee",
-          "کرمچاری"
+          "ملازم"
         ],
         [
           "colega",
-          "- I'm sorry, buddy.",
-          "سہکرمی"
+          "colleague",
+          "ساتھی کارکن"
         ],
         [
           "equipo",
-          "equipment",
-          "ٹیم — equipo"
+          "team",
+          "ٹیم"
         ]
       ],
       "title": "es · en · ur",
