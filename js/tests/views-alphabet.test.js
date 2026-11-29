@@ -66,7 +66,7 @@ test("renderAlphabet sin datos avisa", () => {
 
 test("renderAlphabet ofrece una práctica guiada de escritura", () => {
   const html = renderAlphabet({ t: tt, lang: "ja", alphabet: ALPHABET, uiLang: "es" });
-  assert.match(html, /Lección guiada/);
+  assert.match(html, /Tarjetas guiadas/);
   assert.match(html, /alphabetStudyStart/);
   assert.match(html, /alphabetStudyReveal/);
   assert.match(html, /alphabetStudyNext/);
