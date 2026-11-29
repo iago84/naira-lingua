@@ -16,14 +16,14 @@
   "dialogue": [
     {
       "concept": "c:numeros.cero",
-      "de": "Null",
+      "de": "null",
       "en": "zero",
       "es": "cero",
       "speaker": "A"
     },
     {
       "concept": "c:numeros.uno",
-      "de": "1",
+      "de": "eins",
       "en": "one",
       "es": "uno",
       "speaker": "B"
@@ -37,28 +37,28 @@
     },
     {
       "concept": "c:numeros.tres",
-      "de": "Drei",
+      "de": "drei",
       "en": "three",
       "es": "tres",
       "speaker": "B"
     },
     {
       "concept": "c:numeros.cuatro",
-      "de": "4",
+      "de": "vier",
       "en": "4",
       "es": "cuatro",
       "speaker": "A"
     },
     {
       "concept": "c:numeros.cinco",
-      "de": "5",
+      "de": "fünf",
       "en": "five",
       "es": "cinco",
       "speaker": "B"
     },
     {
       "concept": "c:numeros.seis",
-      "de": "6",
+      "de": "sechs",
       "en": "6",
       "es": "seis",
       "speaker": "A"
@@ -72,28 +72,28 @@
     },
     {
       "concept": "c:numeros.ocho",
-      "de": "8",
+      "de": "acht",
       "en": "8",
       "es": "ocho",
       "speaker": "A"
     },
     {
       "concept": "c:numeros.nueve",
-      "de": "9",
+      "de": "neun",
       "en": "9",
       "es": "nueve",
       "speaker": "B"
     },
     {
       "concept": "c:numeros.diez",
-      "de": "10",
+      "de": "zehn",
       "en": "10",
       "es": "diez",
       "speaker": "A"
     },
     {
       "concept": "c:numeros.once",
-      "de": "11",
+      "de": "elf",
       "en": "11",
       "es": "once",
       "speaker": "B"
@@ -103,24 +103,24 @@
     {
       "items": [
         {
-          "answer": "Null",
+          "answer": "null",
           "concept": "c:numeros.cero",
           "options": [
-            "9",
-            "Null",
+            "neun",
+            "null",
             "sieben",
-            "1"
+            "eins"
           ],
           "prompt": "cero"
         },
         {
-          "answer": "1",
+          "answer": "eins",
           "concept": "c:numeros.uno",
           "options": [
-            "5",
+            "fünf",
             "zwei",
-            "10",
-            "1"
+            "zehn",
+            "eins"
           ],
           "prompt": "uno"
         },
@@ -128,54 +128,54 @@
           "answer": "zwei",
           "concept": "c:numeros.dos",
           "options": [
-            "6",
-            "9",
-            "5",
+            "sechs",
+            "neun",
+            "fünf",
             "zwei"
           ],
           "prompt": "dos"
         },
         {
-          "answer": "Drei",
+          "answer": "drei",
           "concept": "c:numeros.tres",
           "options": [
-            "10",
-            "6",
+            "zehn",
+            "sechs",
             "zwei",
-            "Drei"
+            "drei"
           ],
           "prompt": "tres"
         },
         {
-          "answer": "4",
+          "answer": "vier",
           "concept": "c:numeros.cuatro",
           "options": [
-            "4",
-            "5",
-            "10",
-            "8"
+            "vier",
+            "fünf",
+            "zehn",
+            "acht"
           ],
           "prompt": "cuatro"
         },
         {
-          "answer": "5",
+          "answer": "fünf",
           "concept": "c:numeros.cinco",
           "options": [
-            "4",
-            "Null",
+            "vier",
+            "null",
             "sieben",
-            "5"
+            "fünf"
           ],
           "prompt": "cinco"
         },
         {
-          "answer": "6",
+          "answer": "sechs",
           "concept": "c:numeros.seis",
           "options": [
             "zwei",
-            "11",
-            "6",
-            "Null"
+            "elf",
+            "sechs",
+            "null"
           ],
           "prompt": "seis"
         },
@@ -183,12 +183,56 @@
           "answer": "sieben",
           "concept": "c:numeros.siete",
           "options": [
-            "8",
+            "acht",
             "sieben",
-            "5",
-            "4"
+            "fünf",
+            "vier"
           ],
           "prompt": "siete"
+        },
+        {
+          "concept": "c:numeros.ocho",
+          "prompt": "ocho",
+          "answer": "acht",
+          "options": [
+            "acht",
+            "fünf",
+            "zehn",
+            "zwei"
+          ]
+        },
+        {
+          "concept": "c:numeros.nueve",
+          "prompt": "nueve",
+          "answer": "neun",
+          "options": [
+            "neun",
+            "sechs",
+            "elf",
+            "drei"
+          ]
+        },
+        {
+          "concept": "c:numeros.diez",
+          "prompt": "diez",
+          "answer": "zehn",
+          "options": [
+            "zehn",
+            "sieben",
+            "acht",
+            "vier"
+          ]
+        },
+        {
+          "concept": "c:numeros.once",
+          "prompt": "once",
+          "answer": "elf",
+          "options": [
+            "elf",
+            "null",
+            "neun",
+            "fünf"
+          ]
         }
       ],
       "title": {
@@ -280,12 +324,12 @@
         [
           "cero",
           "zero",
-          "Null"
+          "null"
         ],
         [
           "uno",
           "one",
-          "1"
+          "eins"
         ],
         [
           "dos",
@@ -295,22 +339,22 @@
         [
           "tres",
           "three",
-          "Drei"
+          "drei"
         ],
         [
           "cuatro",
           "4",
-          "4"
+          "vier"
         ],
         [
           "cinco",
           "five",
-          "5"
+          "fünf"
         ],
         [
           "seis",
           "6",
-          "6"
+          "sechs"
         ],
         [
           "siete",
@@ -320,22 +364,22 @@
         [
           "ocho",
           "8",
-          "8"
+          "acht"
         ],
         [
           "nueve",
           "9",
-          "9"
+          "neun"
         ],
         [
           "diez",
           "10",
-          "10"
+          "zehn"
         ],
         [
           "once",
           "11",
-          "11"
+          "elf"
         ]
       ],
       "title": "es · en · de",
