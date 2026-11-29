@@ -22,6 +22,7 @@
   - Cada archivo carece de localizaciones de título, objetivos y explicación para 10 idiomas; faltan 20 metadatos de nivel por idioma (240 en total).
 - [ ] **B-003** Completar objetivos, explicaciones, diálogos, vocabulario, ejercicios y feedback. El motor admite cinco tipos, pero el corpus actual sólo contiene ejercicios `choice`; la variedad pedagógica y la revisión semántica siguen pendientes.
 - [ ] **B-004** Localizar estáticamente metadatos de lección para los 12 idiomas (10 idiomas de interfaz ausentes por cada una de las 240 lecciones).
+  - Progreso: lote 01 completado para `u1-l1` en los 12 archivos de curso; `title`, `objectives` y `explanation` ya tienen cobertura 12/12. Traducciones estáticas asistidas por IA, aún no certificadas por hablantes nativos; evidencia: `reports/lessons/localization-batch-01.md`.
 - [ ] **B-005** Validar claves, distractores, alternativas y progresión gramatical en todo el corpus; el validador ya comprueba estructura y claves, pero la revisión de progresión requiere trabajo editorial.
 
 ## Bloque C — Flashcards y repetición espaciada
