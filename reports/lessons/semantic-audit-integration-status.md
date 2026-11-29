@@ -47,7 +47,7 @@ Todos los PR #15–#35 siguen abiertos y sin merge a la fecha de corte.
 ### CI conocido en los últimos commits comprobados
 
 - **Éxito:** #15, #16, #17, #18.
-- **Pendiente de nueva ejecución:** #19. El run anterior falló por una discrepancia japonesa `不正` frente a `不公正`. La lección, tabla, flashcard, transliteración y el informe ya están corregidos en el último commit; todavía no aparece un nuevo workflow run para ese SHA.
+- **Éxito en el último commit de código:** #19. Los runs anteriores detectaron discrepancias en los términos japoneses/chinos y sus romanizaciones; se alinearon los doce conceptos abstractos con `terms.jsonl`. El último CI sobre el commit de código más reciente concluyó `success` (run 1132). El commit posterior solo actualiza documentación.
 - **Éxito:** #20.
 - **Éxito:** #21, #22, #23 y #24.
 - **Éxito en la comprobación anterior:** #25–#34.
