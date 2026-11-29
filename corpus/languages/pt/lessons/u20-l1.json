@@ -16,191 +16,236 @@
   "dialogue": [
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+      "pt": "amor",
       "en": "love",
       "es": "amor",
-      "pt": "amor",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-      "en": "I hate it.",
+      "pt": "ódio",
+      "en": "hatred",
       "es": "odio",
-      "pt": "Odeio-o.",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
+      "pt": "honestidade",
       "en": "honesty",
       "es": "honestidad",
-      "pt": "honestidade",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
+      "pt": "mentira",
       "en": "lie",
       "es": "mentira",
-      "pt": "mentira",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
+      "pt": "verdade",
       "en": "truth",
       "es": "verdad",
-      "pt": "verdade",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
+      "pt": "justiça",
       "en": "justice",
       "es": "justicia",
-      "pt": "justiça",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
+      "pt": "injustiça",
       "en": "injustice",
       "es": "injusticia",
-      "pt": "injustiça",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-      "en": "value / courage",
+      "pt": "coragem",
+      "en": "courage",
       "es": "valor / coraje",
-      "pt": "valor / coragem",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+      "pt": "medo",
       "en": "fear",
       "es": "miedo",
-      "pt": "medo",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+      "pt": "esperança",
       "en": "hope",
       "es": "esperanza",
-      "pt": "esperança",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+      "pt": "decepção",
       "en": "disappointment",
       "es": "decepción",
-      "pt": "decepção",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
-      "en": "anger / angry",
+      "pt": "raiva",
+      "en": "anger",
       "es": "ira / enfado",
-      "pt": "raiva / ira",
       "speaker": "B"
     }
   ],
   "exercises": [
     {
-      "items": [
-        {
-          "answer": "amor",
-          "concept": "c:vocabulario-extra-y-frases-utiles.amor",
-          "options": [
-            "justiça",
-            "amor",
-            "verdade",
-            "decepção"
-          ],
-          "prompt": "amor"
-        },
-        {
-          "answer": "Odeio-o.",
-          "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-          "options": [
-            "honestidade",
-            "esperança",
-            "Odeio-o.",
-            "injustiça"
-          ],
-          "prompt": "odio"
-        },
-        {
-          "answer": "honestidade",
-          "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
-          "options": [
-            "verdade",
-            "honestidade",
-            "raiva / ira",
-            "mentira"
-          ],
-          "prompt": "honestidad"
-        },
-        {
-          "answer": "mentira",
-          "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
-          "options": [
-            "verdade",
-            "honestidade",
-            "amor",
-            "mentira"
-          ],
-          "prompt": "mentira"
-        },
-        {
-          "answer": "verdade",
-          "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
-          "options": [
-            "verdade",
-            "justiça",
-            "honestidade",
-            "raiva / ira"
-          ],
-          "prompt": "verdad"
-        },
-        {
-          "answer": "justiça",
-          "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
-          "options": [
-            "raiva / ira",
-            "injustiça",
-            "justiça",
-            "decepção"
-          ],
-          "prompt": "justicia"
-        },
-        {
-          "answer": "injustiça",
-          "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
-          "options": [
-            "verdade",
-            "honestidade",
-            "injustiça",
-            "decepção"
-          ],
-          "prompt": "injusticia"
-        },
-        {
-          "answer": "valor / coragem",
-          "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-          "options": [
-            "valor / coragem",
-            "injustiça",
-            "esperança",
-            "justiça"
-          ],
-          "prompt": "valor / coraje"
-        }
-      ],
+      "type": "choice",
       "title": {
         "en": "Choose the correct word",
         "es": "Elige la palabra correcta"
       },
-      "type": "choice"
+      "items": [
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+          "prompt": "amor",
+          "answer": "amor",
+          "options": [
+            "ódio",
+            "verdade",
+            "medo",
+            "amor"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.odio",
+          "prompt": "odio",
+          "answer": "ódio",
+          "options": [
+            "honestidade",
+            "justiça",
+            "esperança",
+            "ódio"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
+          "prompt": "honestidad",
+          "answer": "honestidade",
+          "options": [
+            "mentira",
+            "injustiça",
+            "decepção",
+            "honestidade"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
+          "prompt": "mentira",
+          "answer": "mentira",
+          "options": [
+            "verdade",
+            "coragem",
+            "raiva",
+            "mentira"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
+          "prompt": "verdad",
+          "answer": "verdade",
+          "options": [
+            "justiça",
+            "medo",
+            "amor",
+            "verdade"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
+          "prompt": "justicia",
+          "answer": "justiça",
+          "options": [
+            "injustiça",
+            "esperança",
+            "ódio",
+            "justiça"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
+          "prompt": "injusticia",
+          "answer": "injustiça",
+          "options": [
+            "coragem",
+            "decepção",
+            "honestidade",
+            "injustiça"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
+          "prompt": "valor / coraje",
+          "answer": "coragem",
+          "options": [
+            "medo",
+            "raiva",
+            "mentira",
+            "coragem"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+          "prompt": "miedo",
+          "answer": "medo",
+          "options": [
+            "esperança",
+            "amor",
+            "verdade",
+            "medo"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+          "prompt": "esperanza",
+          "answer": "esperança",
+          "options": [
+            "decepção",
+            "ódio",
+            "justiça",
+            "esperança"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+          "prompt": "decepción",
+          "answer": "decepção",
+          "options": [
+            "raiva",
+            "honestidade",
+            "injustiça",
+            "decepção"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
+          "prompt": "ira / enfado",
+          "answer": "raiva",
+          "options": [
+            "amor",
+            "mentira",
+            "coragem",
+            "raiva"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {
-    "en": "Support words and phrases that appear in many conversations.",
-    "es": "Palabras y frases de apoyo que aparecen en muchas conversaciones."
+    "en": "Useful words for emotions, values and everyday life.",
+    "es": "Palabras útiles sobre emociones, valores y situaciones cotidianas.",
+    "pt": "Palavras úteis sobre emoções, valores e situações do quotidiano."
   },
   "generator": "build_lessons",
   "id": "pt-u20-l1",
@@ -211,16 +256,22 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Expand vocabulary",
-      "Use common everyday phrases"
+      "Learn words for emotions and values",
+      "Use these words in everyday situations"
     ],
     "es": [
-      "Ampliar vocabulario",
-      "Usar frases comunes del día a día"
+      "Aprender palabras relacionadas con emociones y valores",
+      "Usar estas palabras en situaciones cotidianas"
+    ],
+    "pt": [
+      "Aprender palavras relacionadas com emoções e valores",
+      "Usar estas palavras em situações do quotidiano"
     ]
   },
   "tables": [
     {
+      "type": "vocabulary",
+      "title": "es · en · pt",
       "columns": [
         "es",
         "en",
@@ -234,8 +285,8 @@
         ],
         [
           "odio",
-          "I hate it.",
-          "Odeio-o."
+          "hatred",
+          "ódio"
         ],
         [
           "honestidad",
@@ -264,8 +315,8 @@
         ],
         [
           "valor / coraje",
-          "value / courage",
-          "valor / coragem"
+          "courage",
+          "coragem"
         ],
         [
           "miedo",
@@ -284,17 +335,16 @@
         ],
         [
           "ira / enfado",
-          "anger / angry",
-          "raiva / ira"
+          "anger",
+          "raiva"
         ]
-      ],
-      "title": "es · en · pt",
-      "type": "vocabulary"
+      ]
     }
   ],
   "title": {
     "en": "Extra vocabulary and useful phrases",
-    "es": "Vocabulario extra y frases útiles"
+    "es": "Vocabulario extra y frases útiles",
+    "pt": "Vocabulário adicional e expressões úteis"
   },
   "unit": 20
 }
