@@ -77,3 +77,43 @@ def test_themes_have_distinct_ids_and_scaffolding():
     assert len(ids) == len(set(ids))
     for t in build_lessons.THEMES:
         assert t["title"]["es"] and t["explanation"]["es"]
+
+
+def _prepare_builder_repo(tmp_path):
+    import json
+    lang_dir = tmp_path / "corpus" / "languages" / "fr"
+    (lang_dir / "lessons").mkdir(parents=True)
+    (lang_dir / "terms.jsonl").write_text(
+        "\n".join(json.dumps(row, ensure_ascii=False) for row in [
+            _term("c:g.hola", "fr", "bonjour"),
+            _term("c:g.adios", "fr", "au revoir"),
+        ]) + "\n", encoding="utf-8"
+    )
+    (tmp_path / "corpus" / "concepts.jsonl").write_text(
+        "\n".join(json.dumps(row, ensure_ascii=False) for row in CONCEPTS) + "\n",
+        encoding="utf-8"
+    )
+    return lang_dir
+
+
+def test_run_preserves_existing_lesson_files_by_default(tmp_path):
+    import json
+    lang_dir = _prepare_builder_repo(tmp_path)
+    existing = {"id": "fr-u1-l1", "lang": "fr", "custom_exercises": ["preserve-me"]}
+    target = lang_dir / "lessons" / "u1-l1.json"
+    target.write_text(json.dumps(existing), encoding="utf-8")
+
+    build_lessons.run(tmp_path, langs=["fr"], themes=[THEME])
+    assert json.loads(target.read_text(encoding="utf-8")) == existing
+
+
+def test_run_can_overwrite_only_when_explicitly_requested(tmp_path):
+    import json
+    lang_dir = _prepare_builder_repo(tmp_path)
+    target = lang_dir / "lessons" / "u1-l1.json"
+    target.write_text(json.dumps({"id": "old"}), encoding="utf-8")
+
+    build_lessons.run(tmp_path, langs=["fr"], themes=[THEME], overwrite=True)
+    generated = json.loads(target.read_text(encoding="utf-8"))
+    assert generated["id"] == "fr-u1-l1"
+    assert generated["generator"] == "build_lessons"
