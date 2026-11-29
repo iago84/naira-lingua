@@ -73,3 +73,23 @@ def test_cefr_level_requires_allowed_value_and_review_status():
     missing_status = dict(GOOD, level="A1")
     assert any("nivel sin estado de revisión" in error
                for error in validate_lessons.validate_lesson(missing_status))
+
+
+def test_prerequisite_graph_detects_cycles_per_language():
+    lessons = [
+        ("es", {"id": "es-u1-l1", "prerequisites": ["es-u1-l2"]}),
+        ("es", {"id": "es-u1-l2", "prerequisites": ["es-u1-l1"]}),
+        ("fr", {"id": "fr-u1-l1", "prerequisites": []}),
+    ]
+    errors = validate_lessons.validate_prerequisite_graph(lessons)
+    assert len(errors) == 1
+    assert "ciclo de prerrequisitos" in errors[0]
+
+
+def test_prerequisite_graph_accepts_acyclic_progression():
+    lessons = [
+        ("es", {"id": "es-u1-l1", "prerequisites": []}),
+        ("es", {"id": "es-u1-l2", "prerequisites": ["es-u1-l1"]}),
+        ("es", {"id": "es-u1-l3", "prerequisites": ["es-u1-l2"]}),
+    ]
+    assert validate_lessons.validate_prerequisite_graph(lessons) == []
