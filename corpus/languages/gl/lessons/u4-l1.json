@@ -18,21 +18,21 @@
       "concept": "c:familia-y-personas.familia",
       "en": "Family",
       "es": "familia",
-      "gl": "Familia",
+      "gl": "familia",
       "speaker": "A"
     },
     {
       "concept": "c:familia-y-personas.madre",
       "en": "Mother",
       "es": "madre",
-      "gl": "Mamá",
+      "gl": "nai",
       "speaker": "B"
     },
     {
       "concept": "c:familia-y-personas.padre",
       "en": "Father",
       "es": "padre",
-      "gl": "Pai",
+      "gl": "pai",
       "speaker": "A"
     },
     {
@@ -46,7 +46,7 @@
       "concept": "c:familia-y-personas.hijo",
       "en": "child",
       "es": "hijo",
-      "gl": "Neno",
+      "gl": "fillo",
       "speaker": "A"
     },
     {
@@ -60,14 +60,14 @@
       "concept": "c:familia-y-personas.nino-a",
       "en": "child",
       "es": "niño/a",
-      "gl": "Neno",
+      "gl": "neno/a",
       "speaker": "A"
     },
     {
       "concept": "c:familia-y-personas.hermano",
       "en": "brother",
       "es": "hermano",
-      "gl": "Irmán",
+      "gl": "irmán",
       "speaker": "B"
     },
     {
@@ -88,14 +88,14 @@
       "concept": "c:familia-y-personas.abuelo-paterno",
       "en": "paternal grandfather",
       "es": "abuelo paterno",
-      "gl": "Avó materno",
+      "gl": "avó paterno",
       "speaker": "A"
     },
     {
       "concept": "c:familia-y-personas.abuela-paterna",
       "en": "Father's grandmother",
       "es": "abuela paterna",
-      "gl": "Avó da avoa do pai",
+      "gl": "avoa paterna",
       "speaker": "B"
     }
   ],
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "Familia",
           "concept": "c:familia-y-personas.familia",
+          "prompt": "familia",
+          "answer": "familia",
           "options": [
-            "irmáns",
-            "Irmán",
-            "Avó da avoa do pai",
-            "Familia"
-          ],
-          "prompt": "familia"
+            "familia",
+            "nai",
+            "pai",
+            "neno/a"
+          ]
         },
         {
-          "answer": "Mamá",
           "concept": "c:familia-y-personas.madre",
+          "prompt": "madre",
+          "answer": "nai",
           "options": [
-            "Avó da avoa do pai",
+            "nai",
+            "pai",
             "filla",
-            "Familia",
-            "Mamá"
-          ],
-          "prompt": "madre"
+            "irmá"
+          ]
         },
         {
-          "answer": "Pai",
           "concept": "c:familia-y-personas.padre",
+          "prompt": "padre",
+          "answer": "pai",
           "options": [
-            "Avó da avoa do pai",
-            "irmáns",
-            "Pai",
-            "pais"
-          ],
-          "prompt": "padre"
+            "pai",
+            "nai",
+            "irmán",
+            "avó paterno"
+          ]
         },
         {
-          "answer": "pais",
           "concept": "c:familia-y-personas.padres",
+          "prompt": "padres",
+          "answer": "pais",
           "options": [
-            "Irmán",
             "pais",
-            "Familia",
-            "Neno"
-          ],
-          "prompt": "padres"
-        },
-        {
-          "answer": "Neno",
-          "concept": "c:familia-y-personas.hijo",
-          "options": [
-            "filla",
-            "Avó materno",
-            "Mamá",
-            "Neno"
-          ],
-          "prompt": "hijo"
-        },
-        {
-          "answer": "filla",
-          "concept": "c:familia-y-personas.hija",
-          "options": [
-            "Neno",
-            "filla",
-            "Mamá",
-            "pais"
-          ],
-          "prompt": "hija"
-        },
-        {
-          "answer": "Neno",
-          "concept": "c:familia-y-personas.nino-a",
-          "options": [
-            "Neno",
+            "familia",
             "irmáns",
-            "Avó materno",
-            "pais"
-          ],
-          "prompt": "niño/a"
+            "nai"
+          ]
         },
         {
-          "answer": "Irmán",
-          "concept": "c:familia-y-personas.hermano",
+          "concept": "c:familia-y-personas.hijo",
+          "prompt": "hijo",
+          "answer": "fillo",
           "options": [
-            "Mamá",
-            "Irmán",
-            "Neno",
+            "fillo",
+            "filla",
+            "neno/a",
+            "irmán"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hija",
+          "prompt": "hija",
+          "answer": "filla",
+          "options": [
+            "filla",
+            "fillo",
+            "irmá",
+            "neno/a"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.nino-a",
+          "prompt": "niño/a",
+          "answer": "neno/a",
+          "options": [
+            "neno/a",
+            "fillo",
+            "filla",
+            "nai"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermano",
+          "prompt": "hermano",
+          "answer": "irmán",
+          "options": [
+            "irmán",
+            "irmá",
+            "pai",
             "irmáns"
-          ],
-          "prompt": "hermano"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermana",
+          "prompt": "hermana",
+          "answer": "irmá",
+          "options": [
+            "irmá",
+            "irmán",
+            "nai",
+            "filla"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermanos",
+          "prompt": "hermanos",
+          "answer": "irmáns",
+          "options": [
+            "irmáns",
+            "irmán",
+            "irmá",
+            "pais"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "prompt": "abuelo paterno",
+          "answer": "avó paterno",
+          "options": [
+            "avó paterno",
+            "pai",
+            "avoa paterna",
+            "nai"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuela-paterna",
+          "prompt": "abuela paterna",
+          "answer": "avoa paterna",
+          "options": [
+            "avoa paterna",
+            "nai",
+            "avó paterno",
+            "filla"
+          ]
         }
       ],
       "title": {
@@ -280,17 +324,17 @@
         [
           "familia",
           "Family",
-          "Familia"
+          "familia"
         ],
         [
           "madre",
           "Mother",
-          "Mamá"
+          "nai"
         ],
         [
           "padre",
           "Father",
-          "Pai"
+          "pai"
         ],
         [
           "padres",
@@ -300,7 +344,7 @@
         [
           "hijo",
           "child",
-          "Neno"
+          "fillo"
         ],
         [
           "hija",
@@ -310,12 +354,12 @@
         [
           "niño/a",
           "child",
-          "Neno"
+          "neno/a"
         ],
         [
           "hermano",
           "brother",
-          "Irmán"
+          "irmán"
         ],
         [
           "hermana",
@@ -330,12 +374,12 @@
         [
           "abuelo paterno",
           "paternal grandfather",
-          "Avó materno"
+          "avó paterno"
         ],
         [
           "abuela paterna",
           "Father's grandmother",
-          "Avó da avoa do pai"
+          "avoa paterna"
         ]
       ],
       "title": "es · en · gl",
