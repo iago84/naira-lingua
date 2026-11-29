@@ -299,3 +299,12 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 - [x] Added tests for the lesson coverage audit and included its summary in CI logs.
 - [x] Configured the data workflow to generate `reports/lessons/coverage.md` alongside the compiled data.
 - [ ] Use the generated report to author and review localized static metadata for all 12 languages; do not bulk-regenerate existing lessons because that could overwrite hand-authored exercise content.
+
+
+### Curriculum audit result — 2026-11-29
+- [x] Audited all 240 lesson files and generated `reports/lessons/coverage.md`.
+- [x] Confirmed 20 lessons per language and structural presence of dialogue, vocabulary table and exercise groups in all 240 files.
+- [x] Confirmed the authored corpus currently contains 240 exercise groups of type `choice` only; the renderer supports additional types, but those types are not yet authored in lesson content.
+- [x] Identified missing localized metadata: each lesson contains Spanish/English title, objectives and explanation, leaving ten locale entries missing for each field.
+- [x] Identified missing explicit level metadata in all 240 lessons.
+- [ ] Author static metadata translations for all twelve languages, add explicit levels/prerequisites, and author a balanced exercise mix. Keep uncertain translations in `needs_review`.
