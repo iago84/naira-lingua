@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:trabajo-y-profesiones.trabajo-labor",
-      "en": "work /",
+      "en": "work",
       "es": "trabajo / labor",
       "speaker": "A"
     },
@@ -34,7 +34,7 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
-      "en": "business / profession",
+      "en": "business / occupation",
       "es": "negocio / profesión",
       "speaker": "B"
     },
@@ -52,7 +52,7 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina-despacho",
-      "en": "office /",
+      "en": "office / study",
       "es": "oficina / despacho",
       "speaker": "A"
     },
@@ -64,7 +64,7 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.jefe-a",
-      "en": "Chief",
+      "en": "boss",
       "es": "jefe/a",
       "speaker": "A"
     },
@@ -76,13 +76,13 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.colega",
-      "en": "- I'm sorry, buddy.",
+      "en": "colleague",
       "es": "colega",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.equipo",
-      "en": "equipment",
+      "en": "team",
       "es": "equipo",
       "speaker": "B"
     }
@@ -91,13 +91,13 @@
     {
       "items": [
         {
-          "answer": "work /",
+          "answer": "work",
           "concept": "c:trabajo-y-profesiones.trabajo-labor",
           "options": [
-            "office /",
-            "employee",
-            "work /",
-            "equipment"
+            "work",
+            "business / occupation",
+            "office / study",
+            "employee"
           ],
           "prompt": "trabajo / labor"
         },
@@ -106,9 +106,9 @@
           "concept": "c:trabajo-y-profesiones.empleo-trabajo",
           "options": [
             "employment / work",
-            "employee",
-            "office",
-            "company / enterprise"
+            "company / enterprise",
+            "owner / proprietor",
+            "colleague"
           ],
           "prompt": "empleo / trabajo"
         },
@@ -117,20 +117,20 @@
           "concept": "c:trabajo-y-profesiones.profesion-oficio",
           "options": [
             "profession / trade",
-            "work /",
             "office",
-            "employee"
+            "boss",
+            "team"
           ],
           "prompt": "profesión / oficio"
         },
         {
-          "answer": "business / profession",
+          "answer": "business / occupation",
           "concept": "c:trabajo-y-profesiones.negocio-profesion",
           "options": [
-            "work /",
-            "Chief",
+            "business / occupation",
+            "office / study",
             "employee",
-            "business / profession"
+            "work"
           ],
           "prompt": "negocio / profesión"
         },
@@ -139,9 +139,9 @@
           "concept": "c:trabajo-y-profesiones.empresa-compania",
           "options": [
             "company / enterprise",
-            "business / profession",
             "owner / proprietor",
-            "work /"
+            "colleague",
+            "employment / work"
           ],
           "prompt": "empresa / compañía"
         },
@@ -149,21 +149,21 @@
           "answer": "office",
           "concept": "c:trabajo-y-profesiones.oficina",
           "options": [
-            "owner / proprietor",
             "office",
-            "equipment",
-            "office /"
+            "boss",
+            "team",
+            "profession / trade"
           ],
           "prompt": "oficina"
         },
         {
-          "answer": "office /",
+          "answer": "office / study",
           "concept": "c:trabajo-y-profesiones.oficina-despacho",
           "options": [
-            "employment / work",
-            "office /",
-            "work /",
-            "office"
+            "office / study",
+            "employee",
+            "work",
+            "business / occupation"
           ],
           "prompt": "oficina / despacho"
         },
@@ -171,12 +171,56 @@
           "answer": "owner / proprietor",
           "concept": "c:trabajo-y-profesiones.dueno-propietario",
           "options": [
-            "profession / trade",
-            "office",
             "owner / proprietor",
-            "employee"
+            "colleague",
+            "employment / work",
+            "company / enterprise"
           ],
           "prompt": "dueño / propietario"
+        },
+        {
+          "answer": "boss",
+          "concept": "c:trabajo-y-profesiones.jefe-a",
+          "options": [
+            "boss",
+            "team",
+            "profession / trade",
+            "office"
+          ],
+          "prompt": "jefe/a"
+        },
+        {
+          "answer": "employee",
+          "concept": "c:trabajo-y-profesiones.empleado-a",
+          "options": [
+            "employee",
+            "work",
+            "business / occupation",
+            "office / study"
+          ],
+          "prompt": "empleado/a"
+        },
+        {
+          "answer": "colleague",
+          "concept": "c:trabajo-y-profesiones.colega",
+          "options": [
+            "colleague",
+            "employment / work",
+            "company / enterprise",
+            "owner / proprietor"
+          ],
+          "prompt": "colega"
+        },
+        {
+          "answer": "team",
+          "concept": "c:trabajo-y-profesiones.equipo",
+          "options": [
+            "team",
+            "profession / trade",
+            "office",
+            "boss"
+          ],
+          "prompt": "equipo"
         }
       ],
       "title": {
@@ -216,7 +260,7 @@
       "rows": [
         [
           "trabajo / labor",
-          "work /"
+          "work"
         ],
         [
           "empleo / trabajo",
@@ -228,7 +272,7 @@
         ],
         [
           "negocio / profesión",
-          "business / profession"
+          "business / occupation"
         ],
         [
           "empresa / compañía",
@@ -240,7 +284,7 @@
         ],
         [
           "oficina / despacho",
-          "office /"
+          "office / study"
         ],
         [
           "dueño / propietario",
@@ -248,7 +292,7 @@
         ],
         [
           "jefe/a",
-          "Chief"
+          "boss"
         ],
         [
           "empleado/a",
@@ -256,11 +300,11 @@
         ],
         [
           "colega",
-          "- I'm sorry, buddy."
+          "colleague"
         ],
         [
           "equipo",
-          "equipment"
+          "team"
         ]
       ],
       "title": "es · en",
