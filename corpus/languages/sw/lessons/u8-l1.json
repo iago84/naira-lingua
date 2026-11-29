@@ -16,191 +16,255 @@
   "dialogue": [
     {
       "concept": "c:tiempo-y-calendario.tiempo-hora",
-      "en": "time / hour",
+      "en": "time",
       "es": "tiempo / hora",
-      "speaker": "A",
-      "sw": "wakati"
+      "sw": "wakati",
+      "speaker": "A"
     },
     {
       "concept": "c:tiempo-y-calendario.reloj-hora",
       "en": "clock / time",
       "es": "reloj / hora",
-      "speaker": "B",
-      "sw": "saa"
+      "sw": "saa / saa ya mkononi",
+      "speaker": "B"
     },
     {
       "concept": "c:tiempo-y-calendario.minuto",
       "en": "minute",
       "es": "minuto",
-      "speaker": "A",
-      "sw": "dakika"
+      "sw": "dakika",
+      "speaker": "A"
     },
     {
       "concept": "c:tiempo-y-calendario.segundo-tiempo",
-      "en": "second (time)",
-      "es": "segundo (tiempo)",
-      "speaker": "B",
-      "sw": "wa pili"
+      "en": "second (unit of time)",
+      "es": "segundo (unidad de tiempo)",
+      "sw": "sekunde",
+      "speaker": "B"
     },
     {
       "concept": "c:tiempo-y-calendario.hora-duracion",
-      "en": "time (duration)",
+      "en": "hour (duration)",
       "es": "hora (duración)",
-      "speaker": "A",
-      "sw": "saa"
+      "sw": "saa (kipindi cha muda)",
+      "speaker": "A"
     },
     {
       "concept": "c:tiempo-y-calendario.manana-temprano",
       "en": "morning",
-      "es": "mañana (temprano)",
-      "speaker": "B",
-      "sw": "kesho"
+      "es": "mañana (por la mañana)",
+      "sw": "asubuhi",
+      "speaker": "B"
     },
     {
       "concept": "c:tiempo-y-calendario.mediodia-tarde",
       "en": "noon / afternoon",
       "es": "mediodía / tarde",
-      "speaker": "A",
-      "sw": "mchana"
+      "sw": "mchana",
+      "speaker": "A"
     },
     {
       "concept": "c:tiempo-y-calendario.tarde-atardecer",
-      "en": "late / evening",
-      "es": "tarde / atardecer",
-      "speaker": "B",
-      "sw": "jioni"
+      "en": "evening",
+      "es": "atardecer / noche",
+      "sw": "jioni",
+      "speaker": "B"
     },
     {
       "concept": "c:tiempo-y-calendario.noche",
       "en": "night",
       "es": "noche",
-      "speaker": "A",
-      "sw": "usiku"
+      "sw": "usiku",
+      "speaker": "A"
     },
     {
       "concept": "c:tiempo-y-calendario.medianoche",
       "en": "midnight",
       "es": "medianoche",
-      "speaker": "B",
-      "sw": "makundi usiku"
+      "sw": "usiku wa manane",
+      "speaker": "B"
     },
     {
       "concept": "c:tiempo-y-calendario.dia",
       "en": "day",
       "es": "día",
-      "speaker": "A",
-      "sw": "siku"
+      "sw": "siku",
+      "speaker": "A"
     },
     {
       "concept": "c:tiempo-y-calendario.hoy",
-      "en": "Today",
+      "en": "today",
       "es": "hoy",
-      "speaker": "B",
-      "sw": "leo"
+      "sw": "leo",
+      "speaker": "B"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "wakati",
           "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "prompt": "tiempo / hora",
+          "answer": "wakati",
           "options": [
-            "mchana",
-            "leo",
             "wakati",
-            "dakika"
-          ],
-          "prompt": "tiempo / hora"
+            "sekunde",
+            "mchana",
+            "usiku wa manane"
+          ]
         },
         {
-          "answer": "saa",
           "concept": "c:tiempo-y-calendario.reloj-hora",
+          "prompt": "reloj / hora",
+          "answer": "saa / saa ya mkononi",
           "options": [
-            "saa",
+            "saa / saa ya mkononi",
+            "saa (kipindi cha muda)",
             "jioni",
-            "makundi usiku",
             "siku"
-          ],
-          "prompt": "reloj / hora"
+          ]
         },
         {
-          "answer": "dakika",
           "concept": "c:tiempo-y-calendario.minuto",
+          "prompt": "minuto",
+          "answer": "dakika",
           "options": [
-            "jioni",
-            "wa pili",
             "dakika",
-            "siku"
-          ],
-          "prompt": "minuto"
-        },
-        {
-          "answer": "wa pili",
-          "concept": "c:tiempo-y-calendario.segundo-tiempo",
-          "options": [
-            "wa pili",
-            "saa",
-            "makundi usiku",
+            "asubuhi",
+            "usiku",
             "leo"
-          ],
-          "prompt": "segundo (tiempo)"
+          ]
         },
         {
-          "answer": "saa",
-          "concept": "c:tiempo-y-calendario.hora-duracion",
+          "concept": "c:tiempo-y-calendario.segundo-tiempo",
+          "prompt": "segundo (unidad de tiempo)",
+          "answer": "sekunde",
           "options": [
-            "kesho",
-            "dakika",
-            "saa",
-            "wa pili"
-          ],
-          "prompt": "hora (duración)"
-        },
-        {
-          "answer": "kesho",
-          "concept": "c:tiempo-y-calendario.manana-temprano",
-          "options": [
-            "saa",
-            "kesho",
-            "jioni",
+            "sekunde",
+            "mchana",
+            "usiku wa manane",
             "wakati"
-          ],
-          "prompt": "mañana (temprano)"
+          ]
         },
         {
-          "answer": "mchana",
+          "concept": "c:tiempo-y-calendario.hora-duracion",
+          "prompt": "hora (duración)",
+          "answer": "saa (kipindi cha muda)",
+          "options": [
+            "saa (kipindi cha muda)",
+            "jioni",
+            "siku",
+            "saa / saa ya mkononi"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.manana-temprano",
+          "prompt": "mañana (por la mañana)",
+          "answer": "asubuhi",
+          "options": [
+            "asubuhi",
+            "usiku",
+            "leo",
+            "dakika"
+          ]
+        },
+        {
           "concept": "c:tiempo-y-calendario.mediodia-tarde",
+          "prompt": "mediodía / tarde",
+          "answer": "mchana",
           "options": [
             "mchana",
-            "usiku",
+            "usiku wa manane",
             "wakati",
-            "dakika"
-          ],
-          "prompt": "mediodía / tarde"
+            "sekunde"
+          ]
         },
         {
-          "answer": "jioni",
           "concept": "c:tiempo-y-calendario.tarde-atardecer",
+          "prompt": "atardecer / noche",
+          "answer": "jioni",
           "options": [
-            "saa",
-            "usiku",
             "jioni",
-            "dakika"
-          ],
-          "prompt": "tarde / atardecer"
+            "siku",
+            "saa / saa ya mkononi",
+            "saa (kipindi cha muda)"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.noche",
+          "prompt": "noche",
+          "answer": "usiku",
+          "options": [
+            "usiku",
+            "leo",
+            "dakika",
+            "asubuhi"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.medianoche",
+          "prompt": "medianoche",
+          "answer": "usiku wa manane",
+          "options": [
+            "usiku wa manane",
+            "wakati",
+            "sekunde",
+            "mchana"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.dia",
+          "prompt": "día",
+          "answer": "siku",
+          "options": [
+            "siku",
+            "saa / saa ya mkononi",
+            "saa (kipindi cha muda)",
+            "jioni"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.hoy",
+          "prompt": "hoy",
+          "answer": "leo",
+          "options": [
+            "leo",
+            "dakika",
+            "asubuhi",
+            "usiku"
+          ]
         }
       ],
       "title": {
-        "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "de": "Wähle die richtige Übersetzung",
+        "en": "Choose the correct translation",
+        "es": "Elige la traducción correcta",
+        "fr": "Choisis la bonne traduction",
+        "gl": "Escolle a tradución correcta",
+        "hi": "सही अनुवाद चुनें",
+        "it": "Scegli la traduzione corretta",
+        "ja": "正しい訳を選びましょう",
+        "pt": "Escolha a tradução correta",
+        "sw": "Chagua tafsiri sahihi",
+        "ur": "درست ترجمہ منتخب کریں",
+        "zh": "选择正确的译文"
       },
       "type": "choice"
     }
   ],
   "explanation": {
-    "en": "Words to place actions in time: days, months and seasons.",
-    "es": "Palabras para situar acciones en el tiempo: días, meses y estaciones."
+    "de": "Lerne Wörter für Zeit, Uhr, Zeiteinheiten und Tageszeiten.",
+    "en": "Learn vocabulary for time, clocks, units of time and parts of the day.",
+    "es": "Aprende vocabulario para hablar del tiempo, el reloj, las unidades de duración y los distintos momentos del día.",
+    "fr": "Apprends le vocabulaire de l’heure, de l’horloge, des unités de temps et des moments de la journée.",
+    "gl": "Aprende vocabulario para falar do tempo, do reloxo, das unidades de duración e dos distintos momentos do día.",
+    "hi": "समय, घड़ी, समय की इकाइयों और दिन के अलग-अलग पहरों से जुड़े शब्द सीखें।",
+    "it": "Impara il vocabolario per parlare del tempo, dell’orologio, delle unità di durata e dei diversi momenti della giornata.",
+    "ja": "時間、時計、時間の単位、一日のさまざまな時間帯を表す語彙を学びます。",
+    "pt": "Aprenda vocabulário para falar do tempo, do relógio, das unidades de duração e dos diferentes momentos do dia.",
+    "sw": "Jifunze msamiati wa wakati, saa, vipimo vya muda na sehemu mbalimbali za siku.",
+    "ur": "وقت، گھڑی، وقت کی اکائیوں اور دن کے مختلف اوقات سے متعلق الفاظ سیکھیں۔",
+    "zh": "学习时间、时钟、时间单位以及一天中不同时段的相关词汇。"
   },
   "generator": "build_lessons",
   "id": "sw-u8-l1",
@@ -210,13 +274,42 @@
   "level_basis": "estimación editorial por temática; pendiente de validación curricular",
   "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Über Zeitangaben und Tageszeiten sprechen"
+    ],
     "en": [
-      "Say days, months and seasons",
-      "Talk about dates"
+      "Talk about time and different times of day"
     ],
     "es": [
-      "Decir días, meses y estaciones",
-      "Hablar de fechas"
+      "Hablar de la hora, las unidades de tiempo y los momentos del día"
+    ],
+    "fr": [
+      "Parler de l’heure, des unités de temps et des moments de la journée"
+    ],
+    "gl": [
+      "Falar da hora, das unidades de tempo e dos momentos do día"
+    ],
+    "hi": [
+      "समय, समय की इकाइयों और दिन के अलग-अलग पहरों के बारे में बात करना"
+    ],
+    "it": [
+      "Parlare dell’ora, delle unità di tempo e dei momenti della giornata"
+    ],
+    "ja": [
+      "時刻、時間の単位、一日の時間帯について話す"
+    ],
+    "pt": [
+      "Falar sobre as horas, as unidades de tempo e os momentos do dia"
+    ],
+    "sw": [
+      "Kuzungumzia wakati, vipimo vya muda na nyakati za siku",
+      "Kutofautisha vipimo vya muda na kutambua nyakati za siku"
+    ],
+    "ur": [
+      "وقت، وقت کی اکائیوں اور دن کے مختلف اوقات کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "谈论时间、时间单位和一天中的不同时段"
     ]
   },
   "tables": [
@@ -229,13 +322,13 @@
       "rows": [
         [
           "tiempo / hora",
-          "time / hour",
+          "time",
           "wakati"
         ],
         [
           "reloj / hora",
           "clock / time",
-          "saa"
+          "saa / saa ya mkononi"
         ],
         [
           "minuto",
@@ -243,19 +336,19 @@
           "dakika"
         ],
         [
-          "segundo (tiempo)",
-          "second (time)",
-          "wa pili"
+          "segundo (unidad de tiempo)",
+          "second (unit of time)",
+          "sekunde"
         ],
         [
           "hora (duración)",
-          "time (duration)",
-          "saa"
+          "hour (duration)",
+          "saa (kipindi cha muda)"
         ],
         [
-          "mañana (temprano)",
+          "mañana (por la mañana)",
           "morning",
-          "kesho"
+          "asubuhi"
         ],
         [
           "mediodía / tarde",
@@ -263,8 +356,8 @@
           "mchana"
         ],
         [
-          "tarde / atardecer",
-          "late / evening",
+          "atardecer / noche",
+          "evening",
           "jioni"
         ],
         [
@@ -275,7 +368,7 @@
         [
           "medianoche",
           "midnight",
-          "makundi usiku"
+          "usiku wa manane"
         ],
         [
           "día",
@@ -284,7 +377,7 @@
         ],
         [
           "hoy",
-          "Today",
+          "today",
           "leo"
         ]
       ],
@@ -293,8 +386,18 @@
     }
   ],
   "title": {
-    "en": "Time and calendar",
-    "es": "El tiempo y el calendario"
+    "de": "Zeit und Tageszeiten",
+    "en": "Time and times of day",
+    "es": "La hora y los momentos del día",
+    "fr": "L’heure et les moments de la journée",
+    "gl": "A hora e os momentos do día",
+    "hi": "समय और दिन के अलग-अलग पहर",
+    "it": "L’ora e i momenti della giornata",
+    "ja": "時間と一日の時間帯",
+    "pt": "A hora e os momentos do dia",
+    "sw": "Wakati na nyakati za siku",
+    "ur": "وقت اور دن کے مختلف اوقات",
+    "zh": "时间与一天中的时段"
   },
   "unit": 8
 }
