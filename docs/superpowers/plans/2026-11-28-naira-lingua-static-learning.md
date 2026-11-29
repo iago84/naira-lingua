@@ -268,3 +268,26 @@ The corpus review and lesson authoring cover 12 languages and are a substantial 
 - Batch 09: 114 European number terms (0–19) normalized across de/en/fr/gl/it/pt; prior verified French/Italian records were preserved.
 
 - Batch 10: 120 European cardinal terms (20–39) in de/en/fr/gl/it/pt; prior verified entries were preserved.
+
+
+## Implementation update — 2026-11-29
+
+### Completed in this continuation
+- [x] Added pure, non-mutating pair orientation for A→B and B→A.
+- [x] Added an explicit direction selector to flashcard sessions; schedules are stored under the active ordered language pair.
+- [x] Added card content versions derived from native terms, transliterations and IPA. When a known version changes, that card's repetition interval restarts without deleting other progress.
+- [x] Added tests for orientation, selector state, content-version changes, direction-specific schedules and persistence.
+- [x] Extended lesson validation for prerequisite IDs, concept references, duplicate choice distractors, answer membership, typing keys, matching uniqueness and ordering permutations.
+- [x] Extended writing-system validation for non-Latin reading columns, non-empty readings and optional monotonic section ordering.
+- [x] Added three writing practice modes: guided reveal, glyph recognition and writing from a reading prompt; localized controls for all 12 interface languages.
+- [x] Reconciled the editorial index: 477 static proposals + 3 read-only observations = 480 review records; the three Japanese placeholders remain separately traceable.
+- [x] Fixed the build-data workflow's zero-pending-commits check to compare the numeric count with zero.
+
+### Remaining release gates (not to be marked complete without execution evidence)
+- [ ] Run the complete JavaScript and Python suites on the final branch HEAD and inspect the CI check result.
+- [ ] Run `python -m tools.check_all .` and verify the regenerated datasets are reproducible.
+- [ ] Audit all 240 lesson files and produce a concrete per-language/per-lesson gap report.
+- [ ] Complete the full Japanese kana set (dakuten/handakuten, yōon, sokuon, long-vowel mark), Mandarin Pinyin finals and tone practice, Hindi matras/diacritics, and Urdu contextual forms with expert review.
+- [ ] Verify language-pair lesson direction, answer normalization, SRS migration and progress restoration in a browser.
+- [ ] Perform responsive, keyboard, screen-reader, RTL, TTS and offline/PWA smoke tests.
+- [ ] Resolve the four-commit divergence from `main` only after reviewing the exact merge base and conflicts. No force-push, merge to `main` or deployment is authorized by this implementation task.
