@@ -104,7 +104,7 @@ def render_markdown(report: dict) -> str:
         "",
         "## Resumen por idioma",
         "",
-        "| Idioma | Lecciones | Con huecos | Sin título localizado | Sin objetivos localizados | Sin explicación localizada | Sin ejercicios | Sin nivel |",
+        "| Idioma | Lecciones | Con huecos | Locales de título ausentes | Locales de objetivos ausentes | Locales de explicación ausentes | Lecciones sin ejercicios | Lecciones sin nivel |",
         "|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for lang, counts in report["by_language"].items():
