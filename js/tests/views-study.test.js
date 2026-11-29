@@ -59,5 +59,5 @@ test("renderStudy keeps IPA hidden until its independent hint is requested", () 
   assert.doesNotMatch(hidden, /ˈola/);
   const visible = renderStudy({ t: tt, pairs: PAIRS, i: 0, flipped: false, showIPA: true });
   assert.match(visible, /ˈola/);
-  assert.match(visible, /bɔ̃\\.ʒuʁ/);
+  assert.match(visible, /bɔ̃\.ʒuʁ/);
 });
