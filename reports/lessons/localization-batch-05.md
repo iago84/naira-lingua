@@ -21,3 +21,4 @@ These defects are pre-existing in the lesson source and were deliberately not si
 ## Validation boundary
 
 This batch changes lesson metadata only. It does not claim that dialogue, vocabulary tables, exercise prompts/options/answers, transliterations or audio are fully localized or correct. Keep CEFR at `needs_review`.
+\n\n## Seguimiento de corrección\n\nLos defectos semánticos descritos en este informe se corrigieron posteriormente en los 12 archivos de U5-L1. La evidencia y el alcance de esa reparación están en `reports/lessons/u5-l1-semantic-correction.md`. La corrección sigue pendiente de revisión lingüística nativa.\n
