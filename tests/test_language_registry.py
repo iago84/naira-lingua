@@ -287,6 +287,8 @@ def test_alphabet_reading_column_requirement_comes_from_descriptor_policy():
 
 
 def test_trial_russian_pack_is_registered_but_not_selectable_yet():
+    from tools import common
+
     descriptors = language_registry.load_descriptors(ROOT)
     russian = next(item for item in descriptors if item["code"] == "ru")
     assert russian["status"] == "draft"
@@ -298,8 +300,13 @@ def test_trial_russian_pack_is_registered_but_not_selectable_yet():
     assert any(item["code"] == "ru" for item in generated_data["languages"])
     js_registry = language_registry.render_js_registry(descriptors)
     assert "ru:" not in js_registry
-    assert (ROOT / "corpus/languages/ru/terms.jsonl").read_text(encoding="utf-8") == ""
-    assert list((ROOT / "corpus/languages/ru/lessons").glob("*.json")) == []
+
+    terms = common.read_jsonl(ROOT / "corpus/languages/ru/terms.jsonl")
+    assert len(terms) == 24
+    assert all(row["review"] == "needs_review" for row in terms)
+    lessons = sorted(path.name for path in
+                     (ROOT / "corpus/languages/ru/lessons").glob("*.json"))
+    assert lessons == ["u1-l1.json", "u2-l1.json"]
 
 
 def test_bambara_and_chewa_draft_packs_are_registered_but_not_selectable():
