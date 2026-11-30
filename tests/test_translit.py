@@ -44,3 +44,38 @@ def test_scripts_from_alphabets_reads_alphabet_files(tmp_path):
                       {"lang": "el", "script": "greek"})
     mapping = translit.scripts_from_alphabets(tmp_path)
     assert mapping == {"ru": "cyrillic", "el": "greek"}
+
+
+def test_descriptor_policy_manual_preserves_curated_readings():
+    rows = [{"term": "Москва", "translit": "Moskva", "script": None}]
+    out, changed = translit.apply_lang(
+        rows, "ru", "cyrillic", provider=None, mode="manual"
+    )
+    assert out[0]["translit"] == "Moskva"
+    assert out[0]["script"] == "cyrillic"
+    assert changed == 1
+
+
+def test_descriptor_policy_provider_uses_named_provider():
+    rows = [{"term": "Москва", "translit": None}]
+    out, changed = translit.apply_lang(
+        rows, "ru", "cyrillic", provider="cyrillic-table", mode="provider"
+    )
+    assert out[0]["translit"] == "Moskva"
+    assert changed == 1
+
+
+def test_provider_name_cannot_be_used_with_incompatible_script():
+    assert translit.transliterate(
+        "こんにちは", "ja", "cyrillic", provider="pykakasi-hepburn"
+    ) == ""
+
+
+def test_none_policy_does_not_generate_automatic_reading():
+    rows = [{"term": "Москва", "translit": None}]
+    out, changed = translit.apply_lang(
+        rows, "ru", "cyrillic", provider="cyrillic-table", mode="none"
+    )
+    assert out[0]["translit"] is None
+    assert out[0]["script"] == "cyrillic"
+    assert changed == 1
