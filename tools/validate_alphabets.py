@@ -47,7 +47,12 @@ def validate_alphabet(obj: dict, name: str = "",\n                      descript
         errors.append(f"{tag}: title sin traducciones")
 
     sections = obj.get("sections") or []
-    if not isinstance(sections, list) or not sections:
+    draft_metadata_only = (
+        isinstance(descriptor, dict)
+        and descriptor.get("status") == "draft"
+        and sections == []
+    )
+    if not isinstance(sections, list) or (not sections and not draft_metadata_only):
         errors.append(f"{tag}: sections debe contener al menos una sección")
         sections = []
 
