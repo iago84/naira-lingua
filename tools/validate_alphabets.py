@@ -9,7 +9,6 @@ from . import common
 REQUIRED = ("lang", "script", "direction", "title", "sections")
 DIRECTIONS = ("ltr", "rtl")
 READING_KEYS = {"translit", "reading", "romaji", "pinyin", "ipa"}
-NON_LATIN_LANGS = {"ja", "zh", "hi", "ur"}
 
 
 def validate_alphabet(obj: dict, name: str = "",
@@ -79,7 +78,12 @@ def validate_alphabet(obj: dict, name: str = "",
             errors.append(f"{tag}: sección[{section_index}] sin columnas")
 
         reading_keys = [key for key in keys if key in READING_KEYS]
-        if lang in NON_LATIN_LANGS and not reading_keys:
+        transliteration = (descriptor or {}).get("transliteration") or {}
+        requires_reading = (
+            obj.get("script") != "latin"
+            and transliteration.get("mode") in {"manual", "provider"}
+        )
+        if requires_reading and not reading_keys:
             errors.append(
                 f"{tag}: sección[{section_index}] sin columna de lectura/romanización"
             )
