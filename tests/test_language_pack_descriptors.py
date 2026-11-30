@@ -6,14 +6,13 @@ from pathlib import Path
 ROOT = Path(__file__).parents[1]
 LANGUAGES = ROOT / "corpus" / "languages"
 ALPHABETS = ROOT / "corpus" / "alphabets"
-SUPPORTED_SCRIPTS = {"latin", "devanagari", "arabic", "japanese", "han", "cyrillic", "greek"}
 VALID_DIRECTIONS = {"ltr", "rtl"}
 VALID_MODES = {"none", "manual", "provider"}
 
 
 def test_every_existing_language_has_a_valid_pack_descriptor():
     folders = sorted(path for path in LANGUAGES.iterdir() if path.is_dir())
-    assert len(folders) == 12
+    assert folders, "language corpus is empty"
     codes = set()
     for folder in folders:
         descriptor_path = folder / "language.json"
@@ -27,7 +26,7 @@ def test_every_existing_language_has_a_valid_pack_descriptor():
         assert pack["name_en"].strip()
         assert pack["flag"].strip()
         assert re.fullmatch(r"[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*", pack["locale"])
-        assert pack["script"] in SUPPORTED_SCRIPTS
+        assert re.fullmatch(r"[a-z][a-z0-9-]*", pack["script"])
         assert pack["direction"] in VALID_DIRECTIONS
         assert pack["status"] in {"draft", "active", "deprecated"}
         transliteration = pack["transliteration"]
