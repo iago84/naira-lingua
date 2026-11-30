@@ -2810,9 +2810,9 @@
       },
       {
         "concept": "c:transporte-y-viajes.viaje-trayecto",
-        "en": "travel / journey",
-        "es": "viaje / trayecto",
-        "it": "viaggio / viaggi",
+        "en": "journey",
+        "es": "trayecto",
+        "it": "tragitto",
         "speaker": "B"
       },
       {
@@ -2824,9 +2824,9 @@
       },
       {
         "concept": "c:transporte-y-viajes.coche-auto",
-        "en": "car / vehicle",
-        "es": "coche / auto",
-        "it": "auto / veicolo",
+        "en": "car",
+        "es": "coche",
+        "it": "auto",
         "speaker": "B"
       },
       {
@@ -2840,7 +2840,7 @@
         "concept": "c:transporte-y-viajes.autobus",
         "en": "bus",
         "es": "autobús",
-        "it": "bus",
+        "it": "autobus",
         "speaker": "B"
       },
       {
@@ -2852,29 +2852,29 @@
       },
       {
         "concept": "c:transporte-y-viajes.metro",
-        "en": "Subway",
+        "en": "subway",
         "es": "metro",
-        "it": "Metropolitana",
+        "it": "metropolitana",
         "speaker": "B"
       },
       {
         "concept": "c:transporte-y-viajes.avion",
-        "en": "aircraft",
+        "en": "airplane",
         "es": "avión",
-        "it": "aeromobili",
+        "it": "aereo",
         "speaker": "A"
       },
       {
         "concept": "c:transporte-y-viajes.barco-avion",
         "en": "boat / aircraft",
         "es": "barco / avión",
-        "it": "barca / aeromobili",
+        "it": "barca / aereo",
         "speaker": "B"
       },
       {
         "concept": "c:transporte-y-viajes.barco-bote",
         "en": "boat / ship",
-        "es": "barco / bote",
+        "es": "barco / buque",
         "it": "barca / nave",
         "speaker": "A"
       },
@@ -2893,65 +2893,65 @@
             "answer": "viaggio",
             "concept": "c:transporte-y-viajes.viaje",
             "options": [
-              "taxi",
-              "barca / aeromobili",
-              "barca / nave",
-              "viaggio"
+              "viaggio",
+              "auto",
+              "treno",
+              "barca / aereo"
             ],
             "prompt": "viaje"
           },
           {
-            "answer": "viaggio / viaggi",
+            "answer": "tragitto",
             "concept": "c:transporte-y-viajes.viaje-trayecto",
             "options": [
-              "Metropolitana",
-              "turismo",
-              "barca / nave",
-              "viaggio / viaggi"
+              "tragitto",
+              "taxi",
+              "metropolitana",
+              "barca / nave"
             ],
-            "prompt": "viaje / trayecto"
+            "prompt": "trayecto"
           },
           {
             "answer": "turismo",
             "concept": "c:transporte-y-viajes.turismo",
             "options": [
-              "viaggio / viaggi",
-              "barca / aeromobili",
-              "Metropolitana",
-              "turismo"
+              "turismo",
+              "autobus",
+              "aereo",
+              "bicicletta"
             ],
             "prompt": "turismo"
           },
           {
-            "answer": "auto / veicolo",
+            "answer": "auto",
             "concept": "c:transporte-y-viajes.coche-auto",
             "options": [
-              "auto / veicolo",
-              "aeromobili",
-              "barca / aeromobili",
+              "auto",
+              "treno",
+              "barca / aereo",
               "viaggio"
             ],
-            "prompt": "coche / auto"
+            "prompt": "coche"
           },
           {
             "answer": "taxi",
             "concept": "c:transporte-y-viajes.taxi",
             "options": [
-              "viaggio",
-              "turismo",
               "taxi",
-              "viaggio / viaggi"
+              "metropolitana",
+              "barca / nave",
+              "tragitto"
             ],
             "prompt": "taxi"
           },
           {
-            "answer": "bus",
+            "answer": "autobus",
             "concept": "c:transporte-y-viajes.autobus",
             "options": [
-              "auto / veicolo",
-              "taxi",
-              "bus",
-              "bicicletta"
+              "autobus",
+              "aereo",
+              "bicicletta",
+              "turismo"
             ],
             "prompt": "autobús"
           },
@@ -2959,23 +2959,67 @@
             "answer": "treno",
             "concept": "c:transporte-y-viajes.tren",
             "options": [
-              "barca / aeromobili",
-              "bus",
               "treno",
-              "bicicletta"
+              "barca / aereo",
+              "viaggio",
+              "auto"
             ],
             "prompt": "tren"
           },
           {
-            "answer": "Metropolitana",
+            "answer": "metropolitana",
             "concept": "c:transporte-y-viajes.metro",
             "options": [
-              "viaggio",
-              "Metropolitana",
-              "barca / aeromobili",
-              "aeromobili"
+              "metropolitana",
+              "barca / nave",
+              "tragitto",
+              "taxi"
             ],
             "prompt": "metro"
+          },
+          {
+            "answer": "aereo",
+            "concept": "c:transporte-y-viajes.avion",
+            "options": [
+              "aereo",
+              "bicicletta",
+              "turismo",
+              "autobus"
+            ],
+            "prompt": "avión"
+          },
+          {
+            "answer": "barca / aereo",
+            "concept": "c:transporte-y-viajes.barco-avion",
+            "options": [
+              "barca / aereo",
+              "viaggio",
+              "auto",
+              "treno"
+            ],
+            "prompt": "barco / avión"
+          },
+          {
+            "answer": "barca / nave",
+            "concept": "c:transporte-y-viajes.barco-bote",
+            "options": [
+              "barca / nave",
+              "tragitto",
+              "taxi",
+              "metropolitana"
+            ],
+            "prompt": "barco / buque"
+          },
+          {
+            "answer": "bicicletta",
+            "concept": "c:transporte-y-viajes.bicicleta",
+            "options": [
+              "bicicletta",
+              "turismo",
+              "autobus",
+              "aereo"
+            ],
+            "prompt": "bicicleta"
           }
         ],
         "title": {
@@ -2986,8 +3030,18 @@
       }
     ],
     "explanation": {
-      "en": "Means of transport and words useful to get around.",
-      "es": "Medios de transporte y palabras útiles para desplazarse."
+      "de": "Wörter für Verkehrsmittel und alltägliche Wege.",
+      "en": "Words for transport, journeys and everyday ways of getting around.",
+      "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+      "fr": "Vocabulaire des moyens de transport, des trajets et des voyages du quotidien.",
+      "gl": "Palabras sobre medios de transporte, traxectos e viaxes cotiás.",
+      "hi": "यातायात के साधनों, सफ़र और रोज़मर्रा के आवागमन से जुड़े शब्द।",
+      "it": "Parole per i mezzi di trasporto, gli spostamenti e i viaggi quotidiani.",
+      "ja": "交通手段、移動、日常の旅行に関する語彙。",
+      "pt": "Palavras sobre meios de transporte, trajetos e viagens do dia a dia.",
+      "sw": "Maneno kuhusu vyombo vya usafiri, safari na njia za kila siku.",
+      "ur": "ذرائع آمدورفت، راستوں اور روزمرہ کے سفر سے متعلق الفاظ۔",
+      "zh": "学习交通工具、行程和日常出行相关词汇。"
     },
     "generator": "build_lessons",
     "id": "it-u16-l1",
@@ -2997,13 +3051,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Verkehrsmittel benennen",
+        "Über Fortbewegung und Reisen sprechen"
+      ],
       "en": [
         "Name means of transport",
-        "Get around and travel"
+        "Talk about getting around and travelling"
       ],
       "es": [
         "Nombrar medios de transporte",
-        "Moverse y viajar"
+        "Hablar de desplazamientos y viajes"
+      ],
+      "fr": [
+        "Nommer les moyens de transport",
+        "Parler des déplacements et des voyages"
+      ],
+      "gl": [
+        "Nomear medios de transporte",
+        "Falar de desprazamentos e viaxes"
+      ],
+      "hi": [
+        "यातायात के साधनों के नाम बताना",
+        "आने-जाने और यात्रा के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare i mezzi di trasporto",
+        "Parlare degli spostamenti e dei viaggi"
+      ],
+      "ja": [
+        "交通手段の名前を言う",
+        "移動や旅行について話す"
+      ],
+      "pt": [
+        "Nomear meios de transporte",
+        "Falar sobre deslocações e viagens"
+      ],
+      "sw": [
+        "Kutaja njia za usafiri",
+        "Kuzungumza kuhusu kwenda sehemu mbalimbali na kusafiri"
+      ],
+      "ur": [
+        "ذرائع آمدورفت کے نام بتانا",
+        "آنے جانے اور سفر کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出交通工具的名称",
+        "谈论出行和旅行"
       ]
     },
     "tables": [
@@ -3020,9 +3114,9 @@
             "viaggio"
           ],
           [
-            "viaje / trayecto",
-            "travel / journey",
-            "viaggio / viaggi"
+            "trayecto",
+            "journey",
+            "tragitto"
           ],
           [
             "turismo",
@@ -3030,9 +3124,9 @@
             "turismo"
           ],
           [
-            "coche / auto",
-            "car / vehicle",
-            "auto / veicolo"
+            "coche",
+            "car",
+            "auto"
           ],
           [
             "taxi",
@@ -3042,7 +3136,7 @@
           [
             "autobús",
             "bus",
-            "bus"
+            "autobus"
           ],
           [
             "tren",
@@ -3051,21 +3145,21 @@
           ],
           [
             "metro",
-            "Subway",
-            "Metropolitana"
+            "subway",
+            "metropolitana"
           ],
           [
             "avión",
-            "aircraft",
-            "aeromobili"
+            "airplane",
+            "aereo"
           ],
           [
             "barco / avión",
             "boat / aircraft",
-            "barca / aeromobili"
+            "barca / aereo"
           ],
           [
-            "barco / bote",
+            "barco / buque",
             "boat / ship",
             "barca / nave"
           ],
@@ -3080,8 +3174,18 @@
       }
     ],
     "title": {
+      "de": "Verkehr und Reisen",
       "en": "Transport and travel",
-      "es": "El transporte y los viajes"
+      "es": "El transporte y los viajes",
+      "fr": "Les transports et les voyages",
+      "gl": "O transporte e as viaxes",
+      "hi": "यातायात और यात्रा",
+      "it": "I trasporti e i viaggi",
+      "ja": "交通と旅行",
+      "pt": "Transportes e viagens",
+      "sw": "Usafiri na safari",
+      "ur": "آمدورفت اور سفر",
+      "zh": "交通与旅行"
     },
     "unit": 16
   },
@@ -3118,7 +3222,7 @@
       {
         "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
         "en": "class / classroom",
-        "es": "clase / aula / grado",
+        "es": "clase / aula",
         "it": "classe / aula",
         "speaker": "A"
       },
@@ -3133,14 +3237,14 @@
         "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
         "en": "curriculum / course",
         "es": "plan de estudios / curso",
-        "it": "curriculum / corso",
+        "it": "programma di studi / corso",
         "speaker": "A"
       },
       {
         "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
         "en": "subject / topic",
-        "es": "materia / tema / asunto",
-        "it": "soggetto / argomento",
+        "es": "asignatura / tema",
+        "it": "materia / argomento",
         "speaker": "B"
       },
       {
@@ -3154,14 +3258,14 @@
         "concept": "c:educacion-y-aprendizaje.ciencia",
         "en": "science",
         "es": "ciencia",
-        "it": "scienza",
+        "it": "scienze",
         "speaker": "B"
       },
       {
         "concept": "c:educacion-y-aprendizaje.historia",
         "en": "history",
         "es": "historia",
-        "it": "storia della città",
+        "it": "storia",
         "speaker": "A"
       },
       {
@@ -3180,9 +3284,9 @@
       },
       {
         "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-        "en": "language / tongue",
+        "en": "language",
         "es": "idioma / lengua",
-        "it": "lingua / lingue",
+        "it": "lingua",
         "speaker": "B"
       }
     ],
@@ -3193,10 +3297,10 @@
             "answer": "istruzione",
             "concept": "c:educacion-y-aprendizaje.educacion",
             "options": [
-              "soggetto / argomento",
-              "curriculum / corso",
-              "lingua / lingue",
-              "istruzione"
+              "istruzione",
+              "lezione",
+              "matematica",
+              "geografia"
             ],
             "prompt": "educación"
           },
@@ -3204,10 +3308,10 @@
             "answer": "scuola",
             "concept": "c:educacion-y-aprendizaje.escuela",
             "options": [
-              "soggetto / argomento",
-              "geografia",
-              "matematica",
-              "scuola"
+              "scuola",
+              "programma di studi / corso",
+              "scienze",
+              "letteratura"
             ],
             "prompt": "escuela"
           },
@@ -3215,67 +3319,111 @@
             "answer": "classe / aula",
             "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
             "options": [
-              "soggetto / argomento",
-              "geografia",
-              "storia della città",
-              "classe / aula"
+              "classe / aula",
+              "materia / argomento",
+              "storia",
+              "lingua"
             ],
-            "prompt": "clase / aula / grado"
+            "prompt": "clase / aula"
           },
           {
             "answer": "lezione",
             "concept": "c:educacion-y-aprendizaje.leccion",
             "options": [
-              "storia della città",
-              "lingua / lingue",
-              "soggetto / argomento",
-              "lezione"
+              "lezione",
+              "matematica",
+              "geografia",
+              "istruzione"
             ],
             "prompt": "lección"
           },
           {
-            "answer": "curriculum / corso",
+            "answer": "programma di studi / corso",
             "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
             "options": [
-              "scuola",
-              "geografia",
-              "matematica",
-              "curriculum / corso"
+              "programma di studi / corso",
+              "scienze",
+              "letteratura",
+              "scuola"
             ],
             "prompt": "plan de estudios / curso"
           },
           {
-            "answer": "soggetto / argomento",
+            "answer": "materia / argomento",
             "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
             "options": [
-              "soggetto / argomento",
-              "scuola",
-              "geografia",
-              "letteratura"
+              "materia / argomento",
+              "storia",
+              "lingua",
+              "classe / aula"
             ],
-            "prompt": "materia / tema / asunto"
+            "prompt": "asignatura / tema"
           },
           {
             "answer": "matematica",
             "concept": "c:educacion-y-aprendizaje.matematicas",
             "options": [
-              "lingua / lingue",
-              "geografia",
               "matematica",
-              "scuola"
+              "geografia",
+              "istruzione",
+              "lezione"
             ],
             "prompt": "matemáticas"
           },
           {
-            "answer": "scienza",
+            "answer": "scienze",
             "concept": "c:educacion-y-aprendizaje.ciencia",
             "options": [
-              "istruzione",
-              "matematica",
-              "lingua / lingue",
-              "scienza"
+              "scienze",
+              "letteratura",
+              "scuola",
+              "programma di studi / corso"
             ],
             "prompt": "ciencia"
+          },
+          {
+            "answer": "storia",
+            "concept": "c:educacion-y-aprendizaje.historia",
+            "options": [
+              "storia",
+              "lingua",
+              "classe / aula",
+              "materia / argomento"
+            ],
+            "prompt": "historia"
+          },
+          {
+            "answer": "geografia",
+            "concept": "c:educacion-y-aprendizaje.geografia",
+            "options": [
+              "geografia",
+              "istruzione",
+              "lezione",
+              "matematica"
+            ],
+            "prompt": "geografía"
+          },
+          {
+            "answer": "letteratura",
+            "concept": "c:educacion-y-aprendizaje.literatura",
+            "options": [
+              "letteratura",
+              "scuola",
+              "programma di studi / corso",
+              "scienze"
+            ],
+            "prompt": "literatura"
+          },
+          {
+            "answer": "lingua",
+            "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+            "options": [
+              "lingua",
+              "classe / aula",
+              "materia / argomento",
+              "storia"
+            ],
+            "prompt": "idioma / lengua"
           }
         ],
         "title": {
@@ -3286,8 +3434,18 @@
       }
     ],
     "explanation": {
-      "en": "Words from school and learning.",
-      "es": "Palabras de la escuela y del aprendizaje."
+      "de": "Wörter rund um Schule, Unterricht und Lernen.",
+      "en": "Words for school, lessons, subjects and learning.",
+      "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+      "fr": "Vocabulaire de l’école, des cours, des matières et de l’apprentissage.",
+      "gl": "Palabras relacionadas coa escola, as clases e a aprendizaxe.",
+      "hi": "स्कूल, पाठ, विषयों और सीखने से जुड़े शब्द।",
+      "it": "Parole legate alla scuola, alle lezioni, alle materie e all’apprendimento.",
+      "ja": "学校、授業、科目、学習に関する語彙。",
+      "pt": "Palavras relacionadas com a escola, as aulas, as disciplinas e a aprendizagem.",
+      "sw": "Maneno kuhusu shule, masomo, madarasa na kujifunza.",
+      "ur": "اسکول، اسباق، مضامین اور سیکھنے سے متعلق الفاظ۔",
+      "zh": "学习学校、课程、学科和学习活动相关词汇。"
     },
     "generator": "build_lessons",
     "id": "it-u17-l1",
@@ -3297,13 +3455,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Über das Lernen und die Ausbildung sprechen",
+        "Schule und Unterrichtsfächer benennen"
+      ],
       "en": [
-        "Talk about studies",
-        "Name school and its objects"
+        "Talk about education and studies",
+        "Name school subjects and places"
       ],
       "es": [
-        "Hablar de estudios",
-        "Nombrar la escuela y sus objetos"
+        "Hablar de educación y estudios",
+        "Nombrar asignaturas y espacios escolares"
+      ],
+      "fr": [
+        "Parler d’éducation et d’études",
+        "Nommer les matières et les lieux de l’école"
+      ],
+      "gl": [
+        "Falar de educación e estudos",
+        "Nomear materias e espazos escolares"
+      ],
+      "hi": [
+        "शिक्षा और पढ़ाई के बारे में बात करना",
+        "स्कूल के विषयों और स्थानों के नाम बताना"
+      ],
+      "it": [
+        "Parlare di istruzione e studi",
+        "Nominare le materie e gli ambienti scolastici"
+      ],
+      "ja": [
+        "教育や勉強について話す",
+        "学校の科目や場所の名前を言う"
+      ],
+      "pt": [
+        "Falar sobre educação e estudos",
+        "Nomear disciplinas e espaços escolares"
+      ],
+      "sw": [
+        "Kuzungumza kuhusu elimu na masomo",
+        "Kutaja masomo na maeneo ya shule"
+      ],
+      "ur": [
+        "تعلیم اور پڑھائی کے بارے میں بات کرنا",
+        "اسکول کے مضامین اور جگہوں کے نام بتانا"
+      ],
+      "zh": [
+        "谈论教育和学习",
+        "说出学校科目和场所的名称"
       ]
     },
     "tables": [
@@ -3325,7 +3523,7 @@
             "scuola"
           ],
           [
-            "clase / aula / grado",
+            "clase / aula",
             "class / classroom",
             "classe / aula"
           ],
@@ -3337,12 +3535,12 @@
           [
             "plan de estudios / curso",
             "curriculum / course",
-            "curriculum / corso"
+            "programma di studi / corso"
           ],
           [
-            "materia / tema / asunto",
+            "asignatura / tema",
             "subject / topic",
-            "soggetto / argomento"
+            "materia / argomento"
           ],
           [
             "matemáticas",
@@ -3352,12 +3550,12 @@
           [
             "ciencia",
             "science",
-            "scienza"
+            "scienze"
           ],
           [
             "historia",
             "history",
-            "storia della città"
+            "storia"
           ],
           [
             "geografía",
@@ -3371,8 +3569,8 @@
           ],
           [
             "idioma / lengua",
-            "language / tongue",
-            "lingua / lingue"
+            "language",
+            "lingua"
           ]
         ],
         "title": "es · en · it",
@@ -3380,8 +3578,18 @@
       }
     ],
     "title": {
+      "de": "Bildung und Lernen",
       "en": "Education and learning",
-      "es": "La educación y el aprendizaje"
+      "es": "La educación y el aprendizaje",
+      "fr": "L’éducation et l’apprentissage",
+      "gl": "A educación e a aprendizaxe",
+      "hi": "शिक्षा और सीखना",
+      "it": "Istruzione e apprendimento",
+      "ja": "教育と学習",
+      "pt": "Educação e aprendizagem",
+      "sw": "Elimu na kujifunza",
+      "ur": "تعلیم اور سیکھنا",
+      "zh": "教育与学习"
     },
     "unit": 17
   },

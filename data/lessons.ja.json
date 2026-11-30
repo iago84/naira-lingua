@@ -3028,33 +3028,33 @@
         "concept": "c:transporte-y-viajes.viaje",
         "en": "travel",
         "es": "viaje",
-        "ja": "旅行案内",
+        "ja": "旅行",
         "speaker": "A",
-        "translit": "ryokou annai"
+        "translit": "ryokō"
       },
       {
         "concept": "c:transporte-y-viajes.viaje-trayecto",
-        "en": "travel / journey",
-        "es": "viaje / trayecto",
-        "ja": "旅行・旅",
+        "en": "journey",
+        "es": "trayecto",
+        "ja": "道のり",
         "speaker": "B",
-        "translit": "ryokou ・ tabi"
+        "translit": "michinori"
       },
       {
         "concept": "c:transporte-y-viajes.turismo",
         "en": "tourism",
         "es": "turismo",
-        "ja": "観光案内",
+        "ja": "観光",
         "speaker": "A",
-        "translit": "kankouannai"
+        "translit": "kankō"
       },
       {
         "concept": "c:transporte-y-viajes.coche-auto",
-        "en": "car / vehicle",
-        "es": "coche / auto",
-        "ja": "車/車",
+        "en": "car",
+        "es": "coche",
+        "ja": "車",
         "speaker": "B",
-        "translit": "kuruma / kuruma"
+        "translit": "kuruma"
       },
       {
         "concept": "c:transporte-y-viajes.taxi",
@@ -3062,15 +3062,15 @@
         "es": "taxi",
         "ja": "タクシー",
         "speaker": "A",
-        "translit": "takushii"
+        "translit": "takushī"
       },
       {
         "concept": "c:transporte-y-viajes.autobus",
         "en": "bus",
         "es": "autobús",
-        "ja": "バスバス",
+        "ja": "バス",
         "speaker": "B",
-        "translit": "basubasu"
+        "translit": "basu"
       },
       {
         "concept": "c:transporte-y-viajes.tren",
@@ -3082,35 +3082,35 @@
       },
       {
         "concept": "c:transporte-y-viajes.metro",
-        "en": "Subway",
+        "en": "subway",
         "es": "metro",
-        "ja": "地下鉄:",
+        "ja": "地下鉄",
         "speaker": "B",
-        "translit": "chikatetsu :"
+        "translit": "chikatetsu"
       },
       {
         "concept": "c:transporte-y-viajes.avion",
-        "en": "aircraft",
+        "en": "airplane",
         "es": "avión",
-        "ja": "航空機用",
+        "ja": "飛行機",
         "speaker": "A",
-        "translit": "koukuukiyou"
+        "translit": "hikōki"
       },
       {
         "concept": "c:transporte-y-viajes.barco-avion",
         "en": "boat / aircraft",
         "es": "barco / avión",
-        "ja": "ボート/航空機",
+        "ja": "船 / 飛行機",
         "speaker": "B",
-        "translit": "booto / koukuuki"
+        "translit": "fune / hikōki"
       },
       {
         "concept": "c:transporte-y-viajes.barco-bote",
         "en": "boat / ship",
-        "es": "barco / bote",
-        "ja": "ボート/船",
+        "es": "barco / buque",
+        "ja": "船 / 船舶",
         "speaker": "A",
-        "translit": "booto / fune"
+        "translit": "fune / senpaku"
       },
       {
         "concept": "c:transporte-y-viajes.bicicleta",
@@ -3125,110 +3125,110 @@
       {
         "items": [
           {
-            "answer": "旅行案内",
-            "answerTranslit": "ryokou annai",
+            "answer": "旅行",
+            "answerTranslit": "ryokō",
             "concept": "c:transporte-y-viajes.viaje",
             "optionTranslit": {
-              "タクシー": "takushii",
-              "ボート/航空機": "booto / koukuuki",
-              "ボート/船": "booto / fune",
-              "旅行案内": "ryokou annai"
+              "旅行": "ryokō",
+              "船 / 飛行機": "fune / hikōki",
+              "車": "kuruma",
+              "電車": "densha"
             },
             "options": [
-              "タクシー",
-              "ボート/航空機",
-              "ボート/船",
-              "旅行案内"
+              "旅行",
+              "車",
+              "電車",
+              "船 / 飛行機"
             ],
             "prompt": "viaje"
           },
           {
-            "answer": "旅行・旅",
-            "answerTranslit": "ryokou ・ tabi",
+            "answer": "道のり",
+            "answerTranslit": "michinori",
             "concept": "c:transporte-y-viajes.viaje-trayecto",
             "optionTranslit": {
-              "ボート/船": "booto / fune",
-              "地下鉄:": "chikatetsu :",
-              "旅行・旅": "ryokou ・ tabi",
-              "観光案内": "kankouannai"
+              "タクシー": "takushī",
+              "地下鉄": "chikatetsu",
+              "船 / 船舶": "fune / senpaku",
+              "道のり": "michinori"
             },
             "options": [
-              "地下鉄:",
-              "観光案内",
-              "ボート/船",
-              "旅行・旅"
+              "道のり",
+              "タクシー",
+              "地下鉄",
+              "船 / 船舶"
             ],
-            "prompt": "viaje / trayecto"
+            "prompt": "trayecto"
           },
           {
-            "answer": "観光案内",
-            "answerTranslit": "kankouannai",
+            "answer": "観光",
+            "answerTranslit": "kankō",
             "concept": "c:transporte-y-viajes.turismo",
             "optionTranslit": {
-              "ボート/航空機": "booto / koukuuki",
-              "地下鉄:": "chikatetsu :",
-              "旅行・旅": "ryokou ・ tabi",
-              "観光案内": "kankouannai"
+              "バス": "basu",
+              "自転車": "jitensha",
+              "観光": "kankō",
+              "飛行機": "hikōki"
             },
             "options": [
-              "旅行・旅",
-              "ボート/航空機",
-              "地下鉄:",
-              "観光案内"
+              "観光",
+              "バス",
+              "飛行機",
+              "自転車"
             ],
             "prompt": "turismo"
           },
           {
-            "answer": "車/車",
-            "answerTranslit": "kuruma / kuruma",
+            "answer": "車",
+            "answerTranslit": "kuruma",
             "concept": "c:transporte-y-viajes.coche-auto",
             "optionTranslit": {
-              "ボート/航空機": "booto / koukuuki",
-              "旅行案内": "ryokou annai",
-              "航空機用": "koukuukiyou",
-              "車/車": "kuruma / kuruma"
+              "旅行": "ryokō",
+              "船 / 飛行機": "fune / hikōki",
+              "車": "kuruma",
+              "電車": "densha"
             },
             "options": [
-              "車/車",
-              "航空機用",
-              "ボート/航空機",
-              "旅行案内"
+              "車",
+              "電車",
+              "船 / 飛行機",
+              "旅行"
             ],
-            "prompt": "coche / auto"
+            "prompt": "coche"
           },
           {
             "answer": "タクシー",
-            "answerTranslit": "takushii",
+            "answerTranslit": "takushī",
             "concept": "c:transporte-y-viajes.taxi",
             "optionTranslit": {
-              "タクシー": "takushii",
-              "旅行・旅": "ryokou ・ tabi",
-              "旅行案内": "ryokou annai",
-              "観光案内": "kankouannai"
+              "タクシー": "takushī",
+              "地下鉄": "chikatetsu",
+              "船 / 船舶": "fune / senpaku",
+              "道のり": "michinori"
             },
             "options": [
-              "旅行案内",
-              "観光案内",
               "タクシー",
-              "旅行・旅"
+              "地下鉄",
+              "船 / 船舶",
+              "道のり"
             ],
             "prompt": "taxi"
           },
           {
-            "answer": "バスバス",
-            "answerTranslit": "basubasu",
+            "answer": "バス",
+            "answerTranslit": "basu",
             "concept": "c:transporte-y-viajes.autobus",
             "optionTranslit": {
-              "タクシー": "takushii",
-              "バスバス": "basubasu",
+              "バス": "basu",
               "自転車": "jitensha",
-              "車/車": "kuruma / kuruma"
+              "観光": "kankō",
+              "飛行機": "hikōki"
             },
             "options": [
-              "車/車",
-              "タクシー",
-              "バスバス",
-              "自転車"
+              "バス",
+              "飛行機",
+              "自転車",
+              "観光"
             ],
             "prompt": "autobús"
           },
@@ -3237,36 +3237,108 @@
             "answerTranslit": "densha",
             "concept": "c:transporte-y-viajes.tren",
             "optionTranslit": {
-              "バスバス": "basubasu",
-              "ボート/航空機": "booto / koukuuki",
-              "自転車": "jitensha",
+              "旅行": "ryokō",
+              "船 / 飛行機": "fune / hikōki",
+              "車": "kuruma",
               "電車": "densha"
             },
             "options": [
-              "ボート/航空機",
-              "バスバス",
               "電車",
-              "自転車"
+              "船 / 飛行機",
+              "旅行",
+              "車"
             ],
             "prompt": "tren"
           },
           {
-            "answer": "地下鉄:",
-            "answerTranslit": "chikatetsu :",
+            "answer": "地下鉄",
+            "answerTranslit": "chikatetsu",
             "concept": "c:transporte-y-viajes.metro",
             "optionTranslit": {
-              "ボート/航空機": "booto / koukuuki",
-              "地下鉄:": "chikatetsu :",
-              "旅行案内": "ryokou annai",
-              "航空機用": "koukuukiyou"
+              "タクシー": "takushī",
+              "地下鉄": "chikatetsu",
+              "船 / 船舶": "fune / senpaku",
+              "道のり": "michinori"
             },
             "options": [
-              "旅行案内",
-              "地下鉄:",
-              "ボート/航空機",
-              "航空機用"
+              "地下鉄",
+              "船 / 船舶",
+              "道のり",
+              "タクシー"
             ],
             "prompt": "metro"
+          },
+          {
+            "answer": "飛行機",
+            "answerTranslit": "hikōki",
+            "concept": "c:transporte-y-viajes.avion",
+            "optionTranslit": {
+              "バス": "basu",
+              "自転車": "jitensha",
+              "観光": "kankō",
+              "飛行機": "hikōki"
+            },
+            "options": [
+              "飛行機",
+              "自転車",
+              "観光",
+              "バス"
+            ],
+            "prompt": "avión"
+          },
+          {
+            "answer": "船 / 飛行機",
+            "answerTranslit": "fune / hikōki",
+            "concept": "c:transporte-y-viajes.barco-avion",
+            "optionTranslit": {
+              "旅行": "ryokō",
+              "船 / 飛行機": "fune / hikōki",
+              "車": "kuruma",
+              "電車": "densha"
+            },
+            "options": [
+              "船 / 飛行機",
+              "旅行",
+              "車",
+              "電車"
+            ],
+            "prompt": "barco / avión"
+          },
+          {
+            "answer": "船 / 船舶",
+            "answerTranslit": "fune / senpaku",
+            "concept": "c:transporte-y-viajes.barco-bote",
+            "optionTranslit": {
+              "タクシー": "takushī",
+              "地下鉄": "chikatetsu",
+              "船 / 船舶": "fune / senpaku",
+              "道のり": "michinori"
+            },
+            "options": [
+              "船 / 船舶",
+              "道のり",
+              "タクシー",
+              "地下鉄"
+            ],
+            "prompt": "barco / buque"
+          },
+          {
+            "answer": "自転車",
+            "answerTranslit": "jitensha",
+            "concept": "c:transporte-y-viajes.bicicleta",
+            "optionTranslit": {
+              "バス": "basu",
+              "自転車": "jitensha",
+              "観光": "kankō",
+              "飛行機": "hikōki"
+            },
+            "options": [
+              "自転車",
+              "観光",
+              "バス",
+              "飛行機"
+            ],
+            "prompt": "bicicleta"
           }
         ],
         "title": {
@@ -3277,8 +3349,18 @@
       }
     ],
     "explanation": {
-      "en": "Means of transport and words useful to get around.",
-      "es": "Medios de transporte y palabras útiles para desplazarse."
+      "de": "Wörter für Verkehrsmittel und alltägliche Wege.",
+      "en": "Words for transport, journeys and everyday ways of getting around.",
+      "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+      "fr": "Vocabulaire des moyens de transport, des trajets et des voyages du quotidien.",
+      "gl": "Palabras sobre medios de transporte, traxectos e viaxes cotiás.",
+      "hi": "यातायात के साधनों, सफ़र और रोज़मर्रा के आवागमन से जुड़े शब्द।",
+      "it": "Parole per i mezzi di trasporto, gli spostamenti e i viaggi quotidiani.",
+      "ja": "交通手段、移動、日常の旅行に関する語彙。",
+      "pt": "Palavras sobre meios de transporte, trajetos e viagens do dia a dia.",
+      "sw": "Maneno kuhusu vyombo vya usafiri, safari na njia za kila siku.",
+      "ur": "ذرائع آمدورفت، راستوں اور روزمرہ کے سفر سے متعلق الفاظ۔",
+      "zh": "学习交通工具、行程和日常出行相关词汇。"
     },
     "generator": "build_lessons",
     "id": "ja-u16-l1",
@@ -3288,13 +3370,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Verkehrsmittel benennen",
+        "Über Fortbewegung und Reisen sprechen"
+      ],
       "en": [
         "Name means of transport",
-        "Get around and travel"
+        "Talk about getting around and travelling"
       ],
       "es": [
         "Nombrar medios de transporte",
-        "Moverse y viajar"
+        "Hablar de desplazamientos y viajes"
+      ],
+      "fr": [
+        "Nommer les moyens de transport",
+        "Parler des déplacements et des voyages"
+      ],
+      "gl": [
+        "Nomear medios de transporte",
+        "Falar de desprazamentos e viaxes"
+      ],
+      "hi": [
+        "यातायात के साधनों के नाम बताना",
+        "आने-जाने और यात्रा के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare i mezzi di trasporto",
+        "Parlare degli spostamenti e dei viaggi"
+      ],
+      "ja": [
+        "交通手段の名前を言う",
+        "移動や旅行について話す"
+      ],
+      "pt": [
+        "Nomear meios de transporte",
+        "Falar sobre deslocações e viagens"
+      ],
+      "sw": [
+        "Kutaja njia za usafiri",
+        "Kuzungumza kuhusu kwenda sehemu mbalimbali na kusafiri"
+      ],
+      "ur": [
+        "ذرائع آمدورفت کے نام بتانا",
+        "آنے جانے اور سفر کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出交通工具的名称",
+        "谈论出行和旅行"
       ]
     },
     "tables": [
@@ -3308,22 +3430,22 @@
           [
             "viaje",
             "travel",
-            "旅行案内"
+            "旅行"
           ],
           [
-            "viaje / trayecto",
-            "travel / journey",
-            "旅行・旅"
+            "trayecto",
+            "journey",
+            "道のり"
           ],
           [
             "turismo",
             "tourism",
-            "観光案内"
+            "観光"
           ],
           [
-            "coche / auto",
-            "car / vehicle",
-            "車/車"
+            "coche",
+            "car",
+            "車"
           ],
           [
             "taxi",
@@ -3333,7 +3455,7 @@
           [
             "autobús",
             "bus",
-            "バスバス"
+            "バス"
           ],
           [
             "tren",
@@ -3342,23 +3464,23 @@
           ],
           [
             "metro",
-            "Subway",
-            "地下鉄:"
+            "subway",
+            "地下鉄"
           ],
           [
             "avión",
-            "aircraft",
-            "航空機用"
+            "airplane",
+            "飛行機"
           ],
           [
             "barco / avión",
             "boat / aircraft",
-            "ボート/航空機"
+            "船 / 飛行機"
           ],
           [
-            "barco / bote",
+            "barco / buque",
             "boat / ship",
-            "ボート/船"
+            "船 / 船舶"
           ],
           [
             "bicicleta",
@@ -3371,8 +3493,18 @@
       }
     ],
     "title": {
+      "de": "Verkehr und Reisen",
       "en": "Transport and travel",
-      "es": "El transporte y los viajes"
+      "es": "El transporte y los viajes",
+      "fr": "Les transports et les voyages",
+      "gl": "O transporte e as viaxes",
+      "hi": "यातायात और यात्रा",
+      "it": "I trasporti e i viaggi",
+      "ja": "交通と旅行",
+      "pt": "Transportes e viagens",
+      "sw": "Usafiri na safari",
+      "ur": "آمدورفت اور سفر",
+      "zh": "交通与旅行"
     },
     "unit": 16
   },
@@ -3396,49 +3528,49 @@
         "concept": "c:educacion-y-aprendizaje.educacion",
         "en": "education",
         "es": "educación",
-        "ja": "教育・研修",
+        "ja": "教育",
         "speaker": "A",
-        "translit": "kyouiku ・ kenshuu"
+        "translit": "kyōiku"
       },
       {
         "concept": "c:educacion-y-aprendizaje.escuela",
         "en": "school",
         "es": "escuela",
-        "ja": "スクール",
+        "ja": "学校",
         "speaker": "B",
-        "translit": "sukuuru"
+        "translit": "gakkō"
       },
       {
         "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
         "en": "class / classroom",
-        "es": "clase / aula / grado",
-        "ja": "教室・授業",
+        "es": "clase / aula",
+        "ja": "クラス / 教室",
         "speaker": "A",
-        "translit": "kyoushitsu ・ jugyou"
+        "translit": "kurasu / kyōshitsu"
       },
       {
         "concept": "c:educacion-y-aprendizaje.leccion",
         "en": "lesson",
         "es": "lección",
-        "ja": "レッスン",
+        "ja": "授業",
         "speaker": "B",
-        "translit": "ressun"
+        "translit": "jugyō"
       },
       {
         "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
         "en": "curriculum / course",
         "es": "plan de estudios / curso",
-        "ja": "カリキュラム・コース",
+        "ja": "カリキュラム / コース",
         "speaker": "A",
-        "translit": "karikyuramu・koosu"
+        "translit": "karikyuramu / kōsu"
       },
       {
         "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
         "en": "subject / topic",
-        "es": "materia / tema / asunto",
-        "ja": "トピック/テーマ",
+        "es": "asignatura / tema",
+        "ja": "科目 / テーマ",
         "speaker": "B",
-        "translit": "topikku / teema"
+        "translit": "kamoku / tēma"
       },
       {
         "concept": "c:educacion-y-aprendizaje.matematicas",
@@ -3446,195 +3578,267 @@
         "es": "matemáticas",
         "ja": "数学",
         "speaker": "A",
-        "translit": "suugaku"
+        "translit": "sūgaku"
       },
       {
         "concept": "c:educacion-y-aprendizaje.ciencia",
         "en": "science",
         "es": "ciencia",
-        "ja": "科学分野",
+        "ja": "科学",
         "speaker": "B",
-        "translit": "kagakubunya"
+        "translit": "kagaku"
       },
       {
         "concept": "c:educacion-y-aprendizaje.historia",
         "en": "history",
         "es": "historia",
-        "ja": "歴史・文化",
+        "ja": "歴史",
         "speaker": "A",
-        "translit": "rekishi ・ bunka"
+        "translit": "rekishi"
       },
       {
         "concept": "c:educacion-y-aprendizaje.geografia",
         "en": "geography",
         "es": "geografía",
-        "ja": "地理学",
+        "ja": "地理",
         "speaker": "B",
-        "translit": "chirigaku"
+        "translit": "chiri"
       },
       {
         "concept": "c:educacion-y-aprendizaje.literatura",
         "en": "literature",
         "es": "literatura",
-        "ja": "文献",
+        "ja": "文学",
         "speaker": "A",
-        "translit": "bunken"
+        "translit": "bungaku"
       },
       {
         "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-        "en": "language / tongue",
+        "en": "language",
         "es": "idioma / lengua",
-        "ja": "言語/舌",
+        "ja": "言語",
         "speaker": "B",
-        "translit": "gengo / shita"
+        "translit": "gengo"
       }
     ],
     "exercises": [
       {
         "items": [
           {
-            "answer": "教育・研修",
-            "answerTranslit": "kyouiku ・ kenshuu",
+            "answer": "教育",
+            "answerTranslit": "kyōiku",
             "concept": "c:educacion-y-aprendizaje.educacion",
             "optionTranslit": {
-              "カリキュラム・コース": "karikyuramu・koosu",
-              "トピック/テーマ": "topikku / teema",
-              "教育・研修": "kyouiku ・ kenshuu",
-              "言語/舌": "gengo / shita"
+              "地理": "chiri",
+              "授業": "jugyō",
+              "教育": "kyōiku",
+              "数学": "sūgaku"
             },
             "options": [
-              "トピック/テーマ",
-              "カリキュラム・コース",
-              "言語/舌",
-              "教育・研修"
+              "教育",
+              "授業",
+              "数学",
+              "地理"
             ],
             "prompt": "educación"
           },
           {
-            "answer": "スクール",
-            "answerTranslit": "sukuuru",
+            "answer": "学校",
+            "answerTranslit": "gakkō",
             "concept": "c:educacion-y-aprendizaje.escuela",
             "optionTranslit": {
-              "スクール": "sukuuru",
-              "トピック/テーマ": "topikku / teema",
-              "地理学": "chirigaku",
-              "数学": "suugaku"
+              "カリキュラム / コース": "karikyuramu / kōsu",
+              "学校": "gakkō",
+              "文学": "bungaku",
+              "科学": "kagaku"
             },
             "options": [
-              "トピック/テーマ",
-              "地理学",
-              "数学",
-              "スクール"
+              "学校",
+              "カリキュラム / コース",
+              "科学",
+              "文学"
             ],
             "prompt": "escuela"
           },
           {
-            "answer": "教室・授業",
-            "answerTranslit": "kyoushitsu ・ jugyou",
+            "answer": "クラス / 教室",
+            "answerTranslit": "kurasu / kyōshitsu",
             "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
             "optionTranslit": {
-              "トピック/テーマ": "topikku / teema",
-              "地理学": "chirigaku",
-              "教室・授業": "kyoushitsu ・ jugyou",
-              "歴史・文化": "rekishi ・ bunka"
+              "クラス / 教室": "kurasu / kyōshitsu",
+              "歴史": "rekishi",
+              "科目 / テーマ": "kamoku / tēma",
+              "言語": "gengo"
             },
             "options": [
-              "トピック/テーマ",
-              "地理学",
-              "歴史・文化",
-              "教室・授業"
+              "クラス / 教室",
+              "科目 / テーマ",
+              "歴史",
+              "言語"
             ],
-            "prompt": "clase / aula / grado"
+            "prompt": "clase / aula"
           },
           {
-            "answer": "レッスン",
-            "answerTranslit": "ressun",
+            "answer": "授業",
+            "answerTranslit": "jugyō",
             "concept": "c:educacion-y-aprendizaje.leccion",
             "optionTranslit": {
-              "トピック/テーマ": "topikku / teema",
-              "レッスン": "ressun",
-              "歴史・文化": "rekishi ・ bunka",
-              "言語/舌": "gengo / shita"
+              "地理": "chiri",
+              "授業": "jugyō",
+              "教育": "kyōiku",
+              "数学": "sūgaku"
             },
             "options": [
-              "歴史・文化",
-              "言語/舌",
-              "トピック/テーマ",
-              "レッスン"
+              "授業",
+              "数学",
+              "地理",
+              "教育"
             ],
             "prompt": "lección"
           },
           {
-            "answer": "カリキュラム・コース",
-            "answerTranslit": "karikyuramu・koosu",
+            "answer": "カリキュラム / コース",
+            "answerTranslit": "karikyuramu / kōsu",
             "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
             "optionTranslit": {
-              "カリキュラム・コース": "karikyuramu・koosu",
-              "スクール": "sukuuru",
-              "地理学": "chirigaku",
-              "数学": "suugaku"
+              "カリキュラム / コース": "karikyuramu / kōsu",
+              "学校": "gakkō",
+              "文学": "bungaku",
+              "科学": "kagaku"
             },
             "options": [
-              "スクール",
-              "地理学",
-              "数学",
-              "カリキュラム・コース"
+              "カリキュラム / コース",
+              "科学",
+              "文学",
+              "学校"
             ],
             "prompt": "plan de estudios / curso"
           },
           {
-            "answer": "トピック/テーマ",
-            "answerTranslit": "topikku / teema",
+            "answer": "科目 / テーマ",
+            "answerTranslit": "kamoku / tēma",
             "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
             "optionTranslit": {
-              "スクール": "sukuuru",
-              "トピック/テーマ": "topikku / teema",
-              "地理学": "chirigaku",
-              "文献": "bunken"
+              "クラス / 教室": "kurasu / kyōshitsu",
+              "歴史": "rekishi",
+              "科目 / テーマ": "kamoku / tēma",
+              "言語": "gengo"
             },
             "options": [
-              "トピック/テーマ",
-              "スクール",
-              "地理学",
-              "文献"
+              "科目 / テーマ",
+              "歴史",
+              "言語",
+              "クラス / 教室"
             ],
-            "prompt": "materia / tema / asunto"
+            "prompt": "asignatura / tema"
           },
           {
             "answer": "数学",
-            "answerTranslit": "suugaku",
+            "answerTranslit": "sūgaku",
             "concept": "c:educacion-y-aprendizaje.matematicas",
             "optionTranslit": {
-              "スクール": "sukuuru",
-              "地理学": "chirigaku",
-              "数学": "suugaku",
-              "言語/舌": "gengo / shita"
+              "地理": "chiri",
+              "授業": "jugyō",
+              "教育": "kyōiku",
+              "数学": "sūgaku"
             },
             "options": [
-              "言語/舌",
-              "地理学",
               "数学",
-              "スクール"
+              "地理",
+              "教育",
+              "授業"
             ],
             "prompt": "matemáticas"
           },
           {
-            "answer": "科学分野",
-            "answerTranslit": "kagakubunya",
+            "answer": "科学",
+            "answerTranslit": "kagaku",
             "concept": "c:educacion-y-aprendizaje.ciencia",
             "optionTranslit": {
-              "教育・研修": "kyouiku ・ kenshuu",
-              "数学": "suugaku",
-              "科学分野": "kagakubunya",
-              "言語/舌": "gengo / shita"
+              "カリキュラム / コース": "karikyuramu / kōsu",
+              "学校": "gakkō",
+              "文学": "bungaku",
+              "科学": "kagaku"
             },
             "options": [
-              "教育・研修",
-              "数学",
-              "言語/舌",
-              "科学分野"
+              "科学",
+              "文学",
+              "学校",
+              "カリキュラム / コース"
             ],
             "prompt": "ciencia"
+          },
+          {
+            "answer": "歴史",
+            "answerTranslit": "rekishi",
+            "concept": "c:educacion-y-aprendizaje.historia",
+            "optionTranslit": {
+              "クラス / 教室": "kurasu / kyōshitsu",
+              "歴史": "rekishi",
+              "科目 / テーマ": "kamoku / tēma",
+              "言語": "gengo"
+            },
+            "options": [
+              "歴史",
+              "言語",
+              "クラス / 教室",
+              "科目 / テーマ"
+            ],
+            "prompt": "historia"
+          },
+          {
+            "answer": "地理",
+            "answerTranslit": "chiri",
+            "concept": "c:educacion-y-aprendizaje.geografia",
+            "optionTranslit": {
+              "地理": "chiri",
+              "授業": "jugyō",
+              "教育": "kyōiku",
+              "数学": "sūgaku"
+            },
+            "options": [
+              "地理",
+              "教育",
+              "授業",
+              "数学"
+            ],
+            "prompt": "geografía"
+          },
+          {
+            "answer": "文学",
+            "answerTranslit": "bungaku",
+            "concept": "c:educacion-y-aprendizaje.literatura",
+            "optionTranslit": {
+              "カリキュラム / コース": "karikyuramu / kōsu",
+              "学校": "gakkō",
+              "文学": "bungaku",
+              "科学": "kagaku"
+            },
+            "options": [
+              "文学",
+              "学校",
+              "カリキュラム / コース",
+              "科学"
+            ],
+            "prompt": "literatura"
+          },
+          {
+            "answer": "言語",
+            "answerTranslit": "gengo",
+            "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+            "optionTranslit": {
+              "クラス / 教室": "kurasu / kyōshitsu",
+              "歴史": "rekishi",
+              "科目 / テーマ": "kamoku / tēma",
+              "言語": "gengo"
+            },
+            "options": [
+              "言語",
+              "クラス / 教室",
+              "科目 / テーマ",
+              "歴史"
+            ],
+            "prompt": "idioma / lengua"
           }
         ],
         "title": {
@@ -3645,8 +3849,18 @@
       }
     ],
     "explanation": {
-      "en": "Words from school and learning.",
-      "es": "Palabras de la escuela y del aprendizaje."
+      "de": "Wörter rund um Schule, Unterricht und Lernen.",
+      "en": "Words for school, lessons, subjects and learning.",
+      "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+      "fr": "Vocabulaire de l’école, des cours, des matières et de l’apprentissage.",
+      "gl": "Palabras relacionadas coa escola, as clases e a aprendizaxe.",
+      "hi": "स्कूल, पाठ, विषयों और सीखने से जुड़े शब्द।",
+      "it": "Parole legate alla scuola, alle lezioni, alle materie e all’apprendimento.",
+      "ja": "学校、授業、科目、学習に関する語彙。",
+      "pt": "Palavras relacionadas com a escola, as aulas, as disciplinas e a aprendizagem.",
+      "sw": "Maneno kuhusu shule, masomo, madarasa na kujifunza.",
+      "ur": "اسکول، اسباق، مضامین اور سیکھنے سے متعلق الفاظ۔",
+      "zh": "学习学校、课程、学科和学习活动相关词汇。"
     },
     "generator": "build_lessons",
     "id": "ja-u17-l1",
@@ -3656,13 +3870,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Über das Lernen und die Ausbildung sprechen",
+        "Schule und Unterrichtsfächer benennen"
+      ],
       "en": [
-        "Talk about studies",
-        "Name school and its objects"
+        "Talk about education and studies",
+        "Name school subjects and places"
       ],
       "es": [
-        "Hablar de estudios",
-        "Nombrar la escuela y sus objetos"
+        "Hablar de educación y estudios",
+        "Nombrar asignaturas y espacios escolares"
+      ],
+      "fr": [
+        "Parler d’éducation et d’études",
+        "Nommer les matières et les lieux de l’école"
+      ],
+      "gl": [
+        "Falar de educación e estudos",
+        "Nomear materias e espazos escolares"
+      ],
+      "hi": [
+        "शिक्षा और पढ़ाई के बारे में बात करना",
+        "स्कूल के विषयों और स्थानों के नाम बताना"
+      ],
+      "it": [
+        "Parlare di istruzione e studi",
+        "Nominare le materie e gli ambienti scolastici"
+      ],
+      "ja": [
+        "教育や勉強について話す",
+        "学校の科目や場所の名前を言う"
+      ],
+      "pt": [
+        "Falar sobre educação e estudos",
+        "Nomear disciplinas e espaços escolares"
+      ],
+      "sw": [
+        "Kuzungumza kuhusu elimu na masomo",
+        "Kutaja masomo na maeneo ya shule"
+      ],
+      "ur": [
+        "تعلیم اور پڑھائی کے بارے میں بات کرنا",
+        "اسکول کے مضامین اور جگہوں کے نام بتانا"
+      ],
+      "zh": [
+        "谈论教育和学习",
+        "说出学校科目和场所的名称"
       ]
     },
     "tables": [
@@ -3676,32 +3930,32 @@
           [
             "educación",
             "education",
-            "教育・研修"
+            "教育"
           ],
           [
             "escuela",
             "school",
-            "スクール"
+            "学校"
           ],
           [
-            "clase / aula / grado",
+            "clase / aula",
             "class / classroom",
-            "教室・授業"
+            "クラス / 教室"
           ],
           [
             "lección",
             "lesson",
-            "レッスン"
+            "授業"
           ],
           [
             "plan de estudios / curso",
             "curriculum / course",
-            "カリキュラム・コース"
+            "カリキュラム / コース"
           ],
           [
-            "materia / tema / asunto",
+            "asignatura / tema",
             "subject / topic",
-            "トピック/テーマ"
+            "科目 / テーマ"
           ],
           [
             "matemáticas",
@@ -3711,27 +3965,27 @@
           [
             "ciencia",
             "science",
-            "科学分野"
+            "科学"
           ],
           [
             "historia",
             "history",
-            "歴史・文化"
+            "歴史"
           ],
           [
             "geografía",
             "geography",
-            "地理学"
+            "地理"
           ],
           [
             "literatura",
             "literature",
-            "文献"
+            "文学"
           ],
           [
             "idioma / lengua",
-            "language / tongue",
-            "言語/舌"
+            "language",
+            "言語"
           ]
         ],
         "title": "es · en · ja",
@@ -3739,8 +3993,18 @@
       }
     ],
     "title": {
+      "de": "Bildung und Lernen",
       "en": "Education and learning",
-      "es": "La educación y el aprendizaje"
+      "es": "La educación y el aprendizaje",
+      "fr": "L’éducation et l’apprentissage",
+      "gl": "A educación e a aprendizaxe",
+      "hi": "शिक्षा और सीखना",
+      "it": "Istruzione e apprendimento",
+      "ja": "教育と学習",
+      "pt": "Educação e aprendizagem",
+      "sw": "Elimu na kujifunza",
+      "ur": "تعلیم اور سیکھنا",
+      "zh": "教育与学习"
     },
     "unit": 17
   },
