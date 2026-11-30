@@ -27,7 +27,7 @@
       "en": "employment / work",
       "es": "empleo / trabajo",
       "speaker": "B",
-      "translit": "naukrī",
+      "translit": "mulāzamat",
       "ur": "ملازمت"
     },
     {
@@ -35,7 +35,7 @@
       "en": "profession / trade",
       "es": "profesión / oficio",
       "speaker": "A",
-      "translit": "peśā",
+      "translit": "peshah / hunar",
       "ur": "پیشہ / ہنر"
     },
     {
@@ -43,7 +43,7 @@
       "en": "business / occupation",
       "es": "negocio / profesión",
       "speaker": "B",
-      "translit": "vyavsāy",
+      "translit": "kārobār / peshah",
       "ur": "کاروبار / پیشہ"
     },
     {
@@ -59,7 +59,7 @@
       "en": "office",
       "es": "oficina",
       "speaker": "B",
-      "translit": "kāryālay",
+      "translit": "daftar",
       "ur": "دفتر"
     },
     {
@@ -67,7 +67,7 @@
       "en": "office / study",
       "es": "oficina / despacho",
       "speaker": "A",
-      "translit": "daftar",
+      "translit": "daftar / kām kā kamrah",
       "ur": "دفتر / کام کا کمرہ"
     },
     {
@@ -83,7 +83,7 @@
       "en": "boss",
       "es": "jefe/a",
       "speaker": "A",
-      "translit": "bôs",
+      "translit": "afsar / bās",
       "ur": "افسر / باس"
     },
     {
@@ -91,7 +91,7 @@
       "en": "employee",
       "es": "empleado/a",
       "speaker": "B",
-      "translit": "karmacārī",
+      "translit": "mulāzim",
       "ur": "ملازم"
     },
     {
@@ -99,7 +99,7 @@
       "en": "colleague",
       "es": "colega",
       "speaker": "A",
-      "translit": "sahkarmī",
+      "translit": "sāthī kārkun",
       "ur": "ساتھی کارکن"
     },
     {
@@ -123,7 +123,14 @@
             "دفتر / کام کا کمرہ",
             "ملازم"
           ],
-          "prompt": "trabajo / labor"
+          "prompt": "trabajo / labor",
+          "answerTranslit": "kām",
+          "optionTranslit": {
+            "کام": "kām",
+            "کاروبار / پیشہ": "kārobār / peshah",
+            "دفتر / کام کا کمرہ": "daftar / kām kā kamrah",
+            "ملازم": "mulāzim"
+          }
         },
         {
           "answer": "ملازمت",
@@ -134,7 +141,14 @@
             "مالک",
             "ساتھی کارکن"
           ],
-          "prompt": "empleo / trabajo"
+          "prompt": "empleo / trabajo",
+          "answerTranslit": "mulāzamat",
+          "optionTranslit": {
+            "ملازمت": "mulāzamat",
+            "کمپنی": "kampanī",
+            "مالک": "mālik",
+            "ساتھی کارکن": "sāthī kārkun"
+          }
         },
         {
           "answer": "پیشہ / ہنر",
@@ -145,7 +159,14 @@
             "افسر / باس",
             "ٹیم"
           ],
-          "prompt": "profesión / oficio"
+          "prompt": "profesión / oficio",
+          "answerTranslit": "peshah / hunar",
+          "optionTranslit": {
+            "پیشہ / ہنر": "peshah / hunar",
+            "دفتر": "daftar",
+            "افسر / باس": "afsar / bās",
+            "ٹیم": "ṭīm"
+          }
         },
         {
           "answer": "کاروبار / پیشہ",
@@ -156,7 +177,14 @@
             "ملازم",
             "کام"
           ],
-          "prompt": "negocio / profesión"
+          "prompt": "negocio / profesión",
+          "answerTranslit": "kārobār / peshah",
+          "optionTranslit": {
+            "کاروبار / پیشہ": "kārobār / peshah",
+            "دفتر / کام کا کمرہ": "daftar / kām kā kamrah",
+            "ملازم": "mulāzim",
+            "کام": "kām"
+          }
         },
         {
           "answer": "کمپنی",
@@ -167,7 +195,14 @@
             "ساتھی کارکن",
             "ملازمت"
           ],
-          "prompt": "empresa / compañía"
+          "prompt": "empresa / compañía",
+          "answerTranslit": "kampanī",
+          "optionTranslit": {
+            "کمپنی": "kampanī",
+            "مالک": "mālik",
+            "ساتھی کارکن": "sāthī kārkun",
+            "ملازمت": "mulāzamat"
+          }
         },
         {
           "answer": "دفتر",
@@ -178,7 +213,14 @@
             "ٹیم",
             "پیشہ / ہنر"
           ],
-          "prompt": "oficina"
+          "prompt": "oficina",
+          "answerTranslit": "daftar",
+          "optionTranslit": {
+            "دفتر": "daftar",
+            "افسر / باس": "afsar / bās",
+            "ٹیم": "ṭīm",
+            "پیشہ / ہنر": "peshah / hunar"
+          }
         },
         {
           "answer": "دفتر / کام کا کمرہ",
@@ -189,7 +231,14 @@
             "کام",
             "کاروبار / پیشہ"
           ],
-          "prompt": "oficina / despacho"
+          "prompt": "oficina / despacho",
+          "answerTranslit": "daftar / kām kā kamrah",
+          "optionTranslit": {
+            "دفتر / کام کا کمرہ": "daftar / kām kā kamrah",
+            "ملازم": "mulāzim",
+            "کام": "kām",
+            "کاروبار / پیشہ": "kārobār / peshah"
+          }
         },
         {
           "answer": "مالک",
@@ -200,7 +249,14 @@
             "ملازمت",
             "کمپنی"
           ],
-          "prompt": "dueño / propietario"
+          "prompt": "dueño / propietario",
+          "answerTranslit": "mālik",
+          "optionTranslit": {
+            "مالک": "mālik",
+            "ساتھی کارکن": "sāthī kārkun",
+            "ملازمت": "mulāzamat",
+            "کمپنی": "kampanī"
+          }
         },
         {
           "answer": "افسر / باس",
@@ -211,7 +267,14 @@
             "پیشہ / ہنر",
             "دفتر"
           ],
-          "prompt": "jefe/a"
+          "prompt": "jefe/a",
+          "answerTranslit": "afsar / bās",
+          "optionTranslit": {
+            "افسر / باس": "afsar / bās",
+            "ٹیم": "ṭīm",
+            "پیشہ / ہنر": "peshah / hunar",
+            "دفتر": "daftar"
+          }
         },
         {
           "answer": "ملازم",
@@ -222,7 +285,14 @@
             "کاروبار / پیشہ",
             "دفتر / کام کا کمرہ"
           ],
-          "prompt": "empleado/a"
+          "prompt": "empleado/a",
+          "answerTranslit": "mulāzim",
+          "optionTranslit": {
+            "ملازم": "mulāzim",
+            "کام": "kām",
+            "کاروبار / پیشہ": "kārobār / peshah",
+            "دفتر / کام کا کمرہ": "daftar / kām kā kamrah"
+          }
         },
         {
           "answer": "ساتھی کارکن",
@@ -233,7 +303,14 @@
             "کمپنی",
             "مالک"
           ],
-          "prompt": "colega"
+          "prompt": "colega",
+          "answerTranslit": "sāthī kārkun",
+          "optionTranslit": {
+            "ساتھی کارکن": "sāthī kārkun",
+            "ملازمت": "mulāzamat",
+            "کمپنی": "kampanī",
+            "مالک": "mālik"
+          }
         },
         {
           "answer": "ٹیم",
@@ -244,7 +321,14 @@
             "دفتر",
             "افسر / باس"
           ],
-          "prompt": "equipo"
+          "prompt": "equipo",
+          "answerTranslit": "ṭīm",
+          "optionTranslit": {
+            "ٹیم": "ṭīm",
+            "پیشہ / ہنر": "peshah / hunar",
+            "دفتر": "daftar",
+            "افسر / باس": "afsar / bās"
+          }
         }
       ],
       "title": {
