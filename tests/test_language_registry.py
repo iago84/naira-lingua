@@ -261,3 +261,25 @@ def test_descriptor_accepts_named_cyrillic_and_greek_providers():
         })
         alphabet = {"lang": code, "script": script, "direction": "ltr"}
         assert language_registry.validate_descriptor(pack, code, alphabet) == []
+
+
+def test_alphabet_reading_column_requirement_comes_from_descriptor_policy():
+    from tools.validate_alphabets import validate_alphabet
+
+    alphabet = {
+        "lang": "xx", "script": "cyrillic", "direction": "ltr",
+        "title": {"es": "Escritura", "en": "Writing"},
+        "sections": [{
+            "title": {"es": "Signos", "en": "Glyphs"},
+            "columns": [{"key": "char", "label": {"es": "Signo", "en": "Glyph"}}],
+            "items": [{"char": "а"}],
+        }],
+    }
+    pack = valid_pack()
+    pack.update({"code": "xx", "script": "cyrillic"})
+    pack["transliteration"] = {"mode": "manual"}
+    errors = validate_alphabet(alphabet, "xx", pack)
+    assert any("sin columna de lectura/romanización" in error for error in errors)
+
+    pack["transliteration"] = {"mode": "none"}
+    assert validate_alphabet(alphabet, "xx", pack) == []
