@@ -53,6 +53,10 @@ def test_language_pack_inventory_matches_the_ui_registry():
         for line in registry.splitlines()
         if re.match(r"^[a-z]{2,3}:", line.strip())
     }
-    assert ui_codes == {
-        path.name for path in LANGUAGES.iterdir() if path.is_dir()
+    active_codes = {
+        json.loads((path / "language.json").read_text(encoding="utf-8"))["code"]
+        for path in LANGUAGES.iterdir()
+        if path.is_dir()
+        and json.loads((path / "language.json").read_text(encoding="utf-8"))["status"] == "active"
     }
+    assert ui_codes == active_codes
