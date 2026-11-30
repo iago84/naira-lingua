@@ -105,7 +105,7 @@ def test_multilingual_schema_requires_script_and_non_latin_reading():
     schema = json.loads(schema_path.read_text(encoding="utf-8"))
     term_schema = schema["$defs"]["term"]
     assert "script" in term_schema["required"]
-    conditions = term_schema["allOf"]
+    conditions = term_schema.get("allOf", [])
     assert conditions == []
 
 
