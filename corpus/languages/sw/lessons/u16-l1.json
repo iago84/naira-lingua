@@ -23,10 +23,10 @@
     },
     {
       "concept": "c:transporte-y-viajes.viaje-trayecto",
-      "en": "travel / journey",
-      "es": "viaje / trayecto",
+      "en": "journey",
+      "es": "trayecto",
       "speaker": "B",
-      "sw": "safari"
+      "sw": "njia / safari"
     },
     {
       "concept": "c:transporte-y-viajes.turismo",
@@ -37,8 +37,8 @@
     },
     {
       "concept": "c:transporte-y-viajes.coche-auto",
-      "en": "car / vehicle",
-      "es": "coche / auto",
+      "en": "car",
+      "es": "coche",
       "speaker": "B",
       "sw": "gari"
     },
@@ -61,18 +61,18 @@
       "en": "train",
       "es": "tren",
       "speaker": "A",
-      "sw": "treni / gari la moshi"
+      "sw": "treni"
     },
     {
       "concept": "c:transporte-y-viajes.metro",
-      "en": "Subway",
+      "en": "subway",
       "es": "metro",
       "speaker": "B",
-      "sw": "reli ya chini ya ardhi / metro"
+      "sw": "metro"
     },
     {
       "concept": "c:transporte-y-viajes.avion",
-      "en": "aircraft",
+      "en": "airplane",
       "es": "avión",
       "speaker": "A",
       "sw": "ndege"
@@ -82,14 +82,14 @@
       "en": "boat / aircraft",
       "es": "barco / avión",
       "speaker": "B",
-      "sw": "ndege"
+      "sw": "mashua / ndege"
     },
     {
       "concept": "c:transporte-y-viajes.barco-bote",
       "en": "boat / ship",
-      "es": "barco / bote",
+      "es": "barco / buque",
       "speaker": "A",
-      "sw": "boti"
+      "sw": "mashua / meli"
     },
     {
       "concept": "c:transporte-y-viajes.bicicleta",
@@ -106,32 +106,32 @@
           "answer": "safari",
           "concept": "c:transporte-y-viajes.viaje",
           "options": [
-            "basi",
-            "baiskeli",
+            "safari",
             "gari",
-            "safari"
+            "treni",
+            "mashua / ndege"
           ],
           "prompt": "viaje"
         },
         {
-          "answer": "safari",
+          "answer": "njia / safari",
           "concept": "c:transporte-y-viajes.viaje-trayecto",
           "options": [
-            "ndege",
-            "gari",
-            "basi",
-            "safari"
+            "njia / safari",
+            "teksi",
+            "metro",
+            "mashua / meli"
           ],
-          "prompt": "viaje / trayecto"
+          "prompt": "trayecto"
         },
         {
           "answer": "utalii",
           "concept": "c:transporte-y-viajes.turismo",
           "options": [
-            "gari",
-            "treni / gari la moshi",
+            "utalii",
+            "basi",
             "ndege",
-            "utalii"
+            "baiskeli"
           ],
           "prompt": "turismo"
         },
@@ -139,21 +139,21 @@
           "answer": "gari",
           "concept": "c:transporte-y-viajes.coche-auto",
           "options": [
-            "safari",
-            "baiskeli",
-            "boti",
-            "gari"
+            "gari",
+            "treni",
+            "mashua / ndege",
+            "safari"
           ],
-          "prompt": "coche / auto"
+          "prompt": "coche"
         },
         {
           "answer": "teksi",
           "concept": "c:transporte-y-viajes.taxi",
           "options": [
             "teksi",
-            "gari",
-            "utalii",
-            "treni / gari la moshi"
+            "metro",
+            "mashua / meli",
+            "safari / safari ya kwenda"
           ],
           "prompt": "taxi"
         },
@@ -161,34 +161,78 @@
           "answer": "basi",
           "concept": "c:transporte-y-viajes.autobus",
           "options": [
-            "teksi",
-            "treni / gari la moshi",
             "basi",
-            "gari"
+            "ndege",
+            "baiskeli",
+            "utalii"
           ],
           "prompt": "autobús"
         },
         {
-          "answer": "treni / gari la moshi",
+          "answer": "treni",
           "concept": "c:transporte-y-viajes.tren",
           "options": [
-            "treni / gari la moshi",
-            "baiskeli",
-            "reli ya chini ya ardhi / metro",
-            "boti"
+            "treni",
+            "mashua / ndege",
+            "safari",
+            "gari"
           ],
           "prompt": "tren"
         },
         {
-          "answer": "reli ya chini ya ardhi / metro",
+          "answer": "metro",
           "concept": "c:transporte-y-viajes.metro",
           "options": [
-            "reli ya chini ya ardhi / metro",
-            "utalii",
-            "safari",
-            "boti"
+            "metro",
+            "mashua / meli",
+            "safari / safari ya kwenda",
+            "teksi"
           ],
           "prompt": "metro"
+        },
+        {
+          "answer": "ndege",
+          "concept": "c:transporte-y-viajes.avion",
+          "options": [
+            "ndege",
+            "baiskeli",
+            "utalii",
+            "basi"
+          ],
+          "prompt": "avión"
+        },
+        {
+          "answer": "mashua / ndege",
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "options": [
+            "mashua / ndege",
+            "safari",
+            "gari",
+            "treni"
+          ],
+          "prompt": "barco / avión"
+        },
+        {
+          "answer": "mashua / meli",
+          "concept": "c:transporte-y-viajes.barco-bote",
+          "options": [
+            "mashua / meli",
+            "safari / safari ya kwenda",
+            "teksi",
+            "metro"
+          ],
+          "prompt": "barco / buque"
+        },
+        {
+          "answer": "baiskeli",
+          "concept": "c:transporte-y-viajes.bicicleta",
+          "options": [
+            "baiskeli",
+            "utalii",
+            "basi",
+            "ndege"
+          ],
+          "prompt": "bicicleta"
         }
       ],
       "title": {
@@ -199,8 +243,9 @@
     }
   ],
   "explanation": {
-    "en": "Means of transport and words useful to get around.",
-    "es": "Medios de transporte y palabras útiles para desplazarse."
+    "en": "Words for transport, journeys and everyday ways of getting around.",
+    "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+    "sw": "Maneno kuhusu vyombo vya usafiri, safari na njia za kila siku."
   },
   "generator": "build_lessons",
   "id": "sw-u16-l1",
@@ -212,11 +257,15 @@
   "objectives": {
     "en": [
       "Name means of transport",
-      "Get around and travel"
+      "Talk about getting around and travelling"
     ],
     "es": [
       "Nombrar medios de transporte",
-      "Moverse y viajar"
+      "Hablar de desplazamientos y viajes"
+    ],
+    "sw": [
+      "Kutaja njia za usafiri",
+      "Kuzungumza kuhusu kwenda sehemu mbalimbali na kusafiri"
     ]
   },
   "tables": [
@@ -233,9 +282,9 @@
           "safari"
         ],
         [
-          "viaje / trayecto",
-          "travel / journey",
-          "safari"
+          "trayecto",
+          "journey",
+          "njia / safari"
         ],
         [
           "turismo",
@@ -243,8 +292,8 @@
           "utalii"
         ],
         [
-          "coche / auto",
-          "car / vehicle",
+          "coche",
+          "car",
           "gari"
         ],
         [
@@ -260,27 +309,27 @@
         [
           "tren",
           "train",
-          "treni / gari la moshi"
+          "treni"
         ],
         [
           "metro",
-          "Subway",
-          "reli ya chini ya ardhi / metro"
+          "subway",
+          "metro"
         ],
         [
           "avión",
-          "aircraft",
+          "airplane",
           "ndege"
         ],
         [
           "barco / avión",
           "boat / aircraft",
-          "ndege"
+          "mashua / ndege"
         ],
         [
-          "barco / bote",
+          "barco / buque",
           "boat / ship",
-          "boti"
+          "mashua / meli"
         ],
         [
           "bicicleta",
@@ -294,7 +343,8 @@
   ],
   "title": {
     "en": "Transport and travel",
-    "es": "El transporte y los viajes"
+    "es": "El transporte y los viajes",
+    "sw": "Usafiri na safari"
   },
   "unit": 16
 }

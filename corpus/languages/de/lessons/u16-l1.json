@@ -23,9 +23,9 @@
     },
     {
       "concept": "c:transporte-y-viajes.viaje-trayecto",
-      "de": "Reise/Reise",
-      "en": "travel / journey",
-      "es": "viaje / trayecto",
+      "de": "Strecke / Fahrt",
+      "en": "journey",
+      "es": "trayecto",
       "speaker": "B"
     },
     {
@@ -37,9 +37,9 @@
     },
     {
       "concept": "c:transporte-y-viajes.coche-auto",
-      "de": "PKW/Fahrzeug",
-      "en": "car / vehicle",
-      "es": "coche / auto",
+      "de": "Auto",
+      "en": "car",
+      "es": "coche",
       "speaker": "B"
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "concept": "c:transporte-y-viajes.autobus",
-      "de": "Busbus",
+      "de": "Bus",
       "en": "bus",
       "es": "autobús",
       "speaker": "B"
@@ -66,29 +66,29 @@
     {
       "concept": "c:transporte-y-viajes.metro",
       "de": "U-Bahn",
-      "en": "Subway",
+      "en": "subway",
       "es": "metro",
       "speaker": "B"
     },
     {
       "concept": "c:transporte-y-viajes.avion",
-      "de": "Luftfahrzeuge",
-      "en": "aircraft",
+      "de": "Flugzeug",
+      "en": "airplane",
       "es": "avión",
       "speaker": "A"
     },
     {
       "concept": "c:transporte-y-viajes.barco-avion",
-      "de": "Schiff/Flugzeug",
+      "de": "Boot / Flugzeug",
       "en": "boat / aircraft",
       "es": "barco / avión",
       "speaker": "B"
     },
     {
       "concept": "c:transporte-y-viajes.barco-bote",
-      "de": "Schiff/Schiff",
+      "de": "Boot / Schiff",
       "en": "boat / ship",
-      "es": "barco / bote",
+      "es": "barco / buque",
       "speaker": "A"
     },
     {
@@ -106,65 +106,65 @@
           "answer": "Reise",
           "concept": "c:transporte-y-viajes.viaje",
           "options": [
-            "Taxi",
-            "Schiff/Flugzeug",
-            "Schiff/Schiff",
-            "Reise"
+            "Reise",
+            "Auto",
+            "Zug",
+            "Boot / Flugzeug"
           ],
           "prompt": "viaje"
         },
         {
-          "answer": "Reise/Reise",
+          "answer": "Strecke / Fahrt",
           "concept": "c:transporte-y-viajes.viaje-trayecto",
           "options": [
+            "Strecke / Fahrt",
+            "Taxi",
             "U-Bahn",
-            "Tourismus",
-            "Schiff/Schiff",
-            "Reise/Reise"
+            "Boot / Schiff"
           ],
-          "prompt": "viaje / trayecto"
+          "prompt": "trayecto"
         },
         {
           "answer": "Tourismus",
           "concept": "c:transporte-y-viajes.turismo",
           "options": [
-            "Reise/Reise",
-            "Schiff/Flugzeug",
-            "U-Bahn",
-            "Tourismus"
+            "Tourismus",
+            "Bus",
+            "Flugzeug",
+            "Fahrrad"
           ],
           "prompt": "turismo"
         },
         {
-          "answer": "PKW/Fahrzeug",
+          "answer": "Auto",
           "concept": "c:transporte-y-viajes.coche-auto",
           "options": [
-            "PKW/Fahrzeug",
-            "Luftfahrzeuge",
-            "Schiff/Flugzeug",
+            "Auto",
+            "Zug",
+            "Boot / Flugzeug",
             "Reise"
           ],
-          "prompt": "coche / auto"
+          "prompt": "coche"
         },
         {
           "answer": "Taxi",
           "concept": "c:transporte-y-viajes.taxi",
           "options": [
-            "Reise",
-            "Tourismus",
             "Taxi",
-            "Reise/Reise"
+            "U-Bahn",
+            "Boot / Schiff",
+            "Reise / Fahrt"
           ],
           "prompt": "taxi"
         },
         {
-          "answer": "Busbus",
+          "answer": "Bus",
           "concept": "c:transporte-y-viajes.autobus",
           "options": [
-            "PKW/Fahrzeug",
-            "Taxi",
-            "Busbus",
-            "Fahrrad"
+            "Bus",
+            "Flugzeug",
+            "Fahrrad",
+            "Tourismus"
           ],
           "prompt": "autobús"
         },
@@ -172,10 +172,10 @@
           "answer": "Zug",
           "concept": "c:transporte-y-viajes.tren",
           "options": [
-            "Schiff/Flugzeug",
-            "Busbus",
             "Zug",
-            "Fahrrad"
+            "Boot / Flugzeug",
+            "Reise",
+            "Auto"
           ],
           "prompt": "tren"
         },
@@ -183,12 +183,56 @@
           "answer": "U-Bahn",
           "concept": "c:transporte-y-viajes.metro",
           "options": [
-            "Reise",
             "U-Bahn",
-            "Schiff/Flugzeug",
-            "Luftfahrzeuge"
+            "Boot / Schiff",
+            "Reise / Fahrt",
+            "Taxi"
           ],
           "prompt": "metro"
+        },
+        {
+          "answer": "Flugzeug",
+          "concept": "c:transporte-y-viajes.avion",
+          "options": [
+            "Flugzeug",
+            "Fahrrad",
+            "Tourismus",
+            "Bus"
+          ],
+          "prompt": "avión"
+        },
+        {
+          "answer": "Boot / Flugzeug",
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "options": [
+            "Boot / Flugzeug",
+            "Reise",
+            "Auto",
+            "Zug"
+          ],
+          "prompt": "barco / avión"
+        },
+        {
+          "answer": "Boot / Schiff",
+          "concept": "c:transporte-y-viajes.barco-bote",
+          "options": [
+            "Boot / Schiff",
+            "Reise / Fahrt",
+            "Taxi",
+            "U-Bahn"
+          ],
+          "prompt": "barco / buque"
+        },
+        {
+          "answer": "Fahrrad",
+          "concept": "c:transporte-y-viajes.bicicleta",
+          "options": [
+            "Fahrrad",
+            "Tourismus",
+            "Bus",
+            "Flugzeug"
+          ],
+          "prompt": "bicicleta"
         }
       ],
       "title": {
@@ -199,8 +243,9 @@
     }
   ],
   "explanation": {
-    "en": "Means of transport and words useful to get around.",
-    "es": "Medios de transporte y palabras útiles para desplazarse."
+    "en": "Words for transport, journeys and everyday ways of getting around.",
+    "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+    "de": "Wörter für Verkehrsmittel und alltägliche Wege."
   },
   "generator": "build_lessons",
   "id": "de-u16-l1",
@@ -212,11 +257,15 @@
   "objectives": {
     "en": [
       "Name means of transport",
-      "Get around and travel"
+      "Talk about getting around and travelling"
     ],
     "es": [
       "Nombrar medios de transporte",
-      "Moverse y viajar"
+      "Hablar de desplazamientos y viajes"
+    ],
+    "de": [
+      "Verkehrsmittel benennen",
+      "Über Fortbewegung und Reisen sprechen"
     ]
   },
   "tables": [
@@ -233,9 +282,9 @@
           "Reise"
         ],
         [
-          "viaje / trayecto",
-          "travel / journey",
-          "Reise/Reise"
+          "trayecto",
+          "journey",
+          "Strecke / Fahrt"
         ],
         [
           "turismo",
@@ -243,9 +292,9 @@
           "Tourismus"
         ],
         [
-          "coche / auto",
-          "car / vehicle",
-          "PKW/Fahrzeug"
+          "coche",
+          "car",
+          "Auto"
         ],
         [
           "taxi",
@@ -255,7 +304,7 @@
         [
           "autobús",
           "bus",
-          "Busbus"
+          "Bus"
         ],
         [
           "tren",
@@ -264,23 +313,23 @@
         ],
         [
           "metro",
-          "Subway",
+          "subway",
           "U-Bahn"
         ],
         [
           "avión",
-          "aircraft",
-          "Luftfahrzeuge"
+          "airplane",
+          "Flugzeug"
         ],
         [
           "barco / avión",
           "boat / aircraft",
-          "Schiff/Flugzeug"
+          "Boot / Flugzeug"
         ],
         [
-          "barco / bote",
+          "barco / buque",
           "boat / ship",
-          "Schiff/Schiff"
+          "Boot / Schiff"
         ],
         [
           "bicicleta",
@@ -294,7 +343,8 @@
   ],
   "title": {
     "en": "Transport and travel",
-    "es": "El transporte y los viajes"
+    "es": "El transporte y los viajes",
+    "de": "Verkehr und Reisen"
   },
   "unit": 16
 }

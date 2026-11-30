@@ -18,35 +18,35 @@
       "concept": "c:transporte-y-viajes.viaje",
       "en": "travel",
       "es": "viaje",
-      "gl": "Viaxe",
+      "gl": "viaxe",
       "speaker": "A"
     },
     {
       "concept": "c:transporte-y-viajes.viaje-trayecto",
-      "en": "travel / journey",
-      "es": "viaje / trayecto",
-      "gl": "Viaxe / viaxe",
+      "en": "journey",
+      "es": "trayecto",
+      "gl": "traxecto",
       "speaker": "B"
     },
     {
       "concept": "c:transporte-y-viajes.turismo",
       "en": "tourism",
       "es": "turismo",
-      "gl": "Turismo",
+      "gl": "turismo",
       "speaker": "A"
     },
     {
       "concept": "c:transporte-y-viajes.coche-auto",
-      "en": "car / vehicle",
-      "es": "coche / auto",
-      "gl": "Coche / Vehículo",
+      "en": "car",
+      "es": "coche",
+      "gl": "coche",
       "speaker": "B"
     },
     {
       "concept": "c:transporte-y-viajes.taxi",
       "en": "taxi",
       "es": "taxi",
-      "gl": "Taxi",
+      "gl": "taxi",
       "speaker": "A"
     },
     {
@@ -65,14 +65,14 @@
     },
     {
       "concept": "c:transporte-y-viajes.metro",
-      "en": "Subway",
+      "en": "subway",
       "es": "metro",
-      "gl": "Subway",
+      "gl": "metro",
       "speaker": "B"
     },
     {
       "concept": "c:transporte-y-viajes.avion",
-      "en": "aircraft",
+      "en": "airplane",
       "es": "avión",
       "gl": "avión",
       "speaker": "A"
@@ -81,14 +81,14 @@
       "concept": "c:transporte-y-viajes.barco-avion",
       "en": "boat / aircraft",
       "es": "barco / avión",
-      "gl": "Barco / avión",
+      "gl": "barco / avión",
       "speaker": "B"
     },
     {
       "concept": "c:transporte-y-viajes.barco-bote",
       "en": "boat / ship",
-      "es": "barco / bote",
-      "gl": "Barco / Nave",
+      "es": "barco / buque",
+      "gl": "barco / buque",
       "speaker": "A"
     },
     {
@@ -103,57 +103,57 @@
     {
       "items": [
         {
-          "answer": "Viaxe",
+          "answer": "viaxe",
           "concept": "c:transporte-y-viajes.viaje",
           "options": [
-            "Taxi",
-            "Barco / avión",
-            "Barco / Nave",
-            "Viaxe"
+            "viaxe",
+            "coche",
+            "tren",
+            "barco / avión"
           ],
           "prompt": "viaje"
         },
         {
-          "answer": "Viaxe / viaxe",
+          "answer": "traxecto",
           "concept": "c:transporte-y-viajes.viaje-trayecto",
           "options": [
-            "Subway",
-            "Turismo",
-            "Barco / Nave",
-            "Viaxe / viaxe"
+            "traxecto",
+            "taxi",
+            "metro",
+            "barco / buque"
           ],
-          "prompt": "viaje / trayecto"
+          "prompt": "trayecto"
         },
         {
-          "answer": "Turismo",
+          "answer": "turismo",
           "concept": "c:transporte-y-viajes.turismo",
           "options": [
-            "Viaxe / viaxe",
-            "Barco / avión",
-            "Subway",
-            "Turismo"
+            "turismo",
+            "autobús",
+            "avión",
+            "bicicleta"
           ],
           "prompt": "turismo"
         },
         {
-          "answer": "Coche / Vehículo",
+          "answer": "coche",
           "concept": "c:transporte-y-viajes.coche-auto",
           "options": [
-            "Coche / Vehículo",
-            "avión",
-            "Barco / avión",
-            "Viaxe"
+            "coche",
+            "tren",
+            "barco / avión",
+            "viaxe"
           ],
-          "prompt": "coche / auto"
+          "prompt": "coche"
         },
         {
-          "answer": "Taxi",
+          "answer": "taxi",
           "concept": "c:transporte-y-viajes.taxi",
           "options": [
-            "Viaxe",
-            "Turismo",
-            "Taxi",
-            "Viaxe / viaxe"
+            "taxi",
+            "metro",
+            "barco / buque",
+            "traxecto"
           ],
           "prompt": "taxi"
         },
@@ -161,10 +161,10 @@
           "answer": "autobús",
           "concept": "c:transporte-y-viajes.autobus",
           "options": [
-            "Coche / Vehículo",
-            "Taxi",
             "autobús",
-            "bicicleta"
+            "avión",
+            "bicicleta",
+            "turismo"
           ],
           "prompt": "autobús"
         },
@@ -172,23 +172,67 @@
           "answer": "tren",
           "concept": "c:transporte-y-viajes.tren",
           "options": [
-            "Barco / avión",
-            "autobús",
             "tren",
-            "bicicleta"
+            "barco / avión",
+            "viaxe",
+            "coche"
           ],
           "prompt": "tren"
         },
         {
-          "answer": "Subway",
+          "answer": "metro",
           "concept": "c:transporte-y-viajes.metro",
           "options": [
-            "Viaxe",
-            "Subway",
-            "Barco / avión",
-            "avión"
+            "metro",
+            "barco / buque",
+            "traxecto",
+            "taxi"
           ],
           "prompt": "metro"
+        },
+        {
+          "answer": "avión",
+          "concept": "c:transporte-y-viajes.avion",
+          "options": [
+            "avión",
+            "bicicleta",
+            "turismo",
+            "autobús"
+          ],
+          "prompt": "avión"
+        },
+        {
+          "answer": "barco / avión",
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "options": [
+            "barco / avión",
+            "viaxe",
+            "coche",
+            "tren"
+          ],
+          "prompt": "barco / avión"
+        },
+        {
+          "answer": "barco / buque",
+          "concept": "c:transporte-y-viajes.barco-bote",
+          "options": [
+            "barco / buque",
+            "traxecto",
+            "taxi",
+            "metro"
+          ],
+          "prompt": "barco / buque"
+        },
+        {
+          "answer": "bicicleta",
+          "concept": "c:transporte-y-viajes.bicicleta",
+          "options": [
+            "bicicleta",
+            "turismo",
+            "autobús",
+            "avión"
+          ],
+          "prompt": "bicicleta"
         }
       ],
       "title": {
@@ -199,8 +243,9 @@
     }
   ],
   "explanation": {
-    "en": "Means of transport and words useful to get around.",
-    "es": "Medios de transporte y palabras útiles para desplazarse."
+    "en": "Words for transport, journeys and everyday ways of getting around.",
+    "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+    "gl": "Palabras sobre medios de transporte, traxectos e viaxes cotiás."
   },
   "generator": "build_lessons",
   "id": "gl-u16-l1",
@@ -212,11 +257,15 @@
   "objectives": {
     "en": [
       "Name means of transport",
-      "Get around and travel"
+      "Talk about getting around and travelling"
     ],
     "es": [
       "Nombrar medios de transporte",
-      "Moverse y viajar"
+      "Hablar de desplazamientos y viajes"
+    ],
+    "gl": [
+      "Nomear medios de transporte",
+      "Falar de desprazamentos e viaxes"
     ]
   },
   "tables": [
@@ -230,27 +279,27 @@
         [
           "viaje",
           "travel",
-          "Viaxe"
+          "viaxe"
         ],
         [
-          "viaje / trayecto",
-          "travel / journey",
-          "Viaxe / viaxe"
+          "trayecto",
+          "journey",
+          "traxecto"
         ],
         [
           "turismo",
           "tourism",
-          "Turismo"
+          "turismo"
         ],
         [
-          "coche / auto",
-          "car / vehicle",
-          "Coche / Vehículo"
+          "coche",
+          "car",
+          "coche"
         ],
         [
           "taxi",
           "taxi",
-          "Taxi"
+          "taxi"
         ],
         [
           "autobús",
@@ -264,23 +313,23 @@
         ],
         [
           "metro",
-          "Subway",
-          "Subway"
+          "subway",
+          "metro"
         ],
         [
           "avión",
-          "aircraft",
+          "airplane",
           "avión"
         ],
         [
           "barco / avión",
           "boat / aircraft",
-          "Barco / avión"
+          "barco / avión"
         ],
         [
-          "barco / bote",
+          "barco / buque",
           "boat / ship",
-          "Barco / Nave"
+          "barco / buque"
         ],
         [
           "bicicleta",
@@ -294,7 +343,8 @@
   ],
   "title": {
     "en": "Transport and travel",
-    "es": "El transporte y los viajes"
+    "es": "El transporte y los viajes",
+    "gl": "O transporte e as viaxes"
   },
   "unit": 16
 }

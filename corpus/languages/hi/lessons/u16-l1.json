@@ -24,8 +24,8 @@
     },
     {
       "concept": "c:transporte-y-viajes.viaje-trayecto",
-      "en": "travel / journey",
-      "es": "viaje / trayecto",
+      "en": "journey",
+      "es": "trayecto",
       "hi": "सफ़र",
       "speaker": "B",
       "translit": "safar"
@@ -40,8 +40,8 @@
     },
     {
       "concept": "c:transporte-y-viajes.coche-auto",
-      "en": "car / vehicle",
-      "es": "coche / auto",
+      "en": "car",
+      "es": "coche",
       "hi": "कार",
       "speaker": "B",
       "translit": "kār"
@@ -72,7 +72,7 @@
     },
     {
       "concept": "c:transporte-y-viajes.metro",
-      "en": "Subway",
+      "en": "subway",
       "es": "metro",
       "hi": "मेट्रो",
       "speaker": "B",
@@ -80,7 +80,7 @@
     },
     {
       "concept": "c:transporte-y-viajes.avion",
-      "en": "aircraft",
+      "en": "airplane",
       "es": "avión",
       "hi": "हवाई जहाज़",
       "speaker": "A",
@@ -90,17 +90,17 @@
       "concept": "c:transporte-y-viajes.barco-avion",
       "en": "boat / aircraft",
       "es": "barco / avión",
-      "hi": "जहाज़",
+      "hi": "नाव / विमान",
       "speaker": "B",
-      "translit": "jahāz"
+      "translit": "nāv / vimān"
     },
     {
       "concept": "c:transporte-y-viajes.barco-bote",
       "en": "boat / ship",
-      "es": "barco / bote",
-      "hi": "नाव",
+      "es": "barco / buque",
+      "hi": "नाव / जहाज़",
       "speaker": "A",
-      "translit": "nāv"
+      "translit": "nāv / jahāz"
     },
     {
       "concept": "c:transporte-y-viajes.bicicleta",
@@ -116,147 +116,219 @@
       "items": [
         {
           "answer": "यात्रा",
-          "answerTranslit": "yātrā",
           "concept": "c:transporte-y-viajes.viaje",
-          "optionTranslit": {
-            "जहाज़": "jahāz",
-            "टैक्सी": "ṭaiksī",
-            "नाव": "nāv",
-            "यात्रा": "yātrā"
-          },
           "options": [
-            "टैक्सी",
-            "जहाज़",
-            "नाव",
-            "यात्रा"
+            "यात्रा",
+            "कार",
+            "ट्रेन",
+            "नाव / विमान"
           ],
-          "prompt": "viaje"
+          "prompt": "viaje",
+          "answerTranslit": "yātrā",
+          "optionTranslit": {
+            "यात्रा": "yātrā",
+            "कार": "kār",
+            "ट्रेन": "ṭren",
+            "नाव / विमान": "nāv / vimān"
+          }
         },
         {
           "answer": "सफ़र",
-          "answerTranslit": "safar",
           "concept": "c:transporte-y-viajes.viaje-trayecto",
-          "optionTranslit": {
-            "नाव": "nāv",
-            "पर्यटन": "paryaṭan",
-            "मेट्रो": "meṭro",
-            "सफ़र": "safar"
-          },
           "options": [
+            "सफ़र",
+            "टैक्सी",
             "मेट्रो",
-            "पर्यटन",
-            "नाव",
-            "सफ़र"
+            "नाव / जहाज़"
           ],
-          "prompt": "viaje / trayecto"
+          "prompt": "trayecto",
+          "answerTranslit": "safar",
+          "optionTranslit": {
+            "सफ़र": "safar",
+            "टैक्सी": "ṭaiksī",
+            "मेट्रो": "meṭro",
+            "नाव / जहाज़": "nāv / jahāz"
+          }
         },
         {
           "answer": "पर्यटन",
-          "answerTranslit": "paryaṭan",
           "concept": "c:transporte-y-viajes.turismo",
-          "optionTranslit": {
-            "जहाज़": "jahāz",
-            "पर्यटन": "paryaṭan",
-            "मेट्रो": "meṭro",
-            "सफ़र": "safar"
-          },
           "options": [
-            "सफ़र",
-            "जहाज़",
-            "मेट्रो",
-            "पर्यटन"
+            "पर्यटन",
+            "बस",
+            "हवाई जहाज़",
+            "साइकिल"
           ],
-          "prompt": "turismo"
+          "prompt": "turismo",
+          "answerTranslit": "paryaṭan",
+          "optionTranslit": {
+            "पर्यटन": "paryaṭan",
+            "बस": "bas",
+            "हवाई जहाज़": "havāī jahāz",
+            "साइकिल": "sāikil"
+          }
         },
         {
           "answer": "कार",
-          "answerTranslit": "kār",
           "concept": "c:transporte-y-viajes.coche-auto",
-          "optionTranslit": {
-            "कार": "kār",
-            "जहाज़": "jahāz",
-            "यात्रा": "yātrā",
-            "हवाई जहाज़": "havāī jahāz"
-          },
           "options": [
             "कार",
-            "हवाई जहाज़",
-            "जहाज़",
+            "ट्रेन",
+            "नाव / विमान",
             "यात्रा"
           ],
-          "prompt": "coche / auto"
+          "prompt": "coche",
+          "answerTranslit": "kār",
+          "optionTranslit": {
+            "कार": "kār",
+            "ट्रेन": "ṭren",
+            "नाव / विमान": "nāv / vimān",
+            "यात्रा": "yātrā"
+          }
         },
         {
           "answer": "टैक्सी",
-          "answerTranslit": "ṭaiksī",
           "concept": "c:transporte-y-viajes.taxi",
-          "optionTranslit": {
-            "टैक्सी": "ṭaiksī",
-            "पर्यटन": "paryaṭan",
-            "यात्रा": "yātrā",
-            "सफ़र": "safar"
-          },
           "options": [
-            "यात्रा",
-            "पर्यटन",
             "टैक्सी",
+            "मेट्रो",
+            "नाव / जहाज़",
             "सफ़र"
           ],
-          "prompt": "taxi"
+          "prompt": "taxi",
+          "answerTranslit": "ṭaiksī",
+          "optionTranslit": {
+            "टैक्सी": "ṭaiksī",
+            "मेट्रो": "meṭro",
+            "नाव / जहाज़": "nāv / jahāz",
+            "सफ़र": "safar"
+          }
         },
         {
           "answer": "बस",
-          "answerTranslit": "bas",
           "concept": "c:transporte-y-viajes.autobus",
-          "optionTranslit": {
-            "कार": "kār",
-            "टैक्सी": "ṭaiksī",
-            "बस": "bas",
-            "साइकिल": "sāikil"
-          },
           "options": [
-            "कार",
-            "टैक्सी",
             "बस",
-            "साइकिल"
+            "हवाई जहाज़",
+            "साइकिल",
+            "पर्यटन"
           ],
-          "prompt": "autobús"
+          "prompt": "autobús",
+          "answerTranslit": "bas",
+          "optionTranslit": {
+            "बस": "bas",
+            "हवाई जहाज़": "havāī jahāz",
+            "साइकिल": "sāikil",
+            "पर्यटन": "paryaṭan"
+          }
         },
         {
           "answer": "ट्रेन",
-          "answerTranslit": "ṭren",
           "concept": "c:transporte-y-viajes.tren",
-          "optionTranslit": {
-            "जहाज़": "jahāz",
-            "ट्रेन": "ṭren",
-            "बस": "bas",
-            "साइकिल": "sāikil"
-          },
           "options": [
-            "जहाज़",
-            "बस",
             "ट्रेन",
-            "साइकिल"
+            "नाव / विमान",
+            "यात्रा",
+            "कार"
           ],
-          "prompt": "tren"
+          "prompt": "tren",
+          "answerTranslit": "ṭren",
+          "optionTranslit": {
+            "ट्रेन": "ṭren",
+            "नाव / विमान": "nāv / vimān",
+            "यात्रा": "yātrā",
+            "कार": "kār"
+          }
         },
         {
           "answer": "मेट्रो",
-          "answerTranslit": "meṭro",
           "concept": "c:transporte-y-viajes.metro",
-          "optionTranslit": {
-            "जहाज़": "jahāz",
-            "मेट्रो": "meṭro",
-            "यात्रा": "yātrā",
-            "हवाई जहाज़": "havāī jahāz"
-          },
           "options": [
-            "यात्रा",
             "मेट्रो",
-            "जहाज़",
+            "नाव / जहाज़",
+            "सफ़र",
+            "टैक्सी"
+          ],
+          "prompt": "metro",
+          "answerTranslit": "meṭro",
+          "optionTranslit": {
+            "मेट्रो": "meṭro",
+            "नाव / जहाज़": "nāv / jahāz",
+            "सफ़र": "safar",
+            "टैक्सी": "ṭaiksī"
+          }
+        },
+        {
+          "answer": "हवाई जहाज़",
+          "concept": "c:transporte-y-viajes.avion",
+          "options": [
+            "हवाई जहाज़",
+            "साइकिल",
+            "पर्यटन",
+            "बस"
+          ],
+          "prompt": "avión",
+          "answerTranslit": "havāī jahāz",
+          "optionTranslit": {
+            "हवाई जहाज़": "havāī jahāz",
+            "साइकिल": "sāikil",
+            "पर्यटन": "paryaṭan",
+            "बस": "bas"
+          }
+        },
+        {
+          "answer": "नाव / विमान",
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "options": [
+            "नाव / विमान",
+            "यात्रा",
+            "कार",
+            "ट्रेन"
+          ],
+          "prompt": "barco / avión",
+          "answerTranslit": "nāv / vimān",
+          "optionTranslit": {
+            "नाव / विमान": "nāv / vimān",
+            "यात्रा": "yātrā",
+            "कार": "kār",
+            "ट्रेन": "ṭren"
+          }
+        },
+        {
+          "answer": "नाव / जहाज़",
+          "concept": "c:transporte-y-viajes.barco-bote",
+          "options": [
+            "नाव / जहाज़",
+            "सफ़र",
+            "टैक्सी",
+            "मेट्रो"
+          ],
+          "prompt": "barco / buque",
+          "answerTranslit": "nāv / jahāz",
+          "optionTranslit": {
+            "नाव / जहाज़": "nāv / jahāz",
+            "सफ़र": "safar",
+            "टैक्सी": "ṭaiksī",
+            "मेट्रो": "meṭro"
+          }
+        },
+        {
+          "answer": "साइकिल",
+          "concept": "c:transporte-y-viajes.bicicleta",
+          "options": [
+            "साइकिल",
+            "पर्यटन",
+            "बस",
             "हवाई जहाज़"
           ],
-          "prompt": "metro"
+          "prompt": "bicicleta",
+          "answerTranslit": "sāikil",
+          "optionTranslit": {
+            "साइकिल": "sāikil",
+            "पर्यटन": "paryaṭan",
+            "बस": "bas",
+            "हवाई जहाज़": "havāī jahāz"
+          }
         }
       ],
       "title": {
@@ -267,8 +339,9 @@
     }
   ],
   "explanation": {
-    "en": "Means of transport and words useful to get around.",
-    "es": "Medios de transporte y palabras útiles para desplazarse."
+    "en": "Words for transport, journeys and everyday ways of getting around.",
+    "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+    "hi": "यातायात के साधनों, सफ़र और रोज़मर्रा के आवागमन से जुड़े शब्द।"
   },
   "generator": "build_lessons",
   "id": "hi-u16-l1",
@@ -280,11 +353,15 @@
   "objectives": {
     "en": [
       "Name means of transport",
-      "Get around and travel"
+      "Talk about getting around and travelling"
     ],
     "es": [
       "Nombrar medios de transporte",
-      "Moverse y viajar"
+      "Hablar de desplazamientos y viajes"
+    ],
+    "hi": [
+      "यातायात के साधनों के नाम बताना",
+      "आने-जाने और यात्रा के बारे में बात करना"
     ]
   },
   "tables": [
@@ -301,8 +378,8 @@
           "यात्रा"
         ],
         [
-          "viaje / trayecto",
-          "travel / journey",
+          "trayecto",
+          "journey",
           "सफ़र"
         ],
         [
@@ -311,8 +388,8 @@
           "पर्यटन"
         ],
         [
-          "coche / auto",
-          "car / vehicle",
+          "coche",
+          "car",
           "कार"
         ],
         [
@@ -332,23 +409,23 @@
         ],
         [
           "metro",
-          "Subway",
+          "subway",
           "मेट्रो"
         ],
         [
           "avión",
-          "aircraft",
+          "airplane",
           "हवाई जहाज़"
         ],
         [
           "barco / avión",
           "boat / aircraft",
-          "जहाज़"
+          "नाव / विमान"
         ],
         [
-          "barco / bote",
+          "barco / buque",
           "boat / ship",
-          "नाव"
+          "नाव / जहाज़"
         ],
         [
           "bicicleta",
@@ -362,7 +439,8 @@
   ],
   "title": {
     "en": "Transport and travel",
-    "es": "El transporte y los viajes"
+    "es": "El transporte y los viajes",
+    "hi": "यातायात और यात्रा"
   },
   "unit": 16
 }

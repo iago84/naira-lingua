@@ -19,39 +19,39 @@
       "en": "travel",
       "es": "viaje",
       "speaker": "A",
-      "translit": "lǚ fèi",
-      "zh": "旅费"
+      "translit": "lǚxíng",
+      "zh": "旅行"
     },
     {
       "concept": "c:transporte-y-viajes.viaje-trayecto",
-      "en": "travel / journey",
-      "es": "viaje / trayecto",
+      "en": "journey",
+      "es": "trayecto",
       "speaker": "B",
-      "translit": "lǚ fèi / lǚ fèi",
-      "zh": "旅费/旅费"
+      "translit": "lùchéng",
+      "zh": "路程"
     },
     {
       "concept": "c:transporte-y-viajes.turismo",
       "en": "tourism",
       "es": "turismo",
       "speaker": "A",
-      "translit": "lǚ yóu yè",
-      "zh": "旅游业"
+      "translit": "lǚyóu",
+      "zh": "旅游"
     },
     {
       "concept": "c:transporte-y-viajes.coche-auto",
-      "en": "car / vehicle",
-      "es": "coche / auto",
+      "en": "car",
+      "es": "coche",
       "speaker": "B",
-      "translit": "qì chē / chē liàng",
-      "zh": "汽车/车辆"
+      "translit": "qìchē",
+      "zh": "汽车"
     },
     {
       "concept": "c:transporte-y-viajes.taxi",
       "en": "taxi",
       "es": "taxi",
       "speaker": "A",
-      "translit": "chū zū chē",
+      "translit": "chūzūchē",
       "zh": "出租车"
     },
     {
@@ -59,7 +59,7 @@
       "en": "bus",
       "es": "autobús",
       "speaker": "B",
-      "translit": "gōng gòng qì chē",
+      "translit": "gōnggòngqìchē",
       "zh": "公共汽车"
     },
     {
@@ -67,23 +67,23 @@
       "en": "train",
       "es": "tren",
       "speaker": "A",
-      "translit": "huǒ chē",
+      "translit": "huǒchē",
       "zh": "火车"
     },
     {
       "concept": "c:transporte-y-viajes.metro",
-      "en": "Subway",
+      "en": "subway",
       "es": "metro",
       "speaker": "B",
-      "translit": "dì tiě",
+      "translit": "dìtiě",
       "zh": "地铁"
     },
     {
       "concept": "c:transporte-y-viajes.avion",
-      "en": "aircraft",
+      "en": "airplane",
       "es": "avión",
       "speaker": "A",
-      "translit": "fēi jī",
+      "translit": "fēijī",
       "zh": "飞机"
     },
     {
@@ -91,23 +91,23 @@
       "en": "boat / aircraft",
       "es": "barco / avión",
       "speaker": "B",
-      "translit": "fēi jī / chuán zhī",
-      "zh": "飞机/船只"
+      "translit": "chuán / fēijī",
+      "zh": "船 / 飞机"
     },
     {
       "concept": "c:transporte-y-viajes.barco-bote",
       "en": "boat / ship",
-      "es": "barco / bote",
+      "es": "barco / buque",
       "speaker": "A",
-      "translit": "chuán / jiàn",
-      "zh": "船/舰"
+      "translit": "chuán / lúnchuán",
+      "zh": "船 / 轮船"
     },
     {
       "concept": "c:transporte-y-viajes.bicicleta",
       "en": "bicycle",
       "es": "bicicleta",
       "speaker": "B",
-      "translit": "zì xíng chē",
+      "translit": "zìxíngchē",
       "zh": "自行车"
     }
   ],
@@ -115,148 +115,220 @@
     {
       "items": [
         {
-          "answer": "旅费",
-          "answerTranslit": "lǚ fèi",
+          "answer": "旅行",
+          "answerTranslit": "lǚxíng",
           "concept": "c:transporte-y-viajes.viaje",
-          "optionTranslit": {
-            "出租车": "chū zū chē",
-            "旅费": "lǚ fèi",
-            "船/舰": "chuán / jiàn",
-            "飞机/船只": "fēi jī / chuán zhī"
-          },
           "options": [
-            "出租车",
-            "飞机/船只",
-            "船/舰",
-            "旅费"
+            "旅行",
+            "汽车",
+            "火车",
+            "船 / 飞机"
           ],
+          "optionTranslit": {
+            "旅行": "lǚxíng",
+            "汽车": "qìchē",
+            "火车": "huǒchē",
+            "船 / 飞机": "chuán / fēijī"
+          },
           "prompt": "viaje"
         },
         {
-          "answer": "旅费/旅费",
-          "answerTranslit": "lǚ fèi / lǚ fèi",
+          "answer": "路程",
+          "answerTranslit": "lùchéng",
           "concept": "c:transporte-y-viajes.viaje-trayecto",
-          "optionTranslit": {
-            "地铁": "dì tiě",
-            "旅游业": "lǚ yóu yè",
-            "旅费/旅费": "lǚ fèi / lǚ fèi",
-            "船/舰": "chuán / jiàn"
-          },
           "options": [
+            "路程",
+            "出租车",
             "地铁",
-            "旅游业",
-            "船/舰",
-            "旅费/旅费"
+            "船 / 轮船"
           ],
-          "prompt": "viaje / trayecto"
+          "optionTranslit": {
+            "路程": "lùchéng",
+            "出租车": "chūzūchē",
+            "地铁": "dìtiě",
+            "船 / 轮船": "chuán / lúnchuán"
+          },
+          "prompt": "trayecto"
         },
         {
-          "answer": "旅游业",
-          "answerTranslit": "lǚ yóu yè",
+          "answer": "旅游",
+          "answerTranslit": "lǚyóu",
           "concept": "c:transporte-y-viajes.turismo",
-          "optionTranslit": {
-            "地铁": "dì tiě",
-            "旅游业": "lǚ yóu yè",
-            "旅费/旅费": "lǚ fèi / lǚ fèi",
-            "飞机/船只": "fēi jī / chuán zhī"
-          },
           "options": [
-            "旅费/旅费",
-            "飞机/船只",
-            "地铁",
-            "旅游业"
+            "旅游",
+            "公共汽车",
+            "飞机",
+            "自行车"
           ],
+          "optionTranslit": {
+            "旅游": "lǚyóu",
+            "公共汽车": "gōnggòngqìchē",
+            "飞机": "fēijī",
+            "自行车": "zìxíngchē"
+          },
           "prompt": "turismo"
         },
         {
-          "answer": "汽车/车辆",
-          "answerTranslit": "qì chē / chē liàng",
+          "answer": "汽车",
+          "answerTranslit": "qìchē",
           "concept": "c:transporte-y-viajes.coche-auto",
-          "optionTranslit": {
-            "旅费": "lǚ fèi",
-            "汽车/车辆": "qì chē / chē liàng",
-            "飞机": "fēi jī",
-            "飞机/船只": "fēi jī / chuán zhī"
-          },
           "options": [
-            "汽车/车辆",
-            "飞机",
-            "飞机/船只",
-            "旅费"
+            "汽车",
+            "火车",
+            "船 / 飞机",
+            "旅行"
           ],
-          "prompt": "coche / auto"
+          "optionTranslit": {
+            "汽车": "qìchē",
+            "火车": "huǒchē",
+            "船 / 飞机": "chuán / fēijī",
+            "旅行": "lǚxíng"
+          },
+          "prompt": "coche"
         },
         {
           "answer": "出租车",
-          "answerTranslit": "chū zū chē",
+          "answerTranslit": "chūzūchē",
           "concept": "c:transporte-y-viajes.taxi",
-          "optionTranslit": {
-            "出租车": "chū zū chē",
-            "旅游业": "lǚ yóu yè",
-            "旅费": "lǚ fèi",
-            "旅费/旅费": "lǚ fèi / lǚ fèi"
-          },
           "options": [
-            "旅费",
-            "旅游业",
             "出租车",
-            "旅费/旅费"
+            "地铁",
+            "船 / 轮船",
+            "路程"
           ],
+          "optionTranslit": {
+            "出租车": "chūzūchē",
+            "地铁": "dìtiě",
+            "船 / 轮船": "chuán / lúnchuán",
+            "路程": "lùchéng"
+          },
           "prompt": "taxi"
         },
         {
           "answer": "公共汽车",
-          "answerTranslit": "gōng gòng qì chē",
+          "answerTranslit": "gōnggòngqìchē",
           "concept": "c:transporte-y-viajes.autobus",
-          "optionTranslit": {
-            "公共汽车": "gōng gòng qì chē",
-            "出租车": "chū zū chē",
-            "汽车/车辆": "qì chē / chē liàng",
-            "自行车": "zì xíng chē"
-          },
           "options": [
-            "汽车/车辆",
-            "出租车",
             "公共汽车",
-            "自行车"
+            "飞机",
+            "自行车",
+            "旅游"
           ],
+          "optionTranslit": {
+            "公共汽车": "gōnggòngqìchē",
+            "飞机": "fēijī",
+            "自行车": "zìxíngchē",
+            "旅游": "lǚyóu"
+          },
           "prompt": "autobús"
         },
         {
           "answer": "火车",
-          "answerTranslit": "huǒ chē",
+          "answerTranslit": "huǒchē",
           "concept": "c:transporte-y-viajes.tren",
-          "optionTranslit": {
-            "公共汽车": "gōng gòng qì chē",
-            "火车": "huǒ chē",
-            "自行车": "zì xíng chē",
-            "飞机/船只": "fēi jī / chuán zhī"
-          },
           "options": [
-            "飞机/船只",
-            "公共汽车",
             "火车",
-            "自行车"
+            "船 / 飞机",
+            "旅行",
+            "汽车"
           ],
+          "optionTranslit": {
+            "火车": "huǒchē",
+            "船 / 飞机": "chuán / fēijī",
+            "旅行": "lǚxíng",
+            "汽车": "qìchē"
+          },
           "prompt": "tren"
         },
         {
           "answer": "地铁",
-          "answerTranslit": "dì tiě",
+          "answerTranslit": "dìtiě",
           "concept": "c:transporte-y-viajes.metro",
-          "optionTranslit": {
-            "地铁": "dì tiě",
-            "旅费": "lǚ fèi",
-            "飞机": "fēi jī",
-            "飞机/船只": "fēi jī / chuán zhī"
-          },
           "options": [
-            "旅费",
             "地铁",
-            "飞机/船只",
+            "船 / 轮船",
+            "路程",
+            "出租车"
+          ],
+          "optionTranslit": {
+            "地铁": "dìtiě",
+            "船 / 轮船": "chuán / lúnchuán",
+            "路程": "lùchéng",
+            "出租车": "chūzūchē"
+          },
+          "prompt": "metro"
+        },
+        {
+          "answer": "飞机",
+          "answerTranslit": "fēijī",
+          "concept": "c:transporte-y-viajes.avion",
+          "options": [
+            "飞机",
+            "自行车",
+            "旅游",
+            "公共汽车"
+          ],
+          "optionTranslit": {
+            "飞机": "fēijī",
+            "自行车": "zìxíngchē",
+            "旅游": "lǚyóu",
+            "公共汽车": "gōnggòngqìchē"
+          },
+          "prompt": "avión"
+        },
+        {
+          "answer": "船 / 飞机",
+          "answerTranslit": "chuán / fēijī",
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "options": [
+            "船 / 飞机",
+            "旅行",
+            "汽车",
+            "火车"
+          ],
+          "optionTranslit": {
+            "船 / 飞机": "chuán / fēijī",
+            "旅行": "lǚxíng",
+            "汽车": "qìchē",
+            "火车": "huǒchē"
+          },
+          "prompt": "barco / avión"
+        },
+        {
+          "answer": "船 / 轮船",
+          "answerTranslit": "chuán / lúnchuán",
+          "concept": "c:transporte-y-viajes.barco-bote",
+          "options": [
+            "船 / 轮船",
+            "路程",
+            "出租车",
+            "地铁"
+          ],
+          "optionTranslit": {
+            "船 / 轮船": "chuán / lúnchuán",
+            "路程": "lùchéng",
+            "出租车": "chūzūchē",
+            "地铁": "dìtiě"
+          },
+          "prompt": "barco / buque"
+        },
+        {
+          "answer": "自行车",
+          "answerTranslit": "zìxíngchē",
+          "concept": "c:transporte-y-viajes.bicicleta",
+          "options": [
+            "自行车",
+            "旅游",
+            "公共汽车",
             "飞机"
           ],
-          "prompt": "metro"
+          "optionTranslit": {
+            "自行车": "zìxíngchē",
+            "旅游": "lǚyóu",
+            "公共汽车": "gōnggòngqìchē",
+            "飞机": "fēijī"
+          },
+          "prompt": "bicicleta"
         }
       ],
       "title": {
@@ -267,8 +339,9 @@
     }
   ],
   "explanation": {
-    "en": "Means of transport and words useful to get around.",
-    "es": "Medios de transporte y palabras útiles para desplazarse."
+    "en": "Words for transport, journeys and everyday ways of getting around.",
+    "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+    "zh": "学习交通工具、行程和日常出行相关词汇。"
   },
   "generator": "build_lessons",
   "id": "zh-u16-l1",
@@ -280,11 +353,15 @@
   "objectives": {
     "en": [
       "Name means of transport",
-      "Get around and travel"
+      "Talk about getting around and travelling"
     ],
     "es": [
       "Nombrar medios de transporte",
-      "Moverse y viajar"
+      "Hablar de desplazamientos y viajes"
+    ],
+    "zh": [
+      "说出交通工具的名称",
+      "谈论出行和旅行"
     ]
   },
   "tables": [
@@ -298,22 +375,22 @@
         [
           "viaje",
           "travel",
-          "旅费"
+          "旅行"
         ],
         [
-          "viaje / trayecto",
-          "travel / journey",
-          "旅费/旅费"
+          "trayecto",
+          "journey",
+          "路程"
         ],
         [
           "turismo",
           "tourism",
-          "旅游业"
+          "旅游"
         ],
         [
-          "coche / auto",
-          "car / vehicle",
-          "汽车/车辆"
+          "coche",
+          "car",
+          "汽车"
         ],
         [
           "taxi",
@@ -332,23 +409,23 @@
         ],
         [
           "metro",
-          "Subway",
+          "subway",
           "地铁"
         ],
         [
           "avión",
-          "aircraft",
+          "airplane",
           "飞机"
         ],
         [
           "barco / avión",
           "boat / aircraft",
-          "飞机/船只"
+          "船 / 飞机"
         ],
         [
-          "barco / bote",
+          "barco / buque",
           "boat / ship",
-          "船/舰"
+          "船 / 轮船"
         ],
         [
           "bicicleta",
@@ -362,7 +439,8 @@
   ],
   "title": {
     "en": "Transport and travel",
-    "es": "El transporte y los viajes"
+    "es": "El transporte y los viajes",
+    "zh": "交通与旅行"
   },
   "unit": 16
 }

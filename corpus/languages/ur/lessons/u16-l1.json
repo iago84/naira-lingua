@@ -19,32 +19,32 @@
       "en": "travel",
       "es": "viaje",
       "speaker": "A",
-      "translit": "yātrā",
-      "ur": "یاترا"
+      "translit": "safar",
+      "ur": "سفر"
     },
     {
       "concept": "c:transporte-y-viajes.viaje-trayecto",
-      "en": "travel / journey",
-      "es": "viaje / trayecto",
+      "en": "journey",
+      "es": "trayecto",
       "speaker": "B",
-      "translit": "safar",
-      "ur": "سپھر"
+      "translit": "safar / rāsta",
+      "ur": "سفر / راستہ"
     },
     {
       "concept": "c:transporte-y-viajes.turismo",
       "en": "tourism",
       "es": "turismo",
       "speaker": "A",
-      "translit": "paryaṭan",
-      "ur": "پریٹن"
+      "translit": "siyāhat",
+      "ur": "سیاحت"
     },
     {
       "concept": "c:transporte-y-viajes.coche-auto",
-      "en": "car / vehicle",
-      "es": "coche / auto",
+      "en": "car",
+      "es": "coche",
       "speaker": "B",
-      "translit": "kār",
-      "ur": "کار"
+      "translit": "gāṛī",
+      "ur": "گاڑی"
     },
     {
       "concept": "c:transporte-y-viajes.taxi",
@@ -52,7 +52,7 @@
       "es": "taxi",
       "speaker": "A",
       "translit": "ṭaiksī",
-      "ur": "ٹےکسی"
+      "ur": "ٹیکسی"
     },
     {
       "concept": "c:transporte-y-viajes.autobus",
@@ -67,23 +67,23 @@
       "en": "train",
       "es": "tren",
       "speaker": "A",
-      "translit": "train / rail gaadi",
-      "ur": "ٹرین / ریل گاڑی"
+      "translit": "ṭren",
+      "ur": "ٹرین"
     },
     {
       "concept": "c:transporte-y-viajes.metro",
-      "en": "Subway",
+      "en": "subway",
       "es": "metro",
       "speaker": "B",
       "translit": "meṭro",
-      "ur": "مےٹرو"
+      "ur": "میٹرو"
     },
     {
       "concept": "c:transporte-y-viajes.avion",
-      "en": "aircraft",
+      "en": "airplane",
       "es": "avión",
       "speaker": "A",
-      "translit": "hawai jahaaz",
+      "translit": "havāī jahāz",
       "ur": "ہوائی جہاز"
     },
     {
@@ -91,16 +91,16 @@
       "en": "boat / aircraft",
       "es": "barco / avión",
       "speaker": "B",
-      "translit": "hawai jahaaz",
-      "ur": "ہوائی جہاز"
+      "translit": "kashtī / havāī jahāz",
+      "ur": "کشتی / ہوائی جہاز"
     },
     {
       "concept": "c:transporte-y-viajes.barco-bote",
       "en": "boat / ship",
-      "es": "barco / bote",
+      "es": "barco / buque",
       "speaker": "A",
-      "translit": "nāv",
-      "ur": "ناو"
+      "translit": "kashtī / jahāz",
+      "ur": "کشتی / جہاز"
     },
     {
       "concept": "c:transporte-y-viajes.bicicleta",
@@ -108,155 +108,227 @@
       "es": "bicicleta",
       "speaker": "B",
       "translit": "sāikil",
-      "ur": "سااِکِل"
+      "ur": "سائیکل"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "یاترا",
-          "answerTranslit": "yātrā",
+          "answer": "سفر",
+          "answerTranslit": "safar",
           "concept": "c:transporte-y-viajes.viaje",
-          "optionTranslit": {
-            "سااِکِل": "sāikil",
-            "ناو": "nāv",
-            "ٹےکسی": "ṭaiksī",
-            "یاترا": "yātrā"
-          },
           "options": [
-            "ٹےکسی",
-            "ناو",
-            "سااِکِل",
-            "یاترا"
+            "سفر",
+            "گاڑی",
+            "ٹرین",
+            "کشتی / ہوائی جہاز"
           ],
+          "optionTranslit": {
+            "سفر": "safar",
+            "گاڑی": "gāṛī",
+            "ٹرین": "ṭren",
+            "کشتی / ہوائی جہاز": "kashtī / havāī jahāz"
+          },
           "prompt": "viaje"
         },
         {
-          "answer": "سپھر",
-          "answerTranslit": "safar",
+          "answer": "سفر / راستہ",
+          "answerTranslit": "safar / rāsta",
           "concept": "c:transporte-y-viajes.viaje-trayecto",
-          "optionTranslit": {
-            "سپھر": "safar",
-            "مےٹرو": "meṭro",
-            "ناو": "nāv",
-            "پریٹن": "paryaṭan"
-          },
           "options": [
-            "مےٹرو",
-            "پریٹن",
-            "ناو",
-            "سپھر"
+            "سفر / راستہ",
+            "ٹیکسی",
+            "میٹرو",
+            "کشتی / جہاز"
           ],
-          "prompt": "viaje / trayecto"
+          "optionTranslit": {
+            "سفر / راستہ": "safar / rāsta",
+            "ٹیکسی": "ṭaiksī",
+            "میٹرو": "meṭro",
+            "کشتی / جہاز": "kashtī / jahāz"
+          },
+          "prompt": "trayecto"
         },
         {
-          "answer": "پریٹن",
-          "answerTranslit": "paryaṭan",
+          "answer": "سیاحت",
+          "answerTranslit": "siyāhat",
           "concept": "c:transporte-y-viajes.turismo",
-          "optionTranslit": {
-            "سپھر": "safar",
-            "مےٹرو": "meṭro",
-            "ٹرین / ریل گاڑی": "train / rail gaadi",
-            "پریٹن": "paryaṭan"
-          },
           "options": [
-            "سپھر",
-            "پریٹن",
-            "ٹرین / ریل گاڑی",
-            "مےٹرو"
+            "سیاحت",
+            "بس",
+            "ہوائی جہاز",
+            "سائیکل"
           ],
+          "optionTranslit": {
+            "سیاحت": "siyāhat",
+            "بس": "bas",
+            "ہوائی جہاز": "havāī jahāz",
+            "سائیکل": "sāikil"
+          },
           "prompt": "turismo"
         },
         {
-          "answer": "کار",
-          "answerTranslit": "kār",
+          "answer": "گاڑی",
+          "answerTranslit": "gāṛī",
           "concept": "c:transporte-y-viajes.coche-auto",
-          "optionTranslit": {
-            "ناو": "nāv",
-            "کار": "kār",
-            "ہوائی جہاز": "hawai jahaaz",
-            "یاترا": "yātrā"
-          },
           "options": [
-            "کار",
-            "ہوائی جہاز",
-            "ناو",
-            "یاترا"
+            "گاڑی",
+            "ٹرین",
+            "کشتی / ہوائی جہاز",
+            "سفر"
           ],
-          "prompt": "coche / auto"
+          "optionTranslit": {
+            "گاڑی": "gāṛī",
+            "ٹرین": "ṭren",
+            "کشتی / ہوائی جہاز": "kashtī / havāī jahāz",
+            "سفر": "safar"
+          },
+          "prompt": "coche"
         },
         {
-          "answer": "ٹےکسی",
+          "answer": "ٹیکسی",
           "answerTranslit": "ṭaiksī",
           "concept": "c:transporte-y-viajes.taxi",
-          "optionTranslit": {
-            "سپھر": "safar",
-            "ٹےکسی": "ṭaiksī",
-            "پریٹن": "paryaṭan",
-            "یاترا": "yātrā"
-          },
           "options": [
-            "یاترا",
-            "پریٹن",
-            "ٹےکسی",
-            "سپھر"
+            "ٹیکسی",
+            "میٹرو",
+            "کشتی / جہاز",
+            "سفر / راستہ"
           ],
+          "optionTranslit": {
+            "ٹیکسی": "ṭaiksī",
+            "میٹرو": "meṭro",
+            "کشتی / جہاز": "kashtī / jahāz",
+            "سفر / راستہ": "safar / rāsta"
+          },
           "prompt": "taxi"
         },
         {
           "answer": "بس",
           "answerTranslit": "bas",
           "concept": "c:transporte-y-viajes.autobus",
+          "options": [
+            "بس",
+            "ہوائی جہاز",
+            "سائیکل",
+            "سیاحت"
+          ],
           "optionTranslit": {
             "بس": "bas",
-            "ناو": "nāv",
-            "ٹےکسی": "ṭaiksī",
-            "کار": "kār"
+            "ہوائی جہاز": "havāī jahāz",
+            "سائیکل": "sāikil",
+            "سیاحت": "siyāhat"
           },
-          "options": [
-            "کار",
-            "ٹےکسی",
-            "بس",
-            "ناو"
-          ],
           "prompt": "autobús"
         },
         {
-          "answer": "ٹرین / ریل گاڑی",
-          "answerTranslit": "train / rail gaadi",
+          "answer": "ٹرین",
+          "answerTranslit": "ṭren",
           "concept": "c:transporte-y-viajes.tren",
-          "optionTranslit": {
-            "بس": "bas",
-            "ناو": "nāv",
-            "ٹرین / ریل گاڑی": "train / rail gaadi",
-            "ہوائی جہاز": "hawai jahaaz"
-          },
           "options": [
-            "ٹرین / ریل گاڑی",
-            "ہوائی جہاز",
-            "بس",
-            "ناو"
+            "ٹرین",
+            "کشتی / ہوائی جہاز",
+            "سفر",
+            "گاڑی"
           ],
+          "optionTranslit": {
+            "ٹرین": "ṭren",
+            "کشتی / ہوائی جہاز": "kashtī / havāī jahāz",
+            "سفر": "safar",
+            "گاڑی": "gāṛī"
+          },
           "prompt": "tren"
         },
         {
-          "answer": "مےٹرو",
+          "answer": "میٹرو",
           "answerTranslit": "meṭro",
           "concept": "c:transporte-y-viajes.metro",
-          "optionTranslit": {
-            "مےٹرو": "meṭro",
-            "ناو": "nāv",
-            "ہوائی جہاز": "hawai jahaaz",
-            "یاترا": "yātrā"
-          },
           "options": [
-            "یاترا",
-            "مےٹرو",
-            "ناو",
+            "میٹرو",
+            "کشتی / جہاز",
+            "سفر / راستہ",
+            "ٹیکسی"
+          ],
+          "optionTranslit": {
+            "میٹرو": "meṭro",
+            "کشتی / جہاز": "kashtī / jahāz",
+            "سفر / راستہ": "safar / rāsta",
+            "ٹیکسی": "ṭaiksī"
+          },
+          "prompt": "metro"
+        },
+        {
+          "answer": "ہوائی جہاز",
+          "answerTranslit": "havāī jahāz",
+          "concept": "c:transporte-y-viajes.avion",
+          "options": [
+            "ہوائی جہاز",
+            "سائیکل",
+            "سیاحت",
+            "بس"
+          ],
+          "optionTranslit": {
+            "ہوائی جہاز": "havāī jahāz",
+            "سائیکل": "sāikil",
+            "سیاحت": "siyāhat",
+            "بس": "bas"
+          },
+          "prompt": "avión"
+        },
+        {
+          "answer": "کشتی / ہوائی جہاز",
+          "answerTranslit": "kashtī / havāī jahāz",
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "options": [
+            "کشتی / ہوائی جہاز",
+            "سفر",
+            "گاڑی",
+            "ٹرین"
+          ],
+          "optionTranslit": {
+            "کشتی / ہوائی جہاز": "kashtī / havāī jahāz",
+            "سفر": "safar",
+            "گاڑی": "gāṛī",
+            "ٹرین": "ṭren"
+          },
+          "prompt": "barco / avión"
+        },
+        {
+          "answer": "کشتی / جہاز",
+          "answerTranslit": "kashtī / jahāz",
+          "concept": "c:transporte-y-viajes.barco-bote",
+          "options": [
+            "کشتی / جہاز",
+            "سفر / راستہ",
+            "ٹیکسی",
+            "میٹرو"
+          ],
+          "optionTranslit": {
+            "کشتی / جہاز": "kashtī / jahāz",
+            "سفر / راستہ": "safar / rāsta",
+            "ٹیکسی": "ṭaiksī",
+            "میٹرو": "meṭro"
+          },
+          "prompt": "barco / buque"
+        },
+        {
+          "answer": "سائیکل",
+          "answerTranslit": "sāikil",
+          "concept": "c:transporte-y-viajes.bicicleta",
+          "options": [
+            "سائیکل",
+            "سیاحت",
+            "بس",
             "ہوائی جہاز"
           ],
-          "prompt": "metro"
+          "optionTranslit": {
+            "سائیکل": "sāikil",
+            "سیاحت": "siyāhat",
+            "بس": "bas",
+            "ہوائی جہاز": "havāī jahāz"
+          },
+          "prompt": "bicicleta"
         }
       ],
       "title": {
@@ -267,8 +339,9 @@
     }
   ],
   "explanation": {
-    "en": "Means of transport and words useful to get around.",
-    "es": "Medios de transporte y palabras útiles para desplazarse."
+    "en": "Words for transport, journeys and everyday ways of getting around.",
+    "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+    "ur": "ذرائع آمدورفت، راستوں اور روزمرہ کے سفر سے متعلق الفاظ۔"
   },
   "generator": "build_lessons",
   "id": "ur-u16-l1",
@@ -280,11 +353,15 @@
   "objectives": {
     "en": [
       "Name means of transport",
-      "Get around and travel"
+      "Talk about getting around and travelling"
     ],
     "es": [
       "Nombrar medios de transporte",
-      "Moverse y viajar"
+      "Hablar de desplazamientos y viajes"
+    ],
+    "ur": [
+      "ذرائع آمدورفت کے نام بتانا",
+      "آنے جانے اور سفر کے بارے میں بات کرنا"
     ]
   },
   "tables": [
@@ -298,27 +375,27 @@
         [
           "viaje",
           "travel",
-          "یاترا"
+          "سفر"
         ],
         [
-          "viaje / trayecto",
-          "travel / journey",
-          "سپھر"
+          "trayecto",
+          "journey",
+          "سفر / راستہ"
         ],
         [
           "turismo",
           "tourism",
-          "پریٹن"
+          "سیاحت"
         ],
         [
-          "coche / auto",
-          "car / vehicle",
-          "کار"
+          "coche",
+          "car",
+          "گاڑی"
         ],
         [
           "taxi",
           "taxi",
-          "ٹےکسی"
+          "ٹیکسی"
         ],
         [
           "autobús",
@@ -328,32 +405,32 @@
         [
           "tren",
           "train",
-          "ٹرین / ریل گاڑی"
+          "ٹرین"
         ],
         [
           "metro",
-          "Subway",
-          "مےٹرو"
+          "subway",
+          "میٹرو"
         ],
         [
           "avión",
-          "aircraft",
+          "airplane",
           "ہوائی جہاز"
         ],
         [
           "barco / avión",
           "boat / aircraft",
-          "ہوائی جہاز"
+          "کشتی / ہوائی جہاز"
         ],
         [
-          "barco / bote",
+          "barco / buque",
           "boat / ship",
-          "ناو"
+          "کشتی / جہاز"
         ],
         [
           "bicicleta",
           "bicycle",
-          "سااِکِل"
+          "سائیکل"
         ]
       ],
       "title": "es · en · ur",
@@ -362,7 +439,8 @@
   ],
   "title": {
     "en": "Transport and travel",
-    "es": "El transporte y los viajes"
+    "es": "El transporte y los viajes",
+    "ur": "آمدورفت اور سفر"
   },
   "unit": 16
 }
