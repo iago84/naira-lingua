@@ -124,3 +124,12 @@ def test_hindi_and_urdu_term_script_policies_are_explicit():
     }
     assert validate.validate_terms(rows, concept_ids={"c:hi", "c:ur"},
                                    policies=policies) == []
+
+
+def test_non_latin_script_with_none_policy_does_not_require_reading():
+    row = {"concept": "c:x", "lang": "xx", "term": "слово",
+           "script": "cyrillic", "translit": None, "source": "manual",
+           "license": "CC-BY-SA-4.0", "review": "verified"}
+    policies = {"xx": {"script": "cyrillic", "transliteration_mode": "none"}}
+    assert validate.validate_terms([row], concept_ids={"c:x"},
+                                   policies=policies) == []
