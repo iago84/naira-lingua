@@ -1,0 +1,411 @@
+{
+  "concepts": [
+    "c:saludos-y-expresiones.hola",
+    "c:saludos-y-expresiones.saludos-formales",
+    "c:saludos-y-expresiones.buenos-dias",
+    "c:saludos-y-expresiones.buenas-tardes",
+    "c:saludos-y-expresiones.buenas-noches",
+    "c:saludos-y-expresiones.gracias",
+    "c:saludos-y-expresiones.por-favor",
+    "c:saludos-y-expresiones.perdon-disculpe",
+    "c:saludos-y-expresiones.adios",
+    "c:saludos-y-expresiones.hasta-luego",
+    "c:saludos-y-expresiones.si",
+    "c:saludos-y-expresiones.no"
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "concept": "c:saludos-y-expresiones.hola",
+      "ru": "Привет!",
+      "es": "hola",
+      "en": "Hello.",
+      "translit": "Privet!"
+    },
+    {
+      "speaker": "B",
+      "concept": "c:saludos-y-expresiones.saludos-formales",
+      "ru": "Здравствуйте!",
+      "es": "saludos formales",
+      "en": "formal greetings",
+      "translit": "Zdravstvuyte!"
+    },
+    {
+      "speaker": "A",
+      "concept": "c:saludos-y-expresiones.buenos-dias",
+      "ru": "Доброе утро!",
+      "es": "buenos días",
+      "en": "Good morning.",
+      "translit": "Dobroe utro!"
+    },
+    {
+      "speaker": "B",
+      "concept": "c:saludos-y-expresiones.buenas-tardes",
+      "ru": "Добрый день!",
+      "es": "buenas tardes",
+      "en": "Good afternoon.",
+      "translit": "Dobryy den!"
+    },
+    {
+      "speaker": "A",
+      "concept": "c:saludos-y-expresiones.buenas-noches",
+      "ru": "Спокойной ночи!",
+      "es": "buenas noches",
+      "en": "Good night.",
+      "translit": "Spokoynoy nochi!"
+    },
+    {
+      "speaker": "B",
+      "concept": "c:saludos-y-expresiones.gracias",
+      "ru": "Спасибо!",
+      "es": "gracias",
+      "en": "Thank you.",
+      "translit": "Spasibo!"
+    },
+    {
+      "speaker": "A",
+      "concept": "c:saludos-y-expresiones.por-favor",
+      "ru": "Пожалуйста!",
+      "es": "por favor",
+      "en": "Please.",
+      "translit": "Pozhaluysta!"
+    },
+    {
+      "speaker": "B",
+      "concept": "c:saludos-y-expresiones.perdon-disculpe",
+      "ru": "Извините!",
+      "es": "perdón / disculpe",
+      "en": "Sorry / excuse me",
+      "translit": "Izvinite!"
+    },
+    {
+      "speaker": "A",
+      "concept": "c:saludos-y-expresiones.adios",
+      "ru": "До свидания!",
+      "es": "adiós",
+      "en": "Goodbye",
+      "translit": "Do svidaniya!"
+    },
+    {
+      "speaker": "B",
+      "concept": "c:saludos-y-expresiones.hasta-luego",
+      "ru": "До встречи!",
+      "es": "hasta luego",
+      "en": "See you later.",
+      "translit": "Do vstrechi!"
+    },
+    {
+      "speaker": "A",
+      "concept": "c:saludos-y-expresiones.si",
+      "ru": "Да",
+      "es": "sí",
+      "en": "Yes",
+      "translit": "Da"
+    },
+    {
+      "speaker": "B",
+      "concept": "c:saludos-y-expresiones.no",
+      "ru": "Нет",
+      "es": "no",
+      "en": "No.",
+      "translit": "Net"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "title": {
+        "es": "Elige la respuesta en ruso",
+        "en": "Choose the Russian answer"
+      },
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "prompt": "hola",
+          "answer": "Привет!",
+          "options": [
+            "До свидания!",
+            "Привет!",
+            "Спасибо!",
+            "Пожалуйста!"
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenos-dias",
+          "prompt": "buenos días",
+          "answer": "Доброе утро!",
+          "options": [
+            "Доброе утро!",
+            "Добрый день!",
+            "Спокойной ночи!",
+            "Извините!"
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenas-tardes",
+          "prompt": "buenas tardes",
+          "answer": "Добрый день!",
+          "options": [
+            "Добрый день!",
+            "Добрый вечер!",
+            "До встречи!",
+            "Нет"
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenas-noches",
+          "prompt": "buenas noches",
+          "answer": "Спокойной ночи!",
+          "options": [
+            "Спокойной ночи!",
+            "Доброе утро!",
+            "Привет!",
+            "Спасибо!"
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.gracias",
+          "prompt": "gracias",
+          "answer": "Спасибо!",
+          "options": [
+            "Пожалуйста!",
+            "Спасибо!",
+            "Извините!",
+            "Да"
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.por-favor",
+          "prompt": "por favor",
+          "answer": "Пожалуйста!",
+          "options": [
+            "Пожалуйста!",
+            "До свидания!",
+            "Нет",
+            "Добрый день!"
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.adios",
+          "prompt": "adiós",
+          "answer": "До свидания!",
+          "options": [
+            "До встречи!",
+            "До свидания!",
+            "Привет!",
+            "Спасибо!"
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.hasta-luego",
+          "prompt": "hasta luego",
+          "answer": "До встречи!",
+          "options": [
+            "До встречи!",
+            "Спокойной ночи!",
+            "Доброе утро!",
+            "Пока!"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "typing",
+      "title": {
+        "es": "Escribe la palabra en ruso",
+        "en": "Type the Russian word"
+      },
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "prompt": "hola",
+          "answer": "Привет!"
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenos-dias",
+          "prompt": "buenos días",
+          "answer": "Доброе утро!"
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenas-tardes",
+          "prompt": "buenas tardes",
+          "answer": "Добрый день!"
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenas-noches",
+          "prompt": "buenas noches",
+          "answer": "Спокойной ночи!"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "de": "Grundlegende Höflichkeitsformeln, um ein Gespräch zu beginnen und zu beenden.",
+    "en": "Basic courtesy expressions for starting and ending a conversation.",
+    "es": "Expresiones básicas de cortesía para iniciar y terminar una conversación.",
+    "fr": "Expressions de politesse de base pour commencer et terminer une conversation.",
+    "gl": "Expresións básicas de cortesía para iniciar e rematar unha conversa.",
+    "hi": "बातचीत शुरू करने और समाप्त करने के लिए शिष्टाचार के बुनियादी अभिव्यक्तियाँ।",
+    "it": "Espressioni di cortesia di base per iniziare e concludere una conversazione.",
+    "ja": "会話を始めたり終えたりするときに使う基本的な礼儀表現です。",
+    "pt": "Expressões básicas de cortesia para iniciar e terminar uma conversa.",
+    "sw": "Maneno ya msingi ya adabu ya kuanzisha na kumaliza mazungumzo.",
+    "ur": "گفتگو شروع کرنے اور ختم کرنے کے لیے شائستگی کے بنیادی جملے۔",
+    "zh": "用于开始和结束对话的基本礼貌表达。"
+  },
+  "generator": "build_lessons",
+  "id": "ru-u1-l1",
+  "lang": "ru",
+  "lesson": 1,
+  "level": "A1",
+  "level_basis": "Propuesta editorial inicial alineada con funciones comunicativas de nivel básico; pendiente de revisión curricular y lingüística.",
+  "level_review": "needs_review",
+  "objectives": {
+    "de": [
+      "Begrüßen und sich verabschieden",
+      "Sich bedanken und höflich bitten"
+    ],
+    "en": [
+      "Greet and say goodbye",
+      "Thank people and make polite requests"
+    ],
+    "es": [
+      "Saludar y despedirse",
+      "Dar las gracias y pedir las cosas por favor"
+    ],
+    "fr": [
+      "Saluer et prendre congé",
+      "Remercier et formuler une demande polie"
+    ],
+    "gl": [
+      "Saudar e despedirse",
+      "Dar as grazas e pedir as cousas por favor"
+    ],
+    "hi": [
+      "अभिवादन करना और विदा लेना",
+      "धन्यवाद देना और कृपया कहकर अनुरोध करना"
+    ],
+    "it": [
+      "Salutare e congedarsi",
+      "Ringraziare e fare richieste con cortesia"
+    ],
+    "ja": [
+      "あいさつをして別れを告げる",
+      "感謝を伝え、丁寧にお願いする"
+    ],
+    "pt": [
+      "Cumprimentar e despedir-se",
+      "Agradecer e fazer pedidos com educação"
+    ],
+    "sw": [
+      "Kusalimia na kuagana",
+      "Kushukuru na kuomba kwa adabu"
+    ],
+    "ur": [
+      "سلام کرنا اور رخصت ہونا",
+      "شکریہ ادا کرنا اور مؤدبانہ درخواست کرنا"
+    ],
+    "zh": [
+      "学会问候和告别",
+      "学会致谢并礼貌地提出请求"
+    ]
+  },
+  "tables": [
+    {
+      "type": "vocabulary",
+      "title": "es · en · ru",
+      "columns": [
+        "es",
+        "en",
+        "ru"
+      ],
+      "rows": [
+        [
+          "hola",
+          "Hello.",
+          "Привет!"
+        ],
+        [
+          "saludos formales",
+          "formal greetings",
+          "Здравствуйте!"
+        ],
+        [
+          "buenos días",
+          "Good morning.",
+          "Доброе утро!"
+        ],
+        [
+          "buenas tardes",
+          "Good afternoon.",
+          "Добрый день!"
+        ],
+        [
+          "buenas noches",
+          "Good night.",
+          "Спокойной ночи!"
+        ],
+        [
+          "gracias",
+          "Thank you.",
+          "Спасибо!"
+        ],
+        [
+          "por favor",
+          "Please.",
+          "Пожалуйста!"
+        ],
+        [
+          "perdón / disculpe",
+          "Sorry / excuse me",
+          "Извините!"
+        ],
+        [
+          "adiós",
+          "Goodbye",
+          "До свидания!"
+        ],
+        [
+          "hasta luego",
+          "See you later.",
+          "До встречи!"
+        ],
+        [
+          "sí",
+          "Yes",
+          "Да"
+        ],
+        [
+          "no",
+          "No.",
+          "Нет"
+        ]
+      ]
+    }
+  ],
+  "title": {
+    "de": "Begrüßungen und Höflichkeit",
+    "en": "Greetings and courtesy",
+    "es": "Saludos y cortesía",
+    "fr": "Salutations et formules de politesse",
+    "gl": "Saúdos e cortesía",
+    "hi": "अभिवादन और शिष्टाचार",
+    "it": "Saluti e cortesia",
+    "ja": "あいさつと礼儀表現",
+    "pt": "Saudações e cortesia",
+    "sw": "Salamu na adabu",
+    "ur": "سلام اور شائستگی",
+    "zh": "问候与礼貌用语"
+  },
+  "unit": 1,
+  "language_notes": {
+    "es": [
+      "Привет! es informal; Здравствуйте! es el saludo cortés. Добрый день! se usa durante el día y Добрый вечер! al atardecer/noche. Спокойной ночи! se dice al despedirse para dormir, no como saludo al llegar.",
+      "El acento prosódico se indica en IPA; el ruso ordinario normalmente no escribe el acento gráfico."
+    ],
+    "en": [
+      "Привет! is informal; Здравствуйте! is the polite greeting. Добрый день! is used during the day and Добрый вечер! in the evening. Спокойной ночи! is a bedtime farewell, not the usual greeting on arrival.",
+      "IPA marks lexical stress; ordinary Russian spelling normally omits stress marks."
+    ]
+  }
+}
