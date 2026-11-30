@@ -1,6 +1,8 @@
 # tests/test_validate_alphabets.py
 from tools import validate_alphabets
 
+JA_POLICY = {"script": "japanese", "direction": "ltr", "transliteration": {"mode": "provider"}}
+
 GOOD = {
     "lang": "ja", "script": "japanese", "direction": "ltr",
     "title": {"es": "Kanas"},
@@ -15,7 +17,7 @@ GOOD = {
 
 
 def test_alphabet_ok():
-    assert validate_alphabets.validate_alphabet(GOOD) == []
+    assert validate_alphabets.validate_alphabet(GOOD, descriptor=JA_POLICY) == []
 
 
 def test_alphabet_requires_fields():
@@ -25,7 +27,7 @@ def test_alphabet_requires_fields():
 
 def test_alphabet_bad_direction():
     bad = {**GOOD, "direction": "up"}
-    assert any("direction" in error for error in validate_alphabets.validate_alphabet(bad))
+    assert any("direction" in error for error in validate_alphabets.validate_alphabet(bad, descriptor=JA_POLICY))
 
 
 def test_alphabet_duplicate_char():
@@ -43,7 +45,7 @@ def test_alphabet_item_missing_column_key():
         "columns": [{"key": "char"}, {"key": "romaji"}],
         "items": [{"char": "あ"}],
     }]}
-    assert any("romaji" in error for error in validate_alphabets.validate_alphabet(bad))
+    assert any("romaji" in error for error in validate_alphabets.validate_alphabet(bad, descriptor=JA_POLICY))
 
 
 def test_non_latin_alphabet_requires_readings():
@@ -77,7 +79,7 @@ def test_japanese_and_chinese_script_policies_are_explicit():
     assert any("script inválido" in error for error in validate_alphabets.validate_alphabet(bad))
 
     chinese = {**GOOD, "lang": "zh", "script": "han"}
-    assert validate_alphabets.validate_alphabet(chinese) == []
+    assert validate_alphabets.validate_alphabet(chinese, descriptor={"script": "han", "direction": "ltr", "transliteration": {"mode": "provider"}}) == []
 
 
 def test_urdu_requires_rtl_and_arabic_script_metadata():
@@ -93,7 +95,7 @@ def test_urdu_requires_rtl_and_arabic_script_metadata():
     assert validate_alphabets.validate_alphabet(urdu) == []
     wrong_direction = {**urdu, "direction": "ltr"}
     assert any("direction inválida para ur" in error
-               for error in validate_alphabets.validate_alphabet(wrong_direction))
+               for error in validate_alphabets.validate_alphabet(wrong_direction, descriptor={"script": "arabic", "direction": "rtl"}))
     wrong_script = {**urdu, "script": "latin"}
     assert any("script inválido para ur" in error
-               for error in validate_alphabets.validate_alphabet(wrong_script))
+               for error in validate_alphabets.validate_alphabet(wrong_script, descriptor={"script": "arabic", "direction": "rtl"}))
