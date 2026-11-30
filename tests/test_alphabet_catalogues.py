@@ -67,5 +67,8 @@ def test_russian_catalogue_covers_all_33_letters_and_two_signs():
     assert len(set(all_letters)) == 33
     assert set("аеёиоуыэюя") == {item["char"] for item in vowels}
     assert {"ъ", "ь"} == {item["char"] for item in signs}
-    assert all(item.get("name") and item.get("translit") for item in
-               vowels + consonants + signs)
+    assert all(item.get("name") and item.get("translit") and item.get("upper")
+               for item in vowels + consonants + signs)
+    assert {item["upper"] for item in vowels + consonants + signs} == set(
+        "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"
+    )
