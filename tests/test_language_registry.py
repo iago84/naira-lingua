@@ -246,3 +246,18 @@ def test_alphabet_validation_uses_descriptor_script_and_direction(tmp_path):
     }
     common.write_json(tmp_path / "corpus/alphabets/ar.json", alphabet)
     assert validate_alphabets.run(tmp_path / "corpus") == 0
+
+
+def test_descriptor_accepts_named_cyrillic_and_greek_providers():
+    for provider, script, code in (
+        ("cyrillic-table", "cyrillic", "ru"),
+        ("greek-table", "greek", "el"),
+    ):
+        pack = valid_pack()
+        pack.update({
+            "code": code,
+            "script": script,
+            "transliteration": {"mode": "provider", "provider": provider},
+        })
+        alphabet = {"lang": code, "script": script, "direction": "ltr"}
+        assert language_registry.validate_descriptor(pack, code, alphabet) == []
