@@ -1,0 +1,189 @@
+# NAIRA-LINGUA — Language Packs v1
+
+**Status:** architecture proposal approved for implementation planning  
+**Branch:** `feat/language-packs-registry-v1`  
+**Scope:** make adding a language a data operation, not a source-code editing exercise.  
+**Compatibility:** preserve the existing 12 language codes, corpus files, generated datasets and public static/offline runtime.
+
+## 1. Audit findings (main at 68b0fc9)
+
+The repository already has a useful foundation:
+
+- `corpus/languages/<code>/terms.jsonl` and `lessons/*.json` are the editorial source of truth.
+- `corpus/alphabets/<code>.json` declares script and writing direction; transliteration already discovers scripts from these files.
+- `tools/new_language.py` provides a dry-run/apply scaffold.
+- `tools/build.py` compiles language datasets and the unified multilingual package.
+- The application currently imports a manually maintained `LANGS` object from `js/langs.js`.
+
+The remaining friction is duplicated metadata and hard-coded language policies:
+
+1. A new language requires a manual entry in `js/langs.js`.
+2. Script and direction policies are partly hard-coded in validators and the transliteration fallback map.
+3. Non-Latin alphabet scaffolding is only a printed generic template.
+4. The JSON Schema contains language-specific branches for ja/zh/hi/ur.
+5. The current scaffold does not create a durable, validated language descriptor.
+6. There is no single registry check that proves UI metadata, corpus folders, alphabet metadata and generated output agree.
+
+## 2. Target layout
+
+Each language becomes a self-contained pack:
+
+```text
+corpus/
+  languages/
+    <code>/
+      language.json       # required pack descriptor (new)
+      terms.jsonl         # required editorial vocabulary source
+      lessons/
+        *.json            # static lesson content
+  alphabets/
+    <code>.json           # required script/orthography catalogue
+  concepts.jsonl          # shared language-neutral concepts
+data/
+  languages.json          # deterministic generated registry
+  terms.<code>.json
+  lessons.<code>.json
+  alphabets.json
+  multilingual-content.json
+```
+
+The existing corpus paths remain unchanged. The descriptor is additive and is the authoritative source for display metadata and language-level technical policy.
+
+## 3. Descriptor contract — v1
+
+Example (illustrative values; a real pack must be reviewed before activation):
+
+```json
+{
+  "schema_version": 1,
+  "code": "ru",
+  "name": "Русский",
+  "name_en": "Russian",
+  "flag": "🇷🇺",
+  "locale": "ru-RU",
+  "script": "cyrillic",
+  "direction": "ltr",
+  "transliteration": {
+    "mode": "provider",
+    "provider": "cyrillic-table",
+    "label": { "es": "Transliteración", "en": "Transliteration" }
+  },
+  "status": "draft"
+}
+```
+
+Required fields:
+
+| Field | Contract |
+|---|---|
+| `schema_version` | Integer, currently 1 |
+| `code` | Lowercase ISO-style 2–3 letter code; must match directory |
+| `name` | Endonym, non-empty |
+| `name_en` | English display name, non-empty |
+| `flag` | Display glyph/emoji; never used as identity |
+| `locale` | BCP-47 locale |
+| `script` | Script identifier matching alphabet descriptor |
+| `direction` | `ltr` or `rtl`, matching alphabet descriptor |
+| `transliteration.mode` | `none`, `manual`, or `provider` |
+| `status` | `draft`, `active`, or `deprecated` |
+
+Optional fields may include `font_family`, `writing_system`, `region`, `notes`, `transliteration.provider` and localized reading labels. Do not store secrets, network endpoints or model prompts in a language pack.
+
+## 4. Single-source-of-truth rules
+
+- `language.json` owns code, endonym, English name, locale, flag, script, direction, status and transliteration policy.
+- `alphabets/<code>.json` owns actual glyph catalogue, orthographic sections and per-character readings.
+- `terms.jsonl` owns vocabulary and editorial provenance.
+- `lessons/*.json` own localized pedagogical content.
+- `concepts.jsonl` remains language-neutral.
+- No language-specific translation or model call is allowed at runtime.
+- No existing verified content is overwritten by scaffolding or build steps.
+
+The alphabet descriptor and language descriptor must agree on `lang`, `script` and `direction`. The validator must report disagreement rather than silently choosing one.
+
+## 5. Registry and compatibility strategy
+
+The build reads all valid `language.json` descriptors in deterministic code order and writes `data/languages.json`. It also generates the legacy `js/langs.js` compatibility module from the same registry so current imports continue to work during the migration.
+
+Consequences:
+
+- Adding a language no longer requires hand-editing JavaScript.
+- `js/langs.js` becomes generated output; direct edits are rejected by a drift check.
+- Existing UI consumers continue to use `LANGS`, `langInfo`, `langLabel` and `isRtl`.
+- The generated registry and manifest must contain exactly the same active language codes.
+- Deprecated packs remain in the corpus for historical reproducibility but are excluded from new pair selection unless explicitly requested.
+
+Do not switch the app to asynchronous registry loading in v1. That would unnecessarily widen the change and risk startup/offline regressions.
+
+## 6. Tooling changes
+
+### `tools/new_language.py`
+
+Keep dry-run as the default. Add:
+
+- `--locale`, `--name-en`, `--status` and transliteration policy options.
+- Creation of `language.json` with validated metadata.
+- Script-aware alphabet starter templates; only generate actual glyph inventories when they are deterministic and safe (Latin A–Z). Never fabricate non-Latin orthography.
+- Refuse to overwrite any existing descriptor, terms or lesson file.
+- Idempotent behavior when an existing pack exactly matches requested metadata; report conflicts otherwise.
+- Print the next editorial, alphabet, transliteration and QA steps.
+
+### Registry validation
+
+Add a dedicated validator that checks:
+
+1. Descriptor JSON shape, supported schema version and valid code.
+2. Directory code equals descriptor code.
+3. Unique codes and required metadata.
+4. Script/direction agreement with alphabet descriptor.
+5. Required corpus paths and valid JSONL.
+6. Transliteration mode/provider compatibility.
+7. Active registry codes equal the UI registry and build manifest.
+8. No orphan alphabet, language folder or generated registry entry.
+
+Replace language-specific direction/script assumptions with descriptor-driven policy where possible. Keep provider implementations keyed by script/provider capability, not by language code.
+
+### Build and CI
+
+- Build registry deterministically before compiling language datasets.
+- Generate `js/langs.js` and `data/languages.json` from descriptors.
+- Add a check mode that fails on generated-file drift without writing.
+- Validate the registry in `tools.check_all` before dataset compilation.
+- Preserve reproducible timestamps and offline behavior.
+- Add tests for a Latin pack, RTL Arabic-script pack, CJK pack, unknown provider, duplicate code, descriptor/alphabet mismatch, dry-run, idempotency and no-overwrite guarantees.
+
+## 7. Transliteration policy
+
+Transliteration is a capability, not an assumption that every non-Latin script can be converted by one generic algorithm.
+
+- `none`: no romanization is expected or displayed.
+- `manual`: readings are authored in corpus/alphabet data and must be validated for completeness where required.
+- `provider`: a named deterministic local provider is available; provider coverage and failures are reported.
+- Provider absence must never silently produce a blank string that passes validation.
+- Existing Hindi and Urdu curated readings remain untouched.
+- Japanese Hepburn and Chinese tone-marked pinyin retain their existing specialized providers.
+
+## 8. Implementation sequence
+
+| Step | Deliverable | Acceptance |
+|---|---|---|
+| LP-01 | Descriptor JSON Schema + 12 existing descriptors | All current languages represented without metadata loss |
+| LP-02 | Registry loader and validator | Errors are actionable; no hard-coded language list |
+| LP-03 | Deterministic registry build + generated JS compatibility module | Repeat build creates no diff |
+| LP-04 | Upgrade `new_language` scaffold | Dry-run, apply, idempotency and no-overwrite tests pass |
+| LP-05 | Script/provider policy migration | Existing transliteration outputs unchanged |
+| LP-06 | CI and documentation | Full Python + JS suites pass; generated artifacts clean |
+| LP-07 | Trial language pack | Add one new language on a feature branch without hand-editing application source |
+
+## 9. Non-goals and safeguards
+
+- No changes to the 240 existing lesson files in this phase.
+- No automatic translation or runtime LLM dependency.
+- No automatic claim of linguistic verification.
+- No deployment or production configuration changes.
+- No force-push and no direct writes to `main`.
+- Existing 12 languages and their content remain backward-compatible.
+
+## 10. Definition of done
+
+A contributor can add a language using one documented command and a language descriptor, fill the pack's editorial data, then run one validation/build command. The new language appears in the UI and compiled dataset without manually editing application source. Existing language data, flashcards, lesson IDs, offline behavior and generated outputs remain stable.
