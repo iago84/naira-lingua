@@ -465,9 +465,9 @@ remain un-authored. Keep the pack in draft until those datasets receive
 linguistic review, including review by a competent Russian speaker.
 
 
-## 17. Russian A1 — complete static 20-unit draft
+## 17. Russian — complete static 20-unit course draft
 
-The Russian draft pack now contains all 20 lesson files, adapted from the
+The Russian draft pack now contains all 20 lesson files (provisional A1–B1), adapted from the
 repository's existing Spanish/English lesson JSON bases. The shared concept
 IDs and all 12 interface-localized title/objective/explanation fields are
 preserved. The Russian course adds 216 vocabulary records to the first 24
