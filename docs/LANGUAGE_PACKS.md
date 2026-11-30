@@ -260,3 +260,61 @@ contienen ramas condicionales por código ISO. El schema conserva los campos
 estructurales comunes; la validación Python aplica script y exigencia de lectura
 usando el descriptor del idioma. Un pack con `transliteration.mode: none` no
 necesita columna ni valor romanizado, incluso si su escritura no es latina.
+
+
+## 12. Contributor workflow — add a language
+
+### A. Preview the pack
+
+Run the scaffold from the repository root. Dry-run is the default:
+
+```bash
+python -m tools.new_language . \
+  --code ru --name "Русский" --name-en "Russian" --locale ru-RU \
+  --script cyrillic --direction ltr --flag "🇷🇺" \
+  --transliteration-mode manual
+```
+
+For a provider-backed script, select a provider already listed in
+`tools/language_registry.py`, for example
+`--transliteration-mode provider --provider cyrillic-table`. The provider must
+match the declared script. Do not select a provider merely because it exists;
+confirm that its orthographic coverage is appropriate for the language.
+
+### B. Materialize and curate
+
+Add `--apply` only after reviewing the plan. The scaffold creates
+`language.json`, alphabet metadata, an empty `terms.jsonl`, and a tracked
+`lessons/README.md`. It never edits `js/langs.js` or overwrites conflicting
+content. A non-Latin alphabet starts with an empty inventory and remains
+`draft` until its glyphs and readings are authored from reliable sources.
+
+Complete terms with provenance and license, then author lesson files. Do not
+change a pack to `active` until its alphabet, readings, vocabulary, lessons,
+flashcards and exercise answers have been reviewed.
+
+### C. Validate before opening a PR
+
+Run:
+
+```bash
+python -m tools.language_registry --check-generated .
+node --test js/tests/*.test.js
+python -m pytest tests -q
+python -m tools.check_all .
+python -m tools.audit_lessons . --format markdown
+```
+
+The registry drift command is read-only and must pass against committed
+`data/languages.json` and `js/langs.js`. If metadata changed, run
+`python -m tools.build .` and commit the generated files with the descriptor.
+CI repeats the drift check before running the test suites, so a stale generated
+registry cannot be silently repaired by the CI build.
+
+### D. Pull request expectations
+
+- Keep the new pack in `draft` unless editorial verification is complete.
+- Include descriptor, alphabet, terms, lessons and any required generated output.
+- Include tests for provider/script policy when adding a provider.
+- Do not modify unrelated language lessons or transliteration outputs.
+- Require green CI; merge through a PR and verify the post-merge data and Pages workflows.
