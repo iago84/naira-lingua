@@ -42,18 +42,19 @@ Cada unidad auditada dispone de un informe en `reports/lessons/`. La revisión i
 
 ## 3. Estado de pull requests
 
-Todos los PR #15–#35 siguen abiertos y sin merge a la fecha de corte.
+Actualización de integración: PR #15–#34 están integrados en `main` mediante merge commits. PR #35 se cerró porque quedó en conflicto tras integrar #20; su entrega se está sustituyendo por PR #37, que reconcilia los campos de transliteración sobre el `main` actualizado. PR #36 contiene este informe y queda pendiente de integración documental.
 
 ### CI conocido en los últimos commits comprobados
 
-- **Éxito:** #15, #16, #17, #18.
-- **Éxito en el último commit de código:** #19. Los runs anteriores detectaron discrepancias en los términos japoneses/chinos y sus romanizaciones; se alinearon los doce conceptos abstractos con `terms.jsonl`. El último CI sobre el commit de código más reciente concluyó `success` (run 1132). El commit posterior solo actualiza documentación.
-- **Éxito:** #20.
-- **Éxito:** #21, #22, #23 y #24.
-- **Éxito en la comprobación anterior:** #25–#34.
-- **Éxito:** #35.
+- **Éxito antes de integrar:** #15, #16, #17, #18. Integrados en `main`.
+- **Éxito en el último commit de código:** #19. Los runs anteriores detectaron discrepancias en los términos japoneses/chinos y sus romanizaciones; se alinearon los doce conceptos abstractos con `terms.jsonl`. El último CI sobre el commit de código más reciente concluyó `success` (run 1132). Integrado en `main`.
+- **Éxito:** #20. Integrado en `main` antes de resolver el solapamiento U15.
+- **Éxito:** #21, #22, #23 y #24. Integrados en `main`.
+- **Éxito:** #25–#34. Integrados en `main`.
+- **#35:** CI satisfactorio en su rama original, pero quedó en conflicto tras integrar #20 y se cerró como sustituido.
+- **#37:** nueva rama reconciliada sobre `main`; CI pendiente al preparar esta actualización.
 
-Los resultados CI se refieren a los commits consultados, no constituyen aprobación lingüística. El PR #19 no debe integrarse hasta que el nuevo CI confirme el último commit.
+Los resultados CI se refieren a los commits consultados, no constituyen aprobación lingüística.
 
 ## 4. Conflicto potencial de integración: U15
 
@@ -64,24 +65,24 @@ PR #20 y PR #35 comparten exactamente estos archivos:
 
 PR #20 también contiene la corrección gallega y el informe `localization-batch-21.md`; PR #35 contiene correcciones adicionales de hindi/urdu y completa transliteraciones de japonés/chino.
 
-**Plan recomendado:** integrar primero la corrección focalizada #20; después actualizar/reconciliar #35 con los cambios ya integrados y volver a ejecutar CI. No integrar ambos PR en paralelo ni asumir que la ausencia actual de conflicto garantiza una integración limpia tras actualizar main.
+**Resolución aplicada:** #20 se integró primero. #35 quedó en conflicto y se cerró. Se creó #37 desde el `main` actualizado, copiando de forma selectiva los campos `translit`, `answerTranslit` y `optionTranslit` de hindi, urdu, japonés y chino, preservando las correcciones gallegas ya integradas. #37 debe superar CI antes del merge.
 
 ## 5. Checklist de integración
 
-- [ ] Obtener resultado CI satisfactorio del último commit de #19.
-- [ ] Integrar #20 antes de reconciliar #35.
-- [ ] Actualizar/reconciliar #35 con los cambios de U15 ya integrados.
-- [ ] Volver a ejecutar CI en #35.
-- [ ] Revisar mergeability y base actualizada de cada PR después de cada lote.
-- [ ] Integrar PRs por unidades, verificando el árbol de main después de cada lote.
-- [ ] Ejecutar validación completa de corpus y suite de pruebas sobre main.
+- [x] Obtener resultado CI satisfactorio del último commit de #19.
+- [x] Integrar #20 antes de reconciliar U15.
+- [x] Crear #37 para reconciliar U15 sobre `main`.
+- [ ] Confirmar CI satisfactorio y merge de #37.
+- [x] Integrar PRs #15–#34 por lotes con merge commits.
+- [ ] Ejecutar validación completa de corpus y suite de pruebas sobre `main` después de integrar #37.
 - [ ] Confirmar que no quedan diferencias entre diálogo, tablas, ejercicios y glosarios.
 - [ ] Programar revisión humana/nativa para los doce idiomas, con prioridad para hi, ja, sw, ur y zh.
 - [ ] Mantener despliegue bloqueado hasta la autorización correspondiente y validación completa.
 
 ## 6. Límites y decisiones pendientes
 
-- No se ha hecho merge ni despliegue.
+- PR #15–#34 integrados en `main`; #35 cerrado como sustituido por #37.
+- No se ha realizado despliegue.
 - No se han certificado traducciones por hablantes nativos.
 - U16 mantiene una incidencia curricular: el concepto `barco / avión` combina dos medios distintos; se documentó sin cambiar el identificador.
 - U19 no contiene vocabulario meteorológico; se corrigió el título, pero si el currículo exige clima debe añadirse una unidad específica.
@@ -92,6 +93,9 @@ PR #20 también contiene la corrección gallega y el informe `localization-batch
 - Primera pasada editorial/estructural: **20/20 unidades**.
 - Archivos cubiertos: **240/240**.
 - Informes de unidad: **20**.
-- PR abiertos: **21 (#15–#35)**.
-- Merge y despliegue: **no realizados**.
-- Próximo hito: cerrar CI pendiente, reconciliar U15 y ejecutar integración controlada.
+- PR de contenido #15–#34: **20 integrados**.
+- U15 transliteraciones: **PR #37 pendiente de CI/merge**.
+- PR #35: **cerrado como sustituido**; PR #36: **informe pendiente de merge**.
+- Merge commits: **realizados para #15–#34**.
+- Despliegue: **no realizado**.
+- Próximo hito: completar #37, integrar informe actualizado y ejecutar validación global sobre `main`.
