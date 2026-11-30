@@ -194,3 +194,34 @@ Transliteration is a capability, not an assumption that every non-Latin script c
 ## 11. Definition of done
 
 A contributor can add a language using one documented command and a language descriptor, fill the pack's editorial data, then run one validation/build command. The new language appears in the UI and compiled dataset without manually editing application source. Existing language data, flashcards, lesson IDs, offline behavior and generated outputs remain stable.
+
+
+### LP-04 — Alta segura mediante CLI
+
+La herramienta `tools.new_language` crea un Language Pack declarativo sin editar
+`js/langs.js` (archivo generado). El comportamiento predeterminado es dry-run:
+
+```bash
+python -m tools.new_language . --code ru --name "Русский" \
+  --name-en "Russian" --locale ru-RU --script cyrillic \
+  --direction ltr --flag "🇷🇺" --transliteration-mode manual
+```
+
+Para materializarlo, añade `--apply`. El estado inicial predeterminado es
+`draft`; también se puede indicar `--status active|deprecated`. La transliteración
+admite `--transliteration-mode none|manual|provider` y `--provider` únicamente
+para proveedores locales ya registrados y compatibles con el script.
+
+- El comando valida el descriptor antes de escribir.
+- Comprueba todos los destinos antes de la primera escritura: un archivo distinto
+  provoca aborto atómico, sin sobrescribir datos.
+- Un scaffold idéntico es idempotente.
+- Para `latin/ltr` genera sólo A–Z como punto de partida explícitamente incompleto.
+- Para otros scripts crea metadatos de alfabeto con `sections: []`; no inventa
+  glifos, inventarios, lecturas ni transliteraciones.
+- Incluye `lessons/README.md` para que Git pueda versionar la carpeta vacía.
+
+Después de completar el contenido editorial, ejecutar
+`python -m tools.build .`, `python -m tools.check_all .` y las suites de tests.
+Los packs en estado `draft` se incluyen en el registro de datos, pero no en la
+selección de idiomas de la interfaz.
