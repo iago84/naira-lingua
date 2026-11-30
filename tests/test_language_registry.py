@@ -136,3 +136,72 @@ def test_generated_registry_drift_is_reported_without_rewriting(tmp_path):
     errors = language_registry.check_generated_registry(tmp_path)
     assert any("desactualizado" in error for error in errors)
     assert (tmp_path / "js" / "langs.js").read_text(encoding="utf-8") == before
+
+
+def test_new_language_scaffold_dry_run_apply_and_idempotency(tmp_path):
+    from tools import new_language
+
+    kwargs = dict(code="ru", name="Русский", name_en="Russian",
+                  locale="ru-RU", script="cyrillic", direction="ltr",
+                  flag="🇷🇺", transliteration_mode="manual",
+                  provider=None, status="draft", notes=None)
+    assert new_language.scaffold(tmp_path, **kwargs, apply=False) == 0
+    assert not (tmp_path / "corpus").exists()
+    assert new_language.scaffold(tmp_path, **kwargs, apply=True) == 0
+    descriptor_path = tmp_path / "corpus/languages/ru/language.json"
+    alphabet_path = tmp_path / "corpus/alphabets/ru.json"
+    descriptor = json.loads(descriptor_path.read_text(encoding="utf-8"))
+    alphabet = json.loads(alphabet_path.read_text(encoding="utf-8"))
+    assert descriptor["status"] == "draft"
+    assert alphabet["sections"] == []
+    assert (tmp_path / "corpus/languages/ru/terms.jsonl").read_text(encoding="utf-8") == ""
+    assert (tmp_path / "corpus/languages/ru/lessons/README.md").is_file()
+    assert language_registry.audit_registry(tmp_path)[0] == []
+    before = descriptor_path.read_bytes()
+    assert new_language.scaffold(tmp_path, **kwargs, apply=True) == 0
+    assert descriptor_path.read_bytes() == before
+
+
+def test_new_language_scaffold_conflict_is_atomic(tmp_path):
+    from tools import new_language
+
+    lang = tmp_path / "corpus/languages/ru"
+    lang.mkdir(parents=True)
+    (lang / "language.json").write_text('{"different": true}\\n', encoding="utf-8")
+    result = new_language.scaffold(
+        tmp_path, code="ru", name="Русский", name_en="Russian",
+        locale="ru-RU", script="cyrillic", direction="ltr", flag="🇷🇺",
+        transliteration_mode="manual", provider=None, status="draft",
+        notes=None, apply=True,
+    )
+    assert result == 1
+    assert not (tmp_path / "corpus/alphabets/ru.json").exists()
+    assert not (lang / "terms.jsonl").exists()
+
+
+def test_new_language_scaffold_rejects_provider_script_mismatch(tmp_path):
+    from tools import new_language
+
+    result = new_language.scaffold(
+        tmp_path, code="ru", name="Русский", name_en="Russian",
+        locale="ru-RU", script="cyrillic", direction="ltr", flag="🇷🇺",
+        transliteration_mode="provider", provider="pykakasi-hepburn",
+        status="draft", notes=None, apply=True,
+    )
+    assert result == 1
+    assert not (tmp_path / "corpus").exists()
+
+
+def test_new_language_latin_alphabet_is_explicitly_basic(tmp_path):
+    from tools import new_language
+
+    result = new_language.scaffold(
+        tmp_path, code="fr", name="Français", name_en="French",
+        locale="fr-FR", script="latin", direction="ltr", flag="🇫🇷",
+        transliteration_mode="none", provider=None, status="draft",
+        notes=None, apply=True,
+    )
+    assert result == 0
+    alphabet = json.loads((tmp_path / "corpus/alphabets/fr.json").read_text(encoding="utf-8"))
+    assert len(alphabet["sections"][0]["items"]) == 26
+    assert alphabet["sections"][0]["items"][0] == {"char": "a", "translit": "a"}
