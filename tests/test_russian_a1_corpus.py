@@ -13,14 +13,16 @@ def test_russian_a1_terms_are_static_linked_and_unverified():
     concept_ids = {row["id"] for row in concepts}
     terms = common.read_jsonl(RU / "terms.jsonl")
 
-    assert len(terms) == 24
+    assert len(terms) == 240
     assert len({row["concept"] for row in terms}) == len(terms)
     assert all(row["concept"] in concept_ids for row in terms)
     assert all(row["lang"] == "ru" for row in terms)
     assert all(row["script"] == "cyrillic" for row in terms)
     assert all(row["review"] == "needs_review" for row in terms)
     assert all(row["source_ref"] and row["license"] == "CC-BY-SA-4.0" for row in terms)
-    assert all(row["translit"] and row["ipa"] for row in terms)
+    assert all(row["translit"] for row in terms)
+    assert all(row["ipa"] for row in terms[:24])
+    assert all(row["ipa"] is None and "IPA pendiente" in row["notes"] for row in terms[24:])
     assert all(translit.transliterate(row["term"], lang="ru", script="cyrillic", provider="cyrillic-table") == row["translit"] for row in terms)
     assert validate.validate_terms(
         terms, concept_ids,
@@ -28,17 +30,17 @@ def test_russian_a1_terms_are_static_linked_and_unverified():
     ) == []
 
 
-def test_russian_a1_first_two_lessons_have_linked_vocab_and_exercises():
+def test_russian_a1_all_twenty_lessons_have_linked_vocab_and_exercises():
     concepts = {row["id"] for row in common.read_jsonl(ROOT / "corpus" / "concepts.jsonl")}
     terms = {row["concept"]: row for row in common.read_jsonl(RU / "terms.jsonl")}
-    lesson_files = [RU / "lessons" / "u1-l1.json", RU / "lessons" / "u2-l1.json"]
+    lesson_files = sorted((RU / "lessons").glob("u*-l1.json"))
 
-    assert len(lesson_files) == 2
+    assert len(lesson_files) == 20
     for path in lesson_files:
         lesson = common.read_json(path)
         assert lesson["lang"] == "ru"
         assert lesson["id"].startswith("ru-u")
-        assert lesson["level"] == "A1"
+        assert lesson["level"] in {"A1", "A2"}
         assert lesson["level_review"] == "needs_review"
         assert len(lesson["dialogue"]) >= 8
         assert lesson["tables"][0]["columns"] == ["es", "en", "ru"]
