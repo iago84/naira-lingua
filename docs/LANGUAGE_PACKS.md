@@ -339,3 +339,45 @@ and be represented in generated metadata without editing application source.
 It does not claim that Russian content is ready for learners. Activation remains
 blocked on a reviewed Cyrillic inventory, sourced vocabulary, lessons,
 flashcards and exercise QA.
+
+
+## 14. African language pilot packs — Bambara and Chewa
+
+Two additional draft packs are included as an initial African-language pilot:
+
+| Code | Endonym | English name | Locale | Script | Status |
+|---|---|---|---|---|---|
+| `bm` | Bamanankan | Bambara | `bm-ML` | Latin | draft |
+| `ny` | Chichewa | Chewa | `ny-MW` | Latin | draft |
+
+### Orthographic notes
+
+- **Bamanankan:** the draft inventory uses a published 40-grapheme proposal containing
+  `ɛ`, `ɔ`, `ŋ`, `ɲ` and multi-character graphemes. Academic literature documents
+  several historical and current conventions, so this is a sourced working proposal,
+  not a claim that one inventory is universally accepted. Local speaker/editor review
+  is required before activation.
+- **Chichewa:** the draft includes the Latin letters plus `ŵ`, and records common
+  consonant spellings separately from independent letters. The language has
+  contrastive vowel length; tone is generally not marked in ordinary text. The
+  teaching rules must preserve these distinctions where pedagogically relevant.
+
+Both packs have empty term corpora and lesson directories. They are present in
+`data/languages.json` but excluded from the generated language selector while
+their status remains `draft`.
+
+### Editorial sources
+
+- Bamanankan grapheme discussion: *Language Policy in Africa*, vol. 2, no. 1
+  (2026), section on the Bamanan alphabet, DOI
+  `10.36950/lpia-02-01-2026-7`.
+- Chichewa spelling rules: African Academy of Languages (ACALAN), *Cinyanja /
+  Chichewa VCBLC Technical Report* (2012).
+- Malawi orthography and `ŵ`: UK Permanent Committee on Geographical Names,
+  *Malawi Toponymic Factfile* (2025).
+- Language identifiers: Unicode CLDR locale data for Bambara (`bm`) and Nyanja
+  (`ny`).
+
+Neither pack is ready for learners. Activation requires a reviewed full
+orthographic guide, vocabulary with provenance, lessons, exercises and
+flashcards, plus a native-speaker QA pass.
