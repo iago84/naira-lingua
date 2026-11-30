@@ -28,6 +28,7 @@ def test_current_repository_registry_is_valid():
     assert total == 12
     assert active == 12
     assert language_registry.check_generated_registry(ROOT) == []
+    assert language_registry.run(ROOT, check_generated=True) == 0
 
 
 def test_descriptor_accepts_extensible_script_identifiers():
