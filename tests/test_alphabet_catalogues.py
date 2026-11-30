@@ -49,3 +49,23 @@ def test_urdu_catalogue_includes_contextual_forms_and_nonjoining_letters():
     assert len(section(ur, 4)["items"]) == 9
     forms = {item["char"] for item in section(ur, 3)["items"]}
     assert {"ب", "بـ", "ـبـ", "ـب"} <= forms
+
+
+def test_russian_catalogue_covers_all_33_letters_and_two_signs():
+    ru = load("ru")
+    vowels = section(ru, 1)["items"]
+    consonants = section(ru, 2)["items"]
+    signs = section(ru, 3)["items"]
+
+    assert len(vowels) == 10
+    assert len(consonants) == 21
+    assert len(signs) == 2
+
+    all_letters = [item["char"] for group in (vowels, consonants, signs)
+                   for item in group]
+    assert len(all_letters) == 33
+    assert len(set(all_letters)) == 33
+    assert set("аеёиоуыэюя") == {item["char"] for item in vowels}
+    assert {"ъ", "ь"} == {item["char"] for item in signs}
+    assert all(item.get("name") and item.get("translit") for item in
+               vowels + consonants + signs)
