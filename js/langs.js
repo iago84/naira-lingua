@@ -16,19 +16,19 @@ export const LANGS = {
   zh: { name: "中文", flag: "🇨🇳", rtl: false },
 };
 
-const FALLBACK = { name: "", flag: "🌐", rtl: false };
+const FALLBACK = { name: "", flag: "🌐", rtl: false }
 
 export function langInfo(code) {
   const raw = String(code || "").trim().toLowerCase();
   const short = raw.split(/[-_]/, 1)[0];
   const info = LANGS[short];
   return info ? { ...info } : { ...FALLBACK, name: String(code || "").toUpperCase() };
-};
+}
 
 export function langLabel(code) {
   const info = langInfo(code);
   return `${info.flag} ${info.name}`.trim();
-};
+}
 
 export function isRtl(code) {
   return Boolean(langInfo(code).rtl);
