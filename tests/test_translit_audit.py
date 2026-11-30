@@ -6,22 +6,22 @@ from tools.translit_audit import audit_rows, collect_issues, write_report
 
 def test_missing_reading_is_reported_for_non_latin():
     rows = [{"term": "こんにちは", "translit": "", "script": "japanese", "review": "verified"}]
-    assert audit_rows(rows, "ja")[0][2] == "missing-reading"
+    assert audit_rows(rows, "ja", script="japanese", transliteration_mode="provider")[0][2] == "missing-reading"
 
 
 def test_machine_imported_reading_is_flagged_for_human_review():
     rows = [{"term": "早安", "translit": "zǎo ān", "script": "han", "review": "auto_imported"}]
-    assert "unverified-reading-needs-human-review" in [x[2] for x in audit_rows(rows, "zh")]
+    assert "unverified-reading-needs-human-review" in [x[2] for x in audit_rows(rows, "zh", script="han", transliteration_mode="provider")]
 
 
 def test_script_mismatch_is_reported():
     rows = [{"term": "你好", "translit": "nǐ hǎo", "script": "latin", "review": "verified"}]
-    assert "script-mismatch" in [x[2] for x in audit_rows(rows, "zh")]
+    assert "script-mismatch" in [x[2] for x in audit_rows(rows, "zh", script="han", transliteration_mode="provider")]
 
 
 def test_latin_script_identity_is_not_a_transliteration_error():
     rows = [{"term": "habari", "translit": "habari", "script": "latin", "review": "verified"}]
-    assert audit_rows(rows, "sw") == []
+    assert audit_rows(rows, "sw", script="latin", transliteration_mode="none") == []
 
 
 def test_collect_issues_exports_traceable_records_without_mutating_corpus(tmp_path):
@@ -37,6 +37,14 @@ def test_collect_issues_exports_traceable_records_without_mutating_corpus(tmp_pa
          "license": "CC-BY-SA"},
     ]
     write_jsonl(tmp_path / "languages" / "ja" / "terms.jsonl", terms)
+    from tools.common import write_json
+    write_json(tmp_path / "languages" / "ja" / "language.json", {
+        "code": "ja", "script": "japanese",
+        "transliteration": {"mode": "provider"},
+    })
+    write_json(tmp_path / "alphabets" / "ja.json", {
+        "lang": "ja", "script": "japanese", "direction": "ltr",
+    })
     before = (tmp_path / "languages" / "ja" / "terms.jsonl").read_text(encoding="utf-8")
     records = collect_issues(tmp_path, langs=["ja"])
     assert len(records) == 1
@@ -90,7 +98,7 @@ def test_unicode_diacritics_are_not_stripped_from_reading_comparison():
 def test_canonical_unicode_equivalence_is_detected_without_stripping_marks():
     rows = [{"term": "が", "translit": "か" + chr(0x3099), "script": "japanese",
              "review": "verified"}]
-    assert "same-as-source" in [issue for _, _, issue in audit_rows(rows, "ja")]
+    assert "same-as-source" in [issue for _, _, issue in audit_rows(rows, "ja", script="japanese", transliteration_mode="provider")]
 
 
 def test_mandarin_tone_marks_are_not_removed_during_comparison():
