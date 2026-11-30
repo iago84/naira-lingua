@@ -381,3 +381,35 @@ their status remains `draft`.
 Neither pack is ready for learners. Activation requires a reviewed full
 orthographic guide, vocabulary with provenance, lessons, exercises and
 flashcards, plus a native-speaker QA pass.
+
+
+## 15. Further African language expansion — draft packs
+
+Four additional packs extend the initial Bambara/Chewa pilot:
+
+| Code | Endonym | English name | Locale | Initial writing |
+|---|---|---|---|---|
+| `wo` | Wolof | Wolof | `wo-SN` | Latin |
+| `yo` | Yorùbá | Yoruba | `yo-NG` | Latin |
+| `ha` | Hausa | Hausa | `ha-Latn-NG` | Boko Latin |
+| `zu` | isiZulu | Zulu | `zu-ZA` | Latin |
+
+All four are deliberately `draft`, with empty terms and lessons. Their A–Z
+inventories are technical starters only, not complete orthographies. Before
+content authoring or activation, extend and review the writing rules:
+
+- **Wolof:** include the orthographic characters and distinctions used in
+  standard Wolof, including `ñ`, `ŋ` and `ë`, and document digraphs correctly.
+- **Yoruba:** tone marks and underdots are essential, including distinctions
+  such as `ẹ`, `ọ`, `ṣ`; preserve combining marks and Unicode normalization.
+- **Hausa:** this pack uses Boko Latin. Add `ɓ`, `ɗ`, `ƙ` and long-vowel
+  conventions. Ajami is a separate Arabic-script extension, not a transliteration
+  of the Latin inventory.
+- **isiZulu:** document digraphs and click consonants in a way that distinguishes
+  orthographic sequences from single letters and preserves correct pronunciation.
+
+The four packs increase the total registry to 19 (12 active and 7 draft,
+including Russian, Bambara and Chewa). No terms or lessons have been fabricated.
+The packs are registered in `data/languages.json` and excluded from the UI
+selector until their descriptors are intentionally promoted to `active`
+after editorial QA.
