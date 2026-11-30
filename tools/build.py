@@ -2,7 +2,7 @@
 from __future__ import annotations
 import datetime, os, subprocess, sys
 from pathlib import Path
-from . import common, build_multilingual_content
+from . import common, build_multilingual_content, language_registry
 
 
 def _build_timestamp(repo: Path) -> str:
@@ -32,6 +32,7 @@ def _build_timestamp(repo: Path) -> str:
 
 def run(repo_dir) -> None:
     repo = Path(repo_dir)
+    language_registry.write_generated_registry(repo)
     concepts = common.read_jsonl(repo / "corpus" / "concepts.jsonl")
     langs, counts, lesson_counts = [], {}, {}
     for lang_dir in sorted(p for p in (repo / "corpus" / "languages").iterdir()

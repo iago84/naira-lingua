@@ -27,6 +27,7 @@ def test_current_repository_registry_is_valid():
     assert errors == []
     assert total == 12
     assert active == 12
+    assert language_registry.check_generated_registry(ROOT) == []
 
 
 def test_descriptor_accepts_extensible_script_identifiers():
@@ -99,3 +100,39 @@ def test_descriptor_reports_wrong_json_types_without_crashing():
     assert any("direction" in error for error in errors)
     assert any("status" in error for error in errors)
     assert any("transliteration.mode" in error for error in errors)
+
+
+def test_data_registry_retains_draft_metadata_but_ui_registry_excludes_it():
+    active = {
+        "code": "es", "name": "Español", "flag": "🇪🇸",
+        "direction": "ltr", "status": "active",
+    }
+    draft = {
+        "code": "abc", "name": "Example", "flag": "🌐",
+        "direction": "rtl", "status": "draft",
+    }
+    data = json.loads(language_registry.render_data_registry([active, draft]))
+    js = language_registry.render_js_registry([active, draft])
+    assert [item["code"] for item in data["languages"]] == ["es", "abc"]
+    assert "es: { name:" in js
+    assert "abc: { name:" not in js
+
+
+def test_generated_registry_drift_is_reported_without_rewriting(tmp_path):
+    from tools import common
+
+    lang_dir = tmp_path / "corpus" / "languages" / "xx"
+    (lang_dir / "lessons").mkdir(parents=True)
+    common.write_json(lang_dir / "language.json", valid_pack())
+    common.write_json(tmp_path / "corpus" / "alphabets" / "xx.json", {
+        "lang": "xx", "script": "latin", "direction": "ltr"
+    })
+    common.write_jsonl(lang_dir / "terms.jsonl", [])
+    (tmp_path / "data").mkdir()
+    (tmp_path / "js").mkdir()
+    (tmp_path / "data" / "languages.json").write_text("{}\n", encoding="utf-8")
+    (tmp_path / "js" / "langs.js").write_text("// stale\n", encoding="utf-8")
+    before = (tmp_path / "js" / "langs.js").read_text(encoding="utf-8")
+    errors = language_registry.check_generated_registry(tmp_path)
+    assert any("desactualizado" in error for error in errors)
+    assert (tmp_path / "js" / "langs.js").read_text(encoding="utf-8") == before

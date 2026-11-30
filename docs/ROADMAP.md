@@ -116,7 +116,7 @@ No usar force-push sobre `main`. No resolver una divergencia grande mediante squ
 - [x] Definir contrato Language Pack v1 y estrategia de compatibilidad.
 - [x] LP-01: crear descriptor y schema para los 12 idiomas actuales.
 - [x] LP-02: registro único y validación descriptor/alfabeto/corpus.
-- [ ] LP-03: generar `data/languages.json` y `js/langs.js` de forma determinista.
+- [x] LP-03: generar `data/languages.json` y `js/langs.js` de forma determinista.
 - [ ] LP-04: modernizar `tools.new_language` con dry-run, idempotencia y protección de datos.
 - [ ] LP-05: migrar políticas de script/dirección/transliteración a metadatos declarativos.
 - [ ] LP-06: incorporar pruebas de CI, drift checks y documentación de contribución.

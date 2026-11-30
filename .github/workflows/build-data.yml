@@ -47,7 +47,7 @@ jobs:
             python -m tools.apply_lesson_levels .
             python -m tools.check_all .
             python -m tools.audit_lessons . --format markdown --output reports/lessons/coverage.md
-            git add data reports/lessons/coverage.md corpus/languages/*/lessons/*.json
+            git add data js/langs.js reports/lessons/coverage.md corpus/languages/*/lessons/*.json
             if ! git diff --cached --quiet; then
               case "$(git log -1 --pretty=%s)" in
                 "chore(data):"*) git commit --amend --no-edit ;;

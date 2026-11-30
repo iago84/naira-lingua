@@ -155,7 +155,101 @@ def audit_registry(repo_dir: str | Path) -> tuple[list[str], int, int]:
     return errors, len(language_dirs), active_count
 
 
-def run(repo_dir: str | Path) -> int:
+
+def load_descriptors(repo_dir: str | Path) -> list[dict]:
+    """Load validated language descriptors in stable language-code order."""
+    repo = Path(repo_dir)
+    errors, _, _ = audit_registry(repo)
+    if errors:
+        raise ValueError("language registry inválido:\n" + "\n".join(errors))
+    descriptors = []
+    for folder in sorted((repo / "corpus" / "languages").iterdir()):
+        if folder.is_dir():
+            descriptors.append(json.loads(
+                (folder / "language.json").read_text(encoding="utf-8")
+            ))
+    return sorted(descriptors, key=lambda item: item["code"])
+
+
+def render_data_registry(descriptors: list[dict]) -> str:
+    """Render the canonical JSON registry without timestamps or host data."""
+    payload = {
+        "schema_version": 1,
+        "languages": descriptors,
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+
+
+def render_js_registry(descriptors: list[dict]) -> str:
+    """Render the backward-compatible static LANGS module from active packs."""
+    active = [item for item in descriptors if item["status"] == "active"]
+    lines = [
+        "// GENERATED FILE — do not edit by hand.",
+        "// Source: corpus/languages/*/language.json",
+        "// Regenerate with: python -m tools.build .",
+        "export const LANGS = {",
+    ]
+    for item in active:
+        name = json.dumps(item["name"], ensure_ascii=False)
+        flag = json.dumps(item["flag"], ensure_ascii=False)
+        rtl = "true" if item["direction"] == "rtl" else "false"
+        lines.append(f'  {item["code"]}: {{ name: {name}, flag: {flag}, rtl: {rtl} }},')
+    lines.extend([
+        "};",
+        "",
+        'const FALLBACK = { name: "", flag: "🌐", rtl: false };',
+        "",
+        "export function langInfo(code) {",
+        '  const raw = String(code || "").trim().toLowerCase();',
+        '  const short = raw.split(/[-_]/, 1)[0];',
+        "  const info = LANGS[short];",
+        "  return info ? { ...info } : { ...FALLBACK, name: String(code || \"\").toUpperCase() };",
+        "}",
+        "",
+        "export function langLabel(code) {",
+        "  const info = langInfo(code);",
+        '  return `${info.flag} ${info.name}`.trim();',
+        "}",
+        "",
+        "export function isRtl(code) {",
+        "  return Boolean(langInfo(code).rtl);",
+        "}",
+        "",
+    ])
+    return "\n".join(lines)
+
+
+def generated_registry_files(repo_dir: str | Path) -> dict[Path, str]:
+    """Return generated registry paths and their exact UTF-8 contents."""
+    repo = Path(repo_dir)
+    descriptors = load_descriptors(repo)
+    return {
+        repo / "data" / "languages.json": render_data_registry(descriptors),
+        repo / "js" / "langs.js": render_js_registry(descriptors),
+    }
+
+
+def write_generated_registry(repo_dir: str | Path) -> list[Path]:
+    """Write the canonical data registry and legacy JavaScript adapter."""
+    generated = generated_registry_files(repo_dir)
+    for path, content in generated.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8", newline="\n")
+    return list(generated)
+
+
+def check_generated_registry(repo_dir: str | Path) -> list[str]:
+    """Return drift errors; never writes or mutates generated files."""
+    errors = []
+    for path, expected in generated_registry_files(repo_dir).items():
+        if not path.is_file():
+            errors.append(f"falta archivo generado: {path}")
+        elif path.read_text(encoding="utf-8") != expected:
+            errors.append(f"archivo generado desactualizado: {path}")
+    return errors
+
+
+def run(repo_dir: str | Path, check_generated: bool = False) -> int:
     errors, total, active = audit_registry(repo_dir)
     print(f"language packs: {total} | activos: {active}")
     for error in errors:
@@ -164,8 +258,19 @@ def run(repo_dir: str | Path) -> int:
         print(f"language registry: {len(errors)} error(es)")
         return 1
     print("language registry: OK")
+    if check_generated:
+        drift = check_generated_registry(repo_dir)
+        for error in drift:
+            print("ERROR:", error)
+        if drift:
+            print(f"generated registry: {len(drift)} archivo(s) desactualizado(s)")
+            return 1
+        print("generated registry: OK")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(run(sys.argv[1] if len(sys.argv) > 1 else "."))
+    args = sys.argv[1:]
+    check = "--check-generated" in args
+    args = [arg for arg in args if arg != "--check-generated"]
+    sys.exit(run(args[0] if args else ".", check_generated=check))
