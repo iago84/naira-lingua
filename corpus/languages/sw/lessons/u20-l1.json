@@ -16,191 +16,236 @@
   "dialogue": [
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+      "sw": "upendo",
       "en": "love",
       "es": "amor",
-      "speaker": "A",
-      "sw": "upendo"
+      "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-      "en": "I hate it.",
+      "sw": "chuki",
+      "en": "hatred",
       "es": "odio",
-      "speaker": "B",
-      "sw": "chuki"
+      "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
+      "sw": "uaminifu",
       "en": "honesty",
       "es": "honestidad",
-      "speaker": "A",
-      "sw": "uaminifu"
+      "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
+      "sw": "uongo",
       "en": "lie",
       "es": "mentira",
-      "speaker": "B",
-      "sw": "uongo"
+      "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
+      "sw": "ukweli",
       "en": "truth",
       "es": "verdad",
-      "speaker": "A",
-      "sw": "kweli"
+      "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
+      "sw": "haki",
       "en": "justice",
       "es": "justicia",
-      "speaker": "B",
-      "sw": "haki"
+      "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
+      "sw": "ukosefu wa haki",
       "en": "injustice",
       "es": "injusticia",
-      "speaker": "A",
-      "sw": "dhuluma"
+      "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-      "en": "value / courage",
+      "sw": "ujasiri",
+      "en": "courage",
       "es": "valor / coraje",
-      "speaker": "B",
-      "sw": "ujaasiri"
+      "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+      "sw": "hofu",
       "en": "fear",
       "es": "miedo",
-      "speaker": "A",
-      "sw": "hofu"
+      "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+      "sw": "tumaini",
       "en": "hope",
       "es": "esperanza",
-      "speaker": "B",
-      "sw": "tumaini"
+      "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+      "sw": "masikitiko",
       "en": "disappointment",
       "es": "decepción",
-      "speaker": "A",
-      "sw": "kushindwa"
+      "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
-      "en": "anger / angry",
+      "sw": "hasira",
+      "en": "anger",
       "es": "ira / enfado",
-      "speaker": "B",
-      "sw": "kichaka"
+      "speaker": "B"
     }
   ],
   "exercises": [
     {
-      "items": [
-        {
-          "answer": "upendo",
-          "concept": "c:vocabulario-extra-y-frases-utiles.amor",
-          "options": [
-            "haki",
-            "upendo",
-            "kweli",
-            "kushindwa"
-          ],
-          "prompt": "amor"
-        },
-        {
-          "answer": "chuki",
-          "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-          "options": [
-            "uaminifu",
-            "tumaini",
-            "chuki",
-            "dhuluma"
-          ],
-          "prompt": "odio"
-        },
-        {
-          "answer": "uaminifu",
-          "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
-          "options": [
-            "kweli",
-            "uaminifu",
-            "kichaka",
-            "uongo"
-          ],
-          "prompt": "honestidad"
-        },
-        {
-          "answer": "uongo",
-          "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
-          "options": [
-            "kweli",
-            "uaminifu",
-            "upendo",
-            "uongo"
-          ],
-          "prompt": "mentira"
-        },
-        {
-          "answer": "kweli",
-          "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
-          "options": [
-            "kweli",
-            "haki",
-            "uaminifu",
-            "kichaka"
-          ],
-          "prompt": "verdad"
-        },
-        {
-          "answer": "haki",
-          "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
-          "options": [
-            "kichaka",
-            "dhuluma",
-            "haki",
-            "kushindwa"
-          ],
-          "prompt": "justicia"
-        },
-        {
-          "answer": "dhuluma",
-          "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
-          "options": [
-            "kweli",
-            "uaminifu",
-            "dhuluma",
-            "kushindwa"
-          ],
-          "prompt": "injusticia"
-        },
-        {
-          "answer": "ujaasiri",
-          "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-          "options": [
-            "ujaasiri",
-            "dhuluma",
-            "tumaini",
-            "haki"
-          ],
-          "prompt": "valor / coraje"
-        }
-      ],
+      "type": "choice",
       "title": {
         "en": "Choose the correct word",
         "es": "Elige la palabra correcta"
       },
-      "type": "choice"
+      "items": [
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+          "prompt": "amor",
+          "answer": "upendo",
+          "options": [
+            "chuki",
+            "ukweli",
+            "hofu",
+            "upendo"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.odio",
+          "prompt": "odio",
+          "answer": "chuki",
+          "options": [
+            "uaminifu",
+            "haki",
+            "tumaini",
+            "chuki"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
+          "prompt": "honestidad",
+          "answer": "uaminifu",
+          "options": [
+            "uongo",
+            "ukosefu wa haki",
+            "masikitiko",
+            "uaminifu"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
+          "prompt": "mentira",
+          "answer": "uongo",
+          "options": [
+            "ukweli",
+            "ujasiri",
+            "hasira",
+            "uongo"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
+          "prompt": "verdad",
+          "answer": "ukweli",
+          "options": [
+            "haki",
+            "hofu",
+            "upendo",
+            "ukweli"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
+          "prompt": "justicia",
+          "answer": "haki",
+          "options": [
+            "ukosefu wa haki",
+            "tumaini",
+            "chuki",
+            "haki"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
+          "prompt": "injusticia",
+          "answer": "ukosefu wa haki",
+          "options": [
+            "ujasiri",
+            "masikitiko",
+            "uaminifu",
+            "ukosefu wa haki"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
+          "prompt": "valor / coraje",
+          "answer": "ujasiri",
+          "options": [
+            "hofu",
+            "hasira",
+            "uongo",
+            "ujasiri"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+          "prompt": "miedo",
+          "answer": "hofu",
+          "options": [
+            "tumaini",
+            "upendo",
+            "ukweli",
+            "hofu"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+          "prompt": "esperanza",
+          "answer": "tumaini",
+          "options": [
+            "masikitiko",
+            "chuki",
+            "haki",
+            "tumaini"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+          "prompt": "decepción",
+          "answer": "masikitiko",
+          "options": [
+            "hasira",
+            "uaminifu",
+            "ukosefu wa haki",
+            "masikitiko"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
+          "prompt": "ira / enfado",
+          "answer": "hasira",
+          "options": [
+            "upendo",
+            "uongo",
+            "ujasiri",
+            "hasira"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {
-    "en": "Support words and phrases that appear in many conversations.",
-    "es": "Palabras y frases de apoyo que aparecen en muchas conversaciones."
+    "en": "Useful words for emotions, values and everyday life.",
+    "es": "Palabras útiles sobre emociones, valores y situaciones cotidianas.",
+    "sw": "Maneno muhimu kuhusu hisia, maadili na maisha ya kila siku."
   },
   "generator": "build_lessons",
   "id": "sw-u20-l1",
@@ -211,16 +256,22 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Expand vocabulary",
-      "Use common everyday phrases"
+      "Learn words for emotions and values",
+      "Use these words in everyday situations"
     ],
     "es": [
-      "Ampliar vocabulario",
-      "Usar frases comunes del día a día"
+      "Aprender palabras relacionadas con emociones y valores",
+      "Usar estas palabras en situaciones cotidianas"
+    ],
+    "sw": [
+      "Kujifunza maneno kuhusu hisia na maadili",
+      "Kutumia maneno haya katika hali za kila siku"
     ]
   },
   "tables": [
     {
+      "type": "vocabulary",
+      "title": "es · en · sw",
       "columns": [
         "es",
         "en",
@@ -234,7 +285,7 @@
         ],
         [
           "odio",
-          "I hate it.",
+          "hatred",
           "chuki"
         ],
         [
@@ -250,7 +301,7 @@
         [
           "verdad",
           "truth",
-          "kweli"
+          "ukweli"
         ],
         [
           "justicia",
@@ -260,12 +311,12 @@
         [
           "injusticia",
           "injustice",
-          "dhuluma"
+          "ukosefu wa haki"
         ],
         [
           "valor / coraje",
-          "value / courage",
-          "ujaasiri"
+          "courage",
+          "ujasiri"
         ],
         [
           "miedo",
@@ -280,21 +331,20 @@
         [
           "decepción",
           "disappointment",
-          "kushindwa"
+          "masikitiko"
         ],
         [
           "ira / enfado",
-          "anger / angry",
-          "kichaka"
+          "anger",
+          "hasira"
         ]
-      ],
-      "title": "es · en · sw",
-      "type": "vocabulary"
+      ]
     }
   ],
   "title": {
     "en": "Extra vocabulary and useful phrases",
-    "es": "Vocabulario extra y frases útiles"
+    "es": "Vocabulario extra y frases útiles",
+    "sw": "Msamiati wa ziada na misemo muhimu"
   },
   "unit": 20
 }

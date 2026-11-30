@@ -16,191 +16,236 @@
   "dialogue": [
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+      "it": "amore",
       "en": "love",
       "es": "amor",
-      "it": "amore",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-      "en": "I hate it.",
+      "it": "odio",
+      "en": "hatred",
       "es": "odio",
-      "it": "Lo odio.",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
+      "it": "onestà",
       "en": "honesty",
       "es": "honestidad",
-      "it": "Onestà",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
+      "it": "bugia",
       "en": "lie",
       "es": "mentira",
-      "it": "bugiarda",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
+      "it": "verità",
       "en": "truth",
       "es": "verdad",
-      "it": "verità",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
+      "it": "giustizia",
       "en": "justice",
       "es": "justicia",
-      "it": "giustizia",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
+      "it": "ingiustizia",
       "en": "injustice",
       "es": "injusticia",
-      "it": "ingiustizia",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-      "en": "value / courage",
+      "it": "coraggio",
+      "en": "courage",
       "es": "valor / coraje",
-      "it": "valore / coraggio",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+      "it": "paura",
       "en": "fear",
       "es": "miedo",
-      "it": "paura tem",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+      "it": "speranza",
       "en": "hope",
       "es": "esperanza",
-      "it": "speranza",
       "speaker": "B"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+      "it": "delusione",
       "en": "disappointment",
       "es": "decepción",
-      "it": "delusione",
       "speaker": "A"
     },
     {
       "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
-      "en": "anger / angry",
+      "it": "rabbia",
+      "en": "anger",
       "es": "ira / enfado",
-      "it": "rabbia / arrabbiato",
       "speaker": "B"
     }
   ],
   "exercises": [
     {
-      "items": [
-        {
-          "answer": "amore",
-          "concept": "c:vocabulario-extra-y-frases-utiles.amor",
-          "options": [
-            "giustizia",
-            "amore",
-            "verità",
-            "delusione"
-          ],
-          "prompt": "amor"
-        },
-        {
-          "answer": "Lo odio.",
-          "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-          "options": [
-            "Onestà",
-            "speranza",
-            "Lo odio.",
-            "ingiustizia"
-          ],
-          "prompt": "odio"
-        },
-        {
-          "answer": "Onestà",
-          "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
-          "options": [
-            "verità",
-            "Onestà",
-            "rabbia / arrabbiato",
-            "bugiarda"
-          ],
-          "prompt": "honestidad"
-        },
-        {
-          "answer": "bugiarda",
-          "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
-          "options": [
-            "verità",
-            "Onestà",
-            "amore",
-            "bugiarda"
-          ],
-          "prompt": "mentira"
-        },
-        {
-          "answer": "verità",
-          "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
-          "options": [
-            "verità",
-            "giustizia",
-            "Onestà",
-            "rabbia / arrabbiato"
-          ],
-          "prompt": "verdad"
-        },
-        {
-          "answer": "giustizia",
-          "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
-          "options": [
-            "rabbia / arrabbiato",
-            "ingiustizia",
-            "giustizia",
-            "delusione"
-          ],
-          "prompt": "justicia"
-        },
-        {
-          "answer": "ingiustizia",
-          "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
-          "options": [
-            "verità",
-            "Onestà",
-            "ingiustizia",
-            "delusione"
-          ],
-          "prompt": "injusticia"
-        },
-        {
-          "answer": "valore / coraggio",
-          "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-          "options": [
-            "valore / coraggio",
-            "ingiustizia",
-            "speranza",
-            "giustizia"
-          ],
-          "prompt": "valor / coraje"
-        }
-      ],
+      "type": "choice",
       "title": {
         "en": "Choose the correct word",
         "es": "Elige la palabra correcta"
       },
-      "type": "choice"
+      "items": [
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+          "prompt": "amor",
+          "answer": "amore",
+          "options": [
+            "odio",
+            "verità",
+            "paura",
+            "amore"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.odio",
+          "prompt": "odio",
+          "answer": "odio",
+          "options": [
+            "onestà",
+            "giustizia",
+            "speranza",
+            "odio"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
+          "prompt": "honestidad",
+          "answer": "onestà",
+          "options": [
+            "bugia",
+            "ingiustizia",
+            "delusione",
+            "onestà"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
+          "prompt": "mentira",
+          "answer": "bugia",
+          "options": [
+            "verità",
+            "coraggio",
+            "rabbia",
+            "bugia"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
+          "prompt": "verdad",
+          "answer": "verità",
+          "options": [
+            "giustizia",
+            "paura",
+            "amore",
+            "verità"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
+          "prompt": "justicia",
+          "answer": "giustizia",
+          "options": [
+            "ingiustizia",
+            "speranza",
+            "odio",
+            "giustizia"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
+          "prompt": "injusticia",
+          "answer": "ingiustizia",
+          "options": [
+            "coraggio",
+            "delusione",
+            "onestà",
+            "ingiustizia"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
+          "prompt": "valor / coraje",
+          "answer": "coraggio",
+          "options": [
+            "paura",
+            "rabbia",
+            "bugia",
+            "coraggio"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+          "prompt": "miedo",
+          "answer": "paura",
+          "options": [
+            "speranza",
+            "amore",
+            "verità",
+            "paura"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+          "prompt": "esperanza",
+          "answer": "speranza",
+          "options": [
+            "delusione",
+            "odio",
+            "giustizia",
+            "speranza"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+          "prompt": "decepción",
+          "answer": "delusione",
+          "options": [
+            "rabbia",
+            "onestà",
+            "ingiustizia",
+            "delusione"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
+          "prompt": "ira / enfado",
+          "answer": "rabbia",
+          "options": [
+            "amore",
+            "bugia",
+            "coraggio",
+            "rabbia"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {
-    "en": "Support words and phrases that appear in many conversations.",
-    "es": "Palabras y frases de apoyo que aparecen en muchas conversaciones."
+    "en": "Useful words for emotions, values and everyday life.",
+    "es": "Palabras útiles sobre emociones, valores y situaciones cotidianas.",
+    "it": "Parole utili per parlare di emozioni, valori e vita quotidiana."
   },
   "generator": "build_lessons",
   "id": "it-u20-l1",
@@ -211,16 +256,22 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Expand vocabulary",
-      "Use common everyday phrases"
+      "Learn words for emotions and values",
+      "Use these words in everyday situations"
     ],
     "es": [
-      "Ampliar vocabulario",
-      "Usar frases comunes del día a día"
+      "Aprender palabras relacionadas con emociones y valores",
+      "Usar estas palabras en situaciones cotidianas"
+    ],
+    "it": [
+      "Imparare parole legate alle emozioni e ai valori",
+      "Usare queste parole nelle situazioni quotidiane"
     ]
   },
   "tables": [
     {
+      "type": "vocabulary",
+      "title": "es · en · it",
       "columns": [
         "es",
         "en",
@@ -234,18 +285,18 @@
         ],
         [
           "odio",
-          "I hate it.",
-          "Lo odio."
+          "hatred",
+          "odio"
         ],
         [
           "honestidad",
           "honesty",
-          "Onestà"
+          "onestà"
         ],
         [
           "mentira",
           "lie",
-          "bugiarda"
+          "bugia"
         ],
         [
           "verdad",
@@ -264,13 +315,13 @@
         ],
         [
           "valor / coraje",
-          "value / courage",
-          "valore / coraggio"
+          "courage",
+          "coraggio"
         ],
         [
           "miedo",
           "fear",
-          "paura tem"
+          "paura"
         ],
         [
           "esperanza",
@@ -284,17 +335,16 @@
         ],
         [
           "ira / enfado",
-          "anger / angry",
-          "rabbia / arrabbiato"
+          "anger",
+          "rabbia"
         ]
-      ],
-      "title": "es · en · it",
-      "type": "vocabulary"
+      ]
     }
   ],
   "title": {
     "en": "Extra vocabulary and useful phrases",
-    "es": "Vocabulario extra y frases útiles"
+    "es": "Vocabulario extra y frases útiles",
+    "it": "Vocabolario aggiuntivo ed espressioni utili"
   },
   "unit": 20
 }
