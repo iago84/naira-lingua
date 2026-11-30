@@ -249,7 +249,7 @@ def check_generated_registry(repo_dir: str | Path) -> list[str]:
     return errors
 
 
-def run(repo_dir: str | Path) -> int:
+def run(repo_dir: str | Path, check_generated: bool = False) -> int:
     errors, total, active = audit_registry(repo_dir)
     print(f"language packs: {total} | activos: {active}")
     for error in errors:
@@ -258,8 +258,19 @@ def run(repo_dir: str | Path) -> int:
         print(f"language registry: {len(errors)} error(es)")
         return 1
     print("language registry: OK")
+    if check_generated:
+        drift = check_generated_registry(repo_dir)
+        for error in drift:
+            print("ERROR:", error)
+        if drift:
+            print(f"generated registry: {len(drift)} archivo(s) desactualizado(s)")
+            return 1
+        print("generated registry: OK")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(run(sys.argv[1] if len(sys.argv) > 1 else "."))
+    args = sys.argv[1:]
+    check = "--check-generated" in args
+    args = [arg for arg in args if arg != "--check-generated"]
+    sys.exit(run(args[0] if args else ".", check_generated=check))
