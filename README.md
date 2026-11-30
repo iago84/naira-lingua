@@ -102,3 +102,21 @@ python -m tools.audit_lessons . --format markdown --output reports/lessons/cover
 ```
 
 Los niveles se marcan `needs_review` porque son estimaciones editoriales por temática, no certificaciones CEFR. El script preserva niveles ya existentes.
+
+
+## Añadir idiomas
+
+El alta de idiomas se gestiona mediante Language Packs declarativos. La guía
+incluye el scaffold seguro, metadatos, transliteración, revisión editorial y
+validación previa a PR: [docs/LANGUAGE_PACKS.md](docs/LANGUAGE_PACKS.md#12-contributor-workflow--add-a-language).
+
+Vista previa (no escribe archivos):
+
+```bash
+python -m tools.new_language . --code ru --name "Русский" \
+  --name-en "Russian" --locale ru-RU --script cyrillic \
+  --direction ltr --transliteration-mode manual
+```
+
+Tras revisar el plan, añade `--apply`. Antes de abrir PR, ejecuta
+`python -m tools.language_registry --check-generated .` y la suite de CI.
