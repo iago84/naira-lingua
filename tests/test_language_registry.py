@@ -205,3 +205,44 @@ def test_new_language_latin_alphabet_is_explicitly_basic(tmp_path):
     alphabet = json.loads((tmp_path / "corpus/alphabets/fr.json").read_text(encoding="utf-8"))
     assert len(alphabet["sections"][0]["items"]) == 26
     assert alphabet["sections"][0]["items"][0] == {"char": "a", "translit": "a"}
+
+
+def test_draft_metadata_only_alphabet_is_allowed_but_active_is_not(tmp_path):
+    from tools import validate_alphabets, common
+
+    lang_dir = tmp_path / "corpus/languages/xx"
+    (lang_dir / "lessons").mkdir(parents=True)
+    pack = valid_pack()
+    pack["status"] = "draft"
+    common.write_json(lang_dir / "language.json", pack)
+    common.write_json(lang_dir / "terms.jsonl", [])
+    alphabet = {
+        "lang": "xx", "script": "latin", "direction": "ltr",
+        "title": {"es": "Escritura", "en": "Writing"},
+        "intro": {"es": "Pendiente", "en": "Pending"}, "sections": [],
+    }
+    alpha_path = tmp_path / "corpus/alphabets/xx.json"
+    common.write_json(alpha_path, alphabet)
+    assert validate_alphabets.run(tmp_path / "corpus") == 0
+
+    pack["status"] = "active"
+    common.write_json(lang_dir / "language.json", pack)
+    assert validate_alphabets.run(tmp_path / "corpus") == 1
+
+
+def test_alphabet_validation_uses_descriptor_script_and_direction(tmp_path):
+    from tools import validate_alphabets, common
+
+    lang_dir = tmp_path / "corpus/languages/ar"
+    (lang_dir / "lessons").mkdir(parents=True)
+    pack = valid_pack()
+    pack.update({"code": "ar", "script": "arabic", "direction": "rtl"})
+    common.write_json(lang_dir / "language.json", pack)
+    common.write_json(lang_dir / "terms.jsonl", [])
+    alphabet = {
+        "lang": "ar", "script": "arabic", "direction": "rtl",
+        "title": {"es": "Escritura árabe", "en": "Arabic writing"},
+        "intro": {"es": "Pendiente", "en": "Pending"}, "sections": [],
+    }
+    common.write_json(tmp_path / "corpus/alphabets/ar.json", alphabet)
+    assert validate_alphabets.run(tmp_path / "corpus") == 0
