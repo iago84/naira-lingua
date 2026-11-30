@@ -54,10 +54,11 @@ def validate_descriptor(pack: object, directory_code: str,
         errors.append(f"{tag}: script debe ser un identificador en minúsculas")
 
     direction = pack.get("direction")
-    if direction not in DIRECTIONS:
+    if not isinstance(direction, str) or direction not in DIRECTIONS:
         errors.append(f"{tag}: direction debe ser 'ltr' o 'rtl'")
 
-    if pack.get("status") not in STATUSES:
+    status = pack.get("status")
+    if not isinstance(status, str) or status not in STATUSES:
         errors.append(f"{tag}: status debe ser draft, active o deprecated")
 
     transliteration = pack.get("transliteration")
@@ -66,10 +67,10 @@ def validate_descriptor(pack: object, directory_code: str,
     else:
         mode = transliteration.get("mode")
         provider = transliteration.get("provider")
-        if mode not in TRANSLITERATION_MODES:
+        if not isinstance(mode, str) or mode not in TRANSLITERATION_MODES:
             errors.append(f"{tag}: transliteration.mode inválido")
         elif mode == "provider":
-            expected_script = PROVIDER_SCRIPTS.get(provider)
+            expected_script = PROVIDER_SCRIPTS.get(provider) if isinstance(provider, str) else None
             if not expected_script:
                 errors.append(f"{tag}: proveedor de transliteración desconocido '{provider}'")
             elif script != expected_script:
@@ -133,9 +134,9 @@ def audit_registry(repo_dir: str | Path) -> tuple[list[str], int, int]:
         errors.extend(validate_descriptor(pack, code, alphabet))
         if isinstance(pack, dict):
             pack_code = pack.get("code")
-            if pack_code in seen_codes:
-                errors.append(f"{code}: código de idioma duplicado '{pack_code}'")
             if isinstance(pack_code, str):
+                if pack_code in seen_codes:
+                    errors.append(f"{code}: código de idioma duplicado '{pack_code}'")
                 seen_codes.add(pack_code)
             if pack.get("status") == "active":
                 active_count += 1
