@@ -88,3 +88,14 @@ def test_registry_detects_missing_descriptor_and_orphan_alphabet(tmp_path):
     assert active == 0
     assert any("falta corpus/languages/xx/language.json" in e for e in errors)
     assert any("alfabeto huérfano" in e for e in errors)
+
+
+def test_descriptor_reports_wrong_json_types_without_crashing():
+    pack = valid_pack()
+    pack["direction"] = []
+    pack["status"] = {}
+    pack["transliteration"] = {"mode": [], "provider": {}}
+    errors = language_registry.validate_descriptor(pack, "xx")
+    assert any("direction" in error for error in errors)
+    assert any("status" in error for error in errors)
+    assert any("transliteration.mode" in error for error in errors)
