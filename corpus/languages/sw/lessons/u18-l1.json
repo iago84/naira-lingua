@@ -16,191 +16,236 @@
   "dialogue": [
     {
       "concept": "c:tecnologia-y-comunicacion.tecnologia",
+      "sw": "teknolojia",
       "en": "technology",
       "es": "tecnología",
-      "speaker": "A",
-      "sw": "teknolojia"
+      "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
-      "en": "computer / PC",
+      "sw": "kompyuta",
+      "en": "computer",
       "es": "computadora / ordenador",
-      "speaker": "B",
-      "sw": "kompyuta"
+      "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
-      "en": "laptop / laptop",
-      "es": "portátil / laptop",
-      "speaker": "A",
-      "sw": "laptop"
+      "sw": "kompyuta mpakato",
+      "en": "laptop",
+      "es": "portátil",
+      "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.tableta",
+      "sw": "tableti",
       "en": "tablet",
       "es": "tableta",
-      "speaker": "B",
-      "sw": "kompyuta ndogo"
+      "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
-      "en": "mobile / cell phone",
+      "sw": "simu ya mkononi",
+      "en": "mobile phone",
       "es": "teléfono móvil / celular",
-      "speaker": "A",
-      "sw": "simu"
+      "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.telefono",
+      "sw": "simu",
       "en": "phone",
       "es": "teléfono",
-      "speaker": "B",
-      "sw": "simu"
+      "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.pantalla",
+      "sw": "skrini",
       "en": "screen",
       "es": "pantalla",
-      "speaker": "A",
-      "sw": "skrini"
+      "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.teclado",
+      "sw": "kibodi",
       "en": "keyboard",
       "es": "teclado",
-      "speaker": "B",
-      "sw": "keyboard"
+      "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.raton-informatica",
-      "en": "mouse (computer)",
+      "sw": "kipanya",
+      "en": "computer mouse",
       "es": "ratón (informática)",
-      "speaker": "A",
-      "sw": "panya"
+      "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.impresora",
+      "sw": "printa",
       "en": "printer",
       "es": "impresora",
-      "speaker": "B",
-      "sw": "prenta"
+      "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.camara",
+      "sw": "kamera",
       "en": "camera",
       "es": "cámara",
-      "speaker": "A",
-      "sw": "kamera"
+      "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.microfono",
+      "sw": "maikrofoni",
       "en": "microphone",
       "es": "micrófono",
-      "speaker": "B",
-      "sw": "sauti"
+      "speaker": "B"
     }
   ],
   "exercises": [
     {
-      "items": [
-        {
-          "answer": "teknolojia",
-          "concept": "c:tecnologia-y-comunicacion.tecnologia",
-          "options": [
-            "teknolojia",
-            "kompyuta",
-            "laptop",
-            "prenta"
-          ],
-          "prompt": "tecnología"
-        },
-        {
-          "answer": "kompyuta",
-          "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
-          "options": [
-            "laptop",
-            "panya",
-            "kompyuta ndogo",
-            "kompyuta"
-          ],
-          "prompt": "computadora / ordenador"
-        },
-        {
-          "answer": "laptop",
-          "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
-          "options": [
-            "teknolojia",
-            "laptop",
-            "simu",
-            "skrini"
-          ],
-          "prompt": "portátil / laptop"
-        },
-        {
-          "answer": "kompyuta ndogo",
-          "concept": "c:tecnologia-y-comunicacion.tableta",
-          "options": [
-            "skrini",
-            "kamera",
-            "panya",
-            "kompyuta ndogo"
-          ],
-          "prompt": "tableta"
-        },
-        {
-          "answer": "simu",
-          "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
-          "options": [
-            "panya",
-            "kompyuta",
-            "kompyuta ndogo",
-            "simu"
-          ],
-          "prompt": "teléfono móvil / celular"
-        },
-        {
-          "answer": "simu",
-          "concept": "c:tecnologia-y-comunicacion.telefono",
-          "options": [
-            "kamera",
-            "laptop",
-            "simu",
-            "panya"
-          ],
-          "prompt": "teléfono"
-        },
-        {
-          "answer": "skrini",
-          "concept": "c:tecnologia-y-comunicacion.pantalla",
-          "options": [
-            "panya",
-            "kompyuta ndogo",
-            "skrini",
-            "teknolojia"
-          ],
-          "prompt": "pantalla"
-        },
-        {
-          "answer": "keyboard",
-          "concept": "c:tecnologia-y-comunicacion.teclado",
-          "options": [
-            "kompyuta ndogo",
-            "panya",
-            "keyboard",
-            "kompyuta"
-          ],
-          "prompt": "teclado"
-        }
-      ],
+      "type": "choice",
       "title": {
         "en": "Choose the correct word",
         "es": "Elige la palabra correcta"
       },
-      "type": "choice"
+      "items": [
+        {
+          "concept": "c:tecnologia-y-comunicacion.tecnologia",
+          "prompt": "tecnología",
+          "answer": "teknolojia",
+          "options": [
+            "kompyuta",
+            "simu ya mkononi",
+            "kipanya",
+            "teknolojia"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
+          "prompt": "computadora / ordenador",
+          "answer": "kompyuta",
+          "options": [
+            "kompyuta mpakato",
+            "simu",
+            "printa",
+            "kompyuta"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
+          "prompt": "portátil",
+          "answer": "kompyuta mpakato",
+          "options": [
+            "tableti",
+            "skrini",
+            "kamera",
+            "kompyuta mpakato"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.tableta",
+          "prompt": "tableta",
+          "answer": "tableti",
+          "options": [
+            "simu ya mkononi",
+            "kibodi",
+            "maikrofoni",
+            "tableti"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
+          "prompt": "teléfono móvil / celular",
+          "answer": "simu ya mkononi",
+          "options": [
+            "simu",
+            "kipanya",
+            "teknolojia",
+            "simu ya mkononi"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.telefono",
+          "prompt": "teléfono",
+          "answer": "simu",
+          "options": [
+            "skrini",
+            "printa",
+            "kompyuta",
+            "simu"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.pantalla",
+          "prompt": "pantalla",
+          "answer": "skrini",
+          "options": [
+            "kibodi",
+            "kamera",
+            "kompyuta mpakato",
+            "skrini"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.teclado",
+          "prompt": "teclado",
+          "answer": "kibodi",
+          "options": [
+            "kipanya",
+            "maikrofoni",
+            "tableti",
+            "kibodi"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.raton-informatica",
+          "prompt": "ratón (informática)",
+          "answer": "kipanya",
+          "options": [
+            "printa",
+            "teknolojia",
+            "simu ya mkononi",
+            "kipanya"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.impresora",
+          "prompt": "impresora",
+          "answer": "printa",
+          "options": [
+            "kamera",
+            "kompyuta",
+            "simu",
+            "printa"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.camara",
+          "prompt": "cámara",
+          "answer": "kamera",
+          "options": [
+            "maikrofoni",
+            "kompyuta mpakato",
+            "skrini",
+            "kamera"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.microfono",
+          "prompt": "micrófono",
+          "answer": "maikrofoni",
+          "options": [
+            "teknolojia",
+            "tableti",
+            "kibodi",
+            "maikrofoni"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {
-    "en": "Devices, internet and everyday communication.",
-    "es": "Aparatos, internet y comunicación del día a día."
+    "en": "Name everyday devices and talk about digital communication.",
+    "es": "Nombrar dispositivos cotidianos y hablar de comunicación digital.",
+    "sw": "Kutaja vifaa vya kila siku na kuzungumzia mawasiliano ya kidijitali."
   },
   "generator": "build_lessons",
   "id": "sw-u18-l1",
@@ -211,16 +256,22 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Name devices and services",
-      "Talk on the phone and online"
+      "Name common technology devices",
+      "Talk about phone and digital communication"
     ],
     "es": [
-      "Nombrar aparatos y servicios",
-      "Hablar por teléfono e internet"
+      "Nombrar dispositivos tecnológicos habituales",
+      "Hablar del teléfono y la comunicación digital"
+    ],
+    "sw": [
+      "Kutaja vifaa vya teknolojia vinavyotumika kila siku",
+      "Kuzungumzia simu na mawasiliano ya kidijitali"
     ]
   },
   "tables": [
     {
+      "type": "vocabulary",
+      "title": "es · en · sw",
       "columns": [
         "es",
         "en",
@@ -234,23 +285,23 @@
         ],
         [
           "computadora / ordenador",
-          "computer / PC",
+          "computer",
           "kompyuta"
         ],
         [
-          "portátil / laptop",
-          "laptop / laptop",
-          "laptop"
+          "portátil",
+          "laptop",
+          "kompyuta mpakato"
         ],
         [
           "tableta",
           "tablet",
-          "kompyuta ndogo"
+          "tableti"
         ],
         [
           "teléfono móvil / celular",
-          "mobile / cell phone",
-          "simu"
+          "mobile phone",
+          "simu ya mkononi"
         ],
         [
           "teléfono",
@@ -265,17 +316,17 @@
         [
           "teclado",
           "keyboard",
-          "keyboard"
+          "kibodi"
         ],
         [
           "ratón (informática)",
-          "mouse (computer)",
-          "panya"
+          "computer mouse",
+          "kipanya"
         ],
         [
           "impresora",
           "printer",
-          "prenta"
+          "printa"
         ],
         [
           "cámara",
@@ -285,16 +336,15 @@
         [
           "micrófono",
           "microphone",
-          "sauti"
+          "maikrofoni"
         ]
-      ],
-      "title": "es · en · sw",
-      "type": "vocabulary"
+      ]
     }
   ],
   "title": {
     "en": "Technology and communication",
-    "es": "La tecnología y la comunicación"
+    "es": "Tecnología y comunicación",
+    "sw": "Teknolojia na mawasiliano"
   },
   "unit": 18
 }

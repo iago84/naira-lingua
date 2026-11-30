@@ -16,191 +16,236 @@
   "dialogue": [
     {
       "concept": "c:tecnologia-y-comunicacion.tecnologia",
+      "pt": "tecnologia",
       "en": "technology",
       "es": "tecnología",
-      "pt": "tecnologia",
       "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
-      "en": "computer / PC",
+      "pt": "computador",
+      "en": "computer",
       "es": "computadora / ordenador",
-      "pt": "computador / PC",
       "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
-      "en": "laptop / laptop",
-      "es": "portátil / laptop",
-      "pt": "laptop / laptop",
+      "pt": "portátil",
+      "en": "laptop",
+      "es": "portátil",
       "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.tableta",
+      "pt": "tablet",
       "en": "tablet",
       "es": "tableta",
-      "pt": "Comprimido",
       "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
-      "en": "mobile / cell phone",
+      "pt": "telemóvel",
+      "en": "mobile phone",
       "es": "teléfono móvil / celular",
-      "pt": "telemóvel / telefone celular",
       "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.telefono",
+      "pt": "telefone",
       "en": "phone",
       "es": "teléfono",
-      "pt": "telefone",
       "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.pantalla",
+      "pt": "ecrã",
       "en": "screen",
       "es": "pantalla",
-      "pt": "tela",
       "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.teclado",
+      "pt": "teclado",
       "en": "keyboard",
       "es": "teclado",
-      "pt": "teclado",
       "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.raton-informatica",
-      "en": "mouse (computer)",
+      "pt": "rato",
+      "en": "computer mouse",
       "es": "ratón (informática)",
-      "pt": "rato (computador)",
       "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.impresora",
+      "pt": "impressora",
       "en": "printer",
       "es": "impresora",
-      "pt": "impressora",
       "speaker": "B"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.camara",
+      "pt": "câmara",
       "en": "camera",
       "es": "cámara",
-      "pt": "câmera",
       "speaker": "A"
     },
     {
       "concept": "c:tecnologia-y-comunicacion.microfono",
+      "pt": "microfone",
       "en": "microphone",
       "es": "micrófono",
-      "pt": "microfone",
       "speaker": "B"
     }
   ],
   "exercises": [
     {
-      "items": [
-        {
-          "answer": "tecnologia",
-          "concept": "c:tecnologia-y-comunicacion.tecnologia",
-          "options": [
-            "tecnologia",
-            "computador / PC",
-            "laptop / laptop",
-            "rato (computador)"
-          ],
-          "prompt": "tecnología"
-        },
-        {
-          "answer": "computador / PC",
-          "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
-          "options": [
-            "laptop / laptop",
-            "teclado",
-            "Comprimido",
-            "computador / PC"
-          ],
-          "prompt": "computadora / ordenador"
-        },
-        {
-          "answer": "laptop / laptop",
-          "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
-          "options": [
-            "tecnologia",
-            "laptop / laptop",
-            "telemóvel / telefone celular",
-            "telefone"
-          ],
-          "prompt": "portátil / laptop"
-        },
-        {
-          "answer": "Comprimido",
-          "concept": "c:tecnologia-y-comunicacion.tableta",
-          "options": [
-            "microfone",
-            "impressora",
-            "telefone",
-            "Comprimido"
-          ],
-          "prompt": "tableta"
-        },
-        {
-          "answer": "telemóvel / telefone celular",
-          "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
-          "options": [
-            "teclado",
-            "computador / PC",
-            "Comprimido",
-            "telemóvel / telefone celular"
-          ],
-          "prompt": "teléfono móvil / celular"
-        },
-        {
-          "answer": "telefone",
-          "concept": "c:tecnologia-y-comunicacion.telefono",
-          "options": [
-            "impressora",
-            "laptop / laptop",
-            "telefone",
-            "teclado"
-          ],
-          "prompt": "teléfono"
-        },
-        {
-          "answer": "tela",
-          "concept": "c:tecnologia-y-comunicacion.pantalla",
-          "options": [
-            "tecnologia",
-            "teclado",
-            "tela",
-            "câmera"
-          ],
-          "prompt": "pantalla"
-        },
-        {
-          "answer": "teclado",
-          "concept": "c:tecnologia-y-comunicacion.teclado",
-          "options": [
-            "Comprimido",
-            "tela",
-            "teclado",
-            "computador / PC"
-          ],
-          "prompt": "teclado"
-        }
-      ],
+      "type": "choice",
       "title": {
         "en": "Choose the correct word",
         "es": "Elige la palabra correcta"
       },
-      "type": "choice"
+      "items": [
+        {
+          "concept": "c:tecnologia-y-comunicacion.tecnologia",
+          "prompt": "tecnología",
+          "answer": "tecnologia",
+          "options": [
+            "computador",
+            "telemóvel",
+            "rato",
+            "tecnologia"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
+          "prompt": "computadora / ordenador",
+          "answer": "computador",
+          "options": [
+            "portátil",
+            "telefone",
+            "impressora",
+            "computador"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
+          "prompt": "portátil",
+          "answer": "portátil",
+          "options": [
+            "tablet",
+            "ecrã",
+            "câmara",
+            "portátil"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.tableta",
+          "prompt": "tableta",
+          "answer": "tablet",
+          "options": [
+            "telemóvel",
+            "teclado",
+            "microfone",
+            "tablet"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
+          "prompt": "teléfono móvil / celular",
+          "answer": "telemóvel",
+          "options": [
+            "telefone",
+            "rato",
+            "tecnologia",
+            "telemóvel"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.telefono",
+          "prompt": "teléfono",
+          "answer": "telefone",
+          "options": [
+            "ecrã",
+            "impressora",
+            "computador",
+            "telefone"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.pantalla",
+          "prompt": "pantalla",
+          "answer": "ecrã",
+          "options": [
+            "teclado",
+            "câmara",
+            "portátil",
+            "ecrã"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.teclado",
+          "prompt": "teclado",
+          "answer": "teclado",
+          "options": [
+            "rato",
+            "microfone",
+            "tablet",
+            "teclado"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.raton-informatica",
+          "prompt": "ratón (informática)",
+          "answer": "rato",
+          "options": [
+            "impressora",
+            "tecnologia",
+            "telemóvel",
+            "rato"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.impresora",
+          "prompt": "impresora",
+          "answer": "impressora",
+          "options": [
+            "câmara",
+            "computador",
+            "telefone",
+            "impressora"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.camara",
+          "prompt": "cámara",
+          "answer": "câmara",
+          "options": [
+            "microfone",
+            "portátil",
+            "ecrã",
+            "câmara"
+          ]
+        },
+        {
+          "concept": "c:tecnologia-y-comunicacion.microfono",
+          "prompt": "micrófono",
+          "answer": "microfone",
+          "options": [
+            "tecnologia",
+            "tablet",
+            "teclado",
+            "microfone"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {
-    "en": "Devices, internet and everyday communication.",
-    "es": "Aparatos, internet y comunicación del día a día."
+    "en": "Name everyday devices and talk about digital communication.",
+    "es": "Nombrar dispositivos cotidianos y hablar de comunicación digital.",
+    "pt": "Nomear dispositivos do dia a dia e falar sobre comunicação digital."
   },
   "generator": "build_lessons",
   "id": "pt-u18-l1",
@@ -211,16 +256,22 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Name devices and services",
-      "Talk on the phone and online"
+      "Name common technology devices",
+      "Talk about phone and digital communication"
     ],
     "es": [
-      "Nombrar aparatos y servicios",
-      "Hablar por teléfono e internet"
+      "Nombrar dispositivos tecnológicos habituales",
+      "Hablar del teléfono y la comunicación digital"
+    ],
+    "pt": [
+      "Nomear dispositivos tecnológicos comuns",
+      "Falar sobre o telefone e a comunicação digital"
     ]
   },
   "tables": [
     {
+      "type": "vocabulary",
+      "title": "es · en · pt",
       "columns": [
         "es",
         "en",
@@ -234,23 +285,23 @@
         ],
         [
           "computadora / ordenador",
-          "computer / PC",
-          "computador / PC"
+          "computer",
+          "computador"
         ],
         [
-          "portátil / laptop",
-          "laptop / laptop",
-          "laptop / laptop"
+          "portátil",
+          "laptop",
+          "portátil"
         ],
         [
           "tableta",
           "tablet",
-          "Comprimido"
+          "tablet"
         ],
         [
           "teléfono móvil / celular",
-          "mobile / cell phone",
-          "telemóvel / telefone celular"
+          "mobile phone",
+          "telemóvel"
         ],
         [
           "teléfono",
@@ -260,7 +311,7 @@
         [
           "pantalla",
           "screen",
-          "tela"
+          "ecrã"
         ],
         [
           "teclado",
@@ -269,8 +320,8 @@
         ],
         [
           "ratón (informática)",
-          "mouse (computer)",
-          "rato (computador)"
+          "computer mouse",
+          "rato"
         ],
         [
           "impresora",
@@ -280,21 +331,20 @@
         [
           "cámara",
           "camera",
-          "câmera"
+          "câmara"
         ],
         [
           "micrófono",
           "microphone",
           "microfone"
         ]
-      ],
-      "title": "es · en · pt",
-      "type": "vocabulary"
+      ]
     }
   ],
   "title": {
     "en": "Technology and communication",
-    "es": "La tecnología y la comunicación"
+    "es": "Tecnología y comunicación",
+    "pt": "Tecnologia e comunicação"
   },
   "unit": 18
 }
