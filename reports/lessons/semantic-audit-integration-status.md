@@ -42,7 +42,7 @@ Cada unidad auditada dispone de un informe en `reports/lessons/`. La revisión i
 
 ## 3. Estado de pull requests
 
-Actualización de integración: PR #15–#34 están integrados en `main` mediante merge commits. PR #35 se cerró porque quedó en conflicto tras integrar #20; su entrega se está sustituyendo por PR #37, que reconcilia los campos de transliteración sobre el `main` actualizado. PR #36 contiene este informe y queda pendiente de integración documental.
+Actualización de integración: PR #15–#34 están integrados en `main` mediante merge commits. PR #35 se cerró porque quedó en conflicto tras integrar #20; su entrega se está sustituyendo por PR #37, que reconcilió y ya integró los campos de transliteración sobre el `main` actualizado. PR #36 contiene este informe y queda pendiente de integración documental.
 
 ### CI conocido en los últimos commits comprobados
 
@@ -52,7 +52,7 @@ Actualización de integración: PR #15–#34 están integrados en `main` mediant
 - **Éxito:** #21, #22, #23 y #24. Integrados en `main`.
 - **Éxito:** #25–#34. Integrados en `main`.
 - **#35:** CI satisfactorio en su rama original, pero quedó en conflicto tras integrar #20 y se cerró como sustituido.
-- **#37:** nueva rama reconciliada sobre `main`; CI pendiente al preparar esta actualización.
+- **#37:** rama reconciliada sobre `main`; CI satisfactorio y PR integrado.
 
 Los resultados CI se refieren a los commits consultados, no constituyen aprobación lingüística.
 
@@ -72,7 +72,7 @@ PR #20 también contiene la corrección gallega y el informe `localization-batch
 - [x] Obtener resultado CI satisfactorio del último commit de #19.
 - [x] Integrar #20 antes de reconciliar U15.
 - [x] Crear #37 para reconciliar U15 sobre `main`.
-- [ ] Confirmar CI satisfactorio y merge de #37.
+- [x] Confirmar CI satisfactorio y merge de #37.
 - [x] Integrar PRs #15–#34 por lotes con merge commits.
 - [ ] Ejecutar validación completa de corpus y suite de pruebas sobre `main` después de integrar #37.
 - [ ] Confirmar que no quedan diferencias entre diálogo, tablas, ejercicios y glosarios.
@@ -94,8 +94,8 @@ PR #20 también contiene la corrección gallega y el informe `localization-batch
 - Archivos cubiertos: **240/240**.
 - Informes de unidad: **20**.
 - PR de contenido #15–#34: **20 integrados**.
-- U15 transliteraciones: **PR #37 pendiente de CI/merge**.
+- U15 transliteraciones: **PR #37 integrado con CI satisfactorio**.
 - PR #35: **cerrado como sustituido**; PR #36: **informe pendiente de merge**.
 - Merge commits: **realizados para #15–#34**.
 - Despliegue: **no realizado**.
-- Próximo hito: completar #37, integrar informe actualizado y ejecutar validación global sobre `main`.
+- Próximo hito: integrar este informe actualizado y ejecutar validación global sobre `main`.
