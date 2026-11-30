@@ -2630,7 +2630,7 @@
       "en": "Words to shop, pay and use services during a trip.",
       "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
       "fr": "Des mots pour acheter, payer et utiliser des services pendant un voyage.",
-      "gl": "Palabras para mercar, pagar e utilizar servizos durante unha viaxe.",
+      "gl": "Vocabulario para mercar, pagar e utilizar servizos durante unha viaxe.",
       "hi": "यात्रा के दौरान खरीदने, भुगतान करने और सेवाओं का उपयोग करने के शब्द।",
       "it": "Parole utili per fare acquisti, pagare e usare servizi durante un viaggio.",
       "ja": "旅行中に買い物をし、支払いをし、サービスを利用するための語彙を学びます。",
@@ -2664,8 +2664,8 @@
         "Demander les prix et les horaires d'ouverture"
       ],
       "gl": [
-        "Resolver compras e servizos",
-        "Preguntar polos prezos e os horarios"
+        "Xestionar compras e servizos",
+        "Preguntar polos prezos e os horarios de apertura"
       ],
       "hi": [
         "खरीदारी और सेवाओं से जुड़े काम करना",
@@ -3618,31 +3618,31 @@
       },
       {
         "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
-        "en": "computer / PC",
+        "en": "computer",
         "es": "computadora / ordenador",
         "speaker": "B",
         "sw": "kompyuta"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
-        "en": "laptop / laptop",
-        "es": "portátil / laptop",
+        "en": "laptop",
+        "es": "portátil",
         "speaker": "A",
-        "sw": "laptop"
+        "sw": "kompyuta mpakato"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.tableta",
         "en": "tablet",
         "es": "tableta",
         "speaker": "B",
-        "sw": "kompyuta ndogo"
+        "sw": "tableti"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
-        "en": "mobile / cell phone",
+        "en": "mobile phone",
         "es": "teléfono móvil / celular",
         "speaker": "A",
-        "sw": "simu"
+        "sw": "simu ya mkononi"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.telefono",
@@ -3663,21 +3663,21 @@
         "en": "keyboard",
         "es": "teclado",
         "speaker": "B",
-        "sw": "keyboard"
+        "sw": "kibodi"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.raton-informatica",
-        "en": "mouse (computer)",
+        "en": "computer mouse",
         "es": "ratón (informática)",
         "speaker": "A",
-        "sw": "panya"
+        "sw": "kipanya"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.impresora",
         "en": "printer",
         "es": "impresora",
         "speaker": "B",
-        "sw": "prenta"
+        "sw": "printa"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.camara",
@@ -3691,7 +3691,7 @@
         "en": "microphone",
         "es": "micrófono",
         "speaker": "B",
-        "sw": "sauti"
+        "sw": "maikrofoni"
       }
     ],
     "exercises": [
@@ -3701,10 +3701,10 @@
             "answer": "teknolojia",
             "concept": "c:tecnologia-y-comunicacion.tecnologia",
             "options": [
-              "teknolojia",
               "kompyuta",
-              "laptop",
-              "prenta"
+              "simu ya mkononi",
+              "kipanya",
+              "teknolojia"
             ],
             "prompt": "tecnología"
           },
@@ -3712,43 +3712,43 @@
             "answer": "kompyuta",
             "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
             "options": [
-              "laptop",
-              "panya",
-              "kompyuta ndogo",
+              "kompyuta mpakato",
+              "simu",
+              "printa",
               "kompyuta"
             ],
             "prompt": "computadora / ordenador"
           },
           {
-            "answer": "laptop",
+            "answer": "kompyuta mpakato",
             "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
             "options": [
-              "teknolojia",
-              "laptop",
-              "simu",
-              "skrini"
-            ],
-            "prompt": "portátil / laptop"
-          },
-          {
-            "answer": "kompyuta ndogo",
-            "concept": "c:tecnologia-y-comunicacion.tableta",
-            "options": [
+              "tableti",
               "skrini",
               "kamera",
-              "panya",
-              "kompyuta ndogo"
+              "kompyuta mpakato"
+            ],
+            "prompt": "portátil"
+          },
+          {
+            "answer": "tableti",
+            "concept": "c:tecnologia-y-comunicacion.tableta",
+            "options": [
+              "simu ya mkononi",
+              "kibodi",
+              "maikrofoni",
+              "tableti"
             ],
             "prompt": "tableta"
           },
           {
-            "answer": "simu",
+            "answer": "simu ya mkononi",
             "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
             "options": [
-              "panya",
-              "kompyuta",
-              "kompyuta ndogo",
-              "simu"
+              "simu",
+              "kipanya",
+              "teknolojia",
+              "simu ya mkononi"
             ],
             "prompt": "teléfono móvil / celular"
           },
@@ -3756,10 +3756,10 @@
             "answer": "simu",
             "concept": "c:tecnologia-y-comunicacion.telefono",
             "options": [
-              "kamera",
-              "laptop",
-              "simu",
-              "panya"
+              "skrini",
+              "printa",
+              "kompyuta",
+              "simu"
             ],
             "prompt": "teléfono"
           },
@@ -3767,23 +3767,67 @@
             "answer": "skrini",
             "concept": "c:tecnologia-y-comunicacion.pantalla",
             "options": [
-              "panya",
-              "kompyuta ndogo",
-              "skrini",
-              "teknolojia"
+              "kibodi",
+              "kamera",
+              "kompyuta mpakato",
+              "skrini"
             ],
             "prompt": "pantalla"
           },
           {
-            "answer": "keyboard",
+            "answer": "kibodi",
             "concept": "c:tecnologia-y-comunicacion.teclado",
             "options": [
-              "kompyuta ndogo",
-              "panya",
-              "keyboard",
-              "kompyuta"
+              "kipanya",
+              "maikrofoni",
+              "tableti",
+              "kibodi"
             ],
             "prompt": "teclado"
+          },
+          {
+            "answer": "kipanya",
+            "concept": "c:tecnologia-y-comunicacion.raton-informatica",
+            "options": [
+              "printa",
+              "teknolojia",
+              "simu ya mkononi",
+              "kipanya"
+            ],
+            "prompt": "ratón (informática)"
+          },
+          {
+            "answer": "printa",
+            "concept": "c:tecnologia-y-comunicacion.impresora",
+            "options": [
+              "kamera",
+              "kompyuta",
+              "simu",
+              "printa"
+            ],
+            "prompt": "impresora"
+          },
+          {
+            "answer": "kamera",
+            "concept": "c:tecnologia-y-comunicacion.camara",
+            "options": [
+              "maikrofoni",
+              "kompyuta mpakato",
+              "skrini",
+              "kamera"
+            ],
+            "prompt": "cámara"
+          },
+          {
+            "answer": "maikrofoni",
+            "concept": "c:tecnologia-y-comunicacion.microfono",
+            "options": [
+              "teknolojia",
+              "tableti",
+              "kibodi",
+              "maikrofoni"
+            ],
+            "prompt": "micrófono"
           }
         ],
         "title": {
@@ -3794,8 +3838,18 @@
       }
     ],
     "explanation": {
-      "en": "Devices, internet and everyday communication.",
-      "es": "Aparatos, internet y comunicación del día a día."
+      "de": "Geräte benennen und über digitale Kommunikation sprechen.",
+      "en": "Name everyday devices and talk about digital communication.",
+      "es": "Nombrar dispositivos cotidianos y hablar de comunicación digital.",
+      "fr": "Nommer les appareils courants et parler de communication numérique.",
+      "gl": "Nomear dispositivos habituais e falar de comunicación dixital.",
+      "hi": "रोज़मर्रा के उपकरणों के नाम बताना और डिजिटल संचार के बारे में बात करना।",
+      "it": "Nominare i dispositivi di uso comune e parlare di comunicazione digitale.",
+      "ja": "身近な機器の名前を覚え、デジタル通信について話します。",
+      "pt": "Nomear dispositivos do dia a dia e falar sobre comunicação digital.",
+      "sw": "Kutaja vifaa vya kila siku na kuzungumzia mawasiliano ya kidijitali.",
+      "ur": "روزمرہ کے آلات کے نام بتانا اور ڈیجیٹل رابطے کے بارے میں بات کرنا۔",
+      "zh": "学习常见设备名称，并谈论数字通信。"
     },
     "generator": "build_lessons",
     "id": "sw-u18-l1",
@@ -3805,13 +3859,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Alltägliche technische Geräte benennen",
+        "Über Telefon und digitale Kommunikation sprechen"
+      ],
       "en": [
-        "Name devices and services",
-        "Talk on the phone and online"
+        "Name common technology devices",
+        "Talk about phone and digital communication"
       ],
       "es": [
-        "Nombrar aparatos y servicios",
-        "Hablar por teléfono e internet"
+        "Nombrar dispositivos tecnológicos habituales",
+        "Hablar del teléfono y la comunicación digital"
+      ],
+      "fr": [
+        "Nommer les appareils technologiques courants",
+        "Parler du téléphone et de la communication numérique"
+      ],
+      "gl": [
+        "Nomear dispositivos tecnolóxicos habituais",
+        "Falar do teléfono e da comunicación dixital"
+      ],
+      "hi": [
+        "आम तकनीकी उपकरणों के नाम बताना",
+        "फ़ोन और डिजिटल संचार के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare i dispositivi tecnologici più comuni",
+        "Parlare del telefono e della comunicazione digitale"
+      ],
+      "ja": [
+        "身近なテクノロジー機器の名前を言う",
+        "電話やデジタル通信について話す"
+      ],
+      "pt": [
+        "Nomear dispositivos tecnológicos comuns",
+        "Falar sobre o telefone e a comunicação digital"
+      ],
+      "sw": [
+        "Kutaja vifaa vya teknolojia vinavyotumika kila siku",
+        "Kuzungumzia simu na mawasiliano ya kidijitali"
+      ],
+      "ur": [
+        "عام تکنیکی آلات کے نام بتانا",
+        "فون اور ڈیجیٹل رابطے کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出常见科技设备的名称",
+        "谈论电话和数字通信"
       ]
     },
     "tables": [
@@ -3829,23 +3923,23 @@
           ],
           [
             "computadora / ordenador",
-            "computer / PC",
+            "computer",
             "kompyuta"
           ],
           [
-            "portátil / laptop",
-            "laptop / laptop",
-            "laptop"
+            "portátil",
+            "laptop",
+            "kompyuta mpakato"
           ],
           [
             "tableta",
             "tablet",
-            "kompyuta ndogo"
+            "tableti"
           ],
           [
             "teléfono móvil / celular",
-            "mobile / cell phone",
-            "simu"
+            "mobile phone",
+            "simu ya mkononi"
           ],
           [
             "teléfono",
@@ -3860,17 +3954,17 @@
           [
             "teclado",
             "keyboard",
-            "keyboard"
+            "kibodi"
           ],
           [
             "ratón (informática)",
-            "mouse (computer)",
-            "panya"
+            "computer mouse",
+            "kipanya"
           ],
           [
             "impresora",
             "printer",
-            "prenta"
+            "printa"
           ],
           [
             "cámara",
@@ -3880,7 +3974,7 @@
           [
             "micrófono",
             "microphone",
-            "sauti"
+            "maikrofoni"
           ]
         ],
         "title": "es · en · sw",
@@ -3888,8 +3982,18 @@
       }
     ],
     "title": {
+      "de": "Technologie und Kommunikation",
       "en": "Technology and communication",
-      "es": "La tecnología y la comunicación"
+      "es": "Tecnología y comunicación",
+      "fr": "Technologie et communication",
+      "gl": "Tecnoloxía e comunicación",
+      "hi": "प्रौद्योगिकी और संचार",
+      "it": "Tecnologia e comunicazione",
+      "ja": "テクノロジーとコミュニケーション",
+      "pt": "Tecnologia e comunicação",
+      "sw": "Teknolojia na mawasiliano",
+      "ur": "ٹیکنالوجی اور مواصلات",
+      "zh": "科技与通信"
     },
     "unit": 18
   },
@@ -3914,7 +4018,7 @@
         "en": "nature",
         "es": "naturaleza",
         "speaker": "A",
-        "sw": "asili / mazingira"
+        "sw": "asili"
       },
       {
         "concept": "c:naturaleza-y-clima.arbol",
@@ -3935,14 +4039,14 @@
         "en": "flower",
         "es": "flor",
         "speaker": "B",
-        "sw": "ua / maua"
+        "sw": "ua"
       },
       {
         "concept": "c:naturaleza-y-clima.hoja",
         "en": "leaf",
         "es": "hoja",
         "speaker": "A",
-        "sw": "jani / majani"
+        "sw": "jani"
       },
       {
         "concept": "c:naturaleza-y-clima.raiz",
@@ -3956,33 +4060,33 @@
         "en": "branch",
         "es": "rama",
         "speaker": "A",
-        "sw": "tawi / matawi"
+        "sw": "tawi"
       },
       {
         "concept": "c:naturaleza-y-clima.tronco-tallo",
         "en": "trunk / stem",
         "es": "tronco / tallo",
         "speaker": "B",
-        "sw": "mzizi"
+        "sw": "shina"
       },
       {
         "concept": "c:naturaleza-y-clima.semilla",
         "en": "seed",
         "es": "semilla",
         "speaker": "A",
-        "sw": "mbegu / punje"
+        "sw": "mbegu"
       },
       {
         "concept": "c:naturaleza-y-clima.hierba-cesped",
-        "en": "grass / lawn",
+        "en": "grass",
         "es": "hierba / césped",
         "speaker": "B",
         "sw": "nyasi"
       },
       {
         "concept": "c:naturaleza-y-clima.bosque-selva",
-        "en": "forest / jungle",
-        "es": "bosque / selva",
+        "en": "forest",
+        "es": "bosque",
         "speaker": "A",
         "sw": "msitu"
       },
@@ -3998,13 +4102,13 @@
       {
         "items": [
           {
-            "answer": "asili / mazingira",
+            "answer": "asili",
             "concept": "c:naturaleza-y-clima.naturaleza",
             "options": [
-              "asili / mazingira",
-              "nyasi",
-              "mmea",
-              "mzizi"
+              "mti",
+              "jani",
+              "mbegu",
+              "asili"
             ],
             "prompt": "naturaleza"
           },
@@ -4012,10 +4116,10 @@
             "answer": "mti",
             "concept": "c:naturaleza-y-clima.arbol",
             "options": [
-              "asili / mazingira",
-              "mti",
-              "jani / majani",
-              "tawi / matawi"
+              "mmea",
+              "mzizi",
+              "nyasi",
+              "mti"
             ],
             "prompt": "árbol"
           },
@@ -4023,32 +4127,32 @@
             "answer": "mmea",
             "concept": "c:naturaleza-y-clima.planta",
             "options": [
+              "ua",
+              "tawi",
               "msitu",
-              "mti",
-              "nyasi",
               "mmea"
             ],
             "prompt": "planta"
           },
           {
-            "answer": "ua / maua",
+            "answer": "ua",
             "concept": "c:naturaleza-y-clima.flor",
             "options": [
-              "tawi / matawi",
-              "mbegu / punje",
+              "jani",
+              "shina",
               "mlima",
-              "ua / maua"
+              "ua"
             ],
             "prompt": "flor"
           },
           {
-            "answer": "jani / majani",
+            "answer": "jani",
             "concept": "c:naturaleza-y-clima.hoja",
             "options": [
-              "msitu",
-              "nyasi",
-              "mti",
-              "jani / majani"
+              "mzizi",
+              "mbegu",
+              "asili",
+              "jani"
             ],
             "prompt": "hoja"
           },
@@ -4056,34 +4160,78 @@
             "answer": "mzizi",
             "concept": "c:naturaleza-y-clima.raiz",
             "options": [
-              "mbegu / punje",
-              "ua / maua",
-              "tawi / matawi",
+              "tawi",
+              "nyasi",
+              "mti",
               "mzizi"
             ],
             "prompt": "raíz"
           },
           {
-            "answer": "tawi / matawi",
+            "answer": "tawi",
             "concept": "c:naturaleza-y-clima.rama",
             "options": [
+              "shina",
+              "msitu",
               "mmea",
-              "tawi / matawi",
-              "jani / majani",
-              "msitu"
+              "tawi"
             ],
             "prompt": "rama"
           },
           {
-            "answer": "mzizi",
+            "answer": "shina",
             "concept": "c:naturaleza-y-clima.tronco-tallo",
             "options": [
-              "jani / majani",
-              "nyasi",
-              "mzizi",
-              "mti"
+              "mbegu",
+              "mlima",
+              "ua",
+              "shina"
             ],
             "prompt": "tronco / tallo"
+          },
+          {
+            "answer": "mbegu",
+            "concept": "c:naturaleza-y-clima.semilla",
+            "options": [
+              "nyasi",
+              "asili",
+              "jani",
+              "mbegu"
+            ],
+            "prompt": "semilla"
+          },
+          {
+            "answer": "nyasi",
+            "concept": "c:naturaleza-y-clima.hierba-cesped",
+            "options": [
+              "msitu",
+              "mti",
+              "mzizi",
+              "nyasi"
+            ],
+            "prompt": "hierba / césped"
+          },
+          {
+            "answer": "msitu",
+            "concept": "c:naturaleza-y-clima.bosque-selva",
+            "options": [
+              "mlima",
+              "mmea",
+              "tawi",
+              "msitu"
+            ],
+            "prompt": "bosque"
+          },
+          {
+            "answer": "mlima",
+            "concept": "c:naturaleza-y-clima.montana",
+            "options": [
+              "asili",
+              "ua",
+              "shina",
+              "mlima"
+            ],
+            "prompt": "montaña"
           }
         ],
         "title": {
@@ -4094,8 +4242,18 @@
       }
     ],
     "explanation": {
-      "en": "Nature, landscapes and weather to talk about the environment.",
-      "es": "Naturaleza, paisajes y clima para hablar del entorno."
+      "de": "Wörter für die Natur, Pflanzen und Landschaften.",
+      "en": "Words for nature, plants and landscapes.",
+      "es": "Palabras para hablar de la naturaleza, las plantas y los paisajes.",
+      "fr": "Vocabulaire de la nature, des plantes et des paysages.",
+      "gl": "Vocabulario para falar da natureza, das plantas e das paisaxes.",
+      "hi": "प्रकृति, पौधों और प्राकृतिक दृश्यों के बारे में शब्दावली।",
+      "it": "Parole per parlare della natura, delle piante e dei paesaggi.",
+      "ja": "自然、植物、風景について話すための語彙です。",
+      "pt": "Palavras para falar da natureza, das plantas e das paisagens.",
+      "sw": "Maneno ya kuzungumzia asili, mimea na mandhari.",
+      "ur": "فطرت، پودوں اور قدرتی مناظر کے بارے میں الفاظ۔",
+      "zh": "用于谈论自然、植物和风景的词汇。"
     },
     "generator": "build_lessons",
     "id": "sw-u19-l1",
@@ -4105,13 +4263,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Elemente der Natur und Pflanzenteile benennen",
+        "Über Wälder und Landschaften sprechen"
+      ],
       "en": [
-        "Name natural elements",
-        "Talk about weather and seasons"
+        "Name elements of nature and parts of plants",
+        "Talk about forests and landscapes"
       ],
       "es": [
-        "Nombrar elementos naturales",
-        "Hablar del tiempo y las estaciones"
+        "Nombrar elementos de la naturaleza y partes de las plantas",
+        "Hablar de bosques y paisajes"
+      ],
+      "fr": [
+        "Nommer des éléments naturels et les parties des plantes",
+        "Parler des forêts et des paysages"
+      ],
+      "gl": [
+        "Nomear elementos da natureza e partes das plantas",
+        "Falar de bosques e paisaxes"
+      ],
+      "hi": [
+        "प्रकृति के तत्वों और पौधों के भागों के नाम बताना",
+        "जंगलों और प्राकृतिक दृश्यों के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare gli elementi naturali e le parti delle piante",
+        "Parlare di foreste e paesaggi"
+      ],
+      "ja": [
+        "自然の要素や植物の部分の名前を言う",
+        "森や風景について話す"
+      ],
+      "pt": [
+        "Nomear elementos da natureza e partes das plantas",
+        "Falar sobre florestas e paisagens"
+      ],
+      "sw": [
+        "Kutaja vitu vya asili na sehemu za mimea",
+        "Kuzungumzia misitu na mandhari"
+      ],
+      "ur": [
+        "قدرتی عناصر اور پودوں کے حصوں کے نام بتانا",
+        "جنگلات اور قدرتی مناظر کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出自然元素和植物各部分的名称",
+        "谈论森林和自然风景"
       ]
     },
     "tables": [
@@ -4125,7 +4323,7 @@
           [
             "naturaleza",
             "nature",
-            "asili / mazingira"
+            "asili"
           ],
           [
             "árbol",
@@ -4140,12 +4338,12 @@
           [
             "flor",
             "flower",
-            "ua / maua"
+            "ua"
           ],
           [
             "hoja",
             "leaf",
-            "jani / majani"
+            "jani"
           ],
           [
             "raíz",
@@ -4155,26 +4353,26 @@
           [
             "rama",
             "branch",
-            "tawi / matawi"
+            "tawi"
           ],
           [
             "tronco / tallo",
             "trunk / stem",
-            "mzizi"
+            "shina"
           ],
           [
             "semilla",
             "seed",
-            "mbegu / punje"
+            "mbegu"
           ],
           [
             "hierba / césped",
-            "grass / lawn",
+            "grass",
             "nyasi"
           ],
           [
-            "bosque / selva",
-            "forest / jungle",
+            "bosque",
+            "forest",
             "msitu"
           ],
           [
@@ -4188,8 +4386,18 @@
       }
     ],
     "title": {
-      "en": "Nature and weather",
-      "es": "La naturaleza y el clima"
+      "de": "Natur und Landschaften",
+      "en": "Nature and landscapes",
+      "es": "Naturaleza y paisajes",
+      "fr": "Nature et paysages",
+      "gl": "Natureza e paisaxes",
+      "hi": "प्रकृति और परिदृश्य",
+      "it": "Natura e paesaggi",
+      "ja": "自然と風景",
+      "pt": "Natureza e paisagens",
+      "sw": "Asili na mandhari",
+      "ur": "فطرت اور مناظر",
+      "zh": "自然与风景"
     },
     "unit": 19
   },
@@ -4578,7 +4786,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-        "en": "I hate it.",
+        "en": "hatred",
         "es": "odio",
         "speaker": "B",
         "sw": "chuki"
@@ -4602,7 +4810,7 @@
         "en": "truth",
         "es": "verdad",
         "speaker": "A",
-        "sw": "kweli"
+        "sw": "ukweli"
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
@@ -4616,14 +4824,14 @@
         "en": "injustice",
         "es": "injusticia",
         "speaker": "A",
-        "sw": "dhuluma"
+        "sw": "ukosefu wa haki"
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-        "en": "value / courage",
+        "en": "courage",
         "es": "valor / coraje",
         "speaker": "B",
-        "sw": "ujaasiri"
+        "sw": "ujasiri"
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
@@ -4644,14 +4852,14 @@
         "en": "disappointment",
         "es": "decepción",
         "speaker": "A",
-        "sw": "kushindwa"
+        "sw": "masikitiko"
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
-        "en": "anger / angry",
+        "en": "anger",
         "es": "ira / enfado",
         "speaker": "B",
-        "sw": "kichaka"
+        "sw": "hasira"
       }
     ],
     "exercises": [
@@ -4661,10 +4869,10 @@
             "answer": "upendo",
             "concept": "c:vocabulario-extra-y-frases-utiles.amor",
             "options": [
-              "haki",
-              "upendo",
-              "kweli",
-              "kushindwa"
+              "chuki",
+              "ukweli",
+              "hofu",
+              "upendo"
             ],
             "prompt": "amor"
           },
@@ -4673,9 +4881,9 @@
             "concept": "c:vocabulario-extra-y-frases-utiles.odio",
             "options": [
               "uaminifu",
+              "haki",
               "tumaini",
-              "chuki",
-              "dhuluma"
+              "chuki"
             ],
             "prompt": "odio"
           },
@@ -4683,10 +4891,10 @@
             "answer": "uaminifu",
             "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
             "options": [
-              "kweli",
-              "uaminifu",
-              "kichaka",
-              "uongo"
+              "uongo",
+              "ukosefu wa haki",
+              "masikitiko",
+              "uaminifu"
             ],
             "prompt": "honestidad"
           },
@@ -4694,21 +4902,21 @@
             "answer": "uongo",
             "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
             "options": [
-              "kweli",
-              "uaminifu",
-              "upendo",
+              "ukweli",
+              "ujasiri",
+              "hasira",
               "uongo"
             ],
             "prompt": "mentira"
           },
           {
-            "answer": "kweli",
+            "answer": "ukweli",
             "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
             "options": [
-              "kweli",
               "haki",
-              "uaminifu",
-              "kichaka"
+              "hofu",
+              "upendo",
+              "ukweli"
             ],
             "prompt": "verdad"
           },
@@ -4716,34 +4924,78 @@
             "answer": "haki",
             "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
             "options": [
-              "kichaka",
-              "dhuluma",
-              "haki",
-              "kushindwa"
+              "ukosefu wa haki",
+              "tumaini",
+              "chuki",
+              "haki"
             ],
             "prompt": "justicia"
           },
           {
-            "answer": "dhuluma",
+            "answer": "ukosefu wa haki",
             "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
             "options": [
-              "kweli",
+              "ujasiri",
+              "masikitiko",
               "uaminifu",
-              "dhuluma",
-              "kushindwa"
+              "ukosefu wa haki"
             ],
             "prompt": "injusticia"
           },
           {
-            "answer": "ujaasiri",
+            "answer": "ujasiri",
             "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
             "options": [
-              "ujaasiri",
-              "dhuluma",
-              "tumaini",
-              "haki"
+              "hofu",
+              "hasira",
+              "uongo",
+              "ujasiri"
             ],
             "prompt": "valor / coraje"
+          },
+          {
+            "answer": "hofu",
+            "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+            "options": [
+              "tumaini",
+              "upendo",
+              "ukweli",
+              "hofu"
+            ],
+            "prompt": "miedo"
+          },
+          {
+            "answer": "tumaini",
+            "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+            "options": [
+              "masikitiko",
+              "chuki",
+              "haki",
+              "tumaini"
+            ],
+            "prompt": "esperanza"
+          },
+          {
+            "answer": "masikitiko",
+            "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+            "options": [
+              "hasira",
+              "uaminifu",
+              "ukosefu wa haki",
+              "masikitiko"
+            ],
+            "prompt": "decepción"
+          },
+          {
+            "answer": "hasira",
+            "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
+            "options": [
+              "upendo",
+              "uongo",
+              "ujasiri",
+              "hasira"
+            ],
+            "prompt": "ira / enfado"
           }
         ],
         "title": {
@@ -4754,8 +5006,18 @@
       }
     ],
     "explanation": {
-      "en": "Support words and phrases that appear in many conversations.",
-      "es": "Palabras y frases de apoyo que aparecen en muchas conversaciones."
+      "de": "Wichtige Wörter für Gefühle, Werte und den Alltag.",
+      "en": "Useful words for emotions, values and everyday life.",
+      "es": "Palabras útiles sobre emociones, valores y situaciones cotidianas.",
+      "fr": "Des mots utiles sur les émotions, les valeurs et la vie quotidienne.",
+      "gl": "Palabras útiles sobre emocións, valores e situacións cotiás.",
+      "hi": "भावनाओं, मूल्यों और रोज़मर्रा की ज़िंदगी से जुड़े उपयोगी शब्द।",
+      "it": "Parole utili per parlare di emozioni, valori e vita quotidiana.",
+      "ja": "感情、価値観、日常生活について話すための便利な語彙です。",
+      "pt": "Palavras úteis sobre emoções, valores e situações do quotidiano.",
+      "sw": "Maneno muhimu kuhusu hisia, maadili na maisha ya kila siku.",
+      "ur": "جذبات، اقدار اور روزمرہ زندگی سے متعلق مفید الفاظ۔",
+      "zh": "关于情感、价值观和日常生活的实用词汇。"
     },
     "generator": "build_lessons",
     "id": "sw-u20-l1",
@@ -4765,13 +5027,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Wörter für Gefühle und Werte lernen",
+        "Diese Wörter in Alltagssituationen verwenden"
+      ],
       "en": [
-        "Expand vocabulary",
-        "Use common everyday phrases"
+        "Learn words for emotions and values",
+        "Use these words in everyday situations"
       ],
       "es": [
-        "Ampliar vocabulario",
-        "Usar frases comunes del día a día"
+        "Aprender palabras relacionadas con emociones y valores",
+        "Usar estas palabras en situaciones cotidianas"
+      ],
+      "fr": [
+        "Apprendre des mots liés aux émotions et aux valeurs",
+        "Employer ces mots dans des situations quotidiennes"
+      ],
+      "gl": [
+        "Aprender palabras relacionadas coas emocións e os valores",
+        "Usar estas palabras en situacións cotiás"
+      ],
+      "hi": [
+        "भावनाओं और मूल्यों से जुड़े शब्द सीखना",
+        "इन शब्दों का रोज़मर्रा की स्थितियों में उपयोग करना"
+      ],
+      "it": [
+        "Imparare parole legate alle emozioni e ai valori",
+        "Usare queste parole nelle situazioni quotidiane"
+      ],
+      "ja": [
+        "感情や価値観に関する語彙を学ぶ",
+        "日常の場面でこれらの言葉を使う"
+      ],
+      "pt": [
+        "Aprender palavras relacionadas com emoções e valores",
+        "Usar estas palavras em situações do quotidiano"
+      ],
+      "sw": [
+        "Kujifunza maneno kuhusu hisia na maadili",
+        "Kutumia maneno haya katika hali za kila siku"
+      ],
+      "ur": [
+        "جذبات اور اقدار سے متعلق الفاظ سیکھنا",
+        "ان الفاظ کو روزمرہ حالات میں استعمال کرنا"
+      ],
+      "zh": [
+        "学习与情感和价值观有关的词语",
+        "在日常情境中使用这些词语"
       ]
     },
     "tables": [
@@ -4789,7 +5091,7 @@
           ],
           [
             "odio",
-            "I hate it.",
+            "hatred",
             "chuki"
           ],
           [
@@ -4805,7 +5107,7 @@
           [
             "verdad",
             "truth",
-            "kweli"
+            "ukweli"
           ],
           [
             "justicia",
@@ -4815,12 +5117,12 @@
           [
             "injusticia",
             "injustice",
-            "dhuluma"
+            "ukosefu wa haki"
           ],
           [
             "valor / coraje",
-            "value / courage",
-            "ujaasiri"
+            "courage",
+            "ujasiri"
           ],
           [
             "miedo",
@@ -4835,12 +5137,12 @@
           [
             "decepción",
             "disappointment",
-            "kushindwa"
+            "masikitiko"
           ],
           [
             "ira / enfado",
-            "anger / angry",
-            "kichaka"
+            "anger",
+            "hasira"
           ]
         ],
         "title": "es · en · sw",
@@ -4848,8 +5150,18 @@
       }
     ],
     "title": {
+      "de": "Zusatzwortschatz und nützliche Ausdrücke",
       "en": "Extra vocabulary and useful phrases",
-      "es": "Vocabulario extra y frases útiles"
+      "es": "Vocabulario extra y frases útiles",
+      "fr": "Vocabulaire complémentaire et expressions utiles",
+      "gl": "Vocabulario adicional e expresións útiles",
+      "hi": "अतिरिक्त शब्दावली और उपयोगी वाक्यांश",
+      "it": "Vocabolario aggiuntivo ed espressioni utili",
+      "ja": "追加語彙と便利な表現",
+      "pt": "Vocabulário adicional e expressões úteis",
+      "sw": "Msamiati wa ziada na misemo muhimu",
+      "ur": "اضافی الفاظ اور مفید جملے",
+      "zh": "补充词汇与实用表达"
     },
     "unit": 20
   },

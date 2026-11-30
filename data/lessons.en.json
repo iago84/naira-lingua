@@ -2465,7 +2465,7 @@
       "en": "Words to shop, pay and use services during a trip.",
       "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
       "fr": "Des mots pour acheter, payer et utiliser des services pendant un voyage.",
-      "gl": "Palabras para mercar, pagar e utilizar servizos durante unha viaxe.",
+      "gl": "Vocabulario para mercar, pagar e utilizar servizos durante unha viaxe.",
       "hi": "यात्रा के दौरान खरीदने, भुगतान करने और सेवाओं का उपयोग करने के शब्द।",
       "it": "Parole utili per fare acquisti, pagare e usare servizi durante un viaggio.",
       "ja": "旅行中に買い物をし、支払いをし、サービスを利用するための語彙を学びます。",
@@ -2499,8 +2499,8 @@
         "Demander les prix et les horaires d'ouverture"
       ],
       "gl": [
-        "Resolver compras e servizos",
-        "Preguntar polos prezos e os horarios"
+        "Xestionar compras e servizos",
+        "Preguntar polos prezos e os horarios de apertura"
       ],
       "hi": [
         "खरीदारी और सेवाओं से जुड़े काम करना",
@@ -3389,14 +3389,14 @@
       },
       {
         "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
-        "en": "computer / PC",
+        "en": "computer",
         "es": "computadora / ordenador",
         "speaker": "B"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
-        "en": "laptop / laptop",
-        "es": "portátil / laptop",
+        "en": "laptop",
+        "es": "portátil",
         "speaker": "A"
       },
       {
@@ -3407,7 +3407,7 @@
       },
       {
         "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
-        "en": "mobile / cell phone",
+        "en": "mobile phone",
         "es": "teléfono móvil / celular",
         "speaker": "A"
       },
@@ -3431,7 +3431,7 @@
       },
       {
         "concept": "c:tecnologia-y-comunicacion.raton-informatica",
-        "en": "mouse (computer)",
+        "en": "computer mouse",
         "es": "ratón (informática)",
         "speaker": "A"
       },
@@ -3461,54 +3461,54 @@
             "answer": "technology",
             "concept": "c:tecnologia-y-comunicacion.tecnologia",
             "options": [
-              "technology",
-              "computer / PC",
-              "laptop / laptop",
-              "mouse (computer)"
+              "computer",
+              "mobile phone",
+              "computer mouse",
+              "technology"
             ],
             "prompt": "tecnología"
           },
           {
-            "answer": "computer / PC",
+            "answer": "computer",
             "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
             "options": [
-              "laptop / laptop",
-              "keyboard",
-              "tablet",
-              "computer / PC"
+              "laptop",
+              "phone",
+              "printer",
+              "computer"
             ],
             "prompt": "computadora / ordenador"
           },
           {
-            "answer": "laptop / laptop",
+            "answer": "laptop",
             "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
             "options": [
-              "technology",
-              "laptop / laptop",
-              "mobile / cell phone",
-              "phone"
+              "tablet",
+              "screen",
+              "camera",
+              "laptop"
             ],
-            "prompt": "portátil / laptop"
+            "prompt": "portátil"
           },
           {
             "answer": "tablet",
             "concept": "c:tecnologia-y-comunicacion.tableta",
             "options": [
+              "mobile phone",
+              "keyboard",
               "microphone",
-              "printer",
-              "phone",
               "tablet"
             ],
             "prompt": "tableta"
           },
           {
-            "answer": "mobile / cell phone",
+            "answer": "mobile phone",
             "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
             "options": [
-              "keyboard",
-              "computer / PC",
-              "tablet",
-              "mobile / cell phone"
+              "phone",
+              "computer mouse",
+              "technology",
+              "mobile phone"
             ],
             "prompt": "teléfono móvil / celular"
           },
@@ -3516,10 +3516,10 @@
             "answer": "phone",
             "concept": "c:tecnologia-y-comunicacion.telefono",
             "options": [
+              "screen",
               "printer",
-              "laptop / laptop",
-              "phone",
-              "keyboard"
+              "computer",
+              "phone"
             ],
             "prompt": "teléfono"
           },
@@ -3527,10 +3527,10 @@
             "answer": "screen",
             "concept": "c:tecnologia-y-comunicacion.pantalla",
             "options": [
-              "technology",
               "keyboard",
-              "screen",
-              "camera"
+              "camera",
+              "laptop",
+              "screen"
             ],
             "prompt": "pantalla"
           },
@@ -3538,12 +3538,56 @@
             "answer": "keyboard",
             "concept": "c:tecnologia-y-comunicacion.teclado",
             "options": [
+              "computer mouse",
+              "microphone",
               "tablet",
-              "screen",
-              "keyboard",
-              "computer / PC"
+              "keyboard"
             ],
             "prompt": "teclado"
+          },
+          {
+            "answer": "computer mouse",
+            "concept": "c:tecnologia-y-comunicacion.raton-informatica",
+            "options": [
+              "printer",
+              "technology",
+              "mobile phone",
+              "computer mouse"
+            ],
+            "prompt": "ratón (informática)"
+          },
+          {
+            "answer": "printer",
+            "concept": "c:tecnologia-y-comunicacion.impresora",
+            "options": [
+              "camera",
+              "computer",
+              "phone",
+              "printer"
+            ],
+            "prompt": "impresora"
+          },
+          {
+            "answer": "camera",
+            "concept": "c:tecnologia-y-comunicacion.camara",
+            "options": [
+              "microphone",
+              "laptop",
+              "screen",
+              "camera"
+            ],
+            "prompt": "cámara"
+          },
+          {
+            "answer": "microphone",
+            "concept": "c:tecnologia-y-comunicacion.microfono",
+            "options": [
+              "technology",
+              "tablet",
+              "keyboard",
+              "microphone"
+            ],
+            "prompt": "micrófono"
           }
         ],
         "title": {
@@ -3554,8 +3598,18 @@
       }
     ],
     "explanation": {
-      "en": "Devices, internet and everyday communication.",
-      "es": "Aparatos, internet y comunicación del día a día."
+      "de": "Geräte benennen und über digitale Kommunikation sprechen.",
+      "en": "Name everyday devices and talk about digital communication.",
+      "es": "Nombrar dispositivos cotidianos y hablar de comunicación digital.",
+      "fr": "Nommer les appareils courants et parler de communication numérique.",
+      "gl": "Nomear dispositivos habituais e falar de comunicación dixital.",
+      "hi": "रोज़मर्रा के उपकरणों के नाम बताना और डिजिटल संचार के बारे में बात करना।",
+      "it": "Nominare i dispositivi di uso comune e parlare di comunicazione digitale.",
+      "ja": "身近な機器の名前を覚え、デジタル通信について話します。",
+      "pt": "Nomear dispositivos do dia a dia e falar sobre comunicação digital.",
+      "sw": "Kutaja vifaa vya kila siku na kuzungumzia mawasiliano ya kidijitali.",
+      "ur": "روزمرہ کے آلات کے نام بتانا اور ڈیجیٹل رابطے کے بارے میں بات کرنا۔",
+      "zh": "学习常见设备名称，并谈论数字通信。"
     },
     "generator": "build_lessons",
     "id": "en-u18-l1",
@@ -3565,78 +3619,141 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Alltägliche technische Geräte benennen",
+        "Über Telefon und digitale Kommunikation sprechen"
+      ],
       "en": [
-        "Name devices and services",
-        "Talk on the phone and online"
+        "Name common technology devices",
+        "Talk about phone and digital communication"
       ],
       "es": [
-        "Nombrar aparatos y servicios",
-        "Hablar por teléfono e internet"
+        "Nombrar dispositivos tecnológicos habituales",
+        "Hablar del teléfono y la comunicación digital"
+      ],
+      "fr": [
+        "Nommer les appareils technologiques courants",
+        "Parler du téléphone et de la communication numérique"
+      ],
+      "gl": [
+        "Nomear dispositivos tecnolóxicos habituais",
+        "Falar do teléfono e da comunicación dixital"
+      ],
+      "hi": [
+        "आम तकनीकी उपकरणों के नाम बताना",
+        "फ़ोन और डिजिटल संचार के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare i dispositivi tecnologici più comuni",
+        "Parlare del telefono e della comunicazione digitale"
+      ],
+      "ja": [
+        "身近なテクノロジー機器の名前を言う",
+        "電話やデジタル通信について話す"
+      ],
+      "pt": [
+        "Nomear dispositivos tecnológicos comuns",
+        "Falar sobre o telefone e a comunicação digital"
+      ],
+      "sw": [
+        "Kutaja vifaa vya teknolojia vinavyotumika kila siku",
+        "Kuzungumzia simu na mawasiliano ya kidijitali"
+      ],
+      "ur": [
+        "عام تکنیکی آلات کے نام بتانا",
+        "فون اور ڈیجیٹل رابطے کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出常见科技设备的名称",
+        "谈论电话和数字通信"
       ]
     },
     "tables": [
       {
         "columns": [
           "es",
+          "en",
           "en"
         ],
         "rows": [
           [
             "tecnología",
+            "technology",
             "technology"
           ],
           [
             "computadora / ordenador",
-            "computer / PC"
+            "computer",
+            "computer"
           ],
           [
-            "portátil / laptop",
-            "laptop / laptop"
+            "portátil",
+            "laptop",
+            "laptop"
           ],
           [
             "tableta",
+            "tablet",
             "tablet"
           ],
           [
             "teléfono móvil / celular",
-            "mobile / cell phone"
+            "mobile phone",
+            "mobile phone"
           ],
           [
             "teléfono",
+            "phone",
             "phone"
           ],
           [
             "pantalla",
+            "screen",
             "screen"
           ],
           [
             "teclado",
+            "keyboard",
             "keyboard"
           ],
           [
             "ratón (informática)",
-            "mouse (computer)"
+            "computer mouse",
+            "computer mouse"
           ],
           [
             "impresora",
+            "printer",
             "printer"
           ],
           [
             "cámara",
+            "camera",
             "camera"
           ],
           [
             "micrófono",
+            "microphone",
             "microphone"
           ]
         ],
-        "title": "es · en",
+        "title": "es · en · en",
         "type": "vocabulary"
       }
     ],
     "title": {
+      "de": "Technologie und Kommunikation",
       "en": "Technology and communication",
-      "es": "La tecnología y la comunicación"
+      "es": "Tecnología y comunicación",
+      "fr": "Technologie et communication",
+      "gl": "Tecnoloxía e comunicación",
+      "hi": "प्रौद्योगिकी और संचार",
+      "it": "Tecnologia e comunicazione",
+      "ja": "テクノロジーとコミュニケーション",
+      "pt": "Tecnologia e comunicação",
+      "sw": "Teknolojia na mawasiliano",
+      "ur": "ٹیکنالوجی اور مواصلات",
+      "zh": "科技与通信"
     },
     "unit": 18
   },
@@ -3712,14 +3829,14 @@
       },
       {
         "concept": "c:naturaleza-y-clima.hierba-cesped",
-        "en": "grass / lawn",
+        "en": "grass",
         "es": "hierba / césped",
         "speaker": "B"
       },
       {
         "concept": "c:naturaleza-y-clima.bosque-selva",
-        "en": "forest / jungle",
-        "es": "bosque / selva",
+        "en": "forest",
+        "es": "bosque",
         "speaker": "A"
       },
       {
@@ -3736,10 +3853,10 @@
             "answer": "nature",
             "concept": "c:naturaleza-y-clima.naturaleza",
             "options": [
-              "nature",
+              "tree",
+              "leaf",
               "seed",
-              "plant",
-              "root"
+              "nature"
             ],
             "prompt": "naturaleza"
           },
@@ -3747,10 +3864,10 @@
             "answer": "tree",
             "concept": "c:naturaleza-y-clima.arbol",
             "options": [
-              "mountain",
-              "tree",
-              "nature",
-              "branch"
+              "plant",
+              "root",
+              "grass",
+              "tree"
             ],
             "prompt": "árbol"
           },
@@ -3758,9 +3875,9 @@
             "answer": "plant",
             "concept": "c:naturaleza-y-clima.planta",
             "options": [
-              "grass / lawn",
-              "tree",
-              "seed",
+              "flower",
+              "branch",
+              "forest",
               "plant"
             ],
             "prompt": "planta"
@@ -3769,9 +3886,9 @@
             "answer": "flower",
             "concept": "c:naturaleza-y-clima.flor",
             "options": [
-              "branch",
+              "leaf",
               "trunk / stem",
-              "forest / jungle",
+              "mountain",
               "flower"
             ],
             "prompt": "flor"
@@ -3780,10 +3897,10 @@
             "answer": "leaf",
             "concept": "c:naturaleza-y-clima.hoja",
             "options": [
-              "leaf",
-              "tree",
+              "root",
               "seed",
-              "grass / lawn"
+              "nature",
+              "leaf"
             ],
             "prompt": "hoja"
           },
@@ -3791,9 +3908,9 @@
             "answer": "root",
             "concept": "c:naturaleza-y-clima.raiz",
             "options": [
-              "trunk / stem",
-              "flower",
               "branch",
+              "grass",
+              "tree",
               "root"
             ],
             "prompt": "raíz"
@@ -3802,10 +3919,10 @@
             "answer": "branch",
             "concept": "c:naturaleza-y-clima.rama",
             "options": [
-              "leaf",
-              "branch",
-              "grass / lawn",
-              "plant"
+              "trunk / stem",
+              "forest",
+              "plant",
+              "branch"
             ],
             "prompt": "rama"
           },
@@ -3813,12 +3930,56 @@
             "answer": "trunk / stem",
             "concept": "c:naturaleza-y-clima.tronco-tallo",
             "options": [
-              "trunk / stem",
-              "leaf",
               "seed",
-              "grass / lawn"
+              "mountain",
+              "flower",
+              "trunk / stem"
             ],
             "prompt": "tronco / tallo"
+          },
+          {
+            "answer": "seed",
+            "concept": "c:naturaleza-y-clima.semilla",
+            "options": [
+              "grass",
+              "nature",
+              "leaf",
+              "seed"
+            ],
+            "prompt": "semilla"
+          },
+          {
+            "answer": "grass",
+            "concept": "c:naturaleza-y-clima.hierba-cesped",
+            "options": [
+              "forest",
+              "tree",
+              "root",
+              "grass"
+            ],
+            "prompt": "hierba / césped"
+          },
+          {
+            "answer": "forest",
+            "concept": "c:naturaleza-y-clima.bosque-selva",
+            "options": [
+              "mountain",
+              "plant",
+              "branch",
+              "forest"
+            ],
+            "prompt": "bosque"
+          },
+          {
+            "answer": "mountain",
+            "concept": "c:naturaleza-y-clima.montana",
+            "options": [
+              "nature",
+              "flower",
+              "trunk / stem",
+              "mountain"
+            ],
+            "prompt": "montaña"
           }
         ],
         "title": {
@@ -3829,8 +3990,18 @@
       }
     ],
     "explanation": {
-      "en": "Nature, landscapes and weather to talk about the environment.",
-      "es": "Naturaleza, paisajes y clima para hablar del entorno."
+      "de": "Wörter für die Natur, Pflanzen und Landschaften.",
+      "en": "Words for nature, plants and landscapes.",
+      "es": "Palabras para hablar de la naturaleza, las plantas y los paisajes.",
+      "fr": "Vocabulaire de la nature, des plantes et des paysages.",
+      "gl": "Vocabulario para falar da natureza, das plantas e das paisaxes.",
+      "hi": "प्रकृति, पौधों और प्राकृतिक दृश्यों के बारे में शब्दावली।",
+      "it": "Parole per parlare della natura, delle piante e dei paesaggi.",
+      "ja": "自然、植物、風景について話すための語彙です。",
+      "pt": "Palavras para falar da natureza, das plantas e das paisagens.",
+      "sw": "Maneno ya kuzungumzia asili, mimea na mandhari.",
+      "ur": "فطرت، پودوں اور قدرتی مناظر کے بارے میں الفاظ۔",
+      "zh": "用于谈论自然、植物和风景的词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u19-l1",
@@ -3840,78 +4011,141 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Elemente der Natur und Pflanzenteile benennen",
+        "Über Wälder und Landschaften sprechen"
+      ],
       "en": [
-        "Name natural elements",
-        "Talk about weather and seasons"
+        "Name elements of nature and parts of plants",
+        "Talk about forests and landscapes"
       ],
       "es": [
-        "Nombrar elementos naturales",
-        "Hablar del tiempo y las estaciones"
+        "Nombrar elementos de la naturaleza y partes de las plantas",
+        "Hablar de bosques y paisajes"
+      ],
+      "fr": [
+        "Nommer des éléments naturels et les parties des plantes",
+        "Parler des forêts et des paysages"
+      ],
+      "gl": [
+        "Nomear elementos da natureza e partes das plantas",
+        "Falar de bosques e paisaxes"
+      ],
+      "hi": [
+        "प्रकृति के तत्वों और पौधों के भागों के नाम बताना",
+        "जंगलों और प्राकृतिक दृश्यों के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare gli elementi naturali e le parti delle piante",
+        "Parlare di foreste e paesaggi"
+      ],
+      "ja": [
+        "自然の要素や植物の部分の名前を言う",
+        "森や風景について話す"
+      ],
+      "pt": [
+        "Nomear elementos da natureza e partes das plantas",
+        "Falar sobre florestas e paisagens"
+      ],
+      "sw": [
+        "Kutaja vitu vya asili na sehemu za mimea",
+        "Kuzungumzia misitu na mandhari"
+      ],
+      "ur": [
+        "قدرتی عناصر اور پودوں کے حصوں کے نام بتانا",
+        "جنگلات اور قدرتی مناظر کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出自然元素和植物各部分的名称",
+        "谈论森林和自然风景"
       ]
     },
     "tables": [
       {
         "columns": [
           "es",
+          "en",
           "en"
         ],
         "rows": [
           [
             "naturaleza",
+            "nature",
             "nature"
           ],
           [
             "árbol",
+            "tree",
             "tree"
           ],
           [
             "planta",
+            "plant",
             "plant"
           ],
           [
             "flor",
+            "flower",
             "flower"
           ],
           [
             "hoja",
+            "leaf",
             "leaf"
           ],
           [
             "raíz",
+            "root",
             "root"
           ],
           [
             "rama",
+            "branch",
             "branch"
           ],
           [
             "tronco / tallo",
+            "trunk / stem",
             "trunk / stem"
           ],
           [
             "semilla",
+            "seed",
             "seed"
           ],
           [
             "hierba / césped",
-            "grass / lawn"
+            "grass",
+            "grass"
           ],
           [
-            "bosque / selva",
-            "forest / jungle"
+            "bosque",
+            "forest",
+            "forest"
           ],
           [
             "montaña",
+            "mountain",
             "mountain"
           ]
         ],
-        "title": "es · en",
+        "title": "es · en · en",
         "type": "vocabulary"
       }
     ],
     "title": {
-      "en": "Nature and weather",
-      "es": "La naturaleza y el clima"
+      "de": "Natur und Landschaften",
+      "en": "Nature and landscapes",
+      "es": "Naturaleza y paisajes",
+      "fr": "Nature et paysages",
+      "gl": "Natureza e paisaxes",
+      "hi": "प्रकृति और परिदृश्य",
+      "it": "Natura e paesaggi",
+      "ja": "自然と風景",
+      "pt": "Natureza e paisagens",
+      "sw": "Asili na mandhari",
+      "ur": "فطرت اور مناظر",
+      "zh": "自然与风景"
     },
     "unit": 19
   },
@@ -4274,7 +4508,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-        "en": "I hate it.",
+        "en": "hatred",
         "es": "odio",
         "speaker": "B"
       },
@@ -4310,7 +4544,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-        "en": "value / courage",
+        "en": "courage",
         "es": "valor / coraje",
         "speaker": "B"
       },
@@ -4334,7 +4568,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
-        "en": "anger / angry",
+        "en": "anger",
         "es": "ira / enfado",
         "speaker": "B"
       }
@@ -4346,21 +4580,21 @@
             "answer": "love",
             "concept": "c:vocabulario-extra-y-frases-utiles.amor",
             "options": [
-              "justice",
-              "love",
+              "hatred",
               "truth",
-              "disappointment"
+              "fear",
+              "love"
             ],
             "prompt": "amor"
           },
           {
-            "answer": "I hate it.",
+            "answer": "hatred",
             "concept": "c:vocabulario-extra-y-frases-utiles.odio",
             "options": [
               "honesty",
+              "justice",
               "hope",
-              "I hate it.",
-              "injustice"
+              "hatred"
             ],
             "prompt": "odio"
           },
@@ -4368,10 +4602,10 @@
             "answer": "honesty",
             "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
             "options": [
-              "truth",
-              "honesty",
-              "anger / angry",
-              "lie"
+              "lie",
+              "injustice",
+              "disappointment",
+              "honesty"
             ],
             "prompt": "honestidad"
           },
@@ -4380,8 +4614,8 @@
             "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
             "options": [
               "truth",
-              "honesty",
-              "love",
+              "courage",
+              "anger",
               "lie"
             ],
             "prompt": "mentira"
@@ -4390,10 +4624,10 @@
             "answer": "truth",
             "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
             "options": [
-              "truth",
               "justice",
-              "honesty",
-              "anger / angry"
+              "fear",
+              "love",
+              "truth"
             ],
             "prompt": "verdad"
           },
@@ -4401,10 +4635,10 @@
             "answer": "justice",
             "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
             "options": [
-              "anger / angry",
               "injustice",
-              "justice",
-              "disappointment"
+              "hope",
+              "hatred",
+              "justice"
             ],
             "prompt": "justicia"
           },
@@ -4412,23 +4646,67 @@
             "answer": "injustice",
             "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
             "options": [
-              "truth",
+              "courage",
+              "disappointment",
               "honesty",
-              "injustice",
-              "disappointment"
+              "injustice"
             ],
             "prompt": "injusticia"
           },
           {
-            "answer": "value / courage",
+            "answer": "courage",
             "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
             "options": [
-              "value / courage",
-              "injustice",
-              "hope",
-              "justice"
+              "fear",
+              "anger",
+              "lie",
+              "courage"
             ],
             "prompt": "valor / coraje"
+          },
+          {
+            "answer": "fear",
+            "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+            "options": [
+              "hope",
+              "love",
+              "truth",
+              "fear"
+            ],
+            "prompt": "miedo"
+          },
+          {
+            "answer": "hope",
+            "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+            "options": [
+              "disappointment",
+              "hatred",
+              "justice",
+              "hope"
+            ],
+            "prompt": "esperanza"
+          },
+          {
+            "answer": "disappointment",
+            "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+            "options": [
+              "anger",
+              "honesty",
+              "injustice",
+              "disappointment"
+            ],
+            "prompt": "decepción"
+          },
+          {
+            "answer": "anger",
+            "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
+            "options": [
+              "love",
+              "lie",
+              "courage",
+              "anger"
+            ],
+            "prompt": "ira / enfado"
           }
         ],
         "title": {
@@ -4439,8 +4717,18 @@
       }
     ],
     "explanation": {
-      "en": "Support words and phrases that appear in many conversations.",
-      "es": "Palabras y frases de apoyo que aparecen en muchas conversaciones."
+      "de": "Wichtige Wörter für Gefühle, Werte und den Alltag.",
+      "en": "Useful words for emotions, values and everyday life.",
+      "es": "Palabras útiles sobre emociones, valores y situaciones cotidianas.",
+      "fr": "Des mots utiles sur les émotions, les valeurs et la vie quotidienne.",
+      "gl": "Palabras útiles sobre emocións, valores e situacións cotiás.",
+      "hi": "भावनाओं, मूल्यों और रोज़मर्रा की ज़िंदगी से जुड़े उपयोगी शब्द।",
+      "it": "Parole utili per parlare di emozioni, valori e vita quotidiana.",
+      "ja": "感情、価値観、日常生活について話すための便利な語彙です。",
+      "pt": "Palavras úteis sobre emoções, valores e situações do quotidiano.",
+      "sw": "Maneno muhimu kuhusu hisia, maadili na maisha ya kila siku.",
+      "ur": "جذبات، اقدار اور روزمرہ زندگی سے متعلق مفید الفاظ۔",
+      "zh": "关于情感、价值观和日常生活的实用词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u20-l1",
@@ -4450,78 +4738,141 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Wörter für Gefühle und Werte lernen",
+        "Diese Wörter in Alltagssituationen verwenden"
+      ],
       "en": [
-        "Expand vocabulary",
-        "Use common everyday phrases"
+        "Learn words for emotions and values",
+        "Use these words in everyday situations"
       ],
       "es": [
-        "Ampliar vocabulario",
-        "Usar frases comunes del día a día"
+        "Aprender palabras relacionadas con emociones y valores",
+        "Usar estas palabras en situaciones cotidianas"
+      ],
+      "fr": [
+        "Apprendre des mots liés aux émotions et aux valeurs",
+        "Employer ces mots dans des situations quotidiennes"
+      ],
+      "gl": [
+        "Aprender palabras relacionadas coas emocións e os valores",
+        "Usar estas palabras en situacións cotiás"
+      ],
+      "hi": [
+        "भावनाओं और मूल्यों से जुड़े शब्द सीखना",
+        "इन शब्दों का रोज़मर्रा की स्थितियों में उपयोग करना"
+      ],
+      "it": [
+        "Imparare parole legate alle emozioni e ai valori",
+        "Usare queste parole nelle situazioni quotidiane"
+      ],
+      "ja": [
+        "感情や価値観に関する語彙を学ぶ",
+        "日常の場面でこれらの言葉を使う"
+      ],
+      "pt": [
+        "Aprender palavras relacionadas com emoções e valores",
+        "Usar estas palavras em situações do quotidiano"
+      ],
+      "sw": [
+        "Kujifunza maneno kuhusu hisia na maadili",
+        "Kutumia maneno haya katika hali za kila siku"
+      ],
+      "ur": [
+        "جذبات اور اقدار سے متعلق الفاظ سیکھنا",
+        "ان الفاظ کو روزمرہ حالات میں استعمال کرنا"
+      ],
+      "zh": [
+        "学习与情感和价值观有关的词语",
+        "在日常情境中使用这些词语"
       ]
     },
     "tables": [
       {
         "columns": [
           "es",
+          "en",
           "en"
         ],
         "rows": [
           [
             "amor",
+            "love",
             "love"
           ],
           [
             "odio",
-            "I hate it."
+            "hatred",
+            "hatred"
           ],
           [
             "honestidad",
+            "honesty",
             "honesty"
           ],
           [
             "mentira",
+            "lie",
             "lie"
           ],
           [
             "verdad",
+            "truth",
             "truth"
           ],
           [
             "justicia",
+            "justice",
             "justice"
           ],
           [
             "injusticia",
+            "injustice",
             "injustice"
           ],
           [
             "valor / coraje",
-            "value / courage"
+            "courage",
+            "courage"
           ],
           [
             "miedo",
+            "fear",
             "fear"
           ],
           [
             "esperanza",
+            "hope",
             "hope"
           ],
           [
             "decepción",
+            "disappointment",
             "disappointment"
           ],
           [
             "ira / enfado",
-            "anger / angry"
+            "anger",
+            "anger"
           ]
         ],
-        "title": "es · en",
+        "title": "es · en · en",
         "type": "vocabulary"
       }
     ],
     "title": {
+      "de": "Zusatzwortschatz und nützliche Ausdrücke",
       "en": "Extra vocabulary and useful phrases",
-      "es": "Vocabulario extra y frases útiles"
+      "es": "Vocabulario extra y frases útiles",
+      "fr": "Vocabulaire complémentaire et expressions utiles",
+      "gl": "Vocabulario adicional e expresións útiles",
+      "hi": "अतिरिक्त शब्दावली और उपयोगी वाक्यांश",
+      "it": "Vocabolario aggiuntivo ed espressioni utili",
+      "ja": "追加語彙と便利な表現",
+      "pt": "Vocabulário adicional e expressões úteis",
+      "sw": "Msamiati wa ziada na misemo muhimu",
+      "ur": "اضافی الفاظ اور مفید جملے",
+      "zh": "补充词汇与实用表达"
     },
     "unit": 20
   },

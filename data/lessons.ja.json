@@ -2853,7 +2853,7 @@
       "en": "Words to shop, pay and use services during a trip.",
       "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
       "fr": "Des mots pour acheter, payer et utiliser des services pendant un voyage.",
-      "gl": "Palabras para mercar, pagar e utilizar servizos durante unha viaxe.",
+      "gl": "Vocabulario para mercar, pagar e utilizar servizos durante unha viaxe.",
       "hi": "यात्रा के दौरान खरीदने, भुगतान करने और सेवाओं का उपयोग करने के शब्द।",
       "it": "Parole utili per fare acquisti, pagare e usare servizi durante un viaggio.",
       "ja": "旅行中に買い物をし、支払いをし、サービスを利用するための語彙を学びます。",
@@ -2887,8 +2887,8 @@
         "Demander les prix et les horaires d'ouverture"
       ],
       "gl": [
-        "Resolver compras e servizos",
-        "Preguntar polos prezos e os horarios"
+        "Xestionar compras e servizos",
+        "Preguntar polos prezos e os horarios de apertura"
       ],
       "hi": [
         "खरीदारी और सेवाओं से जुड़े काम करना",
@@ -4030,23 +4030,23 @@
         "es": "tecnología",
         "ja": "テクノロジー",
         "speaker": "A",
-        "translit": "tekunorojii"
+        "translit": "tekunorojī"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
-        "en": "computer / PC",
+        "en": "computer",
         "es": "computadora / ordenador",
-        "ja": "パソコン・PC",
+        "ja": "コンピューター",
         "speaker": "B",
-        "translit": "pasokon・ PC"
+        "translit": "konpyūtā"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
-        "en": "laptop / laptop",
-        "es": "portátil / laptop",
-        "ja": "ラップトップ/ノートパソコン",
+        "en": "laptop",
+        "es": "portátil",
+        "ja": "ノートパソコン",
         "speaker": "A",
-        "translit": "rapputoppu / nootopasokon"
+        "translit": "nōto pasokon"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.tableta",
@@ -4058,27 +4058,27 @@
       },
       {
         "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
-        "en": "mobile / cell phone",
+        "en": "mobile phone",
         "es": "teléfono móvil / celular",
-        "ja": "携帯電話/携帯",
+        "ja": "携帯電話",
         "speaker": "A",
-        "translit": "keitaidenwa / keitai"
+        "translit": "keitai denwa"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.telefono",
         "en": "phone",
         "es": "teléfono",
-        "ja": "携帯電話",
+        "ja": "電話",
         "speaker": "B",
-        "translit": "keitaidenwa"
+        "translit": "denwa"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.pantalla",
         "en": "screen",
         "es": "pantalla",
-        "ja": "画面の一覧",
+        "ja": "画面",
         "speaker": "A",
-        "translit": "gamen no ichiran"
+        "translit": "gamen"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.teclado",
@@ -4086,15 +4086,15 @@
         "es": "teclado",
         "ja": "キーボード",
         "speaker": "B",
-        "translit": "kiiboodo"
+        "translit": "kībōdo"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.raton-informatica",
-        "en": "mouse (computer)",
+        "en": "computer mouse",
         "es": "ratón (informática)",
-        "ja": "マウス(コンピュータ)",
+        "ja": "マウス",
         "speaker": "A",
-        "translit": "mausu ( konpyuuta )"
+        "translit": "mausu"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.impresora",
@@ -4102,15 +4102,15 @@
         "es": "impresora",
         "ja": "プリンター",
         "speaker": "B",
-        "translit": "purintaa"
+        "translit": "purintā"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.camara",
         "en": "camera",
         "es": "cámara",
-        "ja": "ディスプレイ",
+        "ja": "カメラ",
         "speaker": "A",
-        "translit": "disupurei"
+        "translit": "kamera"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.microfono",
@@ -4126,147 +4126,219 @@
         "items": [
           {
             "answer": "テクノロジー",
-            "answerTranslit": "tekunorojii",
+            "answerTranslit": "tekunorojī",
             "concept": "c:tecnologia-y-comunicacion.tecnologia",
             "optionTranslit": {
-              "テクノロジー": "tekunorojii",
-              "パソコン・PC": "pasokon・ PC",
-              "マウス(コンピュータ)": "mausu ( konpyuuta )",
-              "ラップトップ/ノートパソコン": "rapputoppu / nootopasokon"
+              "コンピューター": "konpyūtā",
+              "テクノロジー": "tekunorojī",
+              "マウス": "mausu",
+              "携帯電話": "keitai denwa"
             },
             "options": [
-              "テクノロジー",
-              "パソコン・PC",
-              "ラップトップ/ノートパソコン",
-              "マウス(コンピュータ)"
+              "コンピューター",
+              "携帯電話",
+              "マウス",
+              "テクノロジー"
             ],
             "prompt": "tecnología"
           },
           {
-            "answer": "パソコン・PC",
-            "answerTranslit": "pasokon・ PC",
+            "answer": "コンピューター",
+            "answerTranslit": "konpyūtā",
             "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
             "optionTranslit": {
-              "キーボード": "kiiboodo",
-              "タブレット": "taburetto",
-              "パソコン・PC": "pasokon・ PC",
-              "ラップトップ/ノートパソコン": "rapputoppu / nootopasokon"
+              "コンピューター": "konpyūtā",
+              "ノートパソコン": "nōto pasokon",
+              "プリンター": "purintā",
+              "電話": "denwa"
             },
             "options": [
-              "ラップトップ/ノートパソコン",
-              "キーボード",
-              "タブレット",
-              "パソコン・PC"
+              "ノートパソコン",
+              "電話",
+              "プリンター",
+              "コンピューター"
             ],
             "prompt": "computadora / ordenador"
           },
           {
-            "answer": "ラップトップ/ノートパソコン",
-            "answerTranslit": "rapputoppu / nootopasokon",
+            "answer": "ノートパソコン",
+            "answerTranslit": "nōto pasokon",
             "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
             "optionTranslit": {
-              "テクノロジー": "tekunorojii",
-              "ラップトップ/ノートパソコン": "rapputoppu / nootopasokon",
-              "携帯電話": "keitaidenwa",
-              "携帯電話/携帯": "keitaidenwa / keitai"
+              "カメラ": "kamera",
+              "タブレット": "taburetto",
+              "ノートパソコン": "nōto pasokon",
+              "画面": "gamen"
             },
             "options": [
-              "テクノロジー",
-              "ラップトップ/ノートパソコン",
-              "携帯電話/携帯",
-              "携帯電話"
+              "タブレット",
+              "画面",
+              "カメラ",
+              "ノートパソコン"
             ],
-            "prompt": "portátil / laptop"
+            "prompt": "portátil"
           },
           {
             "answer": "タブレット",
             "answerTranslit": "taburetto",
             "concept": "c:tecnologia-y-comunicacion.tableta",
             "optionTranslit": {
+              "キーボード": "kībōdo",
               "タブレット": "taburetto",
-              "プリンター": "purintaa",
               "マイク": "maiku",
-              "携帯電話": "keitaidenwa"
+              "携帯電話": "keitai denwa"
             },
             "options": [
-              "マイク",
-              "プリンター",
               "携帯電話",
+              "キーボード",
+              "マイク",
               "タブレット"
             ],
             "prompt": "tableta"
           },
           {
-            "answer": "携帯電話/携帯",
-            "answerTranslit": "keitaidenwa / keitai",
+            "answer": "携帯電話",
+            "answerTranslit": "keitai denwa",
             "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
             "optionTranslit": {
-              "キーボード": "kiiboodo",
-              "タブレット": "taburetto",
-              "パソコン・PC": "pasokon・ PC",
-              "携帯電話/携帯": "keitaidenwa / keitai"
+              "テクノロジー": "tekunorojī",
+              "マウス": "mausu",
+              "携帯電話": "keitai denwa",
+              "電話": "denwa"
             },
             "options": [
-              "キーボード",
-              "パソコン・PC",
-              "タブレット",
-              "携帯電話/携帯"
+              "電話",
+              "マウス",
+              "テクノロジー",
+              "携帯電話"
             ],
             "prompt": "teléfono móvil / celular"
           },
           {
-            "answer": "携帯電話",
-            "answerTranslit": "keitaidenwa",
+            "answer": "電話",
+            "answerTranslit": "denwa",
             "concept": "c:tecnologia-y-comunicacion.telefono",
             "optionTranslit": {
-              "キーボード": "kiiboodo",
-              "プリンター": "purintaa",
-              "ラップトップ/ノートパソコン": "rapputoppu / nootopasokon",
-              "携帯電話": "keitaidenwa"
+              "コンピューター": "konpyūtā",
+              "プリンター": "purintā",
+              "画面": "gamen",
+              "電話": "denwa"
             },
             "options": [
+              "画面",
               "プリンター",
-              "ラップトップ/ノートパソコン",
-              "携帯電話",
-              "キーボード"
+              "コンピューター",
+              "電話"
             ],
             "prompt": "teléfono"
           },
           {
-            "answer": "画面の一覧",
-            "answerTranslit": "gamen no ichiran",
+            "answer": "画面",
+            "answerTranslit": "gamen",
             "concept": "c:tecnologia-y-comunicacion.pantalla",
             "optionTranslit": {
-              "キーボード": "kiiboodo",
-              "テクノロジー": "tekunorojii",
-              "ディスプレイ": "disupurei",
-              "画面の一覧": "gamen no ichiran"
+              "カメラ": "kamera",
+              "キーボード": "kībōdo",
+              "ノートパソコン": "nōto pasokon",
+              "画面": "gamen"
             },
             "options": [
-              "テクノロジー",
               "キーボード",
-              "画面の一覧",
-              "ディスプレイ"
+              "カメラ",
+              "ノートパソコン",
+              "画面"
             ],
             "prompt": "pantalla"
           },
           {
             "answer": "キーボード",
-            "answerTranslit": "kiiboodo",
+            "answerTranslit": "kībōdo",
             "concept": "c:tecnologia-y-comunicacion.teclado",
             "optionTranslit": {
-              "キーボード": "kiiboodo",
+              "キーボード": "kībōdo",
               "タブレット": "taburetto",
-              "パソコン・PC": "pasokon・ PC",
-              "画面の一覧": "gamen no ichiran"
+              "マイク": "maiku",
+              "マウス": "mausu"
             },
             "options": [
+              "マウス",
+              "マイク",
               "タブレット",
-              "画面の一覧",
-              "キーボード",
-              "パソコン・PC"
+              "キーボード"
             ],
             "prompt": "teclado"
+          },
+          {
+            "answer": "マウス",
+            "answerTranslit": "mausu",
+            "concept": "c:tecnologia-y-comunicacion.raton-informatica",
+            "optionTranslit": {
+              "テクノロジー": "tekunorojī",
+              "プリンター": "purintā",
+              "マウス": "mausu",
+              "携帯電話": "keitai denwa"
+            },
+            "options": [
+              "プリンター",
+              "テクノロジー",
+              "携帯電話",
+              "マウス"
+            ],
+            "prompt": "ratón (informática)"
+          },
+          {
+            "answer": "プリンター",
+            "answerTranslit": "purintā",
+            "concept": "c:tecnologia-y-comunicacion.impresora",
+            "optionTranslit": {
+              "カメラ": "kamera",
+              "コンピューター": "konpyūtā",
+              "プリンター": "purintā",
+              "電話": "denwa"
+            },
+            "options": [
+              "カメラ",
+              "コンピューター",
+              "電話",
+              "プリンター"
+            ],
+            "prompt": "impresora"
+          },
+          {
+            "answer": "カメラ",
+            "answerTranslit": "kamera",
+            "concept": "c:tecnologia-y-comunicacion.camara",
+            "optionTranslit": {
+              "カメラ": "kamera",
+              "ノートパソコン": "nōto pasokon",
+              "マイク": "maiku",
+              "画面": "gamen"
+            },
+            "options": [
+              "マイク",
+              "ノートパソコン",
+              "画面",
+              "カメラ"
+            ],
+            "prompt": "cámara"
+          },
+          {
+            "answer": "マイク",
+            "answerTranslit": "maiku",
+            "concept": "c:tecnologia-y-comunicacion.microfono",
+            "optionTranslit": {
+              "キーボード": "kībōdo",
+              "タブレット": "taburetto",
+              "テクノロジー": "tekunorojī",
+              "マイク": "maiku"
+            },
+            "options": [
+              "テクノロジー",
+              "タブレット",
+              "キーボード",
+              "マイク"
+            ],
+            "prompt": "micrófono"
           }
         ],
         "title": {
@@ -4277,8 +4349,18 @@
       }
     ],
     "explanation": {
-      "en": "Devices, internet and everyday communication.",
-      "es": "Aparatos, internet y comunicación del día a día."
+      "de": "Geräte benennen und über digitale Kommunikation sprechen.",
+      "en": "Name everyday devices and talk about digital communication.",
+      "es": "Nombrar dispositivos cotidianos y hablar de comunicación digital.",
+      "fr": "Nommer les appareils courants et parler de communication numérique.",
+      "gl": "Nomear dispositivos habituais e falar de comunicación dixital.",
+      "hi": "रोज़मर्रा के उपकरणों के नाम बताना और डिजिटल संचार के बारे में बात करना।",
+      "it": "Nominare i dispositivi di uso comune e parlare di comunicazione digitale.",
+      "ja": "身近な機器の名前を覚え、デジタル通信について話します。",
+      "pt": "Nomear dispositivos do dia a dia e falar sobre comunicação digital.",
+      "sw": "Kutaja vifaa vya kila siku na kuzungumzia mawasiliano ya kidijitali.",
+      "ur": "روزمرہ کے آلات کے نام بتانا اور ڈیجیٹل رابطے کے بارے میں بات کرنا۔",
+      "zh": "学习常见设备名称，并谈论数字通信。"
     },
     "generator": "build_lessons",
     "id": "ja-u18-l1",
@@ -4288,13 +4370,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Alltägliche technische Geräte benennen",
+        "Über Telefon und digitale Kommunikation sprechen"
+      ],
       "en": [
-        "Name devices and services",
-        "Talk on the phone and online"
+        "Name common technology devices",
+        "Talk about phone and digital communication"
       ],
       "es": [
-        "Nombrar aparatos y servicios",
-        "Hablar por teléfono e internet"
+        "Nombrar dispositivos tecnológicos habituales",
+        "Hablar del teléfono y la comunicación digital"
+      ],
+      "fr": [
+        "Nommer les appareils technologiques courants",
+        "Parler du téléphone et de la communication numérique"
+      ],
+      "gl": [
+        "Nomear dispositivos tecnolóxicos habituais",
+        "Falar do teléfono e da comunicación dixital"
+      ],
+      "hi": [
+        "आम तकनीकी उपकरणों के नाम बताना",
+        "फ़ोन और डिजिटल संचार के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare i dispositivi tecnologici più comuni",
+        "Parlare del telefono e della comunicazione digitale"
+      ],
+      "ja": [
+        "身近なテクノロジー機器の名前を言う",
+        "電話やデジタル通信について話す"
+      ],
+      "pt": [
+        "Nomear dispositivos tecnológicos comuns",
+        "Falar sobre o telefone e a comunicação digital"
+      ],
+      "sw": [
+        "Kutaja vifaa vya teknolojia vinavyotumika kila siku",
+        "Kuzungumzia simu na mawasiliano ya kidijitali"
+      ],
+      "ur": [
+        "عام تکنیکی آلات کے نام بتانا",
+        "فون اور ڈیجیٹل رابطے کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出常见科技设备的名称",
+        "谈论电话和数字通信"
       ]
     },
     "tables": [
@@ -4312,13 +4434,13 @@
           ],
           [
             "computadora / ordenador",
-            "computer / PC",
-            "パソコン・PC"
+            "computer",
+            "コンピューター"
           ],
           [
-            "portátil / laptop",
-            "laptop / laptop",
-            "ラップトップ/ノートパソコン"
+            "portátil",
+            "laptop",
+            "ノートパソコン"
           ],
           [
             "tableta",
@@ -4327,18 +4449,18 @@
           ],
           [
             "teléfono móvil / celular",
-            "mobile / cell phone",
-            "携帯電話/携帯"
+            "mobile phone",
+            "携帯電話"
           ],
           [
             "teléfono",
             "phone",
-            "携帯電話"
+            "電話"
           ],
           [
             "pantalla",
             "screen",
-            "画面の一覧"
+            "画面"
           ],
           [
             "teclado",
@@ -4347,8 +4469,8 @@
           ],
           [
             "ratón (informática)",
-            "mouse (computer)",
-            "マウス(コンピュータ)"
+            "computer mouse",
+            "マウス"
           ],
           [
             "impresora",
@@ -4358,7 +4480,7 @@
           [
             "cámara",
             "camera",
-            "ディスプレイ"
+            "カメラ"
           ],
           [
             "micrófono",
@@ -4371,8 +4493,18 @@
       }
     ],
     "title": {
+      "de": "Technologie und Kommunikation",
       "en": "Technology and communication",
-      "es": "La tecnología y la comunicación"
+      "es": "Tecnología y comunicación",
+      "fr": "Technologie et communication",
+      "gl": "Tecnoloxía e comunicación",
+      "hi": "प्रौद्योगिकी और संचार",
+      "it": "Tecnologia e comunicazione",
+      "ja": "テクノロジーとコミュニケーション",
+      "pt": "Tecnologia e comunicação",
+      "sw": "Teknolojia na mawasiliano",
+      "ur": "ٹیکنالوجی اور مواصلات",
+      "zh": "科技与通信"
     },
     "unit": 18
   },
@@ -4396,245 +4528,317 @@
         "concept": "c:naturaleza-y-clima.naturaleza",
         "en": "nature",
         "es": "naturaleza",
-        "ja": "自然と自然の",
+        "ja": "自然",
         "speaker": "A",
-        "translit": "shizen to shizen no"
+        "translit": "shizen"
       },
       {
         "concept": "c:naturaleza-y-clima.arbol",
         "en": "tree",
         "es": "árbol",
-        "ja": "ツリー",
+        "ja": "木",
         "speaker": "B",
-        "translit": "tsurii"
+        "translit": "ki"
       },
       {
         "concept": "c:naturaleza-y-clima.planta",
         "en": "plant",
         "es": "planta",
-        "ja": "プラント",
+        "ja": "植物",
         "speaker": "A",
-        "translit": "puranto"
+        "translit": "shokubutsu"
       },
       {
         "concept": "c:naturaleza-y-clima.flor",
         "en": "flower",
         "es": "flor",
-        "ja": "フラワー",
+        "ja": "花",
         "speaker": "B",
-        "translit": "furawaa"
+        "translit": "hana"
       },
       {
         "concept": "c:naturaleza-y-clima.hoja",
         "en": "leaf",
         "es": "hoja",
-        "ja": "リーフレット",
+        "ja": "葉",
         "speaker": "A",
-        "translit": "riifuretto"
+        "translit": "ha"
       },
       {
         "concept": "c:naturaleza-y-clima.raiz",
         "en": "root",
         "es": "raíz",
-        "ja": "ルーティング",
+        "ja": "根",
         "speaker": "B",
-        "translit": "ruuteingu"
+        "translit": "ne"
       },
       {
         "concept": "c:naturaleza-y-clima.rama",
         "en": "branch",
         "es": "rama",
-        "ja": "営業部",
+        "ja": "枝",
         "speaker": "A",
-        "translit": "eigyoubu"
+        "translit": "eda"
       },
       {
         "concept": "c:naturaleza-y-clima.tronco-tallo",
         "en": "trunk / stem",
         "es": "tronco / tallo",
-        "ja": "トランク/茎",
+        "ja": "幹 / 茎",
         "speaker": "B",
-        "translit": "toranku / kuki"
+        "translit": "miki / kuki"
       },
       {
         "concept": "c:naturaleza-y-clima.semilla",
         "en": "seed",
         "es": "semilla",
-        "ja": "シード",
+        "ja": "種",
         "speaker": "A",
-        "translit": "shiido"
+        "translit": "tane"
       },
       {
         "concept": "c:naturaleza-y-clima.hierba-cesped",
-        "en": "grass / lawn",
+        "en": "grass",
         "es": "hierba / césped",
-        "ja": "草/芝生",
+        "ja": "草",
         "speaker": "B",
-        "translit": "kusa / shibafu"
+        "translit": "kusa"
       },
       {
         "concept": "c:naturaleza-y-clima.bosque-selva",
-        "en": "forest / jungle",
-        "es": "bosque / selva",
-        "ja": "森 /ジャングル",
+        "en": "forest",
+        "es": "bosque",
+        "ja": "森",
         "speaker": "A",
-        "translit": "mori / janguru"
+        "translit": "mori"
       },
       {
         "concept": "c:naturaleza-y-clima.montana",
         "en": "mountain",
         "es": "montaña",
-        "ja": "マウンテン",
+        "ja": "山",
         "speaker": "B",
-        "translit": "maunten"
+        "translit": "yama"
       }
     ],
     "exercises": [
       {
         "items": [
           {
-            "answer": "自然と自然の",
-            "answerTranslit": "shizen to shizen no",
+            "answer": "自然",
+            "answerTranslit": "shizen",
             "concept": "c:naturaleza-y-clima.naturaleza",
             "optionTranslit": {
-              "シード": "shiido",
-              "プラント": "puranto",
-              "ルーティング": "ruuteingu",
-              "自然と自然の": "shizen to shizen no"
+              "木": "ki",
+              "種": "tane",
+              "自然": "shizen",
+              "葉": "ha"
             },
             "options": [
-              "自然と自然の",
-              "シード",
-              "プラント",
-              "ルーティング"
+              "木",
+              "葉",
+              "種",
+              "自然"
             ],
             "prompt": "naturaleza"
           },
           {
-            "answer": "ツリー",
-            "answerTranslit": "tsurii",
+            "answer": "木",
+            "answerTranslit": "ki",
             "concept": "c:naturaleza-y-clima.arbol",
             "optionTranslit": {
-              "ツリー": "tsurii",
-              "マウンテン": "maunten",
-              "営業部": "eigyoubu",
-              "自然と自然の": "shizen to shizen no"
+              "木": "ki",
+              "根": "ne",
+              "植物": "shokubutsu",
+              "草": "kusa"
             },
             "options": [
-              "マウンテン",
-              "ツリー",
-              "自然と自然の",
-              "営業部"
+              "植物",
+              "根",
+              "草",
+              "木"
             ],
             "prompt": "árbol"
           },
           {
-            "answer": "プラント",
-            "answerTranslit": "puranto",
+            "answer": "植物",
+            "answerTranslit": "shokubutsu",
             "concept": "c:naturaleza-y-clima.planta",
             "optionTranslit": {
-              "シード": "shiido",
-              "ツリー": "tsurii",
-              "プラント": "puranto",
-              "草/芝生": "kusa / shibafu"
+              "枝": "eda",
+              "森": "mori",
+              "植物": "shokubutsu",
+              "花": "hana"
             },
             "options": [
-              "草/芝生",
-              "ツリー",
-              "シード",
-              "プラント"
+              "花",
+              "枝",
+              "森",
+              "植物"
             ],
             "prompt": "planta"
           },
           {
-            "answer": "フラワー",
-            "answerTranslit": "furawaa",
+            "answer": "花",
+            "answerTranslit": "hana",
             "concept": "c:naturaleza-y-clima.flor",
             "optionTranslit": {
-              "トランク/茎": "toranku / kuki",
-              "フラワー": "furawaa",
-              "営業部": "eigyoubu",
-              "森 /ジャングル": "mori / janguru"
+              "山": "yama",
+              "幹 / 茎": "miki / kuki",
+              "花": "hana",
+              "葉": "ha"
             },
             "options": [
-              "営業部",
-              "トランク/茎",
-              "森 /ジャングル",
-              "フラワー"
+              "葉",
+              "幹 / 茎",
+              "山",
+              "花"
             ],
             "prompt": "flor"
           },
           {
-            "answer": "リーフレット",
-            "answerTranslit": "riifuretto",
+            "answer": "葉",
+            "answerTranslit": "ha",
             "concept": "c:naturaleza-y-clima.hoja",
             "optionTranslit": {
-              "シード": "shiido",
-              "ツリー": "tsurii",
-              "リーフレット": "riifuretto",
-              "草/芝生": "kusa / shibafu"
+              "根": "ne",
+              "種": "tane",
+              "自然": "shizen",
+              "葉": "ha"
             },
             "options": [
-              "リーフレット",
-              "ツリー",
-              "シード",
-              "草/芝生"
+              "根",
+              "種",
+              "自然",
+              "葉"
             ],
             "prompt": "hoja"
           },
           {
-            "answer": "ルーティング",
-            "answerTranslit": "ruuteingu",
+            "answer": "根",
+            "answerTranslit": "ne",
             "concept": "c:naturaleza-y-clima.raiz",
             "optionTranslit": {
-              "トランク/茎": "toranku / kuki",
-              "フラワー": "furawaa",
-              "ルーティング": "ruuteingu",
-              "営業部": "eigyoubu"
+              "木": "ki",
+              "枝": "eda",
+              "根": "ne",
+              "草": "kusa"
             },
             "options": [
-              "トランク/茎",
-              "フラワー",
-              "営業部",
-              "ルーティング"
+              "枝",
+              "草",
+              "木",
+              "根"
             ],
             "prompt": "raíz"
           },
           {
-            "answer": "営業部",
-            "answerTranslit": "eigyoubu",
+            "answer": "枝",
+            "answerTranslit": "eda",
             "concept": "c:naturaleza-y-clima.rama",
             "optionTranslit": {
-              "プラント": "puranto",
-              "リーフレット": "riifuretto",
-              "営業部": "eigyoubu",
-              "草/芝生": "kusa / shibafu"
+              "幹 / 茎": "miki / kuki",
+              "枝": "eda",
+              "森": "mori",
+              "植物": "shokubutsu"
             },
             "options": [
-              "リーフレット",
-              "営業部",
-              "草/芝生",
-              "プラント"
+              "幹 / 茎",
+              "森",
+              "植物",
+              "枝"
             ],
             "prompt": "rama"
           },
           {
-            "answer": "トランク/茎",
-            "answerTranslit": "toranku / kuki",
+            "answer": "幹 / 茎",
+            "answerTranslit": "miki / kuki",
             "concept": "c:naturaleza-y-clima.tronco-tallo",
             "optionTranslit": {
-              "シード": "shiido",
-              "トランク/茎": "toranku / kuki",
-              "リーフレット": "riifuretto",
-              "草/芝生": "kusa / shibafu"
+              "山": "yama",
+              "幹 / 茎": "miki / kuki",
+              "種": "tane",
+              "花": "hana"
             },
             "options": [
-              "トランク/茎",
-              "リーフレット",
-              "シード",
-              "草/芝生"
+              "種",
+              "山",
+              "花",
+              "幹 / 茎"
             ],
             "prompt": "tronco / tallo"
+          },
+          {
+            "answer": "種",
+            "answerTranslit": "tane",
+            "concept": "c:naturaleza-y-clima.semilla",
+            "optionTranslit": {
+              "種": "tane",
+              "自然": "shizen",
+              "草": "kusa",
+              "葉": "ha"
+            },
+            "options": [
+              "草",
+              "自然",
+              "葉",
+              "種"
+            ],
+            "prompt": "semilla"
+          },
+          {
+            "answer": "草",
+            "answerTranslit": "kusa",
+            "concept": "c:naturaleza-y-clima.hierba-cesped",
+            "optionTranslit": {
+              "木": "ki",
+              "根": "ne",
+              "森": "mori",
+              "草": "kusa"
+            },
+            "options": [
+              "森",
+              "木",
+              "根",
+              "草"
+            ],
+            "prompt": "hierba / césped"
+          },
+          {
+            "answer": "森",
+            "answerTranslit": "mori",
+            "concept": "c:naturaleza-y-clima.bosque-selva",
+            "optionTranslit": {
+              "山": "yama",
+              "枝": "eda",
+              "森": "mori",
+              "植物": "shokubutsu"
+            },
+            "options": [
+              "山",
+              "植物",
+              "枝",
+              "森"
+            ],
+            "prompt": "bosque"
+          },
+          {
+            "answer": "山",
+            "answerTranslit": "yama",
+            "concept": "c:naturaleza-y-clima.montana",
+            "optionTranslit": {
+              "山": "yama",
+              "幹 / 茎": "miki / kuki",
+              "自然": "shizen",
+              "花": "hana"
+            },
+            "options": [
+              "自然",
+              "花",
+              "幹 / 茎",
+              "山"
+            ],
+            "prompt": "montaña"
           }
         ],
         "title": {
@@ -4645,8 +4849,18 @@
       }
     ],
     "explanation": {
-      "en": "Nature, landscapes and weather to talk about the environment.",
-      "es": "Naturaleza, paisajes y clima para hablar del entorno."
+      "de": "Wörter für die Natur, Pflanzen und Landschaften.",
+      "en": "Words for nature, plants and landscapes.",
+      "es": "Palabras para hablar de la naturaleza, las plantas y los paisajes.",
+      "fr": "Vocabulaire de la nature, des plantes et des paysages.",
+      "gl": "Vocabulario para falar da natureza, das plantas e das paisaxes.",
+      "hi": "प्रकृति, पौधों और प्राकृतिक दृश्यों के बारे में शब्दावली।",
+      "it": "Parole per parlare della natura, delle piante e dei paesaggi.",
+      "ja": "自然、植物、風景について話すための語彙です。",
+      "pt": "Palavras para falar da natureza, das plantas e das paisagens.",
+      "sw": "Maneno ya kuzungumzia asili, mimea na mandhari.",
+      "ur": "فطرت، پودوں اور قدرتی مناظر کے بارے میں الفاظ۔",
+      "zh": "用于谈论自然、植物和风景的词汇。"
     },
     "generator": "build_lessons",
     "id": "ja-u19-l1",
@@ -4656,13 +4870,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Elemente der Natur und Pflanzenteile benennen",
+        "Über Wälder und Landschaften sprechen"
+      ],
       "en": [
-        "Name natural elements",
-        "Talk about weather and seasons"
+        "Name elements of nature and parts of plants",
+        "Talk about forests and landscapes"
       ],
       "es": [
-        "Nombrar elementos naturales",
-        "Hablar del tiempo y las estaciones"
+        "Nombrar elementos de la naturaleza y partes de las plantas",
+        "Hablar de bosques y paisajes"
+      ],
+      "fr": [
+        "Nommer des éléments naturels et les parties des plantes",
+        "Parler des forêts et des paysages"
+      ],
+      "gl": [
+        "Nomear elementos da natureza e partes das plantas",
+        "Falar de bosques e paisaxes"
+      ],
+      "hi": [
+        "प्रकृति के तत्वों और पौधों के भागों के नाम बताना",
+        "जंगलों और प्राकृतिक दृश्यों के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare gli elementi naturali e le parti delle piante",
+        "Parlare di foreste e paesaggi"
+      ],
+      "ja": [
+        "自然の要素や植物の部分の名前を言う",
+        "森や風景について話す"
+      ],
+      "pt": [
+        "Nomear elementos da natureza e partes das plantas",
+        "Falar sobre florestas e paisagens"
+      ],
+      "sw": [
+        "Kutaja vitu vya asili na sehemu za mimea",
+        "Kuzungumzia misitu na mandhari"
+      ],
+      "ur": [
+        "قدرتی عناصر اور پودوں کے حصوں کے نام بتانا",
+        "جنگلات اور قدرتی مناظر کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出自然元素和植物各部分的名称",
+        "谈论森林和自然风景"
       ]
     },
     "tables": [
@@ -4676,62 +4930,62 @@
           [
             "naturaleza",
             "nature",
-            "自然と自然の"
+            "自然"
           ],
           [
             "árbol",
             "tree",
-            "ツリー"
+            "木"
           ],
           [
             "planta",
             "plant",
-            "プラント"
+            "植物"
           ],
           [
             "flor",
             "flower",
-            "フラワー"
+            "花"
           ],
           [
             "hoja",
             "leaf",
-            "リーフレット"
+            "葉"
           ],
           [
             "raíz",
             "root",
-            "ルーティング"
+            "根"
           ],
           [
             "rama",
             "branch",
-            "営業部"
+            "枝"
           ],
           [
             "tronco / tallo",
             "trunk / stem",
-            "トランク/茎"
+            "幹 / 茎"
           ],
           [
             "semilla",
             "seed",
-            "シード"
+            "種"
           ],
           [
             "hierba / césped",
-            "grass / lawn",
-            "草/芝生"
+            "grass",
+            "草"
           ],
           [
-            "bosque / selva",
-            "forest / jungle",
-            "森 /ジャングル"
+            "bosque",
+            "forest",
+            "森"
           ],
           [
             "montaña",
             "mountain",
-            "マウンテン"
+            "山"
           ]
         ],
         "title": "es · en · ja",
@@ -4739,8 +4993,18 @@
       }
     ],
     "title": {
-      "en": "Nature and weather",
-      "es": "La naturaleza y el clima"
+      "de": "Natur und Landschaften",
+      "en": "Nature and landscapes",
+      "es": "Naturaleza y paisajes",
+      "fr": "Nature et paysages",
+      "gl": "Natureza e paisaxes",
+      "hi": "प्रकृति और परिदृश्य",
+      "it": "Natura e paesaggi",
+      "ja": "自然と風景",
+      "pt": "Natureza e paisagens",
+      "sw": "Asili na mandhari",
+      "ur": "فطرت اور مناظر",
+      "zh": "自然与风景"
     },
     "unit": 19
   },
@@ -5198,7 +5462,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-        "en": "I hate it.",
+        "en": "hatred",
         "es": "odio",
         "ja": "憎しみ",
         "speaker": "B",
@@ -5246,7 +5510,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-        "en": "value / courage",
+        "en": "courage",
         "es": "valor / coraje",
         "ja": "価値/勇気",
         "speaker": "B",
@@ -5278,7 +5542,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
-        "en": "anger / angry",
+        "en": "anger",
         "es": "ira / enfado",
         "ja": "怒り",
         "speaker": "B",
@@ -5293,16 +5557,16 @@
             "answerTranslit": "ai",
             "concept": "c:vocabulario-extra-y-frases-utiles.amor",
             "optionTranslit": {
-              "失望": "shitsubou",
+              "恐怖": "kyoufu",
               "愛": "ai",
-              "正義": "seigi",
+              "憎しみ": "nikushimi",
               "真実": "shinjitsu"
             },
             "options": [
-              "正義",
-              "愛",
+              "憎しみ",
               "真実",
-              "失望"
+              "恐怖",
+              "愛"
             ],
             "prompt": "amor"
           },
@@ -5311,16 +5575,16 @@
             "answerTranslit": "nikushimi",
             "concept": "c:vocabulario-extra-y-frases-utiles.odio",
             "optionTranslit": {
-              "不公正": "fukousei",
               "希望": "kibou",
               "憎しみ": "nikushimi",
+              "正義": "seigi",
               "誠実さ": "seijitsusa"
             },
             "options": [
               "誠実さ",
+              "正義",
               "希望",
-              "憎しみ",
-              "不公正"
+              "憎しみ"
             ],
             "prompt": "odio"
           },
@@ -5329,16 +5593,16 @@
             "answerTranslit": "seijitsusa",
             "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
             "optionTranslit": {
+              "不公正": "fukousei",
               "嘘": "uso",
-              "怒り": "ikari",
-              "真実": "shinjitsu",
+              "失望": "shitsubou",
               "誠実さ": "seijitsusa"
             },
             "options": [
-              "真実",
-              "誠実さ",
-              "怒り",
-              "嘘"
+              "嘘",
+              "不公正",
+              "失望",
+              "誠実さ"
             ],
             "prompt": "honestidad"
           },
@@ -5347,15 +5611,15 @@
             "answerTranslit": "uso",
             "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
             "optionTranslit": {
+              "価値/勇気": "kachi / yuuki",
               "嘘": "uso",
-              "愛": "ai",
-              "真実": "shinjitsu",
-              "誠実さ": "seijitsusa"
+              "怒り": "ikari",
+              "真実": "shinjitsu"
             },
             "options": [
               "真実",
-              "誠実さ",
-              "愛",
+              "価値/勇気",
+              "怒り",
               "嘘"
             ],
             "prompt": "mentira"
@@ -5365,16 +5629,16 @@
             "answerTranslit": "shinjitsu",
             "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
             "optionTranslit": {
-              "怒り": "ikari",
+              "恐怖": "kyoufu",
+              "愛": "ai",
               "正義": "seigi",
-              "真実": "shinjitsu",
-              "誠実さ": "seijitsusa"
+              "真実": "shinjitsu"
             },
             "options": [
-              "真実",
               "正義",
-              "誠実さ",
-              "怒り"
+              "恐怖",
+              "愛",
+              "真実"
             ],
             "prompt": "verdad"
           },
@@ -5384,15 +5648,15 @@
             "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
             "optionTranslit": {
               "不公正": "fukousei",
-              "失望": "shitsubou",
-              "怒り": "ikari",
+              "希望": "kibou",
+              "憎しみ": "nikushimi",
               "正義": "seigi"
             },
             "options": [
-              "怒り",
               "不公正",
-              "正義",
-              "失望"
+              "希望",
+              "憎しみ",
+              "正義"
             ],
             "prompt": "justicia"
           },
@@ -5402,15 +5666,15 @@
             "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
             "optionTranslit": {
               "不公正": "fukousei",
+              "価値/勇気": "kachi / yuuki",
               "失望": "shitsubou",
-              "真実": "shinjitsu",
               "誠実さ": "seijitsusa"
             },
             "options": [
-              "真実",
+              "価値/勇気",
+              "失望",
               "誠実さ",
-              "不公正",
-              "失望"
+              "不公正"
             ],
             "prompt": "injusticia"
           },
@@ -5419,18 +5683,90 @@
             "answerTranslit": "kachi / yuuki",
             "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
             "optionTranslit": {
-              "不公正": "fukousei",
               "価値/勇気": "kachi / yuuki",
+              "嘘": "uso",
+              "怒り": "ikari",
+              "恐怖": "kyoufu"
+            },
+            "options": [
+              "恐怖",
+              "怒り",
+              "嘘",
+              "価値/勇気"
+            ],
+            "prompt": "valor / coraje"
+          },
+          {
+            "answer": "恐怖",
+            "answerTranslit": "kyoufu",
+            "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+            "optionTranslit": {
               "希望": "kibou",
+              "恐怖": "kyoufu",
+              "愛": "ai",
+              "真実": "shinjitsu"
+            },
+            "options": [
+              "希望",
+              "愛",
+              "真実",
+              "恐怖"
+            ],
+            "prompt": "miedo"
+          },
+          {
+            "answer": "希望",
+            "answerTranslit": "kibou",
+            "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+            "optionTranslit": {
+              "失望": "shitsubou",
+              "希望": "kibou",
+              "憎しみ": "nikushimi",
               "正義": "seigi"
             },
             "options": [
-              "価値/勇気",
-              "不公正",
-              "希望",
-              "正義"
+              "失望",
+              "憎しみ",
+              "正義",
+              "希望"
             ],
-            "prompt": "valor / coraje"
+            "prompt": "esperanza"
+          },
+          {
+            "answer": "失望",
+            "answerTranslit": "shitsubou",
+            "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+            "optionTranslit": {
+              "不公正": "fukousei",
+              "失望": "shitsubou",
+              "怒り": "ikari",
+              "誠実さ": "seijitsusa"
+            },
+            "options": [
+              "怒り",
+              "誠実さ",
+              "不公正",
+              "失望"
+            ],
+            "prompt": "decepción"
+          },
+          {
+            "answer": "怒り",
+            "answerTranslit": "ikari",
+            "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
+            "optionTranslit": {
+              "価値/勇気": "kachi / yuuki",
+              "嘘": "uso",
+              "怒り": "ikari",
+              "愛": "ai"
+            },
+            "options": [
+              "愛",
+              "嘘",
+              "価値/勇気",
+              "怒り"
+            ],
+            "prompt": "ira / enfado"
           }
         ],
         "title": {
@@ -5441,8 +5777,18 @@
       }
     ],
     "explanation": {
-      "en": "Support words and phrases that appear in many conversations.",
-      "es": "Palabras y frases de apoyo que aparecen en muchas conversaciones."
+      "de": "Wichtige Wörter für Gefühle, Werte und den Alltag.",
+      "en": "Useful words for emotions, values and everyday life.",
+      "es": "Palabras útiles sobre emociones, valores y situaciones cotidianas.",
+      "fr": "Des mots utiles sur les émotions, les valeurs et la vie quotidienne.",
+      "gl": "Palabras útiles sobre emocións, valores e situacións cotiás.",
+      "hi": "भावनाओं, मूल्यों और रोज़मर्रा की ज़िंदगी से जुड़े उपयोगी शब्द।",
+      "it": "Parole utili per parlare di emozioni, valori e vita quotidiana.",
+      "ja": "感情、価値観、日常生活について話すための便利な語彙です。",
+      "pt": "Palavras úteis sobre emoções, valores e situações do quotidiano.",
+      "sw": "Maneno muhimu kuhusu hisia, maadili na maisha ya kila siku.",
+      "ur": "جذبات، اقدار اور روزمرہ زندگی سے متعلق مفید الفاظ۔",
+      "zh": "关于情感、价值观和日常生活的实用词汇。"
     },
     "generator": "build_lessons",
     "id": "ja-u20-l1",
@@ -5452,13 +5798,53 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Wörter für Gefühle und Werte lernen",
+        "Diese Wörter in Alltagssituationen verwenden"
+      ],
       "en": [
-        "Expand vocabulary",
-        "Use common everyday phrases"
+        "Learn words for emotions and values",
+        "Use these words in everyday situations"
       ],
       "es": [
-        "Ampliar vocabulario",
-        "Usar frases comunes del día a día"
+        "Aprender palabras relacionadas con emociones y valores",
+        "Usar estas palabras en situaciones cotidianas"
+      ],
+      "fr": [
+        "Apprendre des mots liés aux émotions et aux valeurs",
+        "Employer ces mots dans des situations quotidiennes"
+      ],
+      "gl": [
+        "Aprender palabras relacionadas coas emocións e os valores",
+        "Usar estas palabras en situacións cotiás"
+      ],
+      "hi": [
+        "भावनाओं और मूल्यों से जुड़े शब्द सीखना",
+        "इन शब्दों का रोज़मर्रा की स्थितियों में उपयोग करना"
+      ],
+      "it": [
+        "Imparare parole legate alle emozioni e ai valori",
+        "Usare queste parole nelle situazioni quotidiane"
+      ],
+      "ja": [
+        "感情や価値観に関する語彙を学ぶ",
+        "日常の場面でこれらの言葉を使う"
+      ],
+      "pt": [
+        "Aprender palavras relacionadas com emoções e valores",
+        "Usar estas palavras em situações do quotidiano"
+      ],
+      "sw": [
+        "Kujifunza maneno kuhusu hisia na maadili",
+        "Kutumia maneno haya katika hali za kila siku"
+      ],
+      "ur": [
+        "جذبات اور اقدار سے متعلق الفاظ سیکھنا",
+        "ان الفاظ کو روزمرہ حالات میں استعمال کرنا"
+      ],
+      "zh": [
+        "学习与情感和价值观有关的词语",
+        "在日常情境中使用这些词语"
       ]
     },
     "tables": [
@@ -5476,7 +5862,7 @@
           ],
           [
             "odio",
-            "I hate it.",
+            "hatred",
             "憎しみ"
           ],
           [
@@ -5506,7 +5892,7 @@
           ],
           [
             "valor / coraje",
-            "value / courage",
+            "courage",
             "価値/勇気"
           ],
           [
@@ -5526,7 +5912,7 @@
           ],
           [
             "ira / enfado",
-            "anger / angry",
+            "anger",
             "怒り"
           ]
         ],
@@ -5535,8 +5921,18 @@
       }
     ],
     "title": {
+      "de": "Zusatzwortschatz und nützliche Ausdrücke",
       "en": "Extra vocabulary and useful phrases",
-      "es": "Vocabulario extra y frases útiles"
+      "es": "Vocabulario extra y frases útiles",
+      "fr": "Vocabulaire complémentaire et expressions utiles",
+      "gl": "Vocabulario adicional e expresións útiles",
+      "hi": "अतिरिक्त शब्दावली और उपयोगी वाक्यांश",
+      "it": "Vocabolario aggiuntivo ed espressioni utili",
+      "ja": "追加語彙と便利な表現",
+      "pt": "Vocabulário adicional e expressões úteis",
+      "sw": "Msamiati wa ziada na misemo muhimu",
+      "ur": "اضافی الفاظ اور مفید جملے",
+      "zh": "补充词汇与实用表达"
     },
     "unit": 20
   },
