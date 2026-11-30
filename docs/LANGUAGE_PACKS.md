@@ -231,3 +231,26 @@ La validación de alfabetos admite explícitamente `sections: []` sólo para pac
 alfabeto esté completo. Al pasar a `active`, vuelve a exigirse al menos una
 sección con signos y columnas válidos. La dirección y el script se contrastan
 con el descriptor cuando está disponible.
+
+
+### LP-05 — Políticas declarativas de escritura y transliteración
+
+Los descriptores son ahora la fuente de política para los procesos de corpus:
+
+- `tools.translit` obtiene `script`, `transliteration.mode` y `provider`
+  desde `language.json`; el alfabeto sirve como respaldo del script.
+- `none` y `manual` no recalculan ni sustituyen lecturas existentes.
+  `provider` ejecuta únicamente el proveedor local declarado.
+- Los proveedores registrados son `pykakasi-hepburn` (japanese),
+  `pypinyin-tone` (han), `cyrillic-table` (cyrillic) y `greek-table` (greek).
+  El registro rechaza cualquier proveedor/script incompatible.
+- `tools.translit_audit` determina si debe existir una lectura, el script
+  esperado y la necesidad de revisión humana a partir de los metadatos, no de
+  listas de códigos de idioma.
+- `tools.validate_alphabets` contrasta script y dirección con el descriptor;
+  ya no necesita mapas de idioma para esas dos propiedades.
+
+Las tablas cirílica y griega siguen siendo romanizadores deterministas locales.
+No se activan automáticamente por detectar el script: sólo se ejecutan cuando
+el descriptor declara `mode: provider` y el proveedor correspondiente. Los
+idiomas existentes en modo manual conservan sus lecturas curadas.
