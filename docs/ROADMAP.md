@@ -108,3 +108,18 @@ node --test js/tests/*.test.js
 ## Política de integración
 
 No usar force-push sobre `main`. No resolver una divergencia grande mediante squash ciego ni borrar commits históricos. Primero actualizar la rama de trabajo con los cambios de `main`, revisar el diff completo y los conflictos; después abrir PR y fusionar con merge commit si la historia compartida y los checks lo permiten. No desplegar automáticamente al completar el merge.
+
+### Fase 6 — Arquitectura extensible de idiomas (Language Packs)
+**Prioridad:** P1 · **Salida:** alta de idiomas sin editar manualmente código de aplicación.
+
+- [x] Auditar el alta actual, los metadatos duplicados, los validadores y el build.
+- [x] Definir contrato Language Pack v1 y estrategia de compatibilidad.
+- [x] LP-01: crear descriptor y schema para los 12 idiomas actuales.
+- [ ] LP-02: registro único y validación descriptor/alfabeto/corpus.
+- [ ] LP-03: generar `data/languages.json` y `js/langs.js` de forma determinista.
+- [ ] LP-04: modernizar `tools.new_language` con dry-run, idempotencia y protección de datos.
+- [ ] LP-05: migrar políticas de script/dirección/transliteración a metadatos declarativos.
+- [ ] LP-06: incorporar pruebas de CI, drift checks y documentación de contribución.
+- [ ] LP-07: demostrar el alta de un idioma de prueba sin editar código de aplicación.
+
+Diseño y decisiones: [LANGUAGE_PACKS.md](LANGUAGE_PACKS.md). No modificar las 240 lecciones ni desplegar durante esta fase.
