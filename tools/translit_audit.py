@@ -13,9 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 from . import common
-from .translit import SCRIPT_BY_LANG
 
-NON_LATIN = {"ja", "zh", "hi", "ur", "ar"}
 HUMAN_REVIEW_STATES = {"auto_imported", "needs_review"}
 BLOCKING_ISSUES = {"missing-reading", "same-as-source", "script-mismatch"}
 
@@ -31,22 +29,27 @@ CSV_FIELDS = [
 ]
 
 
-def audit_rows(rows, lang):
-    """Return (row_index, row, issue_code) tuples without modifying rows."""
+def audit_rows(rows, lang, script=None, transliteration_mode=None):
+    """Return (row_index, row, issue_code) tuples without modifying rows.
+
+    Expectations come from the language descriptor/alphabet, not language
+    code lists. Mode "none" deliberately does not require a romanized reading.
+    """
     issues = []
+    non_latin = bool(script and script != "latin")
+    requires_reading = non_latin and transliteration_mode in {"manual", "provider"}
     for index, row in enumerate(rows):
         term = str(row.get("term") or "").strip()
         reading = str(row.get("translit") or "").strip()
-        if lang in NON_LATIN and term and not reading:
+        if requires_reading and term and not reading:
             issues.append((index, row, "missing-reading"))
-        if lang in NON_LATIN and reading and term and _comparison_form(reading) == _comparison_form(term):
+        if non_latin and reading and term and _comparison_form(reading) == _comparison_form(term):
             issues.append((index, row, "same-as-source"))
-        if lang in SCRIPT_BY_LANG and row.get("script") != SCRIPT_BY_LANG[lang]:
+        if script and row.get("script") != script:
             issues.append((index, row, "script-mismatch"))
-        if lang in NON_LATIN and row.get("review") in HUMAN_REVIEW_STATES:
+        if requires_reading and row.get("review") in HUMAN_REVIEW_STATES:
             issues.append((index, row, "unverified-reading-needs-human-review"))
     return issues
-
 
 def collect_issues(corpus_dir, langs=None):
     """Collect deterministic issue records for all or selected languages."""
@@ -59,7 +62,16 @@ def collect_issues(corpus_dir, langs=None):
         lang = folder.name
         if selected and lang not in selected:
             continue
-        for index, row, issue in audit_rows(common.read_jsonl(folder / "terms.jsonl"), lang):
+        descriptor = common.read_json(folder / "language.json", default={}) or {}
+        alphabet = common.read_json(
+            Path(corpus_dir) / "alphabets" / f"{lang}.json", default={}
+        ) or {}
+        script = descriptor.get("script") or alphabet.get("script")
+        policy = descriptor.get("transliteration") or {}
+        mode = policy.get("mode", "manual")
+        for index, row, issue in audit_rows(
+            common.read_jsonl(folder / "terms.jsonl"), lang, script, mode
+        ):
             records.append({
                 "lang": lang,
                 "row_index": index,

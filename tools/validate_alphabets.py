@@ -5,13 +5,10 @@ import sys
 from pathlib import Path
 
 from . import common
-from .translit import SCRIPT_BY_LANG
 
 REQUIRED = ("lang", "script", "direction", "title", "sections")
 DIRECTIONS = ("ltr", "rtl")
-DIRECTION_BY_LANG = {"ur": "rtl"}
 READING_KEYS = {"translit", "reading", "romaji", "pinyin", "ipa"}
-NON_LATIN_LANGS = {"ja", "zh", "hi", "ur"}
 
 
 def validate_alphabet(obj: dict, name: str = "",
@@ -23,17 +20,17 @@ def validate_alphabet(obj: dict, name: str = "",
             errors.append(f"{tag}: falta '{field}'")
 
     lang = obj.get("lang")
-    expected_script = (descriptor or {}).get("script") or SCRIPT_BY_LANG.get(lang)
+    expected_script = (descriptor or {}).get("script")
     if expected_script and obj.get("script") != expected_script:
         errors.append(
             f"{tag}: script inválido para {lang}: esperado '{expected_script}', "
             f"recibido '{obj.get('script')}'"
         )
 
-    expected_direction = (descriptor or {}).get("direction") or DIRECTION_BY_LANG.get(lang, "ltr")
+    expected_direction = (descriptor or {}).get("direction")
     if obj.get("direction") and obj["direction"] not in DIRECTIONS:
         errors.append(f"{tag}: direction inválida '{obj['direction']}'")
-    elif obj.get("direction") and obj["direction"] != expected_direction:
+    elif expected_direction and obj.get("direction") and obj["direction"] != expected_direction:
         errors.append(
             f"{tag}: direction inválida para {lang}: "
             f"esperado '{expected_direction}', recibido '{obj['direction']}'"
@@ -81,7 +78,12 @@ def validate_alphabet(obj: dict, name: str = "",
             errors.append(f"{tag}: sección[{section_index}] sin columnas")
 
         reading_keys = [key for key in keys if key in READING_KEYS]
-        if lang in NON_LATIN_LANGS and not reading_keys:
+        transliteration = (descriptor or {}).get("transliteration") or {}
+        requires_reading = (
+            obj.get("script") != "latin"
+            and transliteration.get("mode") in {"manual", "provider"}
+        )
+        if requires_reading and not reading_keys:
             errors.append(
                 f"{tag}: sección[{section_index}] sin columna de lectura/romanización"
             )

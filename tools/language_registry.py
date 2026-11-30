@@ -15,6 +15,8 @@ TRANSLITERATION_MODES = {"none", "manual", "provider"}
 PROVIDER_SCRIPTS = {
     "pykakasi-hepburn": "japanese",
     "pypinyin-tone": "han",
+    "cyrillic-table": "cyrillic",
+    "greek-table": "greek",
 }
 
 
