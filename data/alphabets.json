@@ -3144,15 +3144,339 @@
   "ru": {
     "direction": "ltr",
     "intro": {
-      "en": "Starter template. Complete this inventory from reliable linguistic sources; no glyphs or readings have been invented.",
-      "es": "Plantilla inicial. Completa este inventario con fuentes lingüísticas fiables; no se han inventado signos ni lecturas."
+      "en": "The modern Russian alphabet has 33 letters: 10 vowels, 21 consonants and two signs (ъ and ь). It is written from left to right. Romanization is an approximate reading aid, not a phonetic transcription: pronunciation depends on stress, position and consonant palatalization.",
+      "es": "El alfabeto ruso moderno contiene 33 letras: 10 vocales, 21 consonantes y dos signos (ъ y ь). Se escribe de izquierda a derecha. La romanización es una ayuda aproximada para leer letras, no una transcripción fonética: la pronunciación depende del acento, la posición y la palatalización de las consonantes."
     },
     "lang": "ru",
     "script": "cyrillic",
-    "sections": [],
+    "sections": [
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Letter",
+              "es": "Letra"
+            }
+          },
+          {
+            "key": "upper",
+            "label": {
+              "en": "Uppercase",
+              "es": "Mayúscula"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Romanization",
+              "es": "Romanización"
+            }
+          },
+          {
+            "key": "name",
+            "label": {
+              "en": "Letter name",
+              "es": "Nombre de la letra"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "а",
+            "name": "а",
+            "translit": "a",
+            "upper": "А"
+          },
+          {
+            "char": "е",
+            "name": "е",
+            "translit": "e",
+            "upper": "Е"
+          },
+          {
+            "char": "ё",
+            "name": "ё",
+            "translit": "yo",
+            "upper": "Ё"
+          },
+          {
+            "char": "и",
+            "name": "и",
+            "translit": "i",
+            "upper": "И"
+          },
+          {
+            "char": "о",
+            "name": "о",
+            "translit": "o",
+            "upper": "О"
+          },
+          {
+            "char": "у",
+            "name": "у",
+            "translit": "u",
+            "upper": "У"
+          },
+          {
+            "char": "ы",
+            "name": "ы",
+            "translit": "y",
+            "upper": "Ы"
+          },
+          {
+            "char": "э",
+            "name": "э",
+            "translit": "e",
+            "upper": "Э"
+          },
+          {
+            "char": "ю",
+            "name": "ю",
+            "translit": "yu",
+            "upper": "Ю"
+          },
+          {
+            "char": "я",
+            "name": "я",
+            "translit": "ya",
+            "upper": "Я"
+          }
+        ],
+        "order": 1,
+        "title": {
+          "en": "Vowels (гласные)",
+          "es": "Vocales (гласные)"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Letter",
+              "es": "Letra"
+            }
+          },
+          {
+            "key": "upper",
+            "label": {
+              "en": "Uppercase",
+              "es": "Mayúscula"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Romanization",
+              "es": "Romanización"
+            }
+          },
+          {
+            "key": "name",
+            "label": {
+              "en": "Letter name",
+              "es": "Nombre de la letra"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "б",
+            "name": "бэ",
+            "translit": "b",
+            "upper": "Б"
+          },
+          {
+            "char": "в",
+            "name": "вэ",
+            "translit": "v",
+            "upper": "В"
+          },
+          {
+            "char": "г",
+            "name": "гэ",
+            "translit": "g",
+            "upper": "Г"
+          },
+          {
+            "char": "д",
+            "name": "дэ",
+            "translit": "d",
+            "upper": "Д"
+          },
+          {
+            "char": "ж",
+            "name": "жэ",
+            "translit": "zh",
+            "upper": "Ж"
+          },
+          {
+            "char": "з",
+            "name": "зэ",
+            "translit": "z",
+            "upper": "З"
+          },
+          {
+            "char": "й",
+            "name": "и краткое",
+            "translit": "y",
+            "upper": "Й"
+          },
+          {
+            "char": "к",
+            "name": "ка",
+            "translit": "k",
+            "upper": "К"
+          },
+          {
+            "char": "л",
+            "name": "эль",
+            "translit": "l",
+            "upper": "Л"
+          },
+          {
+            "char": "м",
+            "name": "эм",
+            "translit": "m",
+            "upper": "М"
+          },
+          {
+            "char": "н",
+            "name": "эн",
+            "translit": "n",
+            "upper": "Н"
+          },
+          {
+            "char": "п",
+            "name": "пэ",
+            "translit": "p",
+            "upper": "П"
+          },
+          {
+            "char": "р",
+            "name": "эр",
+            "translit": "r",
+            "upper": "Р"
+          },
+          {
+            "char": "с",
+            "name": "эс",
+            "translit": "s",
+            "upper": "С"
+          },
+          {
+            "char": "т",
+            "name": "тэ",
+            "translit": "t",
+            "upper": "Т"
+          },
+          {
+            "char": "ф",
+            "name": "эф",
+            "translit": "f",
+            "upper": "Ф"
+          },
+          {
+            "char": "х",
+            "name": "ха",
+            "translit": "kh",
+            "upper": "Х"
+          },
+          {
+            "char": "ц",
+            "name": "цэ",
+            "translit": "ts",
+            "upper": "Ц"
+          },
+          {
+            "char": "ч",
+            "name": "че",
+            "translit": "ch",
+            "upper": "Ч"
+          },
+          {
+            "char": "ш",
+            "name": "ша",
+            "translit": "sh",
+            "upper": "Ш"
+          },
+          {
+            "char": "щ",
+            "name": "ща",
+            "translit": "shch",
+            "upper": "Щ"
+          }
+        ],
+        "order": 2,
+        "title": {
+          "en": "Consonants (согласные)",
+          "es": "Consonantes (согласные)"
+        }
+      },
+      {
+        "columns": [
+          {
+            "key": "char",
+            "label": {
+              "en": "Letter",
+              "es": "Letra"
+            }
+          },
+          {
+            "key": "upper",
+            "label": {
+              "en": "Uppercase",
+              "es": "Mayúscula"
+            }
+          },
+          {
+            "key": "translit",
+            "label": {
+              "en": "Romanization",
+              "es": "Romanización"
+            }
+          },
+          {
+            "key": "name",
+            "label": {
+              "en": "Letter name",
+              "es": "Nombre de la letra"
+            }
+          }
+        ],
+        "items": [
+          {
+            "char": "ъ",
+            "name": "твёрдый знак",
+            "note": {
+              "en": "Has no sound of its own. Separates a consonant-final prefix from е, ё, ю or я in specific orthographic contexts.",
+              "es": "No tiene sonido propio. Separa el prefijo terminado en consonante de е, ё, ю o я en determinados casos ortográficos."
+            },
+            "translit": "ʺ",
+            "upper": "Ъ"
+          },
+          {
+            "char": "ь",
+            "name": "мягкий знак",
+            "note": {
+              "en": "Has no sound of its own. Commonly marks the preceding consonant as palatalized and has other orthographic functions.",
+              "es": "No tiene sonido propio. Habitualmente indica que la consonante anterior es palatalizada y cumple otras funciones ortográficas."
+            },
+            "translit": "ʹ",
+            "upper": "Ь"
+          }
+        ],
+        "order": 3,
+        "title": {
+          "en": "Orthographic signs",
+          "es": "Signos ortográficos"
+        }
+      }
+    ],
     "title": {
-      "en": "Russian writing system",
-      "es": "Escritura de Русский"
+      "en": "Russian: Cyrillic alphabet",
+      "es": "Ruso: alfabeto cirílico"
     }
   },
   "sw": {
