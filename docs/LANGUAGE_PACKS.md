@@ -225,3 +225,9 @@ Después de completar el contenido editorial, ejecutar
 `python -m tools.build .`, `python -m tools.check_all .` y las suites de tests.
 Los packs en estado `draft` se incluyen en el registro de datos, pero no en la
 selección de idiomas de la interfaz.
+
+La validación de alfabetos admite explícitamente `sections: []` sólo para packs
+`draft`: es un estado de inventario pendiente, no una afirmación de que el
+alfabeto esté completo. Al pasar a `active`, vuelve a exigirse al menos una
+sección con signos y columnas válidos. La dirección y el script se contrastan
+con el descriptor cuando está disponible.
