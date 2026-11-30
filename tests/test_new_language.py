@@ -74,13 +74,20 @@ def test_descriptor_mismatch_is_rejected(tmp_path):
     assert call(tmp_path, name="Русский язык", apply=True) == 1
 
 
-def test_repository_russian_trial_pack_matches_scaffold_dry_run():
+def test_repository_russian_curated_alphabet_is_not_overwritten_by_scaffold(capsys):
     from pathlib import Path
 
     root = Path(__file__).parents[1]
-    assert new_language.scaffold(
+    alphabet_path = root / "corpus/alphabets/ru.json"
+    before = alphabet_path.read_bytes()
+
+    result = new_language.scaffold(
         root, code="ru", name="Русский", name_en="Russian",
         locale="ru-RU", script="cyrillic", direction="ltr", flag="🇷🇺",
         transliteration_mode="provider", provider="cyrillic-table",
         status="draft", notes=None, apply=False,
-    ) == 0
+    )
+
+    assert result == 1
+    assert "corpus/alphabets/ru.json: CONFLICTO" in capsys.readouterr().out
+    assert alphabet_path.read_bytes() == before

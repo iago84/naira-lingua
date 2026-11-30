@@ -413,3 +413,53 @@ including Russian, Bambara and Chewa). No terms or lessons have been fabricated.
 The packs are registered in `data/languages.json` and excluded from the UI
 selector until their descriptors are intentionally promoted to `active`
 after editorial QA.
+
+
+## 16. Russian (ru) — orthography and pronunciation baseline
+
+The existing Russian draft pack now has a curated starter catalogue for the
+modern 33-letter Cyrillic alphabet. It is grouped into 10 vowel letters,
+21 consonant letters and the two signs ъ and ь. Letter names are supplied
+in Cyrillic; the translit field is a practical romanization aid and must not
+be mistaken for IPA or a pronunciation guarantee.
+
+Editorial rules for this pack:
+
+- Keep ё distinct in teaching material. Although ordinary Russian print
+  often substitutes е for ё, learner-facing examples should write ё
+  consistently where the intended spelling requires it, because it identifies
+  stress and/or pronunciation distinctions.
+- Never teach ъ or ь as vowels or as independently pronounced sounds.
+  Their functions are orthographic; ь commonly marks consonant softness,
+  while ъ separates a prefix-final consonant from a following iotated vowel
+  in defined contexts.
+- Teach the four iotated vowel letters е, ё, ю, я with their context-sensitive
+  behaviour: they can indicate a preceding palatalized consonant and/or a
+  /j/ glide plus vowel, depending on position.
+- Russian word stress is mobile and normally unmarked in ordinary text.
+  Learner vocabulary must mark stress where ambiguity or pronunciation
+  instruction requires it. Do not infer stress from the romanization.
+- Explain vowel reduction separately from spelling. Unstressed vowels are
+  pronounced differently from their stressed counterparts; a simple letter-to-
+  Latin mapping cannot encode this.
+- Distinguish hard and palatalized consonants. Do not represent palatalization
+  as a universal fixed rule based only on the next letter; include exceptions
+  and lexical examples in later phonetics material.
+- Preserve Cyrillic Unicode characters exactly. Do not normalize ё to е
+  in corpus terms, search keys or flashcard answers.
+
+### Sources and editorial basis
+
+- Institute of the Russian Language, Russian spelling reference and alphabet
+  materials: https://orfo.ruslang.ru/docs/biblio/russkoe_pravopisanie_s_kommentariiami_1.pdf
+- Cambridge, Journal of the International Phonetic Association, “Russian”:
+  https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/russian/55589EC639ADEF1764B5ECD0B76970FA
+- A Reference Grammar of Russian, chapter on sounds and vowel reduction:
+  https://d15ormzb35khq6.cloudfront.net/Reference%20Grammar%20Russian.pdf
+- Duke University, Leaping Into Russian, introductory phonetics and stress:
+  https://slaviccenters.duke.edu/sites/slaviccenters.duke.edu/files/site-images/LeapingIntoRussian-i.pdf
+
+The alphabet catalogue is a first editorial baseline, not a complete phonetics
+course. Vocabulary, stress-marked readings, dialogues, flashcards and lessons
+remain un-authored. Keep the pack in draft until those datasets receive
+linguistic review, including review by a competent Russian speaker.
