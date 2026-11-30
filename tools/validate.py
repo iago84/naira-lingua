@@ -5,7 +5,6 @@ import sys
 from pathlib import Path
 
 from . import common
-from .translit import SCRIPT_BY_LANG
 
 
 def _has_alphanumeric(value: str) -> bool:
@@ -26,7 +25,8 @@ def validate_concepts(rows: list[dict]) -> list[str]:
     return errors
 
 
-def validate_terms(rows: list[dict], concept_ids: set[str]) -> list[str]:
+def validate_terms(rows: list[dict], concept_ids: set[str],
+                   policies: dict | None = None) -> list[str]:
     errors = []
     seen_concept_lang = set()
     seen_exact = set()
@@ -66,7 +66,8 @@ def validate_terms(rows: list[dict], concept_ids: set[str]) -> list[str]:
             errors.append(f"term[{i}]: duplicado {exact_key}")
         seen_exact.add(exact_key)
 
-        expected_script = SCRIPT_BY_LANG.get(lang)
+        policy = (policies or {}).get(lang, {})
+        expected_script = policy.get("script")
         actual_script = row.get("script")
         if expected_script and actual_script != expected_script:
             errors.append(
@@ -74,7 +75,8 @@ def validate_terms(rows: list[dict], concept_ids: set[str]) -> list[str]:
                 f"esperado '{expected_script}', recibido '{actual_script}'"
             )
 
-        if expected_script and expected_script != "latin":
+        mode = policy.get("transliteration_mode", "none")
+        if expected_script and expected_script != "latin" and mode in {"manual", "provider"}:
             reading = row.get("translit")
             if not isinstance(reading, str) or not reading.strip():
                 errors.append(
@@ -107,7 +109,15 @@ def run(corpus_dir) -> int:
         for language_dir in sorted(path for path in languages_dir.iterdir() if path.is_dir()):
             terms = common.read_jsonl(language_dir / "terms.jsonl")
             all_terms.extend(terms)
-            errors.extend(validate_terms(terms, concept_ids))
+            descriptor = common.read_json(language_dir / "language.json", default={}) or {}
+            transliteration = descriptor.get("transliteration") or {}
+            policy = {
+                "script": descriptor.get("script"),
+                "transliteration_mode": transliteration.get("mode", "none"),
+            }
+            errors.extend(validate_terms(
+                terms, concept_ids, policies={language_dir.name: policy}
+            ))
     report = review_report(all_terms)
     print(f"conceptos: {len(concepts)} | términos: {len(all_terms)}")
     print("revisión:", report)
