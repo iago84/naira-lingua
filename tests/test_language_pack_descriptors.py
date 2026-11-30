@@ -48,9 +48,12 @@ def test_every_existing_language_has_a_valid_pack_descriptor():
 
 def test_language_pack_inventory_matches_the_ui_registry():
     source = (ROOT / "js" / "langs.js").read_text(encoding="utf-8")
-    match = re.search(r"export const LANGS = \\{(.*?)\\n\\};", source, re.S)
-    assert match, "LANGS registry not found"
-    ui_codes = set(re.findall(r"^\\s{2}([a-z]{2,3}):\\s*\\{", match.group(1), re.M))
+    registry = source.split("export const LANGS = {", 1)[1].split("\n};", 1)[0]
+    ui_codes = {
+        line.strip().split(":", 1)[0]
+        for line in registry.splitlines()
+        if re.match(r"^[a-z]{2,3}:", line.strip())
+    }
     assert ui_codes == {
         path.name for path in LANGUAGES.iterdir() if path.is_dir()
     }
