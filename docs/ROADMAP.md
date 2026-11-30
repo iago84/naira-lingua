@@ -120,6 +120,6 @@ No usar force-push sobre `main`. No resolver una divergencia grande mediante squ
 - [x] LP-04: modernizar `tools.new_language` con dry-run, idempotencia y protección de datos.
 - [x] LP-05: migrar políticas de script/dirección/transliteración a metadatos declarativos.
 - [x] LP-06: incorporar pruebas de CI, drift checks y documentación de contribución.
-- [ ] LP-07: demostrar el alta de un idioma de prueba sin editar código de aplicación.
+- [x] LP-07: demostrar el alta de un idioma de prueba sin editar código de aplicación.
 
 Diseño y decisiones: [LANGUAGE_PACKS.md](LANGUAGE_PACKS.md). No modificar las 240 lecciones ni desplegar durante esta fase.

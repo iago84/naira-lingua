@@ -72,3 +72,15 @@ def test_provider_script_mismatch_is_rejected(tmp_path):
 def test_descriptor_mismatch_is_rejected(tmp_path):
     assert call(tmp_path, apply=True) == 0
     assert call(tmp_path, name="Русский язык", apply=True) == 1
+
+
+def test_repository_russian_trial_pack_matches_scaffold_dry_run():
+    from pathlib import Path
+
+    root = Path(__file__).parents[1]
+    assert new_language.scaffold(
+        root, code="ru", name="Русский", name_en="Russian",
+        locale="ru-RU", script="cyrillic", direction="ltr", flag="🇷🇺",
+        transliteration_mode="provider", provider="cyrillic-table",
+        status="draft", notes=None, apply=False,
+    ) == 0

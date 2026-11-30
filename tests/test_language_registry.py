@@ -25,7 +25,7 @@ def valid_pack():
 def test_current_repository_registry_is_valid():
     errors, total, active = language_registry.audit_registry(ROOT)
     assert errors == []
-    assert total == 12
+    assert total == 13
     assert active == 12
     assert language_registry.check_generated_registry(ROOT) == []
     assert language_registry.run(ROOT, check_generated=True) == 0
@@ -284,3 +284,19 @@ def test_alphabet_reading_column_requirement_comes_from_descriptor_policy():
 
     pack["transliteration"] = {"mode": "none"}
     assert validate_alphabet(alphabet, "xx", pack) == []
+
+
+def test_trial_russian_pack_is_registered_but_not_selectable_yet():
+    descriptors = language_registry.load_descriptors(ROOT)
+    russian = next(item for item in descriptors if item["code"] == "ru")
+    assert russian["status"] == "draft"
+    assert russian["script"] == "cyrillic"
+    assert russian["transliteration"] == {
+        "mode": "provider", "provider": "cyrillic-table"
+    }
+    generated_data = json.loads((ROOT / "data/languages.json").read_text(encoding="utf-8"))
+    assert any(item["code"] == "ru" for item in generated_data["languages"])
+    js_registry = language_registry.render_js_registry(descriptors)
+    assert "ru:" not in js_registry
+    assert (ROOT / "corpus/languages/ru/terms.jsonl").read_text(encoding="utf-8") == ""
+    assert list((ROOT / "corpus/languages/ru/lessons").glob("*.json")) == []
