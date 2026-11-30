@@ -19,7 +19,7 @@ def validate_alphabet(obj: dict, name: str = "",
     errors = []
     tag = name or obj.get("lang", "?")
     for field in REQUIRED:
-        if not obj.get(field):
+        if field not in obj or obj[field] is None:
             errors.append(f"{tag}: falta '{field}'")
 
     lang = obj.get("lang")
