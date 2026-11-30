@@ -52,7 +52,7 @@
       "es": "ver / mirar",
       "ja": "見る / 観る",
       "speaker": "A",
-      "translit": "miru / kanshō suru"
+      "translit": "miru / miru"
     },
     {
       "concept": "c:verbos-comunes.oir-escuchar",
@@ -68,7 +68,7 @@
       "es": "hablar / decir",
       "ja": "話す / 述べる",
       "speaker": "A",
-      "translit": "hanasu / nobiru"
+      "translit": "hanasu / noberu"
     },
     {
       "concept": "c:verbos-comunes.decir",
@@ -123,7 +123,14 @@
             "話す / 述べる",
             "数える / 説明する"
           ],
-          "prompt": "ser / estar / haber"
+          "prompt": "ser / estar / haber",
+          "answerTranslit": "de aru / iru / aru",
+          "optionTranslit": {
+            "である / いる / ある": "de aru / iru / aru",
+            "来る": "kuru",
+            "話す / 述べる": "hanasu / noberu",
+            "数える / 説明する": "kazoeru / setsumei suru"
+          }
         },
         {
           "answer": "する",
@@ -134,7 +141,14 @@
             "言う",
             "理解する"
           ],
-          "prompt": "hacer"
+          "prompt": "hacer",
+          "answerTranslit": "suru",
+          "optionTranslit": {
+            "する": "suru",
+            "見る / 観る": "miru / miru",
+            "言う": "iu",
+            "理解する": "rikai suru"
+          }
         },
         {
           "answer": "行く",
@@ -145,7 +159,14 @@
             "尋ねる",
             "知る / 知り合う"
           ],
-          "prompt": "ir"
+          "prompt": "ir",
+          "answerTranslit": "iku",
+          "optionTranslit": {
+            "行く": "iku",
+            "聞く / 聴く": "kiku",
+            "尋ねる": "tazuneru",
+            "知る / 知り合う": "shiru / shiriau"
+          }
         },
         {
           "answer": "来る",
@@ -156,7 +177,14 @@
             "数える / 説明する",
             "である / いる / ある"
           ],
-          "prompt": "venir"
+          "prompt": "venir",
+          "answerTranslit": "kuru",
+          "optionTranslit": {
+            "来る": "kuru",
+            "話す / 述べる": "hanasu / noberu",
+            "数える / 説明する": "kazoeru / setsumei suru",
+            "である / いる / ある": "de aru / iru / aru"
+          }
         },
         {
           "answer": "見る / 観る",
@@ -167,7 +195,14 @@
             "理解する",
             "する"
           ],
-          "prompt": "ver / mirar"
+          "prompt": "ver / mirar",
+          "answerTranslit": "miru / miru",
+          "optionTranslit": {
+            "見る / 観る": "miru / miru",
+            "言う": "iu",
+            "理解する": "rikai suru",
+            "する": "suru"
+          }
         },
         {
           "answer": "聞く / 聴く",
@@ -178,7 +213,14 @@
             "知る / 知り合う",
             "行く"
           ],
-          "prompt": "oír / escuchar"
+          "prompt": "oír / escuchar",
+          "answerTranslit": "kiku",
+          "optionTranslit": {
+            "聞く / 聴く": "kiku",
+            "尋ねる": "tazuneru",
+            "知る / 知り合う": "shiru / shiriau",
+            "行く": "iku"
+          }
         },
         {
           "answer": "話す / 述べる",
@@ -189,7 +231,14 @@
             "である / いる / ある",
             "来る"
           ],
-          "prompt": "hablar / decir"
+          "prompt": "hablar / decir",
+          "answerTranslit": "hanasu / noberu",
+          "optionTranslit": {
+            "話す / 述べる": "hanasu / noberu",
+            "数える / 説明する": "kazoeru / setsumei suru",
+            "である / いる / ある": "de aru / iru / aru",
+            "来る": "kuru"
+          }
         },
         {
           "answer": "言う",
@@ -200,7 +249,14 @@
             "する",
             "見る / 観る"
           ],
-          "prompt": "decir"
+          "prompt": "decir",
+          "answerTranslit": "iu",
+          "optionTranslit": {
+            "言う": "iu",
+            "理解する": "rikai suru",
+            "する": "suru",
+            "見る / 観る": "miru / miru"
+          }
         },
         {
           "answer": "尋ねる",
@@ -211,7 +267,14 @@
             "行く",
             "聞く / 聴く"
           ],
-          "prompt": "preguntar"
+          "prompt": "preguntar",
+          "answerTranslit": "tazuneru",
+          "optionTranslit": {
+            "尋ねる": "tazuneru",
+            "知る / 知り合う": "shiru / shiriau",
+            "行く": "iku",
+            "聞く / 聴く": "kiku"
+          }
         },
         {
           "answer": "数える / 説明する",
@@ -222,7 +285,14 @@
             "来る",
             "話す / 述べる"
           ],
-          "prompt": "contar / explicar"
+          "prompt": "contar / explicar",
+          "answerTranslit": "kazoeru / setsumei suru",
+          "optionTranslit": {
+            "数える / 説明する": "kazoeru / setsumei suru",
+            "である / いる / ある": "de aru / iru / aru",
+            "来る": "kuru",
+            "話す / 述べる": "hanasu / noberu"
+          }
         },
         {
           "answer": "理解する",
@@ -233,7 +303,14 @@
             "見る / 観る",
             "言う"
           ],
-          "prompt": "entender / comprender"
+          "prompt": "entender / comprender",
+          "answerTranslit": "rikai suru",
+          "optionTranslit": {
+            "理解する": "rikai suru",
+            "する": "suru",
+            "見る / 観る": "miru / miru",
+            "言う": "iu"
+          }
         },
         {
           "answer": "知る / 知り合う",
@@ -244,7 +321,14 @@
             "聞く / 聴く",
             "尋ねる"
           ],
-          "prompt": "saber / conocer"
+          "prompt": "saber / conocer",
+          "answerTranslit": "shiru / shiriau",
+          "optionTranslit": {
+            "知る / 知り合う": "shiru / shiriau",
+            "行く": "iku",
+            "聞く / 聴く": "kiku",
+            "尋ねる": "tazuneru"
+          }
         }
       ],
       "title": {
