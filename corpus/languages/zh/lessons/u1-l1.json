@@ -66,8 +66,8 @@
       "en": "Excuse me / excuse",
       "es": "perdón / disculpe",
       "speaker": "A",
-      "translit": "duì bù qǐ",
-      "zh": "对不起"
+      "translit": "bù hǎo yìsi / duì bù qǐ",
+      "zh": "不好意思 / 对不起"
     },
     {
       "concept": "c:saludos-y-expresiones.adios",
@@ -90,16 +90,16 @@
       "en": "Yes",
       "es": "sí",
       "speaker": "B",
-      "translit": "shì",
-      "zh": "是"
+      "translit": "shì de",
+      "zh": "是的"
     },
     {
       "concept": "c:saludos-y-expresiones.no",
       "en": "No.",
       "es": "no",
       "speaker": "A",
-      "translit": "bù",
-      "zh": "不"
+      "translit": "bú shì",
+      "zh": "不是"
     }
   ],
   "exercises": [
@@ -110,10 +110,10 @@
           "answerTranslit": "nǐ hǎo",
           "concept": "c:saludos-y-expresiones.hola",
           "optionTranslit": {
-            "下午好": "xià wǔ hǎo",
-            "你好": "nǐ hǎo",
             "回头见": "huí tóu jiàn",
-            "请": "qǐng"
+            "你好": "nǐ hǎo",
+            "请": "qǐng",
+            "下午好": "xià wǔ hǎo"
           },
           "options": [
             "回头见",
@@ -128,14 +128,14 @@
           "answerTranslit": "zǎo shàng hǎo",
           "concept": "c:saludos-y-expresiones.buenos-dias",
           "optionTranslit": {
-            "对不起": "duì bù qǐ",
+            "是的": "shì de",
+            "不好意思 / 对不起": "bù hǎo yìsi / duì bù qǐ",
             "早上好": "zǎo shàng hǎo",
-            "是": "shì",
             "请": "qǐng"
           },
           "options": [
-            "是",
-            "对不起",
+            "是的",
+            "不好意思 / 对不起",
             "早上好",
             "请"
           ],
@@ -147,8 +147,8 @@
           "concept": "c:saludos-y-expresiones.buenas-tardes",
           "optionTranslit": {
             "下午好": "xià wǔ hǎo",
-            "再见": "zài jiàn",
             "回头见": "huí tóu jiàn",
+            "再见": "zài jiàn",
             "谢谢": "xiè xiè"
           },
           "options": [
@@ -164,10 +164,10 @@
           "answerTranslit": "wǎn ān",
           "concept": "c:saludos-y-expresiones.buenas-noches",
           "optionTranslit": {
-            "你好": "nǐ hǎo",
-            "再见": "zài jiàn",
             "回头见": "huí tóu jiàn",
-            "晚安": "wǎn ān"
+            "你好": "nǐ hǎo",
+            "晚安": "wǎn ān",
+            "再见": "zài jiàn"
           },
           "options": [
             "回头见",
@@ -182,10 +182,10 @@
           "answerTranslit": "xiè xiè",
           "concept": "c:saludos-y-expresiones.gracias",
           "optionTranslit": {
-            "下午好": "xià wǔ hǎo",
-            "你好": "nǐ hǎo",
+            "谢谢": "xiè xiè",
             "回头见": "huí tóu jiàn",
-            "谢谢": "xiè xiè"
+            "你好": "nǐ hǎo",
+            "下午好": "xià wǔ hǎo"
           },
           "options": [
             "谢谢",
@@ -200,10 +200,10 @@
           "answerTranslit": "qǐng",
           "concept": "c:saludos-y-expresiones.por-favor",
           "optionTranslit": {
-            "你好": "nǐ hǎo",
-            "早上好": "zǎo shàng hǎo",
             "请": "qǐng",
-            "谢谢": "xiè xiè"
+            "谢谢": "xiè xiè",
+            "早上好": "zǎo shàng hǎo",
+            "你好": "nǐ hǎo"
           },
           "options": [
             "请",
@@ -214,20 +214,20 @@
           "prompt": "por favor"
         },
         {
-          "answer": "对不起",
-          "answerTranslit": "duì bù qǐ",
+          "answer": "不好意思 / 对不起",
+          "answerTranslit": "bù hǎo yìsi / duì bù qǐ",
           "concept": "c:saludos-y-expresiones.perdon-disculpe",
           "optionTranslit": {
-            "不": "bù",
             "你好": "nǐ hǎo",
+            "不好意思 / 对不起": "bù hǎo yìsi / duì bù qǐ",
             "回头见": "huí tóu jiàn",
-            "对不起": "duì bù qǐ"
+            "不是": "bú shì"
           },
           "options": [
             "你好",
-            "对不起",
+            "不好意思 / 对不起",
             "回头见",
-            "不"
+            "不是"
           ],
           "prompt": "perdón / disculpe"
         },
@@ -236,18 +236,72 @@
           "answerTranslit": "zài jiàn",
           "concept": "c:saludos-y-expresiones.adios",
           "optionTranslit": {
-            "不": "bù",
             "再见": "zài jiàn",
+            "不好意思 / 对不起": "bù hǎo yìsi / duì bù qǐ",
             "回头见": "huí tóu jiàn",
-            "对不起": "duì bù qǐ"
+            "不是": "bú shì"
           },
           "options": [
             "再见",
-            "对不起",
+            "不好意思 / 对不起",
             "回头见",
-            "不"
+            "不是"
           ],
           "prompt": "adiós"
+        },
+        {
+          "answer": "回头见",
+          "concept": "c:saludos-y-expresiones.hasta-luego",
+          "options": [
+            "回头见",
+            "你好",
+            "再见",
+            "谢谢"
+          ],
+          "prompt": "hasta luego",
+          "answerTranslit": "huí tóu jiàn",
+          "optionTranslit": {
+            "回头见": "huí tóu jiàn",
+            "你好": "nǐ hǎo",
+            "再见": "zài jiàn",
+            "谢谢": "xiè xiè"
+          }
+        },
+        {
+          "answer": "是的",
+          "concept": "c:saludos-y-expresiones.si",
+          "options": [
+            "是的",
+            "不是",
+            "请",
+            "谢谢"
+          ],
+          "prompt": "sí",
+          "answerTranslit": "shì de",
+          "optionTranslit": {
+            "是的": "shì de",
+            "不是": "bú shì",
+            "请": "qǐng",
+            "谢谢": "xiè xiè"
+          }
+        },
+        {
+          "answer": "不是",
+          "concept": "c:saludos-y-expresiones.no",
+          "options": [
+            "不是",
+            "是的",
+            "请",
+            "不好意思 / 对不起"
+          ],
+          "prompt": "no",
+          "answerTranslit": "bú shì",
+          "optionTranslit": {
+            "不是": "bú shì",
+            "是的": "shì de",
+            "请": "qǐng",
+            "不好意思 / 对不起": "bù hǎo yìsi / duì bù qǐ"
+          }
         }
       ],
       "title": {
@@ -369,7 +423,7 @@
         [
           "perdón / disculpe",
           "Excuse me / excuse",
-          "对不起"
+          "不好意思 / 对不起"
         ],
         [
           "adiós",
@@ -384,12 +438,12 @@
         [
           "sí",
           "Yes",
-          "是"
+          "是的"
         ],
         [
           "no",
           "No.",
-          "不"
+          "不是"
         ]
       ],
       "title": "es · en · zh",

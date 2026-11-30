@@ -59,7 +59,7 @@
       "concept": "c:saludos-y-expresiones.perdon-disculpe",
       "en": "Excuse me / excuse",
       "es": "perdón / disculpe",
-      "fr": "Excusez-moi / excusez-vous",
+      "fr": "Excusez-moi / Pardon",
       "speaker": "A"
     },
     {
@@ -73,7 +73,7 @@
       "concept": "c:saludos-y-expresiones.hasta-luego",
       "en": "See you later.",
       "es": "hasta luego",
-      "fr": "A tout à l'heure.",
+      "fr": "À tout à l'heure.",
       "speaker": "A"
     },
     {
@@ -100,7 +100,7 @@
           "options": [
             "s'il vous plaît",
             "bonjour",
-            "Excusez-moi / excusez-vous",
+            "Excusez-moi / Pardon",
             "Bonne nuit."
           ],
           "prompt": "hola"
@@ -134,7 +134,7 @@
             "Bonne nuit.",
             "non",
             "oui",
-            "A tout à l'heure."
+            "À tout à l'heure."
           ],
           "prompt": "buenas noches"
         },
@@ -142,7 +142,7 @@
           "answer": "merci",
           "concept": "c:saludos-y-expresiones.gracias",
           "options": [
-            "Excusez-moi / excusez-vous",
+            "Excusez-moi / Pardon",
             "merci",
             "bonjour",
             "Bonne nuit."
@@ -161,11 +161,11 @@
           "prompt": "por favor"
         },
         {
-          "answer": "Excusez-moi / excusez-vous",
+          "answer": "Excusez-moi / Pardon",
           "concept": "c:saludos-y-expresiones.perdon-disculpe",
           "options": [
             "oui",
-            "Excusez-moi / excusez-vous",
+            "Excusez-moi / Pardon",
             "merci",
             "bonjour"
           ],
@@ -176,11 +176,44 @@
           "concept": "c:saludos-y-expresiones.adios",
           "options": [
             "au revoir",
-            "A tout à l'heure.",
+            "À tout à l'heure.",
             "merci",
             "non"
           ],
           "prompt": "adiós"
+        },
+        {
+          "answer": "À tout à l'heure.",
+          "concept": "c:saludos-y-expresiones.hasta-luego",
+          "options": [
+            "À tout à l'heure.",
+            "bonjour",
+            "au revoir",
+            "merci"
+          ],
+          "prompt": "hasta luego"
+        },
+        {
+          "answer": "oui",
+          "concept": "c:saludos-y-expresiones.si",
+          "options": [
+            "oui",
+            "non",
+            "s'il vous plaît",
+            "merci"
+          ],
+          "prompt": "sí"
+        },
+        {
+          "answer": "non",
+          "concept": "c:saludos-y-expresiones.no",
+          "options": [
+            "non",
+            "oui",
+            "s'il vous plaît",
+            "Excusez-moi / Pardon"
+          ],
+          "prompt": "no"
         }
       ],
       "title": {
@@ -302,7 +335,7 @@
         [
           "perdón / disculpe",
           "Excuse me / excuse",
-          "Excusez-moi / excusez-vous"
+          "Excusez-moi / Pardon"
         ],
         [
           "adiós",
@@ -312,7 +345,7 @@
         [
           "hasta luego",
           "See you later.",
-          "A tout à l'heure."
+          "À tout à l'heure."
         ],
         [
           "sí",
