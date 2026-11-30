@@ -465,42 +465,49 @@ remain un-authored. Keep the pack in draft until those datasets receive
 linguistic review, including review by a competent Russian speaker.
 
 
-## 17. Russian A1 — first static lessons
+## 17. Russian — complete static 20-unit course draft
 
-The Russian draft pack now contains its first two authored lesson files:
+The Russian draft pack now contains all 20 lesson files (provisional A1–B1), adapted from the
+repository's existing Spanish/English lesson JSON bases. The shared concept
+IDs and all 12 interface-localized title/objective/explanation fields are
+preserved. The Russian course adds 216 vocabulary records to the first 24
+terms, for **240 linked terms across 20 lessons**.
 
-- u1-l1: greetings and courtesy, including informal and polite address,
-  daytime/evening greetings, thanks, requests and leave-taking.
-- u2-l1: cardinal numbers from zero through eleven.
+Each lesson contains:
+- A three-column Spanish / English / Russian vocabulary table.
+- Russian forms with deterministic practical romanization.
+- Multiple-choice exercises with four unique options and the correct answer
+  included, plus typing practice with the Russian answer and reading aid.
+- Language notes for important distinctions such as adjective agreement,
+  verb aspect, semantic differences and cultural loanwords.
+- The base lesson's level metadata, explicitly marked `needs_review`.
 
-The vocabulary is linked to existing language-neutral concept IDs. Each term
-has Cyrillic spelling, a local-provider romanization, an IPA reading where
-available, source references, the repository content licence and
-review: needs_review. No AI-assisted term is labelled linguistically
-verified.
+The vocabulary terms are linked to the language-neutral concept IDs and feed
+the static term dataset used by vocabulary/flashcard features. No runtime LLM
+or translation service is used.
 
-Editorial distinctions that must remain explicit:
+### Editorial and pronunciation safeguards
 
-- Привет! is informal; Здравствуйте! is polite/formal.
-- Добрый день! and Добрый вечер! are context-sensitive greetings.
-- Спокойной ночи! is normally a bedtime wish/farewell, unlike a greeting
-  used on arrival.
-- Russian ordinary spelling normally omits lexical stress. IPA in the term
-  records is a pronunciation aid; the character-by-character romanization is
-  not a phonetic transcription.
-- Cardinal forms are taught in isolation. Gender-sensitive forms and numeral
-  agreement with nouns belong in later grammar lessons.
+- All 240 terms and all 20 lessons remain `needs_review`; the Russian pack
+  remains `draft` and is not selectable in the UI.
+- The original 24 terms retain their IPA entries. New IPA entries are left
+  unset until a competent speaker can verify stress, vowel reduction and
+  palatalization. Do not treat romanization as phonetic transcription.
+- Adjectives are generally presented in masculine nominative singular;
+  learners must be taught agreement in gender, number and case.
+- Verbs are presented in infinitive forms; aspect and conjugation need further
+  structured lessons. The unit on common verbs notes that present-tense
+  быть is commonly omitted in Russian nominal sentences.
+- Lexical alternatives and culturally specific terms are accompanied by
+  notes where context matters. Preserve ё as a distinct character.
 
-All lesson metadata is localized for the application's 12 interface
-languages. Course content remains static; no runtime translation or model
-service is used. The lessons and terms remain provisional until review by a
-competent Russian speaker and a pedagogical pass.
+### Source register and review
 
-### Source register
-
-Source identifiers and scopes are maintained in corpus/sources.json.
-The UN Russian curriculum supplies basic communicative functions; the MSU
-open textbook and University of Arizona beginner syllabus provide beginner
-topic sequencing; Cambridge JIPA is used as a phonetic reference. The MSU
-supplementary resource carries CC BY-NC-SA 4.0; this pack does not reproduce
-its lesson prose or exercises.
+The UN curriculum, MSU open textbook, University of Arizona beginner syllabus
+and Cambridge JIPA remain the references for the initial greetings/numbers
+and phonetic framework. The expanded vocabulary records cite Gramota.ru's
+dictionary/reference library and the Open Russian dictionary as lexical
+reference targets. The AI-assisted entries are original editorial mappings,
+not copied dictionary definitions or exercises. All records remain
+`needs_review` until checked by a competent Russian speaker and a pedagogical
+reviewer.

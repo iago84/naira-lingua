@@ -302,11 +302,11 @@ def test_trial_russian_pack_is_registered_but_not_selectable_yet():
     assert "ru:" not in js_registry
 
     terms = common.read_jsonl(ROOT / "corpus/languages/ru/terms.jsonl")
-    assert len(terms) == 24
+    assert len(terms) == 240
     assert all(row["review"] == "needs_review" for row in terms)
     lessons = sorted(path.name for path in
                      (ROOT / "corpus/languages/ru/lessons").glob("*.json"))
-    assert lessons == ["u1-l1.json", "u2-l1.json"]
+    assert lessons == sorted([f"u{unit}-l1.json" for unit in range(1, 21)])
 
 
 def test_bambara_and_chewa_draft_packs_are_registered_but_not_selectable():
