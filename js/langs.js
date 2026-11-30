@@ -16,7 +16,7 @@ export const LANGS = {
   zh: { name: "中文", flag: "🇨🇳", rtl: false },
 };
 
-const FALLBACK = { name: "", flag: "🌐", rtl: false }
+const FALLBACK = { name: "", flag: "🌐", rtl: false };
 
 export function langInfo(code) {
   const raw = String(code || "").trim().toLowerCase();
@@ -32,4 +32,4 @@ export function langLabel(code) {
 
 export function isRtl(code) {
   return Boolean(langInfo(code).rtl);
-};
+}
