@@ -18,21 +18,21 @@
       "concept": "c:familia-y-personas.familia",
       "en": "Family",
       "es": "familia",
-      "fr": "Famille",
+      "fr": "famille",
       "speaker": "A"
     },
     {
       "concept": "c:familia-y-personas.madre",
       "en": "Mother",
       "es": "madre",
-      "fr": "Mère",
+      "fr": "mère",
       "speaker": "B"
     },
     {
       "concept": "c:familia-y-personas.padre",
       "en": "Father",
       "es": "padre",
-      "fr": "Père",
+      "fr": "père",
       "speaker": "A"
     },
     {
@@ -46,7 +46,7 @@
       "concept": "c:familia-y-personas.hijo",
       "en": "child",
       "es": "hijo",
-      "fr": "enfant",
+      "fr": "fils",
       "speaker": "A"
     },
     {
@@ -74,14 +74,14 @@
       "concept": "c:familia-y-personas.hermana",
       "en": "sister",
       "es": "hermana",
-      "fr": "soeur",
+      "fr": "sœur",
       "speaker": "A"
     },
     {
       "concept": "c:familia-y-personas.hermanos",
       "en": "brothers",
       "es": "hermanos",
-      "fr": "frères",
+      "fr": "frères et sœurs",
       "speaker": "B"
     },
     {
@@ -95,7 +95,7 @@
       "concept": "c:familia-y-personas.abuela-paterna",
       "en": "Father's grandmother",
       "es": "abuela paterna",
-      "fr": "La grand-mère de père",
+      "fr": "grand-mère paternelle",
       "speaker": "B"
     }
   ],
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "Famille",
           "concept": "c:familia-y-personas.familia",
+          "prompt": "familia",
+          "answer": "famille",
           "options": [
-            "frères",
-            "frère",
-            "La grand-mère de père",
-            "Famille"
-          ],
-          "prompt": "familia"
+            "famille",
+            "mère",
+            "père",
+            "enfant"
+          ]
         },
         {
-          "answer": "Mère",
           "concept": "c:familia-y-personas.madre",
+          "prompt": "madre",
+          "answer": "mère",
           "options": [
-            "La grand-mère de père",
+            "mère",
+            "père",
             "fille",
-            "Famille",
-            "Mère"
-          ],
-          "prompt": "madre"
+            "sœur"
+          ]
         },
         {
-          "answer": "Père",
           "concept": "c:familia-y-personas.padre",
+          "prompt": "padre",
+          "answer": "père",
           "options": [
-            "La grand-mère de père",
-            "frères",
-            "Père",
-            "parents"
-          ],
-          "prompt": "padre"
+            "père",
+            "mère",
+            "frère",
+            "grand-père paternel"
+          ]
         },
         {
-          "answer": "parents",
           "concept": "c:familia-y-personas.padres",
+          "prompt": "padres",
+          "answer": "parents",
           "options": [
-            "frère",
             "parents",
-            "Famille",
-            "enfant"
-          ],
-          "prompt": "padres"
+            "famille",
+            "frères et sœurs",
+            "mère"
+          ]
         },
         {
-          "answer": "enfant",
           "concept": "c:familia-y-personas.hijo",
+          "prompt": "hijo",
+          "answer": "fils",
           "options": [
+            "fils",
             "fille",
-            "grand-père paternel",
-            "Mère",
-            "enfant"
-          ],
-          "prompt": "hijo"
+            "enfant",
+            "frère"
+          ]
         },
         {
-          "answer": "fille",
           "concept": "c:familia-y-personas.hija",
+          "prompt": "hija",
+          "answer": "fille",
           "options": [
-            "enfant",
             "fille",
-            "Mère",
-            "parents"
-          ],
-          "prompt": "hija"
+            "fils",
+            "sœur",
+            "enfant"
+          ]
         },
         {
-          "answer": "enfant",
           "concept": "c:familia-y-personas.nino-a",
+          "prompt": "niño/a",
+          "answer": "enfant",
           "options": [
             "enfant",
-            "frères",
-            "grand-père paternel",
-            "parents"
-          ],
-          "prompt": "niño/a"
+            "fils",
+            "fille",
+            "mère"
+          ]
         },
         {
-          "answer": "frère",
           "concept": "c:familia-y-personas.hermano",
+          "prompt": "hermano",
+          "answer": "frère",
           "options": [
-            "Mère",
             "frère",
-            "enfant",
-            "frères"
-          ],
-          "prompt": "hermano"
+            "sœur",
+            "père",
+            "frères et sœurs"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermana",
+          "prompt": "hermana",
+          "answer": "sœur",
+          "options": [
+            "sœur",
+            "frère",
+            "mère",
+            "fille"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermanos",
+          "prompt": "hermanos",
+          "answer": "frères et sœurs",
+          "options": [
+            "frères et sœurs",
+            "frère",
+            "sœur",
+            "parents"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "prompt": "abuelo paterno",
+          "answer": "grand-père paternel",
+          "options": [
+            "grand-père paternel",
+            "père",
+            "grand-mère paternelle",
+            "mère"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuela-paterna",
+          "prompt": "abuela paterna",
+          "answer": "grand-mère paternelle",
+          "options": [
+            "grand-mère paternelle",
+            "mère",
+            "grand-père paternel",
+            "fille"
+          ]
         }
       ],
       "title": {
@@ -280,17 +324,17 @@
         [
           "familia",
           "Family",
-          "Famille"
+          "famille"
         ],
         [
           "madre",
           "Mother",
-          "Mère"
+          "mère"
         ],
         [
           "padre",
           "Father",
-          "Père"
+          "père"
         ],
         [
           "padres",
@@ -299,8 +343,8 @@
         ],
         [
           "hijo",
-          "child",
-          "enfant"
+          "son",
+          "fils"
         ],
         [
           "hija",
@@ -320,12 +364,12 @@
         [
           "hermana",
           "sister",
-          "soeur"
+          "sœur"
         ],
         [
           "hermanos",
-          "brothers",
-          "frères"
+          "siblings",
+          "frères et sœurs"
         ],
         [
           "abuelo paterno",
@@ -334,8 +378,8 @@
         ],
         [
           "abuela paterna",
-          "Father's grandmother",
-          "La grand-mère de père"
+          "paternal grandmother",
+          "grand-mère paternelle"
         ]
       ],
       "title": "es · en · fr",
