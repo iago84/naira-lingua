@@ -182,6 +182,39 @@
               "Não."
             ],
             "prompt": "adiós"
+          },
+          {
+            "answer": "Até logo.",
+            "concept": "c:saludos-y-expresiones.hasta-luego",
+            "options": [
+              "Até logo.",
+              "Olá.",
+              "Adeus.",
+              "Obrigado."
+            ],
+            "prompt": "hasta luego"
+          },
+          {
+            "answer": "Sim.",
+            "concept": "c:saludos-y-expresiones.si",
+            "options": [
+              "Sim.",
+              "Não.",
+              "Por favor.",
+              "Obrigado."
+            ],
+            "prompt": "sí"
+          },
+          {
+            "answer": "Não.",
+            "concept": "c:saludos-y-expresiones.no",
+            "options": [
+              "Não.",
+              "Sim.",
+              "Por favor.",
+              "Desculpe-me"
+            ],
+            "prompt": "no"
           }
         ],
         "title": {
@@ -4428,7 +4461,7 @@
         "concept": "c:numeros.uno",
         "en": "one",
         "es": "uno",
-        "pt": "uma",
+        "pt": "um",
         "speaker": "B"
       },
       {
@@ -4449,7 +4482,7 @@
         "concept": "c:numeros.cuatro",
         "en": "4",
         "es": "cuatro",
-        "pt": "4",
+        "pt": "quatro",
         "speaker": "A"
       },
       {
@@ -4463,7 +4496,7 @@
         "concept": "c:numeros.seis",
         "en": "6",
         "es": "seis",
-        "pt": "6",
+        "pt": "seis",
         "speaker": "A"
       },
       {
@@ -4477,28 +4510,28 @@
         "concept": "c:numeros.ocho",
         "en": "8",
         "es": "ocho",
-        "pt": "8",
+        "pt": "oito",
         "speaker": "A"
       },
       {
         "concept": "c:numeros.nueve",
         "en": "9",
         "es": "nueve",
-        "pt": "9",
+        "pt": "nove",
         "speaker": "B"
       },
       {
         "concept": "c:numeros.diez",
         "en": "10",
         "es": "diez",
-        "pt": "10",
+        "pt": "dez",
         "speaker": "A"
       },
       {
         "concept": "c:numeros.once",
         "en": "11",
         "es": "once",
-        "pt": "11",
+        "pt": "onze",
         "speaker": "B"
       }
     ],
@@ -4509,21 +4542,21 @@
             "answer": "zero",
             "concept": "c:numeros.cero",
             "options": [
-              "9",
+              "nove",
               "zero",
               "sete",
-              "uma"
+              "um"
             ],
             "prompt": "cero"
           },
           {
-            "answer": "uma",
+            "answer": "um",
             "concept": "c:numeros.uno",
             "options": [
               "cinco",
               "dois",
-              "10",
-              "uma"
+              "dez",
+              "um"
             ],
             "prompt": "uno"
           },
@@ -4531,8 +4564,8 @@
             "answer": "dois",
             "concept": "c:numeros.dos",
             "options": [
-              "6",
-              "9",
+              "seis",
+              "nove",
               "cinco",
               "dois"
             ],
@@ -4542,21 +4575,21 @@
             "answer": "três",
             "concept": "c:numeros.tres",
             "options": [
-              "10",
-              "6",
+              "dez",
+              "seis",
               "dois",
               "três"
             ],
             "prompt": "tres"
           },
           {
-            "answer": "4",
+            "answer": "quatro",
             "concept": "c:numeros.cuatro",
             "options": [
-              "4",
+              "quatro",
               "cinco",
-              "10",
-              "8"
+              "dez",
+              "oito"
             ],
             "prompt": "cuatro"
           },
@@ -4564,7 +4597,7 @@
             "answer": "cinco",
             "concept": "c:numeros.cinco",
             "options": [
-              "4",
+              "quatro",
               "zero",
               "sete",
               "cinco"
@@ -4572,12 +4605,12 @@
             "prompt": "cinco"
           },
           {
-            "answer": "6",
+            "answer": "seis",
             "concept": "c:numeros.seis",
             "options": [
               "dois",
-              "11",
-              "6",
+              "onze",
+              "seis",
               "zero"
             ],
             "prompt": "seis"
@@ -4586,12 +4619,56 @@
             "answer": "sete",
             "concept": "c:numeros.siete",
             "options": [
-              "8",
+              "oito",
               "sete",
               "cinco",
-              "4"
+              "quatro"
             ],
             "prompt": "siete"
+          },
+          {
+            "answer": "oito",
+            "concept": "c:numeros.ocho",
+            "options": [
+              "oito",
+              "cinco",
+              "dez",
+              "dois"
+            ],
+            "prompt": "ocho"
+          },
+          {
+            "answer": "nove",
+            "concept": "c:numeros.nueve",
+            "options": [
+              "nove",
+              "seis",
+              "onze",
+              "três"
+            ],
+            "prompt": "nueve"
+          },
+          {
+            "answer": "dez",
+            "concept": "c:numeros.diez",
+            "options": [
+              "dez",
+              "sete",
+              "oito",
+              "quatro"
+            ],
+            "prompt": "diez"
+          },
+          {
+            "answer": "onze",
+            "concept": "c:numeros.once",
+            "options": [
+              "onze",
+              "zero",
+              "nove",
+              "cinco"
+            ],
+            "prompt": "once"
           }
         ],
         "title": {
@@ -4623,54 +4700,18 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
-      "de": [
-        "Von null bis zehn zählen",
-        "Grundlegende Zahlen erkennen"
-      ],
-      "en": [
-        "Count from zero to ten",
-        "Recognize basic numbers"
-      ],
-      "es": [
-        "Contar del cero al diez",
-        "Reconocer los números básicos"
-      ],
-      "fr": [
-        "Compter de zéro à dix",
-        "Reconnaître les nombres de base"
-      ],
-      "gl": [
-        "Contar do cero ao dez",
-        "Recoñecer os números básicos"
-      ],
-      "hi": [
-        "शून्य से दस तक गिनना",
-        "बुनियादी संख्याओं को पहचानना"
-      ],
-      "it": [
-        "Contare da zero a dieci",
-        "Riconoscere i numeri di base"
-      ],
-      "ja": [
-        "0から10まで数える",
-        "基本的な数字を見分ける"
-      ],
-      "pt": [
-        "Contar de zero a dez",
-        "Reconhecer os números básicos"
-      ],
-      "sw": [
-        "Kuhesabu kutoka sifuri hadi kumi",
-        "Kutambua nambari za msingi"
-      ],
-      "ur": [
-        "صفر سے دس تک گنتی کرنا",
-        "بنیادی اعداد کو پہچاننا"
-      ],
-      "zh": [
-        "从零数到十",
-        "识别基本数字"
-      ]
+      "de": "Von null bis elf zählen",
+      "en": "Count from zero to eleven",
+      "es": "Contar del cero al once",
+      "fr": "Compter de zéro à onze",
+      "gl": "Contar do cero ao once",
+      "hi": "शून्य से ग्यारह तक गिनना",
+      "it": "Contare da zero a undici",
+      "ja": "0から11まで数える",
+      "pt": "Contar de zero a onze",
+      "sw": "Kuhesabu kutoka sifuri hadi kumi na moja",
+      "ur": "صفر سے گیارہ تک گنتی کرنا",
+      "zh": "从零数到十一"
     },
     "tables": [
       {
@@ -4688,7 +4729,7 @@
           [
             "uno",
             "one",
-            "uma"
+            "um"
           ],
           [
             "dos",
@@ -4702,8 +4743,8 @@
           ],
           [
             "cuatro",
-            "4",
-            "4"
+            "four",
+            "quatro"
           ],
           [
             "cinco",
@@ -4712,8 +4753,8 @@
           ],
           [
             "seis",
-            "6",
-            "6"
+            "six",
+            "seis"
           ],
           [
             "siete",
@@ -4722,23 +4763,23 @@
           ],
           [
             "ocho",
-            "8",
-            "8"
+            "eight",
+            "oito"
           ],
           [
             "nueve",
-            "9",
-            "9"
+            "nine",
+            "nove"
           ],
           [
             "diez",
-            "10",
-            "10"
+            "ten",
+            "dez"
           ],
           [
             "once",
-            "11",
-            "11"
+            "eleven",
+            "onze"
           ]
         ],
         "title": "es · en · pt",
@@ -5262,7 +5303,7 @@
         "concept": "c:colores.dorado",
         "en": "gold",
         "es": "dorado",
-        "pt": "ouro",
+        "pt": "dourado",
         "speaker": "B"
       }
     ],
@@ -5356,6 +5397,50 @@
               "amarelo"
             ],
             "prompt": "rosa"
+          },
+          {
+            "answer": "roxo/ violeta",
+            "concept": "c:colores.morado-violeta",
+            "options": [
+              "roxo/ violeta",
+              "azul",
+              "vermelho",
+              "Verde"
+            ],
+            "prompt": "morado / violeta"
+          },
+          {
+            "answer": "castanho",
+            "concept": "c:colores.marron",
+            "options": [
+              "castanho",
+              "preto",
+              "Branco",
+              "laranja"
+            ],
+            "prompt": "marrón"
+          },
+          {
+            "answer": "Cinza",
+            "concept": "c:colores.gris",
+            "options": [
+              "Cinza",
+              "amarelo",
+              "Rosa",
+              "preto"
+            ],
+            "prompt": "gris"
+          },
+          {
+            "answer": "dourado",
+            "concept": "c:colores.dorado",
+            "options": [
+              "dourado",
+              "Verde",
+              "roxo/ violeta",
+              "Branco"
+            ],
+            "prompt": "dorado"
           }
         ],
         "title": {
@@ -5502,7 +5587,7 @@
           [
             "dorado",
             "gold",
-            "ouro"
+            "dourado"
           ]
         ],
         "title": "es · en · pt",
@@ -5545,21 +5630,21 @@
         "concept": "c:familia-y-personas.familia",
         "en": "Family",
         "es": "familia",
-        "pt": "Família",
+        "pt": "família",
         "speaker": "A"
       },
       {
         "concept": "c:familia-y-personas.madre",
         "en": "Mother",
         "es": "madre",
-        "pt": "Mãe.",
+        "pt": "mãe",
         "speaker": "B"
       },
       {
         "concept": "c:familia-y-personas.padre",
         "en": "Father",
         "es": "padre",
-        "pt": "Padre.",
+        "pt": "pai",
         "speaker": "A"
       },
       {
@@ -5573,7 +5658,7 @@
         "concept": "c:familia-y-personas.hijo",
         "en": "child",
         "es": "hijo",
-        "pt": "criança",
+        "pt": "filho",
         "speaker": "A"
       },
       {
@@ -5608,7 +5693,7 @@
         "concept": "c:familia-y-personas.hermanos",
         "en": "brothers",
         "es": "hermanos",
-        "pt": "irmãos",
+        "pt": "irmãos e irmãs",
         "speaker": "B"
       },
       {
@@ -5622,7 +5707,7 @@
         "concept": "c:familia-y-personas.abuela-paterna",
         "en": "Father's grandmother",
         "es": "abuela paterna",
-        "pt": "A avó do pai",
+        "pt": "avó paterna",
         "speaker": "B"
       }
     ],
@@ -5630,35 +5715,35 @@
       {
         "items": [
           {
-            "answer": "Família",
+            "answer": "família",
             "concept": "c:familia-y-personas.familia",
             "options": [
-              "irmãos",
-              "irmão",
-              "A avó do pai",
-              "Família"
+              "família",
+              "mãe",
+              "pai",
+              "criança"
             ],
             "prompt": "familia"
           },
           {
-            "answer": "Mãe.",
+            "answer": "mãe",
             "concept": "c:familia-y-personas.madre",
             "options": [
-              "A avó do pai",
+              "mãe",
+              "pai",
               "filha",
-              "Família",
-              "Mãe."
+              "irmã"
             ],
             "prompt": "madre"
           },
           {
-            "answer": "Padre.",
+            "answer": "pai",
             "concept": "c:familia-y-personas.padre",
             "options": [
-              "A avó do pai",
-              "irmãos",
-              "Padre.",
-              "pais"
+              "pai",
+              "mãe",
+              "irmão",
+              "avô paterno"
             ],
             "prompt": "padre"
           },
@@ -5666,21 +5751,21 @@
             "answer": "pais",
             "concept": "c:familia-y-personas.padres",
             "options": [
-              "irmão",
               "pais",
-              "Família",
-              "criança"
+              "família",
+              "irmãos e irmãs",
+              "mãe"
             ],
             "prompt": "padres"
           },
           {
-            "answer": "criança",
+            "answer": "filho",
             "concept": "c:familia-y-personas.hijo",
             "options": [
+              "filho",
               "filha",
-              "avô paterno",
-              "Mãe.",
-              "criança"
+              "criança",
+              "irmão"
             ],
             "prompt": "hijo"
           },
@@ -5688,10 +5773,10 @@
             "answer": "filha",
             "concept": "c:familia-y-personas.hija",
             "options": [
-              "criança",
               "filha",
-              "Mãe.",
-              "pais"
+              "filho",
+              "irmã",
+              "criança"
             ],
             "prompt": "hija"
           },
@@ -5700,9 +5785,9 @@
             "concept": "c:familia-y-personas.nino-a",
             "options": [
               "criança",
-              "irmãos",
-              "avô paterno",
-              "pais"
+              "filho",
+              "filha",
+              "mãe"
             ],
             "prompt": "niño/a"
           },
@@ -5710,12 +5795,56 @@
             "answer": "irmão",
             "concept": "c:familia-y-personas.hermano",
             "options": [
-              "Mãe.",
               "irmão",
-              "criança",
-              "irmãos"
+              "irmã",
+              "pai",
+              "irmãos e irmãs"
             ],
             "prompt": "hermano"
+          },
+          {
+            "answer": "irmã",
+            "concept": "c:familia-y-personas.hermana",
+            "options": [
+              "irmã",
+              "irmão",
+              "mãe",
+              "filha"
+            ],
+            "prompt": "hermana"
+          },
+          {
+            "answer": "irmãos e irmãs",
+            "concept": "c:familia-y-personas.hermanos",
+            "options": [
+              "irmãos e irmãs",
+              "irmão",
+              "irmã",
+              "pais"
+            ],
+            "prompt": "hermanos"
+          },
+          {
+            "answer": "avô paterno",
+            "concept": "c:familia-y-personas.abuelo-paterno",
+            "options": [
+              "avô paterno",
+              "pai",
+              "avó paterna",
+              "mãe"
+            ],
+            "prompt": "abuelo paterno"
+          },
+          {
+            "answer": "avó paterna",
+            "concept": "c:familia-y-personas.abuela-paterna",
+            "options": [
+              "avó paterna",
+              "mãe",
+              "avô paterno",
+              "filha"
+            ],
+            "prompt": "abuela paterna"
           }
         ],
         "title": {
@@ -5807,17 +5936,17 @@
           [
             "familia",
             "Family",
-            "Família"
+            "família"
           ],
           [
             "madre",
             "Mother",
-            "Mãe."
+            "mãe"
           ],
           [
             "padre",
             "Father",
-            "Padre."
+            "pai"
           ],
           [
             "padres",
@@ -5826,8 +5955,8 @@
           ],
           [
             "hijo",
-            "child",
-            "criança"
+            "son",
+            "filho"
           ],
           [
             "hija",
@@ -5851,8 +5980,8 @@
           ],
           [
             "hermanos",
-            "brothers",
-            "irmãos"
+            "siblings",
+            "irmãos e irmãs"
           ],
           [
             "abuelo paterno",
@@ -5861,8 +5990,8 @@
           ],
           [
             "abuela paterna",
-            "Father's grandmother",
-            "A avó do pai"
+            "paternal grandmother",
+            "avó paterna"
           ]
         ],
         "title": "es · en · pt",

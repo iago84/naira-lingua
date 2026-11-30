@@ -34,9 +34,9 @@
         "concept": "c:saludos-y-expresiones.buenas-tardes",
         "en": "Good afternoon.",
         "es": "buenas tardes",
-        "hi": "शुभ संध्या",
+        "hi": "शुभ दोपहर",
         "speaker": "A",
-        "translit": "śubh sandhyā"
+        "translit": "śubh dopahar"
       },
       {
         "concept": "c:saludos-y-expresiones.buenas-noches",
@@ -114,13 +114,13 @@
               "कृपया": "kripayā",
               "नमस्ते": "namaste",
               "फिर मिलेंगे": "phir milenge",
-              "शुभ संध्या": "śubh sandhyā"
+              "शुभ दोपहर": "śubh dopahar"
             },
             "options": [
               "फिर मिलेंगे",
               "नमस्ते",
               "कृपया",
-              "शुभ संध्या"
+              "शुभ दोपहर"
             ],
             "prompt": "hola"
           },
@@ -143,17 +143,17 @@
             "prompt": "buenos días"
           },
           {
-            "answer": "शुभ संध्या",
-            "answerTranslit": "śubh sandhyā",
+            "answer": "शुभ दोपहर",
+            "answerTranslit": "śubh dopahar",
             "concept": "c:saludos-y-expresiones.buenas-tardes",
             "optionTranslit": {
               "अलविदा": "alvidā",
               "धन्यवाद": "dhanyavād",
               "फिर मिलेंगे": "phir milenge",
-              "शुभ संध्या": "śubh sandhyā"
+              "शुभ दोपहर": "śubh dopahar"
             },
             "options": [
-              "शुभ संध्या",
+              "शुभ दोपहर",
               "फिर मिलेंगे",
               "अलविदा",
               "धन्यवाद"
@@ -186,13 +186,13 @@
               "धन्यवाद": "dhanyavād",
               "नमस्ते": "namaste",
               "फिर मिलेंगे": "phir milenge",
-              "शुभ संध्या": "śubh sandhyā"
+              "शुभ दोपहर": "śubh dopahar"
             },
             "options": [
               "धन्यवाद",
               "फिर मिलेंगे",
               "नमस्ते",
-              "शुभ संध्या"
+              "शुभ दोपहर"
             ],
             "prompt": "gracias"
           },
@@ -249,6 +249,60 @@
               "नहीं"
             ],
             "prompt": "adiós"
+          },
+          {
+            "answer": "फिर मिलेंगे",
+            "answerTranslit": "phir milenge",
+            "concept": "c:saludos-y-expresiones.hasta-luego",
+            "optionTranslit": {
+              "अलविदा": "alvidā",
+              "धन्यवाद": "dhanyavād",
+              "नमस्ते": "namaste",
+              "फिर मिलेंगे": "phir milenge"
+            },
+            "options": [
+              "फिर मिलेंगे",
+              "नमस्ते",
+              "अलविदा",
+              "धन्यवाद"
+            ],
+            "prompt": "hasta luego"
+          },
+          {
+            "answer": "हाँ",
+            "answerTranslit": "hā̃",
+            "concept": "c:saludos-y-expresiones.si",
+            "optionTranslit": {
+              "कृपया": "kripayā",
+              "धन्यवाद": "dhanyavād",
+              "नहीं": "nahī̃",
+              "हाँ": "hā̃"
+            },
+            "options": [
+              "हाँ",
+              "नहीं",
+              "कृपया",
+              "धन्यवाद"
+            ],
+            "prompt": "sí"
+          },
+          {
+            "answer": "नहीं",
+            "answerTranslit": "nahī̃",
+            "concept": "c:saludos-y-expresiones.no",
+            "optionTranslit": {
+              "कृपया": "kripayā",
+              "नहीं": "nahī̃",
+              "माफ़ कीजिए": "māf kījie",
+              "हाँ": "hā̃"
+            },
+            "options": [
+              "नहीं",
+              "हाँ",
+              "कृपया",
+              "माफ़ कीजिए"
+            ],
+            "prompt": "no"
           }
         ],
         "title": {
@@ -350,7 +404,7 @@
           [
             "buenas tardes",
             "Good afternoon.",
-            "शुभ संध्या"
+            "शुभ दोपहर"
           ],
           [
             "buenas noches",
@@ -5267,6 +5321,78 @@
               "चार"
             ],
             "prompt": "siete"
+          },
+          {
+            "answer": "आठ",
+            "answerTranslit": "āṭh",
+            "concept": "c:numeros.ocho",
+            "optionTranslit": {
+              "आठ": "āṭh",
+              "दस": "das",
+              "दो": "do",
+              "पाँच": "pā̃c"
+            },
+            "options": [
+              "आठ",
+              "पाँच",
+              "दस",
+              "दो"
+            ],
+            "prompt": "ocho"
+          },
+          {
+            "answer": "नौ",
+            "answerTranslit": "nau",
+            "concept": "c:numeros.nueve",
+            "optionTranslit": {
+              "ग्यारह": "gyārah",
+              "छह": "chah",
+              "तीन": "tīn",
+              "नौ": "nau"
+            },
+            "options": [
+              "नौ",
+              "छह",
+              "ग्यारह",
+              "तीन"
+            ],
+            "prompt": "nueve"
+          },
+          {
+            "answer": "दस",
+            "answerTranslit": "das",
+            "concept": "c:numeros.diez",
+            "optionTranslit": {
+              "आठ": "āṭh",
+              "चार": "cār",
+              "दस": "das",
+              "सात": "sāt"
+            },
+            "options": [
+              "दस",
+              "सात",
+              "आठ",
+              "चार"
+            ],
+            "prompt": "diez"
+          },
+          {
+            "answer": "ग्यारह",
+            "answerTranslit": "gyārah",
+            "concept": "c:numeros.once",
+            "optionTranslit": {
+              "ग्यारह": "gyārah",
+              "नौ": "nau",
+              "पाँच": "pā̃c",
+              "शून्य": "śūnya"
+            },
+            "options": [
+              "ग्यारह",
+              "शून्य",
+              "नौ",
+              "पाँच"
+            ],
+            "prompt": "once"
           }
         ],
         "title": {
@@ -5298,54 +5424,18 @@
     "level_basis": "estimación editorial por temática; pendiente de validación curricular",
     "level_review": "needs_review",
     "objectives": {
-      "de": [
-        "Von null bis zehn zählen",
-        "Grundlegende Zahlen erkennen"
-      ],
-      "en": [
-        "Count from zero to ten",
-        "Recognize basic numbers"
-      ],
-      "es": [
-        "Contar del cero al diez",
-        "Reconocer los números básicos"
-      ],
-      "fr": [
-        "Compter de zéro à dix",
-        "Reconnaître les nombres de base"
-      ],
-      "gl": [
-        "Contar do cero ao dez",
-        "Recoñecer os números básicos"
-      ],
-      "hi": [
-        "शून्य से दस तक गिनना",
-        "बुनियादी संख्याओं को पहचानना"
-      ],
-      "it": [
-        "Contare da zero a dieci",
-        "Riconoscere i numeri di base"
-      ],
-      "ja": [
-        "0から10まで数える",
-        "基本的な数字を見分ける"
-      ],
-      "pt": [
-        "Contar de zero a dez",
-        "Reconhecer os números básicos"
-      ],
-      "sw": [
-        "Kuhesabu kutoka sifuri hadi kumi",
-        "Kutambua nambari za msingi"
-      ],
-      "ur": [
-        "صفر سے دس تک گنتی کرنا",
-        "بنیادی اعداد کو پہچاننا"
-      ],
-      "zh": [
-        "从零数到十",
-        "识别基本数字"
-      ]
+      "de": "Von null bis elf zählen",
+      "en": "Count from zero to eleven",
+      "es": "Contar del cero al once",
+      "fr": "Compter de zéro à onze",
+      "gl": "Contar do cero ao once",
+      "hi": "शून्य से ग्यारह तक गिनना",
+      "it": "Contare da zero a undici",
+      "ja": "0から11まで数える",
+      "pt": "Contar de zero a onze",
+      "sw": "Kuhesabu kutoka sifuri hadi kumi na moja",
+      "ur": "صفر سے گیارہ تک گنتی کرنا",
+      "zh": "从零数到十一"
     },
     "tables": [
       {
@@ -5377,7 +5467,7 @@
           ],
           [
             "cuatro",
-            "4",
+            "four",
             "चार"
           ],
           [
@@ -5387,7 +5477,7 @@
           ],
           [
             "seis",
-            "6",
+            "six",
             "छह"
           ],
           [
@@ -5397,22 +5487,22 @@
           ],
           [
             "ocho",
-            "8",
+            "eight",
             "आठ"
           ],
           [
             "nueve",
-            "9",
+            "nine",
             "नौ"
           ],
           [
             "diez",
-            "10",
+            "ten",
             "दस"
           ],
           [
             "once",
-            "11",
+            "eleven",
             "ग्यारह"
           ]
         ],
@@ -6195,6 +6285,78 @@
               "पीला"
             ],
             "prompt": "rosa"
+          },
+          {
+            "answer": "बैंगनी",
+            "answerTranslit": "baiṅganī",
+            "concept": "c:colores.morado-violeta",
+            "optionTranslit": {
+              "नीला": "nīlā",
+              "बैंगनी": "baiṅganī",
+              "लाल": "lāl",
+              "हरा": "harā"
+            },
+            "options": [
+              "बैंगनी",
+              "नीला",
+              "लाल",
+              "हरा"
+            ],
+            "prompt": "morado / violeta"
+          },
+          {
+            "answer": "भूरा",
+            "answerTranslit": "bhūrā",
+            "concept": "c:colores.marron",
+            "optionTranslit": {
+              "काला": "kālā",
+              "नारंगी": "nāraṅgī",
+              "भूरा": "bhūrā",
+              "सफ़ेद": "safed"
+            },
+            "options": [
+              "भूरा",
+              "काला",
+              "सफ़ेद",
+              "नारंगी"
+            ],
+            "prompt": "marrón"
+          },
+          {
+            "answer": "स्लेटी",
+            "answerTranslit": "sleṭī",
+            "concept": "c:colores.gris",
+            "optionTranslit": {
+              "काला": "kālā",
+              "गुलाबी": "gulābī",
+              "पीला": "pīlā",
+              "स्लेटी": "sleṭī"
+            },
+            "options": [
+              "स्लेटी",
+              "पीला",
+              "गुलाबी",
+              "काला"
+            ],
+            "prompt": "gris"
+          },
+          {
+            "answer": "सुनहरा",
+            "answerTranslit": "sunahrā",
+            "concept": "c:colores.dorado",
+            "optionTranslit": {
+              "बैंगनी": "baiṅganī",
+              "सफ़ेद": "safed",
+              "सुनहरा": "sunahrā",
+              "हरा": "harā"
+            },
+            "options": [
+              "सुनहरा",
+              "हरा",
+              "बैंगनी",
+              "सफ़ेद"
+            ],
+            "prompt": "dorado"
           }
         ],
         "title": {
@@ -6485,16 +6647,16 @@
             "answerTranslit": "parivār",
             "concept": "c:familia-y-personas.familia",
             "optionTranslit": {
-              "दादा": "dādā",
-              "दादी": "dādī",
               "परिवार": "parivār",
-              "बच्चा": "baccā"
+              "पिता": "pitā",
+              "बच्चा": "baccā",
+              "माँ": "mā̃"
             },
             "options": [
-              "दादा",
-              "बच्चा",
-              "दादी",
-              "परिवार"
+              "परिवार",
+              "माँ",
+              "पिता",
+              "बच्चा"
             ],
             "prompt": "familia"
           },
@@ -6503,16 +6665,16 @@
             "answerTranslit": "mā̃",
             "concept": "c:familia-y-personas.madre",
             "optionTranslit": {
-              "दादी": "dādī",
-              "परिवार": "parivār",
+              "पिता": "pitā",
+              "बहन": "bahan",
               "बेटी": "beṭī",
               "माँ": "mā̃"
             },
             "options": [
-              "दादी",
+              "माँ",
+              "पिता",
               "बेटी",
-              "परिवार",
-              "माँ"
+              "बहन"
             ],
             "prompt": "madre"
           },
@@ -6523,14 +6685,14 @@
             "optionTranslit": {
               "दादा": "dādā",
               "पिता": "pitā",
-              "बहन": "bahan",
-              "माता-पिता": "mātā-pitā"
+              "भाई": "bhāī",
+              "माँ": "mā̃"
             },
             "options": [
-              "दादा",
-              "बहन",
               "पिता",
-              "माता-पिता"
+              "माँ",
+              "भाई",
+              "दादा"
             ],
             "prompt": "padre"
           },
@@ -6540,15 +6702,15 @@
             "concept": "c:familia-y-personas.padres",
             "optionTranslit": {
               "परिवार": "parivār",
-              "बच्चा": "baccā",
-              "बेटा": "beṭā",
+              "भाई-बहन": "bhāī-bahan",
+              "माँ": "mā̃",
               "माता-पिता": "mātā-pitā"
             },
             "options": [
-              "बच्चा",
               "माता-पिता",
               "परिवार",
-              "बेटा"
+              "भाई-बहन",
+              "माँ"
             ],
             "prompt": "padres"
           },
@@ -6557,16 +6719,16 @@
             "answerTranslit": "beṭā",
             "concept": "c:familia-y-personas.hijo",
             "optionTranslit": {
+              "बच्चा": "baccā",
               "बेटा": "beṭā",
               "बेटी": "beṭī",
-              "भाई-बहन": "bhāī-bahan",
-              "माँ": "mā̃"
+              "भाई": "bhāī"
             },
             "options": [
+              "बेटा",
               "बेटी",
-              "भाई-बहन",
-              "माँ",
-              "बेटा"
+              "बच्चा",
+              "भाई"
             ],
             "prompt": "hijo"
           },
@@ -6575,16 +6737,16 @@
             "answerTranslit": "beṭī",
             "concept": "c:familia-y-personas.hija",
             "optionTranslit": {
-              "दादी": "dādī",
+              "बच्चा": "baccā",
+              "बहन": "bahan",
               "बेटा": "beṭā",
-              "बेटी": "beṭī",
-              "माता-पिता": "mātā-pitā"
+              "बेटी": "beṭī"
             },
             "options": [
               "बेटी",
-              "माता-पिता",
               "बेटा",
-              "दादी"
+              "बहन",
+              "बच्चा"
             ],
             "prompt": "hija"
           },
@@ -6593,16 +6755,16 @@
             "answerTranslit": "baccā",
             "concept": "c:familia-y-personas.nino-a",
             "optionTranslit": {
-              "दादा": "dādā",
               "बच्चा": "baccā",
-              "बहन": "bahan",
-              "माता-पिता": "mātā-pitā"
+              "बेटा": "beṭā",
+              "बेटी": "beṭī",
+              "माँ": "mā̃"
             },
             "options": [
               "बच्चा",
-              "बहन",
-              "दादा",
-              "माता-पिता"
+              "बेटा",
+              "बेटी",
+              "माँ"
             ],
             "prompt": "niño/a"
           },
@@ -6611,18 +6773,90 @@
             "answerTranslit": "bhāī",
             "concept": "c:familia-y-personas.hermano",
             "optionTranslit": {
+              "पिता": "pitā",
               "बहन": "bahan",
-              "बेटा": "beṭā",
+              "भाई": "bhāī",
+              "भाई-बहन": "bhāī-bahan"
+            },
+            "options": [
+              "भाई",
+              "बहन",
+              "पिता",
+              "भाई-बहन"
+            ],
+            "prompt": "hermano"
+          },
+          {
+            "answer": "बहन",
+            "answerTranslit": "bahan",
+            "concept": "c:familia-y-personas.hermana",
+            "optionTranslit": {
+              "बहन": "bahan",
+              "बेटी": "beṭī",
               "भाई": "bhāī",
               "माँ": "mā̃"
             },
             "options": [
-              "माँ",
+              "बहन",
               "भाई",
-              "बेटा",
-              "बहन"
+              "माँ",
+              "बेटी"
             ],
-            "prompt": "hermano"
+            "prompt": "hermana"
+          },
+          {
+            "answer": "भाई-बहन",
+            "answerTranslit": "bhāī-bahan",
+            "concept": "c:familia-y-personas.hermanos",
+            "optionTranslit": {
+              "बहन": "bahan",
+              "भाई": "bhāī",
+              "भाई-बहन": "bhāī-bahan",
+              "माता-पिता": "mātā-pitā"
+            },
+            "options": [
+              "भाई-बहन",
+              "भाई",
+              "बहन",
+              "माता-पिता"
+            ],
+            "prompt": "hermanos"
+          },
+          {
+            "answer": "दादा",
+            "answerTranslit": "dādā",
+            "concept": "c:familia-y-personas.abuelo-paterno",
+            "optionTranslit": {
+              "दादा": "dādā",
+              "दादी": "dādī",
+              "पिता": "pitā",
+              "माँ": "mā̃"
+            },
+            "options": [
+              "दादा",
+              "पिता",
+              "दादी",
+              "माँ"
+            ],
+            "prompt": "abuelo paterno"
+          },
+          {
+            "answer": "दादी",
+            "answerTranslit": "dādī",
+            "concept": "c:familia-y-personas.abuela-paterna",
+            "optionTranslit": {
+              "दादा": "dādā",
+              "दादी": "dādī",
+              "बेटी": "beṭī",
+              "माँ": "mā̃"
+            },
+            "options": [
+              "दादी",
+              "माँ",
+              "दादा",
+              "बेटी"
+            ],
+            "prompt": "abuela paterna"
           }
         ],
         "title": {
@@ -6733,7 +6967,7 @@
           ],
           [
             "hijo",
-            "child",
+            "son",
             "बेटा"
           ],
           [
@@ -6758,7 +6992,7 @@
           ],
           [
             "hermanos",
-            "brothers",
+            "siblings",
             "भाई-बहन"
           ],
           [
@@ -6768,7 +7002,7 @@
           ],
           [
             "abuela paterna",
-            "Father's grandmother",
+            "paternal grandmother",
             "दादी"
           ]
         ],
