@@ -1,6 +1,6 @@
 # NAIRA LINGUA — Auditoría de cobertura de lecciones
 
-Lecciones auditadas: 242
+Lecciones auditadas: 260
 Idiomas: 13
 
 ## Resumen por idioma
@@ -16,19 +16,19 @@ Idiomas: 13
 | it | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ja | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | pt | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ru | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ru | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | sw | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ur | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | zh | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Tipos de ejercicios
 
-- choice: 242 grupos
-- typing: 2 grupos
+- choice: 260 grupos
+- typing: 20 grupos
 
 ## Estado de revisión de niveles
 
-- needs_review: 242 lecciones
+- needs_review: 260 lecciones
 
 ## Interpretación
 
