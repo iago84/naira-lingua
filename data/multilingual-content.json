@@ -92466,7 +92466,794 @@
         "unit": 9
       }
     },
-    "ru": {},
+    "ru": {
+      "ru-u1-l1": {
+        "concepts": [
+          "c:saludos-y-expresiones.hola",
+          "c:saludos-y-expresiones.saludos-formales",
+          "c:saludos-y-expresiones.buenos-dias",
+          "c:saludos-y-expresiones.buenas-tardes",
+          "c:saludos-y-expresiones.buenas-noches",
+          "c:saludos-y-expresiones.gracias",
+          "c:saludos-y-expresiones.por-favor",
+          "c:saludos-y-expresiones.perdon-disculpe",
+          "c:saludos-y-expresiones.adios",
+          "c:saludos-y-expresiones.hasta-luego",
+          "c:saludos-y-expresiones.si",
+          "c:saludos-y-expresiones.no"
+        ],
+        "dialogue": [
+          {
+            "concept": "c:saludos-y-expresiones.hola",
+            "en": "Hello.",
+            "es": "hola",
+            "ru": "Привет!",
+            "speaker": "A",
+            "translit": "Privet!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.saludos-formales",
+            "en": "formal greetings",
+            "es": "saludos formales",
+            "ru": "Здравствуйте!",
+            "speaker": "B",
+            "translit": "Zdravstvuyte!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.buenos-dias",
+            "en": "Good morning.",
+            "es": "buenos días",
+            "ru": "Доброе утро!",
+            "speaker": "A",
+            "translit": "Dobroe utro!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.buenas-tardes",
+            "en": "Good afternoon.",
+            "es": "buenas tardes",
+            "ru": "Добрый день!",
+            "speaker": "B",
+            "translit": "Dobryy den!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.buenas-noches",
+            "en": "Good night.",
+            "es": "buenas noches",
+            "ru": "Спокойной ночи!",
+            "speaker": "A",
+            "translit": "Spokoynoy nochi!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.gracias",
+            "en": "Thank you.",
+            "es": "gracias",
+            "ru": "Спасибо!",
+            "speaker": "B",
+            "translit": "Spasibo!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.por-favor",
+            "en": "Please.",
+            "es": "por favor",
+            "ru": "Пожалуйста!",
+            "speaker": "A",
+            "translit": "Pozhaluysta!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.perdon-disculpe",
+            "en": "Sorry / excuse me",
+            "es": "perdón / disculpe",
+            "ru": "Извините!",
+            "speaker": "B",
+            "translit": "Izvinite!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.adios",
+            "en": "Goodbye",
+            "es": "adiós",
+            "ru": "До свидания!",
+            "speaker": "A",
+            "translit": "Do svidaniya!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.hasta-luego",
+            "en": "See you later.",
+            "es": "hasta luego",
+            "ru": "До встречи!",
+            "speaker": "B",
+            "translit": "Do vstrechi!"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.si",
+            "en": "Yes",
+            "es": "sí",
+            "ru": "Да",
+            "speaker": "A",
+            "translit": "Da"
+          },
+          {
+            "concept": "c:saludos-y-expresiones.no",
+            "en": "No.",
+            "es": "no",
+            "ru": "Нет",
+            "speaker": "B",
+            "translit": "Net"
+          }
+        ],
+        "exercises": [
+          {
+            "items": [
+              {
+                "answer": "Привет!",
+                "concept": "c:saludos-y-expresiones.hola",
+                "options": [
+                  "До свидания!",
+                  "Привет!",
+                  "Спасибо!",
+                  "Пожалуйста!"
+                ],
+                "prompt": "hola"
+              },
+              {
+                "answer": "Доброе утро!",
+                "concept": "c:saludos-y-expresiones.buenos-dias",
+                "options": [
+                  "Доброе утро!",
+                  "Добрый день!",
+                  "Спокойной ночи!",
+                  "Извините!"
+                ],
+                "prompt": "buenos días"
+              },
+              {
+                "answer": "Добрый день!",
+                "concept": "c:saludos-y-expresiones.buenas-tardes",
+                "options": [
+                  "Добрый день!",
+                  "Добрый вечер!",
+                  "До встречи!",
+                  "Нет"
+                ],
+                "prompt": "buenas tardes"
+              },
+              {
+                "answer": "Спокойной ночи!",
+                "concept": "c:saludos-y-expresiones.buenas-noches",
+                "options": [
+                  "Спокойной ночи!",
+                  "Доброе утро!",
+                  "Привет!",
+                  "Спасибо!"
+                ],
+                "prompt": "buenas noches"
+              },
+              {
+                "answer": "Спасибо!",
+                "concept": "c:saludos-y-expresiones.gracias",
+                "options": [
+                  "Пожалуйста!",
+                  "Спасибо!",
+                  "Извините!",
+                  "Да"
+                ],
+                "prompt": "gracias"
+              },
+              {
+                "answer": "Пожалуйста!",
+                "concept": "c:saludos-y-expresiones.por-favor",
+                "options": [
+                  "Пожалуйста!",
+                  "До свидания!",
+                  "Нет",
+                  "Добрый день!"
+                ],
+                "prompt": "por favor"
+              },
+              {
+                "answer": "До свидания!",
+                "concept": "c:saludos-y-expresiones.adios",
+                "options": [
+                  "До встречи!",
+                  "До свидания!",
+                  "Привет!",
+                  "Спасибо!"
+                ],
+                "prompt": "adiós"
+              },
+              {
+                "answer": "До встречи!",
+                "concept": "c:saludos-y-expresiones.hasta-luego",
+                "options": [
+                  "До встречи!",
+                  "Спокойной ночи!",
+                  "Доброе утро!",
+                  "Пока!"
+                ],
+                "prompt": "hasta luego"
+              }
+            ],
+            "title": {
+              "en": "Choose the Russian answer",
+              "es": "Elige la respuesta en ruso"
+            },
+            "type": "choice"
+          },
+          {
+            "items": [
+              {
+                "answer": "Привет!",
+                "concept": "c:saludos-y-expresiones.hola",
+                "prompt": "hola"
+              },
+              {
+                "answer": "Доброе утро!",
+                "concept": "c:saludos-y-expresiones.buenos-dias",
+                "prompt": "buenos días"
+              },
+              {
+                "answer": "Добрый день!",
+                "concept": "c:saludos-y-expresiones.buenas-tardes",
+                "prompt": "buenas tardes"
+              },
+              {
+                "answer": "Спокойной ночи!",
+                "concept": "c:saludos-y-expresiones.buenas-noches",
+                "prompt": "buenas noches"
+              }
+            ],
+            "title": {
+              "en": "Type the Russian word",
+              "es": "Escribe la palabra en ruso"
+            },
+            "type": "typing"
+          }
+        ],
+        "explanation": {
+          "de": "Grundlegende Höflichkeitsformeln, um ein Gespräch zu beginnen und zu beenden.",
+          "en": "Basic courtesy expressions for starting and ending a conversation.",
+          "es": "Expresiones básicas de cortesía para iniciar y terminar una conversación.",
+          "fr": "Expressions de politesse de base pour commencer et terminer une conversation.",
+          "gl": "Expresións básicas de cortesía para iniciar e rematar unha conversa.",
+          "hi": "बातचीत शुरू करने और समाप्त करने के लिए शिष्टाचार के बुनियादी अभिव्यक्तियाँ।",
+          "it": "Espressioni di cortesia di base per iniziare e concludere una conversazione.",
+          "ja": "会話を始めたり終えたりするときに使う基本的な礼儀表現です。",
+          "pt": "Expressões básicas de cortesia para iniciar e terminar uma conversa.",
+          "sw": "Maneno ya msingi ya adabu ya kuanzisha na kumaliza mazungumzo.",
+          "ur": "گفتگو شروع کرنے اور ختم کرنے کے لیے شائستگی کے بنیادی جملے۔",
+          "zh": "用于开始和结束对话的基本礼貌表达。"
+        },
+        "generator": "build_lessons",
+        "id": "ru-u1-l1",
+        "lang": "ru",
+        "language_notes": {
+          "en": [
+            "Привет! is informal; Здравствуйте! is the polite greeting. Добрый день! is used during the day and Добрый вечер! in the evening. Спокойной ночи! is a bedtime farewell, not the usual greeting on arrival.",
+            "IPA marks lexical stress; ordinary Russian spelling normally omits stress marks."
+          ],
+          "es": [
+            "Привет! es informal; Здравствуйте! es el saludo cortés. Добрый день! se usa durante el día y Добрый вечер! al atardecer/noche. Спокойной ночи! se dice al despedirse para dormir, no como saludo al llegar.",
+            "El acento prosódico se indica en IPA; el ruso ordinario normalmente no escribe el acento gráfico."
+          ]
+        },
+        "lesson": 1,
+        "level": "A1",
+        "level_basis": "Propuesta editorial inicial alineada con funciones comunicativas de nivel básico; pendiente de revisión curricular y lingüística.",
+        "level_review": "needs_review",
+        "objectives": {
+          "de": [
+            "Begrüßen und sich verabschieden",
+            "Sich bedanken und höflich bitten"
+          ],
+          "en": [
+            "Greet and say goodbye",
+            "Thank people and make polite requests"
+          ],
+          "es": [
+            "Saludar y despedirse",
+            "Dar las gracias y pedir las cosas por favor"
+          ],
+          "fr": [
+            "Saluer et prendre congé",
+            "Remercier et formuler une demande polie"
+          ],
+          "gl": [
+            "Saudar e despedirse",
+            "Dar as grazas e pedir as cousas por favor"
+          ],
+          "hi": [
+            "अभिवादन करना और विदा लेना",
+            "धन्यवाद देना और कृपया कहकर अनुरोध करना"
+          ],
+          "it": [
+            "Salutare e congedarsi",
+            "Ringraziare e fare richieste con cortesia"
+          ],
+          "ja": [
+            "あいさつをして別れを告げる",
+            "感謝を伝え、丁寧にお願いする"
+          ],
+          "pt": [
+            "Cumprimentar e despedir-se",
+            "Agradecer e fazer pedidos com educação"
+          ],
+          "sw": [
+            "Kusalimia na kuagana",
+            "Kushukuru na kuomba kwa adabu"
+          ],
+          "ur": [
+            "سلام کرنا اور رخصت ہونا",
+            "شکریہ ادا کرنا اور مؤدبانہ درخواست کرنا"
+          ],
+          "zh": [
+            "学会问候和告别",
+            "学会致谢并礼貌地提出请求"
+          ]
+        },
+        "tables": [
+          {
+            "columns": [
+              "es",
+              "en",
+              "ru"
+            ],
+            "rows": [
+              [
+                "hola",
+                "Hello.",
+                "Привет!"
+              ],
+              [
+                "saludos formales",
+                "formal greetings",
+                "Здравствуйте!"
+              ],
+              [
+                "buenos días",
+                "Good morning.",
+                "Доброе утро!"
+              ],
+              [
+                "buenas tardes",
+                "Good afternoon.",
+                "Добрый день!"
+              ],
+              [
+                "buenas noches",
+                "Good night.",
+                "Спокойной ночи!"
+              ],
+              [
+                "gracias",
+                "Thank you.",
+                "Спасибо!"
+              ],
+              [
+                "por favor",
+                "Please.",
+                "Пожалуйста!"
+              ],
+              [
+                "perdón / disculpe",
+                "Sorry / excuse me",
+                "Извините!"
+              ],
+              [
+                "adiós",
+                "Goodbye",
+                "До свидания!"
+              ],
+              [
+                "hasta luego",
+                "See you later.",
+                "До встречи!"
+              ],
+              [
+                "sí",
+                "Yes",
+                "Да"
+              ],
+              [
+                "no",
+                "No.",
+                "Нет"
+              ]
+            ],
+            "title": "es · en · ru",
+            "type": "vocabulary"
+          }
+        ],
+        "title": {
+          "de": "Begrüßungen und Höflichkeit",
+          "en": "Greetings and courtesy",
+          "es": "Saludos y cortesía",
+          "fr": "Salutations et formules de politesse",
+          "gl": "Saúdos e cortesía",
+          "hi": "अभिवादन और शिष्टाचार",
+          "it": "Saluti e cortesia",
+          "ja": "あいさつと礼儀表現",
+          "pt": "Saudações e cortesia",
+          "sw": "Salamu na adabu",
+          "ur": "سلام اور شائستگی",
+          "zh": "问候与礼貌用语"
+        },
+        "unit": 1
+      },
+      "ru-u2-l1": {
+        "concepts": [
+          "c:numeros.cero",
+          "c:numeros.uno",
+          "c:numeros.dos",
+          "c:numeros.tres",
+          "c:numeros.cuatro",
+          "c:numeros.cinco",
+          "c:numeros.seis",
+          "c:numeros.siete",
+          "c:numeros.ocho",
+          "c:numeros.nueve",
+          "c:numeros.diez",
+          "c:numeros.once"
+        ],
+        "dialogue": [
+          {
+            "concept": "c:numeros.cero",
+            "en": "zero",
+            "es": "cero",
+            "ru": "ноль",
+            "speaker": "A",
+            "translit": "nol"
+          },
+          {
+            "concept": "c:numeros.uno",
+            "en": "one",
+            "es": "uno",
+            "ru": "один",
+            "speaker": "B",
+            "translit": "odin"
+          },
+          {
+            "concept": "c:numeros.dos",
+            "en": "two",
+            "es": "dos",
+            "ru": "два",
+            "speaker": "A",
+            "translit": "dva"
+          },
+          {
+            "concept": "c:numeros.tres",
+            "en": "three",
+            "es": "tres",
+            "ru": "три",
+            "speaker": "B",
+            "translit": "tri"
+          },
+          {
+            "concept": "c:numeros.cuatro",
+            "en": "four",
+            "es": "cuatro",
+            "ru": "четыре",
+            "speaker": "A",
+            "translit": "chetyre"
+          },
+          {
+            "concept": "c:numeros.cinco",
+            "en": "five",
+            "es": "cinco",
+            "ru": "пять",
+            "speaker": "B",
+            "translit": "pyat"
+          },
+          {
+            "concept": "c:numeros.seis",
+            "en": "six",
+            "es": "seis",
+            "ru": "шесть",
+            "speaker": "A",
+            "translit": "shest"
+          },
+          {
+            "concept": "c:numeros.siete",
+            "en": "seven",
+            "es": "siete",
+            "ru": "семь",
+            "speaker": "B",
+            "translit": "sem"
+          },
+          {
+            "concept": "c:numeros.ocho",
+            "en": "eight",
+            "es": "ocho",
+            "ru": "восемь",
+            "speaker": "A",
+            "translit": "vosem"
+          },
+          {
+            "concept": "c:numeros.nueve",
+            "en": "nine",
+            "es": "nueve",
+            "ru": "девять",
+            "speaker": "B",
+            "translit": "devyat"
+          },
+          {
+            "concept": "c:numeros.diez",
+            "en": "ten",
+            "es": "diez",
+            "ru": "десять",
+            "speaker": "A",
+            "translit": "desyat"
+          },
+          {
+            "concept": "c:numeros.once",
+            "en": "eleven",
+            "es": "once",
+            "ru": "одиннадцать",
+            "speaker": "B",
+            "translit": "odinnadtsat"
+          }
+        ],
+        "exercises": [
+          {
+            "items": [
+              {
+                "answer": "ноль",
+                "concept": "c:numeros.cero",
+                "options": [
+                  "ноль",
+                  "один",
+                  "два",
+                  "три"
+                ],
+                "prompt": "cero"
+              },
+              {
+                "answer": "один",
+                "concept": "c:numeros.uno",
+                "options": [
+                  "пять",
+                  "один",
+                  "десять",
+                  "два"
+                ],
+                "prompt": "uno"
+              },
+              {
+                "answer": "два",
+                "concept": "c:numeros.dos",
+                "options": [
+                  "шесть",
+                  "два",
+                  "девять",
+                  "три"
+                ],
+                "prompt": "dos"
+              },
+              {
+                "answer": "три",
+                "concept": "c:numeros.tres",
+                "options": [
+                  "десять",
+                  "шесть",
+                  "два",
+                  "три"
+                ],
+                "prompt": "tres"
+              },
+              {
+                "answer": "четыре",
+                "concept": "c:numeros.cuatro",
+                "options": [
+                  "четыре",
+                  "пять",
+                  "десять",
+                  "восемь"
+                ],
+                "prompt": "cuatro"
+              },
+              {
+                "answer": "пять",
+                "concept": "c:numeros.cinco",
+                "options": [
+                  "четыре",
+                  "ноль",
+                  "семь",
+                  "пять"
+                ],
+                "prompt": "cinco"
+              },
+              {
+                "answer": "шесть",
+                "concept": "c:numeros.seis",
+                "options": [
+                  "два",
+                  "одиннадцать",
+                  "шесть",
+                  "ноль"
+                ],
+                "prompt": "seis"
+              },
+              {
+                "answer": "семь",
+                "concept": "c:numeros.siete",
+                "options": [
+                  "восемь",
+                  "семь",
+                  "пять",
+                  "четыре"
+                ],
+                "prompt": "siete"
+              }
+            ],
+            "title": {
+              "en": "Choose the Russian answer",
+              "es": "Elige la respuesta en ruso"
+            },
+            "type": "choice"
+          },
+          {
+            "items": [
+              {
+                "answer": "ноль",
+                "concept": "c:numeros.cero",
+                "prompt": "cero"
+              },
+              {
+                "answer": "один",
+                "concept": "c:numeros.uno",
+                "prompt": "uno"
+              },
+              {
+                "answer": "два",
+                "concept": "c:numeros.dos",
+                "prompt": "dos"
+              },
+              {
+                "answer": "три",
+                "concept": "c:numeros.tres",
+                "prompt": "tres"
+              }
+            ],
+            "title": {
+              "en": "Type the Russian word",
+              "es": "Escribe la palabra en ruso"
+            },
+            "type": "typing"
+          }
+        ],
+        "explanation": {
+          "de": "Zahlen aus dem Alltag: Man verwendet sie zum Zählen, um das eigene Alter anzugeben und über Preise zu sprechen.",
+          "en": "Everyday numbers used to count, say your age and talk about prices.",
+          "es": "Los números del día a día sirven para contar, decir la edad y hablar de precios.",
+          "fr": "Les nombres du quotidien servent à compter, à donner son âge et à parler des prix.",
+          "gl": "Os números do día a día úsanse para contar, dicir a idade e falar de prezos.",
+          "hi": "रोज़मर्रा की संख्याएँ गिनने, अपनी उम्र बताने और कीमतों के बारे में बात करने के काम आती हैं।",
+          "it": "I numeri di tutti i giorni servono per contare, dire la propria età e parlare dei prezzi.",
+          "ja": "日常で使う数字を学びます。数を数えたり、年齢を伝えたり、値段について話したりするときに使います。",
+          "pt": "Os números do dia a dia são usados para contar, dizer a idade e falar sobre preços.",
+          "sw": "Nambari za kila siku hutumika kuhesabu, kutaja umri wako na kuzungumzia bei.",
+          "ur": "روزمرہ کے اعداد گنتی کرنے، اپنی عمر بتانے اور قیمتوں کے بارے میں بات کرنے کے لیے استعمال ہوتے ہیں۔",
+          "zh": "日常数字用于计数、表达年龄以及谈论价格。"
+        },
+        "generator": "build_lessons",
+        "id": "ru-u2-l1",
+        "lang": "ru",
+        "language_notes": {
+          "en": [
+            "These are standalone cardinal forms from 0 to 11. Один, два and other numerals change form according to gender or context when used with nouns; those patterns belong in later lessons.",
+            "Lexical stress is represented in IPA. Pronunciation should not be inferred from romanization alone."
+          ],
+          "es": [
+            "Se presentan las formas cardinales aisladas del 0 al 11. Uno, dos y otros numerales cambian según el género o el contexto cuando acompañan a sustantivos; esas formas se enseñarán en unidades posteriores.",
+            "El acento léxico se representa en IPA. No se debe deducir la pronunciación únicamente de la transliteración."
+          ]
+        },
+        "lesson": 1,
+        "level": "A1",
+        "level_basis": "Propuesta editorial inicial alineada con funciones comunicativas de nivel básico; pendiente de revisión curricular y lingüística.",
+        "level_review": "needs_review",
+        "objectives": {
+          "de": "Von null bis elf zählen",
+          "en": "Count from zero to eleven",
+          "es": "Contar del cero al once",
+          "fr": "Compter de zéro à onze",
+          "gl": "Contar do cero ao once",
+          "hi": "शून्य से ग्यारह तक गिनना",
+          "it": "Contare da zero a undici",
+          "ja": "0から11まで数える",
+          "pt": "Contar de zero a onze",
+          "sw": "Kuhesabu kutoka sifuri hadi kumi na moja",
+          "ur": "صفر سے گیارہ تک گنتی کرنا",
+          "zh": "从零数到十一"
+        },
+        "tables": [
+          {
+            "columns": [
+              "es",
+              "en",
+              "ru"
+            ],
+            "rows": [
+              [
+                "cero",
+                "zero",
+                "ноль"
+              ],
+              [
+                "uno",
+                "one",
+                "один"
+              ],
+              [
+                "dos",
+                "two",
+                "два"
+              ],
+              [
+                "tres",
+                "three",
+                "три"
+              ],
+              [
+                "cuatro",
+                "four",
+                "четыре"
+              ],
+              [
+                "cinco",
+                "five",
+                "пять"
+              ],
+              [
+                "seis",
+                "six",
+                "шесть"
+              ],
+              [
+                "siete",
+                "seven",
+                "семь"
+              ],
+              [
+                "ocho",
+                "eight",
+                "восемь"
+              ],
+              [
+                "nueve",
+                "nine",
+                "девять"
+              ],
+              [
+                "diez",
+                "ten",
+                "десять"
+              ],
+              [
+                "once",
+                "eleven",
+                "одиннадцать"
+              ]
+            ],
+            "title": "es · en · ru",
+            "type": "vocabulary"
+          }
+        ],
+        "title": {
+          "de": "Zahlen",
+          "en": "Numbers",
+          "es": "Los números",
+          "fr": "Les nombres",
+          "gl": "Os números",
+          "hi": "संख्याएँ",
+          "it": "I numeri",
+          "ja": "数字",
+          "pt": "Os números",
+          "sw": "Nambari",
+          "ur": "اعداد",
+          "zh": "数字"
+        },
+        "unit": 2
+      }
+    },
     "sw": {
       "sw-u1-l1": {
         "concepts": [
@@ -267719,6 +268506,21 @@
         "term": "zero",
         "translit": null
       },
+      "ru": {
+        "concept": "c:numeros.cero",
+        "gender": null,
+        "ipa": "[ˈnolʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "ноль",
+        "translit": "nol"
+      },
       "sw": {
         "concept": "c:numeros.cero",
         "lang": "sw",
@@ -268038,6 +268840,21 @@
         "source_ref": "reports/static-review/batch-09-european-numbers-0-19.jsonl",
         "term": "cinco",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:numeros.cinco",
+        "gender": null,
+        "ipa": "[ˈpʲætʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "пять",
+        "translit": "pyat"
       },
       "sw": {
         "concept": "c:numeros.cinco",
@@ -271462,6 +272279,21 @@
         "term": "quatro",
         "translit": null
       },
+      "ru": {
+        "concept": "c:numeros.cuatro",
+        "gender": null,
+        "ipa": "[t͡ɕɪˈtɨrʲɪ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "четыре",
+        "translit": "chetyre"
+      },
       "sw": {
         "concept": "c:numeros.cuatro",
         "lang": "sw",
@@ -272277,6 +273109,21 @@
         "term": "dez",
         "translit": null
       },
+      "ru": {
+        "concept": "c:numeros.diez",
+        "gender": null,
+        "ipa": "[ˈdʲesʲɪtʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "десять",
+        "translit": "desyat"
+      },
       "sw": {
         "concept": "c:numeros.diez",
         "lang": "sw",
@@ -272600,6 +273447,21 @@
         "source_ref": "reports/static-review/batch-09-european-numbers-0-19.jsonl",
         "term": "dois/duas",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:numeros.dos",
+        "gender": null,
+        "ipa": "[ˈdva]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "два",
+        "translit": "dva"
       },
       "sw": {
         "concept": "c:numeros.dos",
@@ -274334,6 +275196,21 @@
         "term": "nove",
         "translit": null
       },
+      "ru": {
+        "concept": "c:numeros.nueve",
+        "gender": null,
+        "ipa": "[ˈdʲevʲɪtʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "девять",
+        "translit": "devyat"
+      },
       "sw": {
         "concept": "c:numeros.nueve",
         "lang": "sw",
@@ -276067,6 +276944,21 @@
         "term": "oito",
         "translit": null
       },
+      "ru": {
+        "concept": "c:numeros.ocho",
+        "gender": null,
+        "ipa": "[ˈvosʲɪmʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "восемь",
+        "translit": "vosem"
+      },
       "sw": {
         "concept": "c:numeros.ocho",
         "lang": "sw",
@@ -276229,6 +277121,21 @@
         "source_ref": "reports/static-review/batch-09-european-numbers-0-19.jsonl",
         "term": "onze",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:numeros.once",
+        "gender": null,
+        "ipa": "[ɐˈdʲinnət͡sətʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "одиннадцать",
+        "translit": "odinnadtsat"
       },
       "sw": {
         "concept": "c:numeros.once",
@@ -276555,6 +277462,21 @@
         "source_ref": "reports/static-review/batch-09-european-numbers-0-19.jsonl",
         "term": "seis",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:numeros.seis",
+        "gender": null,
+        "ipa": "[ˈʂesʲtʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "шесть",
+        "translit": "shest"
       },
       "sw": {
         "concept": "c:numeros.seis",
@@ -279859,6 +280781,21 @@
         "term": "sete",
         "translit": null
       },
+      "ru": {
+        "concept": "c:numeros.siete",
+        "gender": null,
+        "ipa": "[ˈsʲemʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "семь",
+        "translit": "sem"
+      },
       "sw": {
         "concept": "c:numeros.siete",
         "lang": "sw",
@@ -281813,6 +282750,21 @@
         "term": "três",
         "translit": null
       },
+      "ru": {
+        "concept": "c:numeros.tres",
+        "gender": null,
+        "ipa": "[ˈtrʲi]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "три",
+        "translit": "tri"
+      },
       "sw": {
         "concept": "c:numeros.tres",
         "lang": "sw",
@@ -281973,6 +282925,21 @@
         "source_ref": "reports/static-review/batch-09-european-numbers-0-19.jsonl",
         "term": "um/uma",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:numeros.uno",
+        "gender": null,
+        "ipa": "[ɐˈdʲin]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": "numeral",
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-msu-mezhdunami;ru-beginners-russian",
+        "term": "один",
+        "translit": "odin"
       },
       "sw": {
         "concept": "c:numeros.uno",
@@ -296474,6 +297441,21 @@
         "term": "Adeus.",
         "translit": null
       },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.adios",
+        "gender": null,
+        "ipa": "[də svʲɪˈdanʲɪjə]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "До свидания!",
+        "translit": "Do svidaniya!"
+      },
       "sw": {
         "concept": "c:saludos-y-expresiones.adios",
         "lang": "sw",
@@ -298341,6 +299323,21 @@
         "term": "Boa noite.",
         "translit": null
       },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.buenas-noches",
+        "gender": null,
+        "ipa": "[spɐˈkojnəj ˈnot͡ɕɪ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Спокойной ночи!",
+        "translit": "Spokoynoy nochi!"
+      },
       "sw": {
         "concept": "c:saludos-y-expresiones.buenas-noches",
         "lang": "sw",
@@ -298499,6 +299496,21 @@
         "term": "Boa tarde.",
         "translit": null
       },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.buenas-tardes",
+        "gender": null,
+        "ipa": "[ˈdobrɨj ˈdʲenʲ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Добрый день!",
+        "translit": "Dobryy den!"
+      },
       "sw": {
         "concept": "c:saludos-y-expresiones.buenas-tardes",
         "lang": "sw",
@@ -298655,6 +299667,21 @@
         "source_ref": "argos es-pt",
         "term": "Bom dia.",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.buenos-dias",
+        "gender": null,
+        "ipa": "[ˈdobrəjɪ ˈutrə]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Доброе утро!",
+        "translit": "Dobroe utro!"
       },
       "sw": {
         "concept": "c:saludos-y-expresiones.buenos-dias",
@@ -302869,6 +303896,21 @@
         "term": "Obrigado/Obrigada",
         "translit": null
       },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.gracias",
+        "gender": null,
+        "ipa": "[spɐˈsʲibə]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Спасибо!",
+        "translit": "Spasibo!"
+      },
       "sw": {
         "concept": "c:saludos-y-expresiones.gracias",
         "lang": "sw",
@@ -303181,6 +304223,21 @@
         "source_ref": "argos es-pt",
         "term": "Até logo.",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.hasta-luego",
+        "gender": null,
+        "ipa": "[də ˈfstrʲet͡ɕɪ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "До встречи!",
+        "translit": "Do vstrechi!"
       },
       "sw": {
         "concept": "c:saludos-y-expresiones.hasta-luego",
@@ -303649,6 +304706,21 @@
         "source_ref": "argos es-pt",
         "term": "Olá.",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.hola",
+        "gender": null,
+        "ipa": "[prʲɪˈvʲet]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Привет!",
+        "translit": "Privet!"
       },
       "sw": {
         "concept": "c:saludos-y-expresiones.hola",
@@ -305525,6 +306597,21 @@
         "term": "Não.",
         "translit": null
       },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.no",
+        "gender": null,
+        "ipa": "[ˈnʲet]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Нет",
+        "translit": "Net"
+      },
       "sw": {
         "concept": "c:saludos-y-expresiones.no",
         "lang": "sw",
@@ -307244,6 +308331,21 @@
         "term": "Desculpe-me",
         "translit": null
       },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.perdon-disculpe",
+        "gender": null,
+        "ipa": "[ɪzvʲɪˈnʲitʲɪ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Извините!",
+        "translit": "Izvinite!"
+      },
       "sw": {
         "concept": "c:saludos-y-expresiones.perdon-disculpe",
         "lang": "sw",
@@ -307710,6 +308812,21 @@
         "source_ref": "argos es-pt",
         "term": "Por favor.",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.por-favor",
+        "gender": null,
+        "ipa": "[pɐˈʐalʊstə]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Пожалуйста!",
+        "translit": "Pozhaluysta!"
       },
       "sw": {
         "concept": "c:saludos-y-expresiones.por-favor",
@@ -309266,6 +310383,21 @@
         "term": "saudações formais",
         "translit": null
       },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.saludos-formales",
+        "gender": null,
+        "ipa": "[ˈzdrastvʊjtʲɪ]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Здравствуйте!",
+        "translit": "Zdravstvuyte!"
+      },
       "sw": {
         "concept": "c:saludos-y-expresiones.saludos-formales",
         "lang": "sw",
@@ -309578,6 +310710,21 @@
         "source_ref": "argos es-pt",
         "term": "Sim.",
         "translit": null
+      },
+      "ru": {
+        "concept": "c:saludos-y-expresiones.si",
+        "gender": null,
+        "ipa": "[ˈda]",
+        "lang": "ru",
+        "license": "CC-BY-SA-4.0",
+        "notes": null,
+        "pos": null,
+        "review": "needs_review",
+        "script": "cyrillic",
+        "source": "editorial_ai_assisted",
+        "source_ref": "ru-un-curriculum;ru-msu-mezhdunami",
+        "term": "Да",
+        "translit": "Da"
       },
       "sw": {
         "concept": "c:saludos-y-expresiones.si",
