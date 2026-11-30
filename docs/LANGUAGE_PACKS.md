@@ -254,3 +254,9 @@ Las tablas cirílica y griega siguen siendo romanizadores deterministas locales.
 No se activan automáticamente por detectar el script: sólo se ejecutan cuando
 el descriptor declara `mode: provider` y el proveedor correspondiente. Los
 idiomas existentes en modo manual conservan sus lecturas curadas.
+
+La validación de términos (`tools.validate`) y el schema unificado ya no
+contienen ramas condicionales por código ISO. El schema conserva los campos
+estructurales comunes; la validación Python aplica script y exigencia de lectura
+usando el descriptor del idioma. Un pack con `transliteration.mode: none` no
+necesita columna ni valor romanizado, incluso si su escritura no es latina.
