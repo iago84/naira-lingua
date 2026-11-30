@@ -19,7 +19,7 @@
       "en": "education",
       "es": "educación",
       "speaker": "A",
-      "translit": "jiào yù",
+      "translit": "jiàoyù",
       "zh": "教育"
     },
     {
@@ -27,47 +27,47 @@
       "en": "school",
       "es": "escuela",
       "speaker": "B",
-      "translit": "xué xiào",
+      "translit": "xuéxiào",
       "zh": "学校"
     },
     {
       "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
       "en": "class / classroom",
-      "es": "clase / aula / grado",
+      "es": "clase / aula",
       "speaker": "A",
-      "translit": "bān jí / jiào shì",
-      "zh": "班级/教室"
+      "translit": "bānjí / jiàoshì",
+      "zh": "班级 / 教室"
     },
     {
       "concept": "c:educacion-y-aprendizaje.leccion",
       "en": "lesson",
       "es": "lección",
       "speaker": "B",
-      "translit": "kè chéng",
-      "zh": "课程"
+      "translit": "kèchéng / yī kè",
+      "zh": "课程 / 一课"
     },
     {
       "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
       "en": "curriculum / course",
       "es": "plan de estudios / curso",
       "speaker": "A",
-      "translit": "kè chéng / kè chéng",
-      "zh": "课程/课程"
+      "translit": "kèchéng tǐxì / kèchéng",
+      "zh": "课程体系 / 课程"
     },
     {
       "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
       "en": "subject / topic",
-      "es": "materia / tema / asunto",
+      "es": "asignatura / tema",
       "speaker": "B",
-      "translit": "zhǔ tí / zhuān tí",
-      "zh": "主题/专题"
+      "translit": "xuékē / zhǔtí",
+      "zh": "学科 / 主题"
     },
     {
       "concept": "c:educacion-y-aprendizaje.matematicas",
       "en": "mathematics",
       "es": "matemáticas",
       "speaker": "A",
-      "translit": "shù xué",
+      "translit": "shùxué",
       "zh": "数学"
     },
     {
@@ -75,7 +75,7 @@
       "en": "science",
       "es": "ciencia",
       "speaker": "B",
-      "translit": "kē xué",
+      "translit": "kēxué",
       "zh": "科学"
     },
     {
@@ -83,7 +83,7 @@
       "en": "history",
       "es": "historia",
       "speaker": "A",
-      "translit": "lì shǐ",
+      "translit": "lìshǐ",
       "zh": "历史"
     },
     {
@@ -91,24 +91,24 @@
       "en": "geography",
       "es": "geografía",
       "speaker": "B",
-      "translit": "dì lǐ qíng kuàng",
-      "zh": "地理情况"
+      "translit": "dìlǐ",
+      "zh": "地理"
     },
     {
       "concept": "c:educacion-y-aprendizaje.literatura",
       "en": "literature",
       "es": "literatura",
       "speaker": "A",
-      "translit": "wén xiàn",
-      "zh": "文献"
+      "translit": "wénxué",
+      "zh": "文学"
     },
     {
       "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-      "en": "language / tongue",
+      "en": "language",
       "es": "idioma / lengua",
       "speaker": "B",
-      "translit": "yǔ yán / shé tou",
-      "zh": "语言/舌头"
+      "translit": "yǔyán",
+      "zh": "语言"
     }
   ],
   "exercises": [
@@ -116,147 +116,219 @@
       "items": [
         {
           "answer": "教育",
-          "answerTranslit": "jiào yù",
           "concept": "c:educacion-y-aprendizaje.educacion",
-          "optionTranslit": {
-            "主题/专题": "zhǔ tí / zhuān tí",
-            "教育": "jiào yù",
-            "语言/舌头": "yǔ yán / shé tou",
-            "课程/课程": "kè chéng / kè chéng"
-          },
           "options": [
-            "主题/专题",
-            "课程/课程",
-            "语言/舌头",
-            "教育"
+            "教育",
+            "课程 / 一课",
+            "数学",
+            "地理"
           ],
-          "prompt": "educación"
+          "prompt": "educación",
+          "answerTranslit": "jiàoyù",
+          "optionTranslit": {
+            "教育": "jiàoyù",
+            "课程 / 一课": "kèchéng / yī kè",
+            "数学": "shùxué",
+            "地理": "dìlǐ"
+          }
         },
         {
           "answer": "学校",
-          "answerTranslit": "xué xiào",
           "concept": "c:educacion-y-aprendizaje.escuela",
-          "optionTranslit": {
-            "主题/专题": "zhǔ tí / zhuān tí",
-            "地理情况": "dì lǐ qíng kuàng",
-            "学校": "xué xiào",
-            "数学": "shù xué"
-          },
           "options": [
-            "主题/专题",
-            "地理情况",
+            "学校",
+            "课程体系 / 课程",
+            "科学",
+            "文学"
+          ],
+          "prompt": "escuela",
+          "answerTranslit": "xuéxiào",
+          "optionTranslit": {
+            "学校": "xuéxiào",
+            "课程体系 / 课程": "kèchéng tǐxì / kèchéng",
+            "科学": "kēxué",
+            "文学": "wénxué"
+          }
+        },
+        {
+          "answer": "班级 / 教室",
+          "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
+          "options": [
+            "班级 / 教室",
+            "学科 / 主题",
+            "历史",
+            "语言"
+          ],
+          "prompt": "clase / aula",
+          "answerTranslit": "bānjí / jiàoshì",
+          "optionTranslit": {
+            "班级 / 教室": "bānjí / jiàoshì",
+            "学科 / 主题": "xuékē / zhǔtí",
+            "历史": "lìshǐ",
+            "语言": "yǔyán"
+          }
+        },
+        {
+          "answer": "课程 / 一课",
+          "concept": "c:educacion-y-aprendizaje.leccion",
+          "options": [
+            "课程 / 一课",
             "数学",
+            "地理",
+            "教育"
+          ],
+          "prompt": "lección",
+          "answerTranslit": "kèchéng / yī kè",
+          "optionTranslit": {
+            "课程 / 一课": "kèchéng / yī kè",
+            "数学": "shùxué",
+            "地理": "dìlǐ",
+            "教育": "jiàoyù"
+          }
+        },
+        {
+          "answer": "课程体系 / 课程",
+          "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
+          "options": [
+            "课程体系 / 课程",
+            "科学",
+            "文学",
             "学校"
           ],
-          "prompt": "escuela"
-        },
-        {
-          "answer": "班级/教室",
-          "answerTranslit": "bān jí / jiào shì",
-          "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
+          "prompt": "plan de estudios / curso",
+          "answerTranslit": "kèchéng tǐxì / kèchéng",
           "optionTranslit": {
-            "主题/专题": "zhǔ tí / zhuān tí",
-            "历史": "lì shǐ",
-            "地理情况": "dì lǐ qíng kuàng",
-            "班级/教室": "bān jí / jiào shì"
-          },
-          "options": [
-            "主题/专题",
-            "地理情况",
-            "历史",
-            "班级/教室"
-          ],
-          "prompt": "clase / aula / grado"
+            "课程体系 / 课程": "kèchéng tǐxì / kèchéng",
+            "科学": "kēxué",
+            "文学": "wénxué",
+            "学校": "xuéxiào"
+          }
         },
         {
-          "answer": "课程",
-          "answerTranslit": "kè chéng",
-          "concept": "c:educacion-y-aprendizaje.leccion",
-          "optionTranslit": {
-            "主题/专题": "zhǔ tí / zhuān tí",
-            "历史": "lì shǐ",
-            "语言/舌头": "yǔ yán / shé tou",
-            "课程": "kè chéng"
-          },
-          "options": [
-            "历史",
-            "语言/舌头",
-            "主题/专题",
-            "课程"
-          ],
-          "prompt": "lección"
-        },
-        {
-          "answer": "课程/课程",
-          "answerTranslit": "kè chéng / kè chéng",
-          "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
-          "optionTranslit": {
-            "地理情况": "dì lǐ qíng kuàng",
-            "学校": "xué xiào",
-            "数学": "shù xué",
-            "课程/课程": "kè chéng / kè chéng"
-          },
-          "options": [
-            "学校",
-            "地理情况",
-            "数学",
-            "课程/课程"
-          ],
-          "prompt": "plan de estudios / curso"
-        },
-        {
-          "answer": "主题/专题",
-          "answerTranslit": "zhǔ tí / zhuān tí",
+          "answer": "学科 / 主题",
           "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
-          "optionTranslit": {
-            "主题/专题": "zhǔ tí / zhuān tí",
-            "地理情况": "dì lǐ qíng kuàng",
-            "学校": "xué xiào",
-            "文献": "wén xiàn"
-          },
           "options": [
-            "主题/专题",
-            "学校",
-            "地理情况",
-            "文献"
+            "学科 / 主题",
+            "历史",
+            "语言",
+            "班级 / 教室"
           ],
-          "prompt": "materia / tema / asunto"
+          "prompt": "asignatura / tema",
+          "answerTranslit": "xuékē / zhǔtí",
+          "optionTranslit": {
+            "学科 / 主题": "xuékē / zhǔtí",
+            "历史": "lìshǐ",
+            "语言": "yǔyán",
+            "班级 / 教室": "bānjí / jiàoshì"
+          }
         },
         {
           "answer": "数学",
-          "answerTranslit": "shù xué",
           "concept": "c:educacion-y-aprendizaje.matematicas",
-          "optionTranslit": {
-            "地理情况": "dì lǐ qíng kuàng",
-            "学校": "xué xiào",
-            "数学": "shù xué",
-            "语言/舌头": "yǔ yán / shé tou"
-          },
           "options": [
-            "语言/舌头",
-            "地理情况",
             "数学",
-            "学校"
+            "地理",
+            "教育",
+            "课程 / 一课"
           ],
-          "prompt": "matemáticas"
+          "prompt": "matemáticas",
+          "answerTranslit": "shùxué",
+          "optionTranslit": {
+            "数学": "shùxué",
+            "地理": "dìlǐ",
+            "教育": "jiàoyù",
+            "课程 / 一课": "kèchéng / yī kè"
+          }
         },
         {
           "answer": "科学",
-          "answerTranslit": "kē xué",
           "concept": "c:educacion-y-aprendizaje.ciencia",
-          "optionTranslit": {
-            "教育": "jiào yù",
-            "数学": "shù xué",
-            "科学": "kē xué",
-            "语言/舌头": "yǔ yán / shé tou"
-          },
           "options": [
+            "科学",
+            "文学",
+            "学校",
+            "课程体系 / 课程"
+          ],
+          "prompt": "ciencia",
+          "answerTranslit": "kēxué",
+          "optionTranslit": {
+            "科学": "kēxué",
+            "文学": "wénxué",
+            "学校": "xuéxiào",
+            "课程体系 / 课程": "kèchéng tǐxì / kèchéng"
+          }
+        },
+        {
+          "answer": "历史",
+          "concept": "c:educacion-y-aprendizaje.historia",
+          "options": [
+            "历史",
+            "语言",
+            "班级 / 教室",
+            "学科 / 主题"
+          ],
+          "prompt": "historia",
+          "answerTranslit": "lìshǐ",
+          "optionTranslit": {
+            "历史": "lìshǐ",
+            "语言": "yǔyán",
+            "班级 / 教室": "bānjí / jiàoshì",
+            "学科 / 主题": "xuékē / zhǔtí"
+          }
+        },
+        {
+          "answer": "地理",
+          "concept": "c:educacion-y-aprendizaje.geografia",
+          "options": [
+            "地理",
             "教育",
-            "数学",
-            "语言/舌头",
+            "课程 / 一课",
+            "数学"
+          ],
+          "prompt": "geografía",
+          "answerTranslit": "dìlǐ",
+          "optionTranslit": {
+            "地理": "dìlǐ",
+            "教育": "jiàoyù",
+            "课程 / 一课": "kèchéng / yī kè",
+            "数学": "shùxué"
+          }
+        },
+        {
+          "answer": "文学",
+          "concept": "c:educacion-y-aprendizaje.literatura",
+          "options": [
+            "文学",
+            "学校",
+            "课程体系 / 课程",
             "科学"
           ],
-          "prompt": "ciencia"
+          "prompt": "literatura",
+          "answerTranslit": "wénxué",
+          "optionTranslit": {
+            "文学": "wénxué",
+            "学校": "xuéxiào",
+            "课程体系 / 课程": "kèchéng tǐxì / kèchéng",
+            "科学": "kēxué"
+          }
+        },
+        {
+          "answer": "语言",
+          "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+          "options": [
+            "语言",
+            "班级 / 教室",
+            "学科 / 主题",
+            "历史"
+          ],
+          "prompt": "idioma / lengua",
+          "answerTranslit": "yǔyán",
+          "optionTranslit": {
+            "语言": "yǔyán",
+            "班级 / 教室": "bānjí / jiàoshì",
+            "学科 / 主题": "xuékē / zhǔtí",
+            "历史": "lìshǐ"
+          }
         }
       ],
       "title": {
@@ -267,8 +339,9 @@
     }
   ],
   "explanation": {
-    "en": "Words from school and learning.",
-    "es": "Palabras de la escuela y del aprendizaje."
+    "en": "Words for school, lessons, subjects and learning.",
+    "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+    "zh": "学习学校、课程、学科和学习活动相关词汇。"
   },
   "generator": "build_lessons",
   "id": "zh-u17-l1",
@@ -279,12 +352,16 @@
   "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Talk about studies",
-      "Name school and its objects"
+      "Talk about education and studies",
+      "Name school subjects and places"
     ],
     "es": [
-      "Hablar de estudios",
-      "Nombrar la escuela y sus objetos"
+      "Hablar de educación y estudios",
+      "Nombrar asignaturas y espacios escolares"
+    ],
+    "zh": [
+      "谈论教育和学习",
+      "说出学校科目和场所的名称"
     ]
   },
   "tables": [
@@ -306,24 +383,24 @@
           "学校"
         ],
         [
-          "clase / aula / grado",
+          "clase / aula",
           "class / classroom",
-          "班级/教室"
+          "班级 / 教室"
         ],
         [
           "lección",
           "lesson",
-          "课程"
+          "课程 / 一课"
         ],
         [
           "plan de estudios / curso",
           "curriculum / course",
-          "课程/课程"
+          "课程体系 / 课程"
         ],
         [
-          "materia / tema / asunto",
+          "asignatura / tema",
           "subject / topic",
-          "主题/专题"
+          "学科 / 主题"
         ],
         [
           "matemáticas",
@@ -343,17 +420,17 @@
         [
           "geografía",
           "geography",
-          "地理情况"
+          "地理"
         ],
         [
           "literatura",
           "literature",
-          "文献"
+          "文学"
         ],
         [
           "idioma / lengua",
-          "language / tongue",
-          "语言/舌头"
+          "language",
+          "语言"
         ]
       ],
       "title": "es · en · zh",
@@ -362,7 +439,8 @@
   ],
   "title": {
     "en": "Education and learning",
-    "es": "La educación y el aprendizaje"
+    "es": "La educación y el aprendizaje",
+    "zh": "教育与学习"
   },
   "unit": 17
 }
