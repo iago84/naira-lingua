@@ -339,3 +339,57 @@ and be represented in generated metadata without editing application source.
 It does not claim that Russian content is ready for learners. Activation remains
 blocked on a reviewed Cyrillic inventory, sourced vocabulary, lessons,
 flashcards and exercise QA.
+
+
+## 14. African language expansion — draft packs
+
+The repository now includes six additional African language packs, all kept in
+`draft` and excluded from the application selector:
+
+| Code | Endonym | English name | Locale | Initial orthography |
+|---|---|---|---|---|
+| `bm` | Bamanankan | Bambara | `bm-Latn-ML` | Latin |
+| `ny` | Chichewa | Chewa | `ny-MW` | Latin |
+| `wo` | Wolof | Wolof | `wo-SN` | Latin |
+| `yo` | Yorùbá | Yoruba | `yo-NG` | Latin |
+| `ha` | Hausa | Hausa | `ha-Latn-NG` | Boko Latin |
+| `zu` | isiZulu | Zulu | `zu-ZA` | Latin |
+
+Each pack has a descriptor, a basic A–Z alphabet starter, an empty terms corpus
+and a lesson-authoring README. The A–Z starter is not an authoritative
+orthography. Before activation, expand it with language-specific characters,
+diacritics, digraphs and tone marks as applicable. In particular, preserve
+Bambara `ɛ/ɔ/ŋ`, Yoruba tone marks and underdots, Wolof special letters, and
+Hausa hooked consonants. Chewa and isiZulu also require language-specific
+spelling and morphology review.
+
+These six additions increase the registry from 13 to 19 packs, while the
+number of active UI languages remains 12. No vocabulary or lessons have been
+fabricated. Hausa is initially represented with Boko Latin; Ajami should be
+considered a separate writing-system extension rather than mixed into this
+starter pack. Bambara's N'Ko usage should likewise be assessed as a separate
+script extension if product scope requires it.
+
+### Activation checklist
+
+A draft can be activated only after all of the following are true:
+
+1. Its alphabet inventory is complete and reviewed by a competent speaker or
+   authoritative linguistic source. Replace the generic A–Z starter where
+   necessary; the alphabet validator rejects an empty inventory for active packs.
+2. Terms are populated with correct orthography, definitions, examples,
+   pronunciation/readings where required, provenance and compatible licenses.
+3. Lessons contain the intended course coverage, not just translated strings.
+   Flashcards, distractors, answer keys and feedback must agree with the lesson.
+4. Native-speaker review has resolved orthographic, grammatical and regional
+   variants. Mark review status honestly; machine-generated text is not
+   automatically verified.
+5. Run `python -m tools.check_all .`, `python -m pytest tests -q`,
+   `python -m tools.language_registry --check-generated .`, then
+   `python -m tools.build .` and commit all generated outputs.
+6. Change only that descriptor's `status` to `active`, rebuild, and confirm
+   the code appears in generated `js/langs.js` and the selector. Open a PR and
+   verify CI and Pages after merge.
+
+Do not activate a pack merely because its descriptor and empty scaffold pass
+registry validation.
