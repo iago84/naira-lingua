@@ -83,6 +83,9 @@ def transliterate(term: str, lang: str = "", script: str | None = None,
                   provider: str | None = None) -> str:
     """Run a named local provider; script defaults are a compatibility helper."""
     provider_name = provider or DEFAULT_PROVIDER_BY_SCRIPT.get(script or "")
+    expected_script = language_registry.PROVIDER_SCRIPTS.get(provider_name or "")
+    if provider_name and (expected_script is None or (script and script != expected_script)):
+        return ""
     function = PROVIDERS.get(provider_name or "")
     if function is None:
         return ""
