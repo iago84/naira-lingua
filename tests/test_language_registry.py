@@ -306,7 +306,7 @@ def test_trial_russian_pack_is_registered_but_not_selectable_yet():
     assert all(row["review"] == "needs_review" for row in terms)
     lessons = sorted(path.name for path in
                      (ROOT / "corpus/languages/ru/lessons").glob("*.json"))
-    assert lessons == [f"u{unit}-l1.json" for unit in range(1, 21)]
+    assert lessons == sorted([f"u{unit}-l1.json" for unit in range(1, 21)])
 
 
 def test_bambara_and_chewa_draft_packs_are_registered_but_not_selectable():
