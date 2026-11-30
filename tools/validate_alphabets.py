@@ -14,7 +14,8 @@ READING_KEYS = {"translit", "reading", "romaji", "pinyin", "ipa"}
 NON_LATIN_LANGS = {"ja", "zh", "hi", "ur"}
 
 
-def validate_alphabet(obj: dict, name: str = "",\n                      descriptor: dict | None = None) -> list[str]:
+def validate_alphabet(obj: dict, name: str = "",
+                      descriptor: dict | None = None) -> list[str]:
     errors = []
     tag = name or obj.get("lang", "?")
     for field in REQUIRED:
@@ -135,8 +136,10 @@ def run(corpus_dir) -> int:
         return 1
     for path in sorted(alphabet_dir.glob("*.json")):
         obj = common.read_json(path, default={})
+        descriptor_path = languages_dir / path.stem / "language.json"
+        descriptor = common.read_json(descriptor_path, default={})
         count += 1
-        errors.extend(validate_alphabet(obj, path.stem))
+        errors.extend(validate_alphabet(obj, path.stem, descriptor))
         if path.stem != obj.get("lang"):
             errors.append(
                 f"{path.stem}: 'lang' ({obj.get('lang')}) no coincide con el nombre del archivo"
