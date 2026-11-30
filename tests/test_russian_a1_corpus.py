@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-from tools import common, validate, validate_lessons
+from tools import common, translit, validate, validate_lessons
 
 ROOT = Path(__file__).parents[1]
 RU = ROOT / "corpus" / "languages" / "ru"
@@ -21,6 +21,7 @@ def test_russian_a1_terms_are_static_linked_and_unverified():
     assert all(row["review"] == "needs_review" for row in terms)
     assert all(row["source_ref"] and row["license"] == "CC-BY-SA-4.0" for row in terms)
     assert all(row["translit"] and row["ipa"] for row in terms)
+    assert all(translit.transliterate(row["term"], lang="ru", script="cyrillic", provider="cyrillic-table") == row["translit"] for row in terms)
     assert validate.validate_terms(
         terms, concept_ids,
         policies={"ru": {"script": "cyrillic", "transliteration_mode": "provider"}},
