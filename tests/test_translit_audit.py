@@ -105,3 +105,10 @@ def test_mandarin_tone_marks_are_not_removed_during_comparison():
     rows = [{"term": "你好", "translit": "nǐ hǎo", "script": "han",
              "review": "verified"}]
     assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh", script="han", transliteration_mode="provider")]
+
+
+def test_none_policy_does_not_require_reading_or_human_transliteration_review():
+    rows = [{"term": "word", "translit": "", "script": "cyrillic",
+             "review": "needs_review"}]
+    assert audit_rows(rows, "xx", script="cyrillic",
+                      transliteration_mode="none") == []
