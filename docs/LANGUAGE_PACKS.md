@@ -103,14 +103,14 @@ The alphabet descriptor and language descriptor must agree on `lang`, `script` a
 
 ## 5. Registry and compatibility strategy
 
-The build reads all valid `language.json` descriptors in deterministic code order and writes `data/languages.json`. It also generates the legacy `js/langs.js` compatibility module from the same registry so current imports continue to work during the migration.
+The build reads all valid `language.json` descriptors in deterministic code order and writes `data/languages.json` (all statuses, including draft and deprecated). It also generates the legacy `js/langs.js` compatibility module from the same registry, but exports only `active` packs so draft/deprecated languages cannot be selected in the UI. Current imports continue to work without a runtime migration.
 
 Consequences:
 
 - Adding a language no longer requires hand-editing JavaScript.
 - `js/langs.js` becomes generated output; direct edits are rejected by a drift check.
 - Existing UI consumers continue to use `LANGS`, `langInfo`, `langLabel` and `isRtl`.
-- The generated registry and manifest must contain exactly the same active language codes.
+- `data/languages.json` is the canonical metadata inventory; the compiled manifest continues to describe corpus datasets, while `js/langs.js` exposes active packs only.
 - Deprecated packs remain in the corpus for historical reproducibility but are excluded from new pair selection unless explicitly requested.
 
 Do not switch the app to asynchronous registry loading in v1. That would unnecessarily widen the change and risk startup/offline regressions.
@@ -152,7 +152,14 @@ Replace language-specific direction/script assumptions with descriptor-driven po
 - Preserve reproducible timestamps and offline behavior.
 - Add tests for a Latin pack, RTL Arabic-script pack, CJK pack, unknown provider, duplicate code, descriptor/alphabet mismatch, dry-run, idempotency and no-overwrite guarantees.
 
-## 7. Transliteration policy
+## 7. Build commands and generated-file policy
+
+- `python -m tools.build .` validates descriptors and regenerates `data/languages.json` plus the backwards-compatible `js/langs.js` adapter before compiling datasets.
+- `python -m tools.language_registry --check-generated .` performs a read-only drift check and exits non-zero if either generated file is missing or stale.
+- CI tests compare both committed generated files byte-for-byte with the deterministic renderer. Hand-editing either generated file is not supported; change the language descriptor and rebuild instead.
+- The build-data workflow commits generated `data/**` and `js/langs.js` together so the browser registry cannot drift from the corpus.
+
+## 8. Transliteration policy
 
 Transliteration is a capability, not an assumption that every non-Latin script can be converted by one generic algorithm.
 
@@ -163,7 +170,7 @@ Transliteration is a capability, not an assumption that every non-Latin script c
 - Existing Hindi and Urdu curated readings remain untouched.
 - Japanese Hepburn and Chinese tone-marked pinyin retain their existing specialized providers.
 
-## 8. Implementation sequence
+## 9. Implementation sequence
 
 | Step | Deliverable | Acceptance |
 |---|---|---|
@@ -175,7 +182,7 @@ Transliteration is a capability, not an assumption that every non-Latin script c
 | LP-06 | CI and documentation | Full Python + JS suites pass; generated artifacts clean |
 | LP-07 | Trial language pack | Add one new language on a feature branch without hand-editing application source |
 
-## 9. Non-goals and safeguards
+## 10. Non-goals and safeguards
 
 - No changes to the 240 existing lesson files in this phase.
 - No automatic translation or runtime LLM dependency.
@@ -184,6 +191,6 @@ Transliteration is a capability, not an assumption that every non-Latin script c
 - No force-push and no direct writes to `main`.
 - Existing 12 languages and their content remain backward-compatible.
 
-## 10. Definition of done
+## 11. Definition of done
 
 A contributor can add a language using one documented command and a language descriptor, fill the pack's editorial data, then run one validation/build command. The new language appears in the UI and compiled dataset without manually editing application source. Existing language data, flashcards, lesson IDs, offline behavior and generated outputs remain stable.
