@@ -8,7 +8,7 @@ ROOT = Path(__file__).parents[1]
 RU = ROOT / "corpus" / "languages" / "ru"
 
 
-def test_russian_a1_terms_are_static_linked_and_unverified():
+def test_russian_terms_are_static_linked_and_unverified():
     concepts = common.read_jsonl(ROOT / "corpus" / "concepts.jsonl")
     concept_ids = {row["id"] for row in concepts}
     terms = common.read_jsonl(RU / "terms.jsonl")
@@ -30,7 +30,7 @@ def test_russian_a1_terms_are_static_linked_and_unverified():
     ) == []
 
 
-def test_russian_a1_all_twenty_lessons_have_linked_vocab_and_exercises():
+def test_russian_all_twenty_lessons_have_linked_vocab_and_exercises():
     concepts = {row["id"] for row in common.read_jsonl(ROOT / "corpus" / "concepts.jsonl")}
     terms = {row["concept"]: row for row in common.read_jsonl(RU / "terms.jsonl")}
     lesson_files = sorted((RU / "lessons").glob("u*-l1.json"))
@@ -40,7 +40,7 @@ def test_russian_a1_all_twenty_lessons_have_linked_vocab_and_exercises():
         lesson = common.read_json(path)
         assert lesson["lang"] == "ru"
         assert lesson["id"].startswith("ru-u")
-        assert lesson["level"] in {"A1", "A2"}
+        assert lesson["level"] in {"A1", "A2", "B1", "B2", "C1", "C2"}
         assert lesson["level_review"] == "needs_review"
         assert len(lesson["dialogue"]) >= 8
         assert lesson["tables"][0]["columns"] == ["es", "en", "ru"]
