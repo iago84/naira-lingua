@@ -119,10 +119,10 @@
           "answerTranslit": "aka",
           "concept": "c:colores.rojo",
           "optionTranslit": {
-            "オレンジ": "orenji",
-            "白": "shiro",
             "緑": "midori",
-            "赤": "aka"
+            "赤": "aka",
+            "白": "shiro",
+            "オレンジ": "orenji"
           },
           "options": [
             "緑",
@@ -137,10 +137,10 @@
           "answerTranslit": "ao",
           "concept": "c:colores.azul",
           "optionTranslit": {
-            "オレンジ": "orenji",
-            "ピンク": "pinku",
             "金色": "kin'iro",
-            "青": "ao"
+            "青": "ao",
+            "ピンク": "pinku",
+            "オレンジ": "orenji"
           },
           "options": [
             "金色",
@@ -157,8 +157,8 @@
           "optionTranslit": {
             "オレンジ": "orenji",
             "灰色": "haiiro",
-            "紫": "murasaki",
-            "緑": "midori"
+            "緑": "midori",
+            "紫": "murasaki"
           },
           "options": [
             "オレンジ",
@@ -173,9 +173,9 @@
           "answerTranslit": "kiiro",
           "concept": "c:colores.amarillo",
           "optionTranslit": {
-            "灰色": "haiiro",
             "茶色": "chairo",
             "赤": "aka",
+            "灰色": "haiiro",
             "黄色": "kiiro"
           },
           "options": [
@@ -191,10 +191,10 @@
           "answerTranslit": "kuro",
           "concept": "c:colores.negro",
           "optionTranslit": {
-            "オレンジ": "orenji",
-            "茶色": "chairo",
             "青": "ao",
-            "黒": "kuro"
+            "黒": "kuro",
+            "茶色": "chairo",
+            "オレンジ": "orenji"
           },
           "options": [
             "青",
@@ -210,9 +210,9 @@
           "concept": "c:colores.blanco",
           "optionTranslit": {
             "灰色": "haiiro",
-            "白": "shiro",
+            "黄色": "kiiro",
             "金色": "kin'iro",
-            "黄色": "kiiro"
+            "白": "shiro"
           },
           "options": [
             "灰色",
@@ -227,9 +227,9 @@
           "answerTranslit": "orenji",
           "concept": "c:colores.naranja",
           "optionTranslit": {
-            "オレンジ": "orenji",
             "白": "shiro",
             "茶色": "chairo",
+            "オレンジ": "orenji",
             "金色": "kin'iro"
           },
           "options": [
@@ -245,10 +245,10 @@
           "answerTranslit": "pinku",
           "concept": "c:colores.rosa",
           "optionTranslit": {
-            "ピンク": "pinku",
             "赤": "aka",
-            "黄色": "kiiro",
-            "黒": "kuro"
+            "黒": "kuro",
+            "ピンク": "pinku",
+            "黄色": "kiiro"
           },
           "options": [
             "赤",
@@ -257,6 +257,78 @@
             "黄色"
           ],
           "prompt": "rosa"
+        },
+        {
+          "concept": "c:colores.morado-violeta",
+          "prompt": "morado / violeta",
+          "answer": "紫",
+          "options": [
+            "紫",
+            "青",
+            "赤",
+            "緑"
+          ],
+          "answerTranslit": "murasaki",
+          "optionTranslit": {
+            "紫": "murasaki",
+            "青": "ao",
+            "赤": "aka",
+            "緑": "midori"
+          }
+        },
+        {
+          "concept": "c:colores.marron",
+          "prompt": "marrón",
+          "answer": "茶色",
+          "options": [
+            "茶色",
+            "黒",
+            "白",
+            "オレンジ"
+          ],
+          "answerTranslit": "chairo",
+          "optionTranslit": {
+            "茶色": "chairo",
+            "黒": "kuro",
+            "白": "shiro",
+            "オレンジ": "orenji"
+          }
+        },
+        {
+          "concept": "c:colores.gris",
+          "prompt": "gris",
+          "answer": "灰色",
+          "options": [
+            "灰色",
+            "黄色",
+            "ピンク",
+            "黒"
+          ],
+          "answerTranslit": "haiiro",
+          "optionTranslit": {
+            "灰色": "haiiro",
+            "黄色": "kiiro",
+            "ピンク": "pinku",
+            "黒": "kuro"
+          }
+        },
+        {
+          "concept": "c:colores.dorado",
+          "prompt": "dorado",
+          "answer": "金色",
+          "options": [
+            "金色",
+            "緑",
+            "紫",
+            "白"
+          ],
+          "answerTranslit": "kin'iro",
+          "optionTranslit": {
+            "金色": "kin'iro",
+            "緑": "midori",
+            "紫": "murasaki",
+            "白": "shiro"
+          }
         }
       ],
       "title": {
