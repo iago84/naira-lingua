@@ -25,7 +25,7 @@ def valid_pack():
 def test_current_repository_registry_is_valid():
     errors, total, active = language_registry.audit_registry(ROOT)
     assert errors == []
-    assert total == 13
+    assert total == 15
     assert active == 12
     assert language_registry.check_generated_registry(ROOT) == []
     assert language_registry.run(ROOT, check_generated=True) == 0
@@ -300,3 +300,29 @@ def test_trial_russian_pack_is_registered_but_not_selectable_yet():
     assert "ru:" not in js_registry
     assert (ROOT / "corpus/languages/ru/terms.jsonl").read_text(encoding="utf-8") == ""
     assert list((ROOT / "corpus/languages/ru/lessons").glob("*.json")) == []
+
+
+def test_bambara_and_chewa_draft_packs_are_registered_but_not_selectable():
+    descriptors = language_registry.load_descriptors(ROOT)
+    by_code = {item["code"]: item for item in descriptors}
+    for code, script, locale in (
+        ("bm", "latin", "bm-ML"),
+        ("ny", "latin", "ny-MW"),
+    ):
+        assert by_code[code]["status"] == "draft"
+        assert by_code[code]["script"] == script
+        assert by_code[code]["locale"] == locale
+        assert by_code[code]["transliteration"] == {"mode": "none"}
+    ui = language_registry.render_js_registry(descriptors)
+    assert "bm: { name:" not in ui
+    assert "ny: { name:" not in ui
+
+
+def test_bambara_and_chewa_alphabet_scaffolds_include_language_specific_graphemes():
+    bm = json.loads((ROOT / "corpus/alphabets/bm.json").read_text(encoding="utf-8"))
+    ny = json.loads((ROOT / "corpus/alphabets/ny.json").read_text(encoding="utf-8"))
+    bm_chars = {item["char"] for section in bm["sections"] for item in section["items"]}
+    ny_chars = {item["char"] for section in ny["sections"] for item in section["items"]}
+    assert {"ɛ", "ɔ", "ŋ", "ɲ"} <= bm_chars
+    assert "ŵ" in ny_chars
+    assert {"ch", "ph", "th", "ng’", "ny"} <= ny_chars
