@@ -45,6 +45,7 @@ def test_russian_a1_first_two_lessons_have_linked_vocab_and_exercises():
         assert len(lesson["tables"][0]["rows"]) == len(lesson["concepts"])
         assert lesson["exercises"]
         assert all(cid in concepts and cid in terms for cid in lesson["concepts"])
+        assert all(line.get("translit") == terms[line["concept"]]["translit"] for line in lesson["dialogue"])
         assert validate_lessons.validate_lesson(lesson, known_concepts=concepts) == []
         for group in lesson["exercises"]:
             for item in group["items"]:
