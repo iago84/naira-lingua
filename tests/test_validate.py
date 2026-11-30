@@ -63,7 +63,11 @@ def test_non_latin_terms_require_valid_script_and_reading():
          "translit": "", "source": "manual", "license": "CC-BY-SA-4.0",
          "review": "verified"},
     ]
-    errors = validate.validate_terms(rows, concept_ids={"c:x", "c:y"})
+    policies = {
+        "ja": {"script": "japanese", "transliteration_mode": "provider"},
+        "zh": {"script": "han", "transliteration_mode": "provider"},
+    }
+    errors = validate.validate_terms(rows, concept_ids={"c:x", "c:y"}, policies=policies)
     assert any("script" in error and "ja" in error for error in errors)
     assert any("lectura" in error and "zh" in error for error in errors)
 
@@ -102,9 +106,7 @@ def test_multilingual_schema_requires_script_and_non_latin_reading():
     term_schema = schema["$defs"]["term"]
     assert "script" in term_schema["required"]
     conditions = term_schema["allOf"]
-    assert {item["if"]["properties"]["lang"]["const"] for item in conditions} == {
-        "ja", "zh", "hi", "ur"
-    }
+    assert conditions == []
 
 
 def test_hindi_and_urdu_term_script_policies_are_explicit():
@@ -116,4 +118,9 @@ def test_hindi_and_urdu_term_script_policies_are_explicit():
          "translit": "salaam", "source": "manual", "license": "CC-BY-SA-4.0",
          "review": "needs_review"},
     ]
-    assert validate.validate_terms(rows, concept_ids={"c:hi", "c:ur"}) == []
+    policies = {
+        "hi": {"script": "devanagari", "transliteration_mode": "manual"},
+        "ur": {"script": "arabic", "transliteration_mode": "manual"},
+    }
+    assert validate.validate_terms(rows, concept_ids={"c:hi", "c:ur"},
+                                   policies=policies) == []
