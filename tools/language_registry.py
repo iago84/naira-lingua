@@ -161,7 +161,7 @@ def load_descriptors(repo_dir: str | Path) -> list[dict]:
     repo = Path(repo_dir)
     errors, _, _ = audit_registry(repo)
     if errors:
-        raise ValueError("language registry inválido:\\n" + "\\n".join(errors))
+        raise ValueError("language registry inválido:\n" + "\n".join(errors))
     descriptors = []
     for folder in sorted((repo / "corpus" / "languages").iterdir()):
         if folder.is_dir():
@@ -177,7 +177,7 @@ def render_data_registry(descriptors: list[dict]) -> str:
         "schema_version": 1,
         "languages": descriptors,
     }
-    return json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\\n"
+    return json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
 
 
 def render_js_registry(descriptors: list[dict]) -> str:
@@ -216,7 +216,7 @@ def render_js_registry(descriptors: list[dict]) -> str:
         "}",
         "",
     ])
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 
 def generated_registry_files(repo_dir: str | Path) -> dict[Path, str]:
@@ -231,12 +231,10 @@ def generated_registry_files(repo_dir: str | Path) -> dict[Path, str]:
 
 def write_generated_registry(repo_dir: str | Path) -> list[Path]:
     """Write the canonical data registry and legacy JavaScript adapter."""
-    from . import common
-
     generated = generated_registry_files(repo_dir)
     for path, content in generated.items():
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(content, encoding="utf-8", newline="\\n")
+        path.write_text(content, encoding="utf-8", newline="\n")
     return list(generated)
 
 
