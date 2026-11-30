@@ -14,22 +14,23 @@ READING_KEYS = {"translit", "reading", "romaji", "pinyin", "ipa"}
 NON_LATIN_LANGS = {"ja", "zh", "hi", "ur"}
 
 
-def validate_alphabet(obj: dict, name: str = "") -> list[str]:
+def validate_alphabet(obj: dict, name: str = "",
+                      descriptor: dict | None = None) -> list[str]:
     errors = []
     tag = name or obj.get("lang", "?")
     for field in REQUIRED:
-        if not obj.get(field):
+        if field not in obj or obj[field] is None:
             errors.append(f"{tag}: falta '{field}'")
 
     lang = obj.get("lang")
-    expected_script = SCRIPT_BY_LANG.get(lang)
+    expected_script = (descriptor or {}).get("script") or SCRIPT_BY_LANG.get(lang)
     if expected_script and obj.get("script") != expected_script:
         errors.append(
             f"{tag}: script inválido para {lang}: esperado '{expected_script}', "
             f"recibido '{obj.get('script')}'"
         )
 
-    expected_direction = DIRECTION_BY_LANG.get(lang, "ltr")
+    expected_direction = (descriptor or {}).get("direction") or DIRECTION_BY_LANG.get(lang, "ltr")
     if obj.get("direction") and obj["direction"] not in DIRECTIONS:
         errors.append(f"{tag}: direction inválida '{obj['direction']}'")
     elif obj.get("direction") and obj["direction"] != expected_direction:
@@ -47,7 +48,12 @@ def validate_alphabet(obj: dict, name: str = "") -> list[str]:
         errors.append(f"{tag}: title sin traducciones")
 
     sections = obj.get("sections") or []
-    if not isinstance(sections, list) or not sections:
+    draft_metadata_only = (
+        isinstance(descriptor, dict)
+        and descriptor.get("status") == "draft"
+        and sections == []
+    )
+    if not isinstance(sections, list) or (not sections and not draft_metadata_only):
         errors.append(f"{tag}: sections debe contener al menos una sección")
         sections = []
 
@@ -130,8 +136,10 @@ def run(corpus_dir) -> int:
         return 1
     for path in sorted(alphabet_dir.glob("*.json")):
         obj = common.read_json(path, default={})
+        descriptor_path = languages_dir / path.stem / "language.json"
+        descriptor = common.read_json(descriptor_path, default={})
         count += 1
-        errors.extend(validate_alphabet(obj, path.stem))
+        errors.extend(validate_alphabet(obj, path.stem, descriptor))
         if path.stem != obj.get("lang"):
             errors.append(
                 f"{path.stem}: 'lang' ({obj.get('lang')}) no coincide con el nombre del archivo"
