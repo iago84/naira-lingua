@@ -47,7 +47,7 @@ def audit_rows(rows, lang, script=None, transliteration_mode=None):
             issues.append((index, row, "same-as-source"))
         if script and row.get("script") != script:
             issues.append((index, row, "script-mismatch"))
-        if non_latin and row.get("review") in HUMAN_REVIEW_STATES:
+        if requires_reading and row.get("review") in HUMAN_REVIEW_STATES:
             issues.append((index, row, "unverified-reading-needs-human-review"))
     return issues
 
