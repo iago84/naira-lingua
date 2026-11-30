@@ -318,3 +318,24 @@ registry cannot be silently repaired by the CI build.
 - Include tests for provider/script policy when adding a provider.
 - Do not modify unrelated language lessons or transliteration outputs.
 - Require green CI; merge through a PR and verify the post-merge data and Pages workflows.
+
+
+## 13. LP-07 trial — Russian draft pack
+
+The repository includes a real trial pack for Russian (`ru`) created from the
+LP-04 scaffold contract:
+
+- `language.json`: `ru-RU`, Cyrillic, LTR, provider `cyrillic-table`, status
+  `draft`.
+- `corpus/alphabets/ru.json`: metadata only, with an empty inventory awaiting
+  linguistic authoring.
+- `terms.jsonl` and `lessons/`: intentionally empty; no translations or
+  lessons have been fabricated.
+- `data/languages.json`: includes the draft descriptor.
+- `js/langs.js`: remains unchanged because only active packs are selectable.
+
+The trial demonstrates that a new code and script can pass registry validation
+and be represented in generated metadata without editing application source.
+It does not claim that Russian content is ready for learners. Activation remains
+blocked on a reviewed Cyrillic inventory, sourced vocabulary, lessons,
+flashcards and exercise QA.
