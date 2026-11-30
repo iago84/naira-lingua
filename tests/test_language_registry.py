@@ -25,7 +25,7 @@ def valid_pack():
 def test_current_repository_registry_is_valid():
     errors, total, active = language_registry.audit_registry(ROOT)
     assert errors == []
-    assert total == 13
+    assert total == 19
     assert active == 12
     assert language_registry.check_generated_registry(ROOT) == []
     assert language_registry.run(ROOT, check_generated=True) == 0
@@ -300,3 +300,46 @@ def test_trial_russian_pack_is_registered_but_not_selectable_yet():
     assert "ru:" not in js_registry
     assert (ROOT / "corpus/languages/ru/terms.jsonl").read_text(encoding="utf-8") == ""
     assert list((ROOT / "corpus/languages/ru/lessons").glob("*.json")) == []
+
+
+def test_african_draft_packs_are_scaffold_reproducible(tmp_path):
+    from tools import new_language
+
+    expected = {
+        "bm": ("Bamanankan", "Bambara", "bm-Latn-ML", "🇲🇱"),
+        "ny": ("Chichewa", "Chewa", "ny-MW", "🇲🇼"),
+        "wo": ("Wolof", "Wolof", "wo-SN", "🇸🇳"),
+        "yo": ("Yorùbá", "Yoruba", "yo-NG", "🇳🇬"),
+        "ha": ("Hausa", "Hausa", "ha-Latn-NG", "🇳🇬"),
+        "zu": ("isiZulu", "Zulu", "zu-ZA", "🇿🇦"),
+    }
+    for code, (name, name_en, locale, flag) in expected.items():
+        target = tmp_path / code
+        assert new_language.scaffold(
+            target, code=code, name=name, name_en=name_en,
+            locale=locale, script="latin", direction="ltr", flag=flag,
+            transliteration_mode="none", provider=None,
+            status="draft", notes=None, apply=True,
+        ) == 0
+        actual_descriptor = json.loads(
+            (ROOT / "corpus/languages" / code / "language.json").read_text(encoding="utf-8")
+        )
+        generated_descriptor = json.loads(
+            (target / "corpus/languages" / code / "language.json").read_text(encoding="utf-8")
+        )
+        assert generated_descriptor == actual_descriptor
+        assert (target / "corpus/alphabets" / f"{code}.json").read_bytes() == (
+            ROOT / "corpus/alphabets" / f"{code}.json"
+        ).read_bytes()
+        assert (target / "corpus/languages" / code / "terms.jsonl").read_text(encoding="utf-8") == ""
+        assert not list((target / "corpus/languages" / code / "lessons").glob("*.json"))
+
+
+def test_all_african_additions_are_draft_and_not_ui_selectable():
+    descriptors = language_registry.load_descriptors(ROOT)
+    new_codes = {"bm", "ny", "wo", "yo", "ha", "zu"}
+    by_code = {item["code"]: item for item in descriptors}
+    assert new_codes <= by_code.keys()
+    assert all(by_code[code]["status"] == "draft" for code in new_codes)
+    ui = language_registry.render_js_registry(descriptors)
+    assert all(f"{code}: {{ name:" not in ui for code in new_codes)
