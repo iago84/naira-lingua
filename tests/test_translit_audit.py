@@ -86,13 +86,13 @@ def test_unknown_language_filter_fails_clearly(tmp_path):
 def test_punctuation_difference_is_not_same_as_source():
     rows = [{"term": "你好。", "translit": "你好", "script": "han",
              "review": "verified"}]
-    assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh")]
+    assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh", script="han", transliteration_mode="provider")]
 
 
 def test_unicode_diacritics_are_not_stripped_from_reading_comparison():
     rows = [{"term": "你好", "translit": "nǐ hǎo", "script": "han",
              "review": "verified"}]
-    assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh")]
+    assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh", script="han", transliteration_mode="provider")]
 
 
 def test_canonical_unicode_equivalence_is_detected_without_stripping_marks():
@@ -104,4 +104,4 @@ def test_canonical_unicode_equivalence_is_detected_without_stripping_marks():
 def test_mandarin_tone_marks_are_not_removed_during_comparison():
     rows = [{"term": "你好", "translit": "nǐ hǎo", "script": "han",
              "review": "verified"}]
-    assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh")]
+    assert "same-as-source" not in [issue for _, _, issue in audit_rows(rows, "zh", script="han", transliteration_mode="provider")]
