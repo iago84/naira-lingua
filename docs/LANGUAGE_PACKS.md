@@ -511,3 +511,19 @@ reference targets. The AI-assisted entries are original editorial mappings,
 not copied dictionary definitions or exercises. All records remain
 `needs_review` until checked by a competent Russian speaker and a pedagogical
 reviewer.
+
+## 18. Russian course localization QA
+
+A follow-up quality pass localized the learner-facing lesson metadata for all
+20 Russian lessons:
+- Russian titles, learning objectives and explanations.
+- Russian labels for multiple-choice and typing exercises.
+- Russian-language grammar and usage notes.
+- Separate Spanish and English note arrays, correcting the earlier duplication
+  of Spanish text inside the English field for units 3–19.
+
+The content remains static, concept-linked and draft-only. This metadata pass
+does not certify lexical accuracy, pronunciation, stress, declension or
+conjugation. All Russian terms and lessons remain `needs_review`; the pack
+must not be activated until those checks and competent-speaker review are
+complete.
