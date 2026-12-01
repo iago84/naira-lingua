@@ -24,3 +24,11 @@ been retained for the original first 24 terms; new IPA values are deliberately
 left unset rather than publishing unverified phonetic transcriptions. Review
 the vocabulary, stress, inflection and exercises with a competent Russian
 speaker before changing the pack status from `draft`.
+
+## Localization and pedagogical QA
+
+All 20 lessons now include Russian-language lesson titles, learning objectives,
+explanations, exercise labels and learner-facing grammar notes. Spanish and
+English grammar notes are stored separately instead of duplicating both
+languages in the English field. The course remains a draft and all content
+remains `needs_review` pending independent Russian-language review.

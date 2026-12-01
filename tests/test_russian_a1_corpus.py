@@ -42,6 +42,12 @@ def test_russian_all_twenty_lessons_have_linked_vocab_and_exercises():
         assert lesson["id"].startswith("ru-u")
         assert lesson["level"] in {"A1", "A2", "B1", "B2", "C1", "C2"}
         assert lesson["level_review"] == "needs_review"
+        assert isinstance(lesson["title"].get("ru"), str) and lesson["title"]["ru"]
+        assert len(lesson["objectives"].get("ru", [])) >= 2
+        assert lesson["explanation"].get("ru")
+        assert lesson["language_notes"].get("ru")
+        assert all(group["title"].get("ru") for group in lesson["exercises"])
+        assert all(isinstance(value, str) and value.strip() for value in lesson["language_notes"].get("en", []))
         assert len(lesson["dialogue"]) >= 8
         assert lesson["tables"][0]["columns"] == ["es", "en", "ru"]
         assert len(lesson["tables"][0]["rows"]) == len(lesson["concepts"])
