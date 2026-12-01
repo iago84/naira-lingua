@@ -8,6 +8,7 @@ def test_audit_reports_missing_stress_ipa_and_morphology_without_guessing():
             "concept": "c:test.word",
             "term": "молоко",
             "stress_marked": "молоко́",
+            "stress_source_ref": "ru-wiktionary-stress",
             "ipa": None,
             "pos": "noun",
             "gender": None,
@@ -42,4 +43,34 @@ def test_audit_flags_stress_form_that_does_not_match_lemma():
     }])
     assert report["gaps"][0]["missing"] == [
         "stress_marked_mismatch", "ipa"
+    ]
+
+
+
+def test_audit_requires_real_accent_and_source_reference():
+    report = audit_terms([
+        {
+            "concept": "c:test.no-accent",
+            "term": "молоко",
+            "stress_marked": "молоко",
+            "stress_source_ref": "ru-wiktionary-stress",
+            "ipa": None,
+            "pos": "noun",
+            "gender": "neuter",
+        },
+        {
+            "concept": "c:test.no-source",
+            "term": "молоко",
+            "stress_marked": "молоко́",
+            "ipa": None,
+            "pos": "noun",
+            "gender": "neuter",
+        },
+    ])
+    assert report["summary"]["with_stress"] == 0
+    assert report["gaps"][0]["missing"] == [
+        "stress_mark_missing_accent", "ipa"
+    ]
+    assert report["gaps"][1]["missing"] == [
+        "stress_source_ref", "ipa"
     ]
