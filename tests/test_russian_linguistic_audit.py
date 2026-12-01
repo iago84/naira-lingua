@@ -35,7 +35,7 @@ def test_audit_flags_stress_form_that_does_not_match_lemma():
     report = audit_terms([{
         "concept": "c:test.word",
         "term": "молоко",
-        "stress_marked": "мОлоко",
+        "stress_marked": "мО́локо",
         "ipa": None,
         "pos": "noun",
         "gender": "neuter",
