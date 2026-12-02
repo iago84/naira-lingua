@@ -63,3 +63,15 @@ test("renderStudy keeps IPA hidden until its independent hint is requested", () 
   const visibleBack = renderStudy({ t: tt, pairs: PAIRS, i: 0, flipped: true, showIPA: true });
   assert.match(visibleBack, /bɔ̃\.ʒuʁ/);
 });
+
+
+test("renderStudy displays optional Russian stress and grammar hints", () => {
+  const pair = { ...PAIRS[0], tgt: "молоко", tgtStress: "молоко́",
+    tgtGrammar: "sustantivo · neutro" };
+  const hidden = renderStudy({ t: tt, pairs: [pair], i: 0, flipped: true });
+  assert.doesNotMatch(hidden, /молоко́/);
+  const visible = renderStudy({ t: tt, pairs: [pair], i: 0, flipped: true,
+    showStress: true, showGrammar: true });
+  assert.match(visible, /молоко́/);
+  assert.match(visible, /sustantivo · neutro/);
+});

@@ -30,6 +30,27 @@ def _build_timestamp(repo: Path) -> str:
     return datetime.datetime.now(datetime.UTC).isoformat()
 
 
+def attach_lexical_metadata(lessons: list[dict], terms: list[dict]) -> list[dict]:
+    """Attach source-backed Russian pronunciation/morphology to static lessons."""
+    by_concept = {row["concept"]: row for row in terms if row.get("lang") == "ru"}
+    for lesson in lessons:
+        metadata = {}
+        for concept_id in lesson.get("concepts", []):
+            term = by_concept.get(concept_id)
+            if not term:
+                continue
+            fields = {
+                key: term[key]
+                for key in ("term", "stress_marked", "stress_type", "pos", "gender", "morphology")
+                if term.get(key) is not None
+            }
+            if fields:
+                metadata[concept_id] = fields
+        if metadata:
+            lesson["lexical_metadata"] = metadata
+    return lessons
+
+
 def run(repo_dir) -> None:
     repo = Path(repo_dir)
     language_registry.write_generated_registry(repo)
@@ -44,6 +65,8 @@ def run(repo_dir) -> None:
         if lesson_dir.exists():
             for fp in sorted(lesson_dir.glob("*.json")):
                 lessons.append(common.read_json(fp, default={}))
+        if lang_dir.name == "ru":
+            lessons = attach_lexical_metadata(lessons, terms)
         common.write_json(repo / "data" / f"lessons.{lang_dir.name}.json", lessons)
         langs.append(lang_dir.name)
         counts[lang_dir.name] = len(terms)

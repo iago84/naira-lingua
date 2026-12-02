@@ -28,7 +28,7 @@ def test_audit_reports_missing_stress_ipa_and_morphology_without_guessing():
     assert report["summary"]["with_ipa"] == 1
     assert report["summary"]["with_pos"] == 2
     assert report["gaps"][0]["missing"] == ["ipa", "gender"]
-    assert report["gaps"][1]["missing"] == ["stress_marked"]
+    assert report["gaps"][1]["missing"] == ["stress_marked", "ipa_source_ref"]
 
 
 def test_audit_flags_stress_form_that_does_not_match_lemma():
@@ -74,3 +74,57 @@ def test_audit_requires_real_accent_and_source_reference():
     assert report["gaps"][1]["missing"] == [
         "stress_source_ref", "ipa"
     ]
+
+
+def test_audit_accepts_source_backed_implicit_stress_for_monosyllables_and_yo():
+    report = audit_terms([
+        {
+            "concept": "c:test.monosyllable",
+            "term": "дом",
+            "stress_marked": "дом",
+            "stress_type": "monosyllabic",
+            "stress_source_ref": "ru-openrussian-csv-backup",
+            "ipa": None,
+            "pos": "noun",
+            "gender": "masculine",
+        },
+        {
+            "concept": "c:test.yo",
+            "term": "ёлка",
+            "stress_marked": "ёлка",
+            "stress_type": "ё_implicit",
+            "stress_source_ref": "ru-openrussian-csv-backup",
+            "ipa": None,
+            "pos": "noun",
+            "gender": "feminine",
+        },
+    ])
+    assert report["summary"]["with_stress"] == 2
+    assert [gap["missing"] for gap in report["gaps"]] == [["ipa"], ["ipa"]]
+
+
+def test_audit_accepts_source_backed_implicit_stress_for_monosyllables_and_yo():
+    report = audit_terms([
+        {
+            "concept": "c:test.monosyllable",
+            "term": "дом",
+            "stress_marked": "дом",
+            "stress_type": "monosyllabic",
+            "stress_source_ref": "ru-openrussian-csv-backup",
+            "ipa": None,
+            "pos": "noun",
+            "gender": "masculine",
+        },
+        {
+            "concept": "c:test.yo",
+            "term": "ёлка",
+            "stress_marked": "ёлка",
+            "stress_type": "ё_implicit",
+            "stress_source_ref": "ru-openrussian-csv-backup",
+            "ipa": None,
+            "pos": "noun",
+            "gender": "feminine",
+        },
+    ])
+    assert report["summary"]["with_stress"] == 2
+    assert [gap["missing"] for gap in report["gaps"]] == [["ipa"], ["ipa"]]

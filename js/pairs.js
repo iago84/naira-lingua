@@ -20,6 +20,14 @@ export function translitOf(term) {
   return term.translit || "";
 }
 
+function grammarSummary(term) {
+  if (!term) return "";
+  const pos = ({ noun: "sustantivo", adjective: "adjetivo", verb: "verbo", numeral: "numeral" })[term.pos] || "";
+  const gender = ({ masculine: "masculino", feminine: "femenino", neuter: "neutro" })[term.gender] || "";
+  const aspect = ({ perfective: "aspecto perfectivo", imperfective: "aspecto imperfectivo" })[term.morphology?.aspect] || "";
+  return [pos, gender, aspect].filter(Boolean).join(" · ");
+}
+
 export function buildPair(concepts, srcTerms, tgtTerms) {
   const src = indexTerms(srcTerms);
   const tgt = indexTerms(tgtTerms);
@@ -39,7 +47,11 @@ export function buildPair(concepts, srcTerms, tgtTerms) {
       tgtTranslit: translitOf(target),
       srcIpa: source.ipa || "",
       tgtIpa: target.ipa || "",
-      contentVersion: JSON.stringify([source.term, target.term, source.translit || "", target.translit || "", source.ipa || "", target.ipa || ""]),
+      srcStress: source.stress_marked || "",
+      tgtStress: target.stress_marked || "",
+      srcGrammar: grammarSummary(source),
+      tgtGrammar: grammarSummary(target),
+      contentVersion: JSON.stringify([source.term, target.term, source.translit || "", target.translit || "", source.ipa || "", target.ipa || "", source.stress_marked || "", target.stress_marked || "", source.gender || "", target.gender || "", source.morphology?.aspect || "", target.morphology?.aspect || ""]),
     });
   }
   return out;
@@ -59,6 +71,10 @@ export function orientPair(pair, direction = "forward") {
     tgtTranslit: pair.srcTranslit || "",
     srcIpa: pair.tgtIpa || "",
     tgtIpa: pair.srcIpa || "",
+    srcStress: pair.tgtStress || "",
+    tgtStress: pair.srcStress || "",
+    srcGrammar: pair.tgtGrammar || "",
+    tgtGrammar: pair.srcGrammar || "",
   };
 }
 

@@ -27,6 +27,8 @@ def audit_terms(rows: list[dict]) -> dict:
         "terms": len(rows),
         "with_stress": 0,
         "with_ipa": 0,
+        "ipa_source_backed": 0,
+        "ipa_provisional": 0,
         "with_pos": 0,
         "nouns_with_gender": 0,
         "needs_review": 0,
@@ -40,7 +42,17 @@ def audit_terms(rows: list[dict]) -> dict:
         missing = []
 
         if isinstance(stress_marked, str) and stress_marked.strip():
-            if "\u0301" not in unicodedata.normalize("NFD", stress_marked):
+            stress_type = row.get("stress_type")
+            normalized = unicodedata.normalize("NFD", stress_marked)
+            has_acute = "\u0301" in normalized
+            implicit_valid = (
+                stress_type == "monosyllabic" and len([
+                    char for char in term.lower() if char in "аеёиоуыэюя"
+                ]) == 1
+            ) or (
+                stress_type == "ё_implicit" and ("ё" in term.lower())
+            )
+            if not has_acute and not implicit_valid:
                 missing.append("stress_mark_missing_accent")
             elif _without_stress(stress_marked) != _without_stress(term):
                 missing.append("stress_marked_mismatch")
@@ -53,6 +65,11 @@ def audit_terms(rows: list[dict]) -> dict:
 
         if row.get("ipa"):
             counts["with_ipa"] += 1
+            if row.get("ipa_source_ref"):
+                counts["ipa_source_backed"] += 1
+            else:
+                counts["ipa_provisional"] += 1
+                missing.append("ipa_source_ref")
         else:
             missing.append("ipa")
 
@@ -80,6 +97,7 @@ def audit_terms(rows: list[dict]) -> dict:
 
     counts["without_stress"] = counts["terms"] - counts["with_stress"]
     counts["without_ipa"] = counts["terms"] - counts["with_ipa"]
+    counts["without_source_backed_ipa"] = counts["terms"] - counts["ipa_source_backed"]
     counts["without_pos"] = counts["terms"] - counts["with_pos"]
     return {"summary": counts, "gaps": entries}
 

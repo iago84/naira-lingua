@@ -33,7 +33,8 @@ test("buildPair solo incluye conceptos presentes en ambos idiomas", () => {
     concept: "c:saludos.hola", domain: "saludos", icon: "👋",
     gloss_es: "saludo", src: "hola", tgt: "salut",
     srcTranslit: "", tgtTranslit: "", srcIpa: "", tgtIpa: "",
-    contentVersion: JSON.stringify(["hola", "salut", "", "", "", ""]),
+    srcStress: "", tgtStress: "", srcGrammar: "", tgtGrammar: "",
+    contentVersion: JSON.stringify(["hola", "salut", "", "", "", "", "", "", "", "", "", ""]),
   });
 });
 
@@ -91,4 +92,15 @@ test("orientPairs conserva la identidad conceptual en ambas direcciones", () => 
   assert.equal(reverse[0].concept, pairs[0].concept);
   assert.equal(reverse[0].src, pairs[0].tgt);
   assert.equal(reverse[0].tgt, pairs[0].src);
+});
+
+
+test("buildPair carries stress and grammar metadata into study pairs", () => {
+  const concepts = [{ id: "c:test", domain: "people" }];
+  const es = [{ concept: "c:test", term: "leche", review: "verified" }];
+  const ru = [{ concept: "c:test", term: "молоко", pos: "noun", gender: "neuter",
+    stress_marked: "молоко́", morphology: { kind: "noun" }, review: "needs_review" }];
+  const pair = buildPair(concepts, es, ru)[0];
+  assert.equal(pair.tgtStress, "молоко́");
+  assert.equal(pair.tgtGrammar, "sustantivo · neutro");
 });
