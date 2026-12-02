@@ -65,5 +65,34 @@
     "license": "CC BY-SA 3.0",
     "scope": "Candidate morphological cross-reference for part of speech and inflection; exact resource version and licence must be recorded before importing derived data.",
     "accessed": "2026-12-01"
+  },
+  "ru-openrussian-dictionary": {
+    "title": "OpenRussian public Russian dictionary database",
+    "publisher": "OpenRussian.org",
+    "url": "https://en.openrussian.org/dictionary-data",
+    "license": "CC BY-SA",
+    "scope": "Primary public reference dataset for Russian lexical attributes, translations and inflection paradigms; live database exports are refreshed nightly.",
+    "accessed": "2026-12-02"
+  },
+  "ru-openrussian-csv-backup": {
+    "title": "OpenRussian Russian Dictionary Data (public CSV backup)",
+    "publisher": "OpenRussian.org / Badestrand",
+    "url": "https://github.com/Badestrand/russian-dictionary",
+    "repository_commit": "50e210c4803237779cb562bc1abcea529066031c",
+    "files": {
+      "nouns": "nouns.csv",
+      "verbs": "verbs.csv",
+      "adjectives": "adjectives.csv",
+      "others": "others.csv"
+    },
+    "file_blob_shas": {
+      "nouns": "202e6e19918681f1de061aa8b1839885721e60e9",
+      "verbs": "efc1aebf79e36dc97d86c9bbce93810b7b1a997a",
+      "adjectives": "09986b701d1b232abb50db96c30b81ceab1c6526",
+      "others": "2f819ba39652fceab3afe39ff9ef2a69b0dbd49d"
+    },
+    "license": "CC BY-SA 4.0",
+    "scope": "Historical public CSV backup used for exact headword cross-reference and candidate stress, gender, inflection and aspect metadata. Upstream README explicitly warns that these CSVs are outdated; all imported records remain needs_review and must be reconciled against the live database.",
+    "accessed": "2026-12-02"
   }
 }
