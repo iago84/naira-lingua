@@ -109,3 +109,24 @@ The first import summary and exact unresolved concepts are in
 `reports/ru-dictionary-crosscheck.json`. Candidate paradigms are stored in
 `corpus/languages/ru/morphology.jsonl` and are also embedded in the matching
 term records so the static build can ship them without a runtime service.
+
+
+## IPA evidence status
+
+The 24 IPA values present before dictionary enrichment are explicitly tagged
+`provisional_unverified`. They are not counted as source-backed IPA. The
+remaining 216 terms have no IPA. No new IPA was generated from spelling or
+stress marks. The audit reports provisional IPA separately from IPA with an
+explicit per-entry `ipa_source_ref`; at this stage the latter count is zero.
+
+## Attribution and redistribution
+
+The imported OpenRussian-derived fields are a modified subset of the public
+OpenRussian dictionary CSV snapshot, pinned to the commit and file blob SHAs in
+`corpus/sources.json`. Source stress apostrophes were converted to Unicode
+combining acute accents; candidate noun/adjective/verb inflections were
+normalized into the NAIRA-LINGUA JSONL structure; records were matched to
+existing concepts and remain marked for review. These derivative fields and
+`morphology.jsonl` are distributed under CC BY-SA 4.0 with attribution to
+OpenRussian.org and its upstream contributors. The live OpenRussian database
+and its current export should be checked before release.
