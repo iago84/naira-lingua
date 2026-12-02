@@ -144,3 +144,22 @@ test("renderLesson labels provisional CEFR level as indicative", () => {
   const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
   assert.match(html, /Nivel orientativo: A1/);
 });
+
+
+test("renderLesson shows source-backed stress and morphology hints when available", () => {
+  const lesson = {
+    ...LESSON,
+    concepts: ["c:milk"],
+    dialogue: [{ speaker: "A", concept: "c:milk", ru: "молоко", es: "leche" }],
+    tables: [{ type: "vocabulary", title: "es · ru", columns: ["es", "ru"],
+      rows: [["leche", "молоко"]] }],
+    lexical_metadata: { "c:milk": { term: "молоко", stress_marked: "молоко́",
+      pos: "noun", gender: "neuter", morphology: { kind: "noun", gender: "neuter" } } },
+    exercises: [{ type: "choice", title: { es: "Elige" }, items: [{
+      concept: "c:milk", prompt: "leche", answer: "молоко",
+      options: ["молоко", "вода"] }] }],
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es" });
+  assert.match(html, /Acento: молоко́/);
+  assert.match(html, /Género: neutro/);
+});
