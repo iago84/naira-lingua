@@ -28,7 +28,7 @@ def test_audit_reports_missing_stress_ipa_and_morphology_without_guessing():
     assert report["summary"]["with_ipa"] == 1
     assert report["summary"]["with_pos"] == 2
     assert report["gaps"][0]["missing"] == ["ipa", "gender"]
-    assert report["gaps"][1]["missing"] == ["stress_marked"]
+    assert report["gaps"][1]["missing"] == ["stress_marked", "ipa_source_ref"]
 
 
 def test_audit_flags_stress_form_that_does_not_match_lemma():
@@ -127,4 +127,4 @@ def test_audit_accepts_source_backed_implicit_stress_for_monosyllables_and_yo():
         },
     ])
     assert report["summary"]["with_stress"] == 2
-    assert report["gaps"] == []
+    assert [gap["missing"] for gap in report["gaps"]] == [["ipa"], ["ipa"]]
