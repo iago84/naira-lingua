@@ -101,3 +101,30 @@ def test_audit_accepts_source_backed_implicit_stress_for_monosyllables_and_yo():
     ])
     assert report["summary"]["with_stress"] == 2
     assert report["gaps"] == []
+
+
+def test_audit_accepts_source_backed_implicit_stress_for_monosyllables_and_yo():
+    report = audit_terms([
+        {
+            "concept": "c:test.monosyllable",
+            "term": "дом",
+            "stress_marked": "дом",
+            "stress_type": "monosyllabic",
+            "stress_source_ref": "ru-openrussian-csv-backup",
+            "ipa": None,
+            "pos": "noun",
+            "gender": "masculine",
+        },
+        {
+            "concept": "c:test.yo",
+            "term": "ёлка",
+            "stress_marked": "ёлка",
+            "stress_type": "ё_implicit",
+            "stress_source_ref": "ru-openrussian-csv-backup",
+            "ipa": None,
+            "pos": "noun",
+            "gender": "feminine",
+        },
+    ])
+    assert report["summary"]["with_stress"] == 2
+    assert report["gaps"] == []
