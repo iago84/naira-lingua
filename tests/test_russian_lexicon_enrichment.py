@@ -52,5 +52,9 @@ def test_russian_lexical_audit_reports_imported_coverage_without_ipa_fabrication
     assert report["summary"]["terms"] == 240
     assert report["summary"]["with_stress"] == 191
     assert report["summary"]["with_ipa"] == 24
-    assert report["summary"]["nouns_with_gender"] == 131
+    assert report["summary"]["ipa_provisional"] == 24
+    assert report["summary"]["ipa_source_backed"] == 0
     assert report["summary"]["without_ipa"] == 216
+    assert report["summary"]["without_source_backed_ipa"] == 240
+    assert all(row["ipa_status"] == ("provisional_unverified" if row["ipa"] else "missing") for row in terms)
+    assert report["summary"]["nouns_with_gender"] == 131
