@@ -25,7 +25,7 @@ CONNECTION = "fwoedz5fvtwvq03v"
 DATABASE = "openrussian_public"
 BASE = f"https://worker.togetherdb.com/connections/{CONNECTION}/databases/{DATABASE}"
 SOURCE_URL = "https://en.openrussian.org/dictionary-data"
-LICENSE = "CC BY-SA 4.0"
+LICENSE = "CC BY-SA (upstream data page does not specify a version)"
 REQUIRED_TABLES = ("words", "translations", "words_forms", "nouns", "verbs", "adjectives")
 
 
@@ -103,6 +103,10 @@ def reconcile(terms: list[dict[str, Any]], tables: dict[str, list[dict[str, str]
         if key:
             forms_by_bare.setdefault(key, []).append((lemma, form))
 
+    translations_by_word: dict[str, list[dict[str, str]]] = {}
+    for translation in tables["translations"]:
+        translations_by_word.setdefault(translation.get("word_id", ""), []).append(translation)
+
     nouns = {row.get("word_id"): row for row in tables["nouns"]}
     verbs = {row.get("word_id"): row for row in tables["verbs"]}
     adjectives = {row.get("word_id"): row for row in tables["adjectives"]}
@@ -113,6 +117,7 @@ def reconcile(terms: list[dict[str, Any]], tables: dict[str, list[dict[str, str]
         "form_candidates": 0, "pos_mismatch": 0, "unmatched": 0,
     }
     for term in terms:
+        form_details: dict[str, dict[str, str]] = {}
         surface = normalize(term.get("term"))
         exact = list({r.get("id"): r for r in (
             by_bare.get(surface, []) + by_accented.get(surface, [])
@@ -132,9 +137,11 @@ def reconcile(terms: list[dict[str, Any]], tables: dict[str, list[dict[str, str]
                 lemma, form = next(iter(unique.values()))
                 candidates = [lemma]
                 match_type = "inflected_form_candidate"
+                form_details = {lemma.get("id"): form}
             elif len(unique) > 1:
                 candidates = [pair[0] for pair in unique.values()]
                 match_type = "form_ambiguous"
+                form_details = {lemma_id: form for lemma_id, (lemma, form) in unique.items()}
 
         serialized = []
         compatible = []
@@ -144,8 +151,11 @@ def reconcile(terms: list[dict[str, Any]], tables: dict[str, list[dict[str, str]
             noun = nouns.get(wid, {})
             verb = verbs.get(wid, {})
             adjective = adjectives.get(wid, {})
+            matched_form = form_details.get(wid, {})
             item = {
                 "word_id": wid,
+                "matched_form": matched_form.get("form"),
+                "matched_form_type": matched_form.get("form_type"),
                 "headword": candidate.get("bare"),
                 "accented": candidate.get("accented"),
                 "dictionary_pos": candidate_pos,
@@ -154,6 +164,10 @@ def reconcile(terms: list[dict[str, Any]], tables: dict[str, list[dict[str, str]
                 "noun_animate_candidate": noun.get("animate") or None,
                 "verb_aspect_candidate": verb.get("aspect") or None,
                 "adjective_incomparable_candidate": adjective.get("incomparable") or None,
+                "translation_candidates": [
+                    {"lang": tr.get("lang"), "text": tr.get("tl")}
+                    for tr in translations_by_word.get(wid, [])[:12]
+                ],
             }
             serialized.append(item)
             if item["pos_compatible"]:
