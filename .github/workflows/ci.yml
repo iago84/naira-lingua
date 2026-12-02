@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+      - name: Language Pack generated registry drift check
+        run: python -m tools.language_registry --check-generated .
       - name: JavaScript tests
         run: node --test js/tests/*.test.js
       - name: Python tests
@@ -26,3 +28,4 @@ jobs:
       - name: Corpus validation and transliteration audit
         run: |
           python -m tools.check_all .
+          python -m tools.audit_lessons . --format markdown

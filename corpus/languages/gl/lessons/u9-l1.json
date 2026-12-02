@@ -18,35 +18,35 @@
       "concept": "c:animales.animal",
       "en": "animal",
       "es": "animal",
-      "gl": "Animal",
+      "gl": "animal",
       "speaker": "A"
     },
     {
       "concept": "c:animales.perro",
       "en": "dog",
       "es": "perro",
-      "gl": "Perro",
+      "gl": "can",
       "speaker": "B"
     },
     {
       "concept": "c:animales.gato",
       "en": "cat",
       "es": "gato",
-      "gl": "Gato",
+      "gl": "gato",
       "speaker": "A"
     },
     {
       "concept": "c:animales.vaca",
       "en": "cow",
       "es": "vaca",
-      "gl": "Vaca",
+      "gl": "vaca",
       "speaker": "B"
     },
     {
       "concept": "c:animales.buey-toro",
       "en": "ox / bull",
       "es": "buey / toro",
-      "gl": "Ox / Bull",
+      "gl": "boi / touro",
       "speaker": "A"
     },
     {
@@ -60,28 +60,28 @@
       "concept": "c:animales.caballo",
       "en": "horse",
       "es": "caballo",
-      "gl": "Cabalo",
+      "gl": "cabalo",
       "speaker": "A"
     },
     {
       "concept": "c:animales.burro-asno",
-      "en": "donkey / ass",
+      "en": "donkey",
       "es": "burro / asno",
-      "gl": "burro / rabo",
+      "gl": "burro",
       "speaker": "B"
     },
     {
       "concept": "c:animales.cabra",
       "en": "goat",
       "es": "cabra",
-      "gl": "Goat",
+      "gl": "cabra",
       "speaker": "A"
     },
     {
       "concept": "c:animales.oveja",
       "en": "sheep",
       "es": "oveja",
-      "gl": "ovellas",
+      "gl": "ovella",
       "speaker": "B"
     },
     {
@@ -93,9 +93,9 @@
     },
     {
       "concept": "c:animales.gallina",
-      "en": "chicken",
+      "en": "hen",
       "es": "gallina",
-      "gl": "Pollo",
+      "gl": "galiña",
       "speaker": "B"
     }
   ],
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "Animal",
           "concept": "c:animales.animal",
+          "prompt": "animal",
+          "answer": "animal",
           "options": [
-            "Cabalo",
-            "Animal",
-            "Gato",
-            "porco"
-          ],
-          "prompt": "animal"
+            "animal",
+            "vaca",
+            "cabalo",
+            "ovella"
+          ]
         },
         {
-          "answer": "Perro",
           "concept": "c:animales.perro",
+          "prompt": "perro",
+          "answer": "can",
           "options": [
-            "Pollo",
-            "Perro",
-            "porco",
-            "Animal"
-          ],
-          "prompt": "perro"
-        },
-        {
-          "answer": "Gato",
-          "concept": "c:animales.gato",
-          "options": [
-            "Gato",
-            "porco",
-            "Cabalo",
-            "Animal"
-          ],
-          "prompt": "gato"
-        },
-        {
-          "answer": "Vaca",
-          "concept": "c:animales.vaca",
-          "options": [
-            "Vaca",
-            "Ox / Bull",
-            "Gato",
+            "can",
+            "boi / touro",
+            "burro",
             "porco"
-          ],
-          "prompt": "vaca"
+          ]
         },
         {
-          "answer": "Ox / Bull",
+          "concept": "c:animales.gato",
+          "prompt": "gato",
+          "answer": "gato",
+          "options": [
+            "gato",
+            "búfalo",
+            "cabra",
+            "galiña"
+          ]
+        },
+        {
+          "concept": "c:animales.vaca",
+          "prompt": "vaca",
+          "answer": "vaca",
+          "options": [
+            "vaca",
+            "cabalo",
+            "ovella",
+            "animal"
+          ]
+        },
+        {
           "concept": "c:animales.buey-toro",
+          "prompt": "buey / toro",
+          "answer": "boi / touro",
           "options": [
-            "búfalo",
-            "burro / rabo",
-            "Ox / Bull",
-            "Perro"
-          ],
-          "prompt": "buey / toro"
+            "boi / touro",
+            "burro",
+            "porco",
+            "can"
+          ]
         },
         {
-          "answer": "búfalo",
           "concept": "c:animales.bufalo",
+          "prompt": "búfalo",
+          "answer": "búfalo",
           "options": [
             "búfalo",
-            "Goat",
-            "Pollo",
-            "Animal"
-          ],
-          "prompt": "búfalo"
+            "cabra",
+            "galiña",
+            "gato"
+          ]
         },
         {
-          "answer": "Cabalo",
           "concept": "c:animales.caballo",
+          "prompt": "caballo",
+          "answer": "cabalo",
           "options": [
-            "Ox / Bull",
-            "Pollo",
-            "Animal",
-            "Cabalo"
-          ],
-          "prompt": "caballo"
+            "cabalo",
+            "ovella",
+            "animal",
+            "vaca"
+          ]
         },
         {
-          "answer": "burro / rabo",
           "concept": "c:animales.burro-asno",
+          "prompt": "burro / asno",
+          "answer": "burro",
           "options": [
-            "ovellas",
-            "Perro",
-            "Vaca",
-            "burro / rabo"
-          ],
-          "prompt": "burro / asno"
+            "burro",
+            "porco",
+            "can",
+            "boi / touro"
+          ]
+        },
+        {
+          "concept": "c:animales.cabra",
+          "prompt": "cabra",
+          "answer": "cabra",
+          "options": [
+            "cabra",
+            "galiña",
+            "gato",
+            "búfalo"
+          ]
+        },
+        {
+          "concept": "c:animales.oveja",
+          "prompt": "oveja",
+          "answer": "ovella",
+          "options": [
+            "ovella",
+            "animal",
+            "vaca",
+            "cabalo"
+          ]
+        },
+        {
+          "concept": "c:animales.cerdo",
+          "prompt": "cerdo",
+          "answer": "porco",
+          "options": [
+            "porco",
+            "can",
+            "boi / touro",
+            "burro"
+          ]
+        },
+        {
+          "concept": "c:animales.gallina",
+          "prompt": "gallina",
+          "answer": "galiña",
+          "options": [
+            "galiña",
+            "gato",
+            "búfalo",
+            "cabra"
+          ]
         }
       ],
       "title": {
@@ -199,23 +243,90 @@
     }
   ],
   "explanation": {
-    "en": "Common animals, both domestic and wild.",
-    "es": "Animales frecuentes, tanto domésticos como salvajes."
+    "de": "Lerne die Namen häufiger Tiere, darunter Haustiere und Nutztiere.",
+    "en": "Learn the names of common animals, including pets and farm animals.",
+    "es": "Aprende los nombres de animales comunes, incluidos los domésticos y los de granja.",
+    "fr": "Apprends le nom des animaux courants, notamment les animaux domestiques et ceux de la ferme.",
+    "gl": "Aprende os nomes de animais comúns, incluídos os domésticos e os da granxa.",
+    "hi": "पालतू और खेतों में पाए जाने वाले जानवरों सहित आम जानवरों के नाम सीखें।",
+    "it": "Impara i nomi degli animali più comuni, compresi quelli domestici e da fattoria.",
+    "ja": "ペットや家畜を含む、身近な動物の名前を学びます。",
+    "pt": "Aprenda os nomes de animais comuns, incluindo animais domésticos e de quinta.",
+    "sw": "Jifunze majina ya wanyama wa kawaida, wakiwemo wanyama wa kufugwa na wa shambani.",
+    "ur": "پالتو اور کھیتوں میں پائے جانے والے جانوروں سمیت عام جانوروں کے نام سیکھیں۔",
+    "zh": "学习常见动物的名称，包括宠物和农场动物。"
+  },
+  "title": {
+    "de": "Tiere",
+    "en": "Animals",
+    "es": "Los animales",
+    "fr": "Les animaux",
+    "gl": "Os animais",
+    "hi": "जानवर",
+    "it": "Gli animali",
+    "ja": "動物",
+    "pt": "Os animais",
+    "sw": "Wanyama",
+    "ur": "جانور",
+    "zh": "动物"
+  },
+  "objectives": {
+    "de": [
+      "Häufige Tiere benennen",
+      "Haustiere und Nutztiere unterscheiden"
+    ],
+    "en": [
+      "Name common animals",
+      "Distinguish common domestic and farm animals"
+    ],
+    "es": [
+      "Nombrar animales comunes",
+      "Distinguir animales domésticos y de granja"
+    ],
+    "fr": [
+      "Nommer des animaux courants",
+      "Distinguer les animaux domestiques et les animaux de la ferme"
+    ],
+    "gl": [
+      "Nomear animais comúns",
+      "Distinguir animais domésticos e animais da granxa"
+    ],
+    "hi": [
+      "आम जानवरों के नाम बताना",
+      "पालतू और खेतों में पाए जाने वाले जानवरों में अंतर करना"
+    ],
+    "it": [
+      "Nominare gli animali più comuni",
+      "Distinguere gli animali domestici e quelli da fattoria"
+    ],
+    "ja": [
+      "身近な動物の名前を言う",
+      "ペットや家畜などの動物を区別する"
+    ],
+    "pt": [
+      "Nomear animais comuns",
+      "Distinguir animais domésticos e animais de quinta"
+    ],
+    "sw": [
+      "Kutaja majina ya wanyama wa kawaida",
+      "Kutofautisha wanyama wa kufugwa na wa shambani"
+    ],
+    "ur": [
+      "عام جانوروں کے نام بتانا",
+      "پالتو اور کھیتوں میں پائے جانے والے جانوروں میں فرق کرنا"
+    ],
+    "zh": [
+      "说出常见动物的名称",
+      "区分常见的家养动物和农场动物"
+    ]
   },
   "generator": "build_lessons",
   "id": "gl-u9-l1",
   "lang": "gl",
   "lesson": 1,
-  "objectives": {
-    "en": [
-      "Name common animals",
-      "Describe animals"
-    ],
-    "es": [
-      "Nombrar animales comunes",
-      "Describir animales"
-    ]
-  },
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "tables": [
     {
       "columns": [
@@ -227,27 +338,27 @@
         [
           "animal",
           "animal",
-          "Animal"
+          "animal"
         ],
         [
           "perro",
           "dog",
-          "Perro"
+          "can"
         ],
         [
           "gato",
           "cat",
-          "Gato"
+          "gato"
         ],
         [
           "vaca",
           "cow",
-          "Vaca"
+          "vaca"
         ],
         [
           "buey / toro",
           "ox / bull",
-          "Ox / Bull"
+          "boi / touro"
         ],
         [
           "búfalo",
@@ -257,22 +368,22 @@
         [
           "caballo",
           "horse",
-          "Cabalo"
+          "cabalo"
         ],
         [
           "burro / asno",
-          "donkey / ass",
-          "burro / rabo"
+          "donkey",
+          "burro"
         ],
         [
           "cabra",
           "goat",
-          "Goat"
+          "cabra"
         ],
         [
           "oveja",
           "sheep",
-          "ovellas"
+          "ovella"
         ],
         [
           "cerdo",
@@ -281,17 +392,13 @@
         ],
         [
           "gallina",
-          "chicken",
-          "Pollo"
+          "hen",
+          "galiña"
         ]
       ],
       "title": "es · en · gl",
       "type": "vocabulary"
     }
   ],
-  "title": {
-    "en": "Animals",
-    "es": "Los animales"
-  },
   "unit": 9
 }

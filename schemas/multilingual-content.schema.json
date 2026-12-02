@@ -3,17 +3,166 @@
   "$id": "https://naira-studio.com/schemas/multilingual-content.schema.json",
   "title": "NAIRA LINGUA unified multilingual content",
   "type": "object",
-  "required": ["schema_version", "languages", "concepts", "translations", "lessons", "alphabets"],
+  "required": [
+    "schema_version",
+    "languages",
+    "concepts",
+    "translations",
+    "lessons",
+    "alphabets"
+  ],
   "properties": {
-    "schema_version": {"const": 1},
-    "languages": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
-    "concepts": {"type": "object", "additionalProperties": {"type": "object", "required": ["id", "gloss_es"], "properties": {"id": {"type": "string"}, "gloss_es": {"type": "string"}, "gloss_en": {"type": "string"}, "domain": {"type": "string"}}}},
-    "translations": {"type": "object", "additionalProperties": {"type": "object", "additionalProperties": {"$ref": "#/$defs/term"}}},
-    "lessons": {"type": "object", "additionalProperties": {"type": "object", "additionalProperties": {"type": "object"}}},
-    "alphabets": {"type": "object", "additionalProperties": {"$ref": "#/$defs/alphabet"}}
+    "schema_version": {
+      "const": 1
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "concepts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "id",
+          "gloss_es"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "gloss_es": {
+            "type": "string"
+          },
+          "gloss_en": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "translations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "$ref": "#/$defs/term"
+        }
+      }
+    },
+    "lessons": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object"
+        }
+      }
+    },
+    "alphabets": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/alphabet"
+      }
+    }
   },
   "$defs": {
-    "term": {"type": "object", "required": ["concept", "lang", "term", "review"], "properties": {"concept": {"type": "string"}, "lang": {"type": "string"}, "term": {"type": "string"}, "translit": {"type": ["string", "null"]}, "ipa": {"type": ["string", "null"]}, "script": {"type": ["string", "null"]}, "pos": {"type": ["string", "null"]}, "review": {"enum": ["auto_imported", "needs_review", "verified"]}, "source": {"type": "string"}}},
-    "alphabet": {"type": "object", "required": ["lang", "script", "direction", "title", "sections"], "properties": {"lang": {"type": "string"}, "script": {"type": "string"}, "direction": {"enum": ["ltr", "rtl"]}, "title": {"type": "object"}, "intro": {"type": "object"}, "sections": {"type": "array", "items": {"type": "object"}}}}
+    "term": {
+      "type": "object",
+      "required": [
+        "concept",
+        "lang",
+        "term",
+        "review",
+        "script"
+      ],
+      "properties": {
+        "concept": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lang": {
+          "type": "string",
+          "minLength": 2
+        },
+        "term": {
+          "type": "string",
+          "minLength": 1
+        },
+        "translit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ipa": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "script": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pos": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "review": {
+          "enum": [
+            "auto_imported",
+            "needs_review",
+            "verified"
+          ]
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    },
+    "alphabet": {
+      "type": "object",
+      "required": [
+        "lang",
+        "script",
+        "direction",
+        "title",
+        "sections"
+      ],
+      "properties": {
+        "lang": {
+          "type": "string"
+        },
+        "script": {
+          "type": "string"
+        },
+        "direction": {
+          "enum": [
+            "ltr",
+            "rtl"
+          ]
+        },
+        "title": {
+          "type": "object"
+        },
+        "intro": {
+          "type": "object"
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
   }
 }

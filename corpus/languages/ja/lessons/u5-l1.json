@@ -18,245 +18,317 @@
       "concept": "c:cuerpo-humano.cuerpo",
       "en": "body",
       "es": "cuerpo",
-      "ja": "ボディ",
+      "ja": "体",
       "speaker": "A",
-      "translit": "bodi"
+      "translit": "karada"
     },
     {
       "concept": "c:cuerpo-humano.cabeza",
       "en": "head",
       "es": "cabeza",
-      "ja": "ヘッド",
+      "ja": "頭",
       "speaker": "B",
-      "translit": "heddo"
+      "translit": "atama"
     },
     {
       "concept": "c:cuerpo-humano.cabello-pelo",
-      "en": "hair / hair-",
+      "en": "hair",
       "es": "cabello / pelo",
-      "ja": "毛/髪-",
+      "ja": "髪",
       "speaker": "A",
-      "translit": "ke / kami -"
+      "translit": "kami"
     },
     {
       "concept": "c:cuerpo-humano.cara-rostro",
-      "en": "face / side",
+      "en": "face",
       "es": "cara / rostro",
-      "ja": "表面/側面",
+      "ja": "顔",
       "speaker": "B",
-      "translit": "hyoumen / sokumen"
+      "translit": "kao"
     },
     {
       "concept": "c:cuerpo-humano.frente",
-      "en": "front",
+      "en": "forehead",
       "es": "frente",
-      "ja": "プレス",
+      "ja": "額",
       "speaker": "A",
-      "translit": "puresu"
+      "translit": "hitai"
     },
     {
       "concept": "c:cuerpo-humano.ojo",
       "en": "eye",
       "es": "ojo",
-      "ja": "目指す",
+      "ja": "目",
       "speaker": "B",
-      "translit": "mezasu"
+      "translit": "me"
     },
     {
       "concept": "c:cuerpo-humano.ojos",
       "en": "eyes",
       "es": "ojos",
-      "ja": "目指す",
+      "ja": "両目",
       "speaker": "A",
-      "translit": "mezasu"
+      "translit": "ryōme"
     },
     {
       "concept": "c:cuerpo-humano.ceja",
-      "en": "Beef",
+      "en": "eyebrow",
       "es": "ceja",
-      "ja": "ビーフ・チキン",
+      "ja": "眉毛",
       "speaker": "B",
-      "translit": "biifu・chikin"
+      "translit": "mayuge"
     },
     {
       "concept": "c:cuerpo-humano.parpado-pestana",
-      "en": "eyelid / tab",
+      "en": "eyelid / eyelash",
       "es": "párpado / pestaña",
-      "ja": "まぶた/タブ",
+      "ja": "まぶた / まつげ",
       "speaker": "A",
-      "translit": "mabuta / tabu"
+      "translit": "mabuta / matsuge"
     },
     {
       "concept": "c:cuerpo-humano.oreja-oido",
-      "en": "ear / ears",
+      "en": "ear",
       "es": "oreja / oído",
-      "ja": "耳/耳",
+      "ja": "耳",
       "speaker": "B",
-      "translit": "mimi / mimi"
+      "translit": "mimi"
     },
     {
       "concept": "c:cuerpo-humano.nariz",
       "en": "nose",
       "es": "nariz",
-      "ja": "ノーズ",
+      "ja": "鼻",
       "speaker": "A",
-      "translit": "noozu"
+      "translit": "hana"
     },
     {
       "concept": "c:cuerpo-humano.boca",
       "en": "mouth",
       "es": "boca",
-      "ja": "口腔内",
+      "ja": "口",
       "speaker": "B",
-      "translit": "koukuunai"
+      "translit": "kuchi"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "ボディ",
-          "answerTranslit": "bodi",
           "concept": "c:cuerpo-humano.cuerpo",
-          "optionTranslit": {
-            "ビーフ・チキン": "biifu・chikin",
-            "プレス": "puresu",
-            "ボディ": "bodi",
-            "耳/耳": "mimi / mimi"
-          },
+          "prompt": "cuerpo",
+          "answer": "体",
           "options": [
-            "ビーフ・チキン",
-            "ボディ",
-            "プレス",
-            "耳/耳"
+            "体",
+            "頭",
+            "額",
+            "眉毛"
           ],
-          "prompt": "cuerpo"
+          "answerTranslit": "karada",
+          "optionTranslit": {
+            "体": "karada",
+            "頭": "atama",
+            "額": "hitai",
+            "眉毛": "mayuge"
+          }
         },
         {
-          "answer": "ヘッド",
-          "answerTranslit": "heddo",
           "concept": "c:cuerpo-humano.cabeza",
-          "optionTranslit": {
-            "ビーフ・チキン": "biifu・chikin",
-            "ヘッド": "heddo",
-            "口腔内": "koukuunai",
-            "目指す": "mezasu"
-          },
+          "prompt": "cabeza",
+          "answer": "頭",
           "options": [
-            "目指す",
-            "ヘッド",
-            "口腔内",
-            "ビーフ・チキン"
+            "頭",
+            "髪",
+            "目",
+            "まぶた / まつげ"
           ],
-          "prompt": "cabeza"
+          "answerTranslit": "atama",
+          "optionTranslit": {
+            "頭": "atama",
+            "髪": "kami",
+            "目": "me",
+            "まぶた / まつげ": "mabuta / matsuge"
+          }
         },
         {
-          "answer": "毛/髪-",
-          "answerTranslit": "ke / kami -",
           "concept": "c:cuerpo-humano.cabello-pelo",
-          "optionTranslit": {
-            "まぶた/タブ": "mabuta / tabu",
-            "プレス": "puresu",
-            "口腔内": "koukuunai",
-            "毛/髪-": "ke / kami -"
-          },
+          "prompt": "cabello / pelo",
+          "answer": "髪",
           "options": [
-            "口腔内",
-            "まぶた/タブ",
-            "毛/髪-",
-            "プレス"
+            "髪",
+            "顔",
+            "両目",
+            "耳"
           ],
-          "prompt": "cabello / pelo"
+          "answerTranslit": "kami",
+          "optionTranslit": {
+            "髪": "kami",
+            "顔": "kao",
+            "両目": "ryōme",
+            "耳": "mimi"
+          }
         },
         {
-          "answer": "表面/側面",
-          "answerTranslit": "hyoumen / sokumen",
           "concept": "c:cuerpo-humano.cara-rostro",
-          "optionTranslit": {
-            "ビーフ・チキン": "biifu・chikin",
-            "ボディ": "bodi",
-            "毛/髪-": "ke / kami -",
-            "表面/側面": "hyoumen / sokumen"
-          },
+          "prompt": "cara / rostro",
+          "answer": "顔",
           "options": [
-            "ボディ",
-            "表面/側面",
-            "毛/髪-",
-            "ビーフ・チキン"
+            "顔",
+            "額",
+            "眉毛",
+            "鼻"
           ],
-          "prompt": "cara / rostro"
+          "answerTranslit": "kao",
+          "optionTranslit": {
+            "顔": "kao",
+            "額": "hitai",
+            "眉毛": "mayuge",
+            "鼻": "hana"
+          }
         },
         {
-          "answer": "プレス",
-          "answerTranslit": "puresu",
           "concept": "c:cuerpo-humano.frente",
-          "optionTranslit": {
-            "ビーフ・チキン": "biifu・chikin",
-            "プレス": "puresu",
-            "毛/髪-": "ke / kami -",
-            "目指す": "mezasu"
-          },
+          "prompt": "frente",
+          "answer": "額",
           "options": [
-            "毛/髪-",
-            "プレス",
-            "目指す",
-            "ビーフ・チキン"
+            "額",
+            "目",
+            "まぶた / まつげ",
+            "口"
           ],
-          "prompt": "frente"
+          "answerTranslit": "hitai",
+          "optionTranslit": {
+            "額": "hitai",
+            "目": "me",
+            "まぶた / まつげ": "mabuta / matsuge",
+            "口": "kuchi"
+          }
         },
         {
-          "answer": "目指す",
-          "answerTranslit": "mezasu",
           "concept": "c:cuerpo-humano.ojo",
-          "optionTranslit": {
-            "プレス": "puresu",
-            "ヘッド": "heddo",
-            "目指す": "mezasu",
-            "耳/耳": "mimi / mimi"
-          },
+          "prompt": "ojo",
+          "answer": "目",
           "options": [
-            "プレス",
-            "目指す",
-            "耳/耳",
-            "ヘッド"
+            "目",
+            "両目",
+            "耳",
+            "体"
           ],
-          "prompt": "ojo"
+          "answerTranslit": "me",
+          "optionTranslit": {
+            "目": "me",
+            "両目": "ryōme",
+            "耳": "mimi",
+            "体": "karada"
+          }
         },
         {
-          "answer": "目指す",
-          "answerTranslit": "mezasu",
           "concept": "c:cuerpo-humano.ojos",
-          "optionTranslit": {
-            "ノーズ": "noozu",
-            "ヘッド": "heddo",
-            "ボディ": "bodi",
-            "目指す": "mezasu"
-          },
+          "prompt": "ojos",
+          "answer": "両目",
           "options": [
-            "ヘッド",
-            "ボディ",
-            "ノーズ",
-            "目指す"
+            "両目",
+            "眉毛",
+            "鼻",
+            "頭"
           ],
-          "prompt": "ojos"
+          "answerTranslit": "ryōme",
+          "optionTranslit": {
+            "両目": "ryōme",
+            "眉毛": "mayuge",
+            "鼻": "hana",
+            "頭": "atama"
+          }
         },
         {
-          "answer": "ビーフ・チキン",
-          "answerTranslit": "biifu・chikin",
           "concept": "c:cuerpo-humano.ceja",
-          "optionTranslit": {
-            "ビーフ・チキン": "biifu・chikin",
-            "プレス": "puresu",
-            "ヘッド": "heddo",
-            "耳/耳": "mimi / mimi"
-          },
+          "prompt": "ceja",
+          "answer": "眉毛",
           "options": [
-            "ビーフ・チキン",
-            "プレス",
-            "ヘッド",
-            "耳/耳"
+            "眉毛",
+            "まぶた / まつげ",
+            "口",
+            "髪"
           ],
-          "prompt": "ceja"
+          "answerTranslit": "mayuge",
+          "optionTranslit": {
+            "眉毛": "mayuge",
+            "まぶた / まつげ": "mabuta / matsuge",
+            "口": "kuchi",
+            "髪": "kami"
+          }
+        },
+        {
+          "concept": "c:cuerpo-humano.parpado-pestana",
+          "prompt": "párpado / pestaña",
+          "answer": "まぶた / まつげ",
+          "options": [
+            "まぶた / まつげ",
+            "耳",
+            "体",
+            "顔"
+          ],
+          "answerTranslit": "mabuta / matsuge",
+          "optionTranslit": {
+            "まぶた / まつげ": "mabuta / matsuge",
+            "耳": "mimi",
+            "体": "karada",
+            "顔": "kao"
+          }
+        },
+        {
+          "concept": "c:cuerpo-humano.oreja-oido",
+          "prompt": "oreja / oído",
+          "answer": "耳",
+          "options": [
+            "耳",
+            "鼻",
+            "頭",
+            "額"
+          ],
+          "answerTranslit": "mimi",
+          "optionTranslit": {
+            "耳": "mimi",
+            "鼻": "hana",
+            "頭": "atama",
+            "額": "hitai"
+          }
+        },
+        {
+          "concept": "c:cuerpo-humano.nariz",
+          "prompt": "nariz",
+          "answer": "鼻",
+          "options": [
+            "鼻",
+            "口",
+            "髪",
+            "目"
+          ],
+          "answerTranslit": "hana",
+          "optionTranslit": {
+            "鼻": "hana",
+            "口": "kuchi",
+            "髪": "kami",
+            "目": "me"
+          }
+        },
+        {
+          "concept": "c:cuerpo-humano.boca",
+          "prompt": "boca",
+          "answer": "口",
+          "options": [
+            "口",
+            "体",
+            "顔",
+            "両目"
+          ],
+          "answerTranslit": "kuchi",
+          "optionTranslit": {
+            "口": "kuchi",
+            "体": "karada",
+            "顔": "kao",
+            "両目": "ryōme"
+          }
         }
       ],
       "title": {
@@ -267,21 +339,74 @@
     }
   ],
   "explanation": {
-    "en": "Parts of the body, useful to talk about health and care.",
-    "es": "Las partes del cuerpo, útiles para hablar de salud y cuidados."
+    "de": "Lerne die Namen wichtiger Körperteile und verwende sie in einfachen Gesprächen über Gesundheit und Pflege.",
+    "en": "Learn the names of important body parts and use them in simple conversations about health and personal care.",
+    "es": "Aprende los nombres de las principales partes del cuerpo y utilízalos en conversaciones sencillas sobre salud y cuidado personal.",
+    "fr": "Apprends le nom des principales parties du corps et utilise-les dans des conversations simples sur la santé et les soins personnels.",
+    "gl": "Aprende os nomes das principais partes do corpo e utilízaos en conversas sinxelas sobre a saúde e o coidado persoal.",
+    "hi": "शरीर के प्रमुख अंगों के नाम सीखें और स्वास्थ्य तथा व्यक्तिगत देखभाल के बारे में सरल बातचीत में उनका उपयोग करें।",
+    "it": "Impara i nomi delle principali parti del corpo e usali in semplici conversazioni sulla salute e sulla cura personale.",
+    "ja": "体の主な部位の名前を学び、健康や身の回りのケアについて簡単な会話で使います。",
+    "pt": "Aprenda os nomes das principais partes do corpo e use-os em conversas simples sobre saúde e cuidados pessoais.",
+    "sw": "Jifunze majina ya sehemu kuu za mwili na uyatumie katika mazungumzo rahisi kuhusu afya na kujitunza.",
+    "ur": "جسم کے اہم حصوں کے نام سیکھیں اور صحت اور ذاتی نگہداشت کے بارے میں سادہ گفتگو میں ان کا استعمال کریں۔",
+    "zh": "学习身体主要部位的名称，并在有关健康和个人护理的简单对话中使用这些词语。"
   },
   "generator": "build_lessons",
   "id": "ja-u5-l1",
   "lang": "ja",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Teile des Körpers benennen",
+      "Über Gesundheit und Pflege sprechen"
+    ],
     "en": [
       "Name parts of the body",
-      "Talk about health"
+      "Talk about health and personal care"
     ],
     "es": [
       "Nombrar las partes del cuerpo",
-      "Hablar de la salud"
+      "Hablar sobre la salud y el cuidado personal"
+    ],
+    "fr": [
+      "Nommer les parties du corps",
+      "Parler de la santé et des soins personnels"
+    ],
+    "gl": [
+      "Nomear as partes do corpo",
+      "Falar sobre a saúde e o coidado persoal"
+    ],
+    "hi": [
+      "शरीर के अंगों के नाम बताना",
+      "स्वास्थ्य और व्यक्तिगत देखभाल के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare le parti del corpo",
+      "Parlare di salute e cura personale"
+    ],
+    "ja": [
+      "体の各部位の名前を言う",
+      "健康や身の回りのケアについて話す"
+    ],
+    "pt": [
+      "Nomear as partes do corpo",
+      "Falar sobre saúde e cuidados pessoais"
+    ],
+    "sw": [
+      "Kutaja sehemu za mwili",
+      "Kuzungumza kuhusu afya na kujitunza"
+    ],
+    "ur": [
+      "جسم کے حصوں کے نام بتانا",
+      "صحت اور ذاتی نگہداشت کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出身体各部位的名称",
+      "谈论健康与个人护理"
     ]
   },
   "tables": [
@@ -295,62 +420,62 @@
         [
           "cuerpo",
           "body",
-          "ボディ"
+          "体"
         ],
         [
           "cabeza",
           "head",
-          "ヘッド"
+          "頭"
         ],
         [
           "cabello / pelo",
-          "hair / hair-",
-          "毛/髪-"
+          "hair",
+          "髪"
         ],
         [
           "cara / rostro",
-          "face / side",
-          "表面/側面"
+          "face",
+          "顔"
         ],
         [
           "frente",
-          "front",
-          "プレス"
+          "forehead",
+          "額"
         ],
         [
           "ojo",
           "eye",
-          "目指す"
+          "目"
         ],
         [
           "ojos",
           "eyes",
-          "目指す"
+          "両目"
         ],
         [
           "ceja",
-          "Beef",
-          "ビーフ・チキン"
+          "eyebrow",
+          "眉毛"
         ],
         [
           "párpado / pestaña",
-          "eyelid / tab",
-          "まぶた/タブ"
+          "eyelid / eyelash",
+          "まぶた / まつげ"
         ],
         [
           "oreja / oído",
-          "ear / ears",
-          "耳/耳"
+          "ear",
+          "耳"
         ],
         [
           "nariz",
           "nose",
-          "ノーズ"
+          "鼻"
         ],
         [
           "boca",
           "mouth",
-          "口腔内"
+          "口"
         ]
       ],
       "title": "es · en · ja",
@@ -358,8 +483,18 @@
     }
   ],
   "title": {
+    "de": "Der menschliche Körper",
     "en": "The human body",
-    "es": "El cuerpo humano"
+    "es": "El cuerpo humano",
+    "fr": "Le corps humain",
+    "gl": "O corpo humano",
+    "hi": "मानव शरीर",
+    "it": "Il corpo umano",
+    "ja": "人体",
+    "pt": "O corpo humano",
+    "sw": "Mwili wa binadamu",
+    "ur": "انسانی جسم",
+    "zh": "人体"
   },
   "unit": 5
 }

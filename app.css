@@ -110,3 +110,12 @@ th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
 .lesson-order-list li{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .lesson-order-list li span{min-width:90px}
 @media(max-width:480px){.lesson-match-row{grid-template-columns:1fr}.lesson-order-list li{align-items:stretch}}
+
+.alphabet-practice-mode,.alphabet-practice-answer{display:grid;gap:6px;max-width:420px;margin:12px auto}
+.alphabet-practice-mode select,.alphabet-practice-answer input{width:100%;min-width:0;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.alphabet-practice-choices{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px 0}
+.alphabet-practice-choices .btn{min-width:52px;min-height:48px;font-size:1.2rem}
+.alphabet-practice-answer input{text-align:center;font-size:1.2rem}
+.alphabet-practice-choices [disabled]{opacity:.85}
+
+.study-hints{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:10px 0}.study-hints .btn[aria-pressed="true"]{border-color:var(--accent);background:var(--surface-2,rgba(127,127,127,.08))}.study-hints .btn:disabled{opacity:.55;cursor:not-allowed}

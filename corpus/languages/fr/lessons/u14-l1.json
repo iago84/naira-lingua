@@ -16,51 +16,51 @@
   "dialogue": [
     {
       "concept": "c:adjetivos.bueno",
-      "en": "Good.",
+      "en": "good",
       "es": "bueno",
-      "fr": "Parfait.",
+      "fr": "bon",
       "speaker": "A"
     },
     {
       "concept": "c:adjetivos.malo",
       "en": "bad",
       "es": "malo",
-      "fr": "Mauvais",
+      "fr": "mauvais",
       "speaker": "B"
     },
     {
       "concept": "c:adjetivos.grande",
       "en": "large",
       "es": "grande",
-      "fr": "grandes",
+      "fr": "grand",
       "speaker": "A"
     },
     {
       "concept": "c:adjetivos.pequeno",
       "en": "small",
       "es": "pequeño",
-      "fr": "petite",
+      "fr": "petit",
       "speaker": "B"
     },
     {
       "concept": "c:adjetivos.largo-alto",
-      "en": "long / high",
+      "en": "long / tall",
       "es": "largo / alto",
-      "fr": "longue / haute",
+      "fr": "long / haut",
       "speaker": "A"
     },
     {
       "concept": "c:adjetivos.bajo-corto",
       "en": "low / short",
       "es": "bajo / corto",
-      "fr": "faible/court",
+      "fr": "bas / court",
       "speaker": "B"
     },
     {
       "concept": "c:adjetivos.nuevo",
       "en": "new",
       "es": "nuevo",
-      "fr": "nouveaux",
+      "fr": "neuf / nouveau",
       "speaker": "A"
     },
     {
@@ -74,14 +74,14 @@
       "concept": "c:adjetivos.joven",
       "en": "young",
       "es": "joven",
-      "fr": "jeunes",
+      "fr": "jeune",
       "speaker": "A"
     },
     {
       "concept": "c:adjetivos.viejo-persona",
       "en": "old (person)",
       "es": "viejo (persona)",
-      "fr": "vieux (personne)",
+      "fr": "âgé (personne)",
       "speaker": "B"
     },
     {
@@ -95,7 +95,7 @@
       "concept": "c:adjetivos.feo",
       "en": "ugly",
       "es": "feo",
-      "fr": "Laid",
+      "fr": "laid",
       "speaker": "B"
     }
   ],
@@ -103,79 +103,79 @@
     {
       "items": [
         {
-          "answer": "Parfait.",
+          "answer": "bon",
           "concept": "c:adjetivos.bueno",
           "options": [
-            "jeunes",
-            "nouveaux",
-            "faible/court",
-            "Parfait."
+            "bon",
+            "petit",
+            "neuf / nouveau",
+            "âgé (personne)"
           ],
           "prompt": "bueno"
         },
         {
-          "answer": "Mauvais",
+          "answer": "mauvais",
           "concept": "c:adjetivos.malo",
           "options": [
-            "petite",
-            "faible/court",
-            "Mauvais",
-            "nouveaux"
+            "mauvais",
+            "long / haut",
+            "vieux / ancien",
+            "beau / joli"
           ],
           "prompt": "malo"
         },
         {
-          "answer": "grandes",
+          "answer": "grand",
           "concept": "c:adjetivos.grande",
           "options": [
-            "longue / haute",
-            "Parfait.",
-            "Mauvais",
-            "grandes"
+            "grand",
+            "bas / court",
+            "jeune",
+            "laid"
           ],
           "prompt": "grande"
         },
         {
-          "answer": "petite",
+          "answer": "petit",
           "concept": "c:adjetivos.pequeno",
           "options": [
-            "Mauvais",
-            "petite",
-            "nouveaux",
-            "vieux (personne)"
+            "petit",
+            "neuf / nouveau",
+            "âgé (personne)",
+            "bon"
           ],
           "prompt": "pequeño"
         },
         {
-          "answer": "longue / haute",
+          "answer": "long / haut",
           "concept": "c:adjetivos.largo-alto",
           "options": [
-            "longue / haute",
-            "Parfait.",
-            "jeunes",
-            "beau / joli"
+            "long / haut",
+            "vieux / ancien",
+            "beau / joli",
+            "mauvais"
           ],
           "prompt": "largo / alto"
         },
         {
-          "answer": "faible/court",
+          "answer": "bas / court",
           "concept": "c:adjetivos.bajo-corto",
           "options": [
-            "grandes",
-            "longue / haute",
-            "faible/court",
-            "vieux / ancien"
+            "bas / court",
+            "jeune",
+            "laid",
+            "grand"
           ],
           "prompt": "bajo / corto"
         },
         {
-          "answer": "nouveaux",
+          "answer": "neuf / nouveau",
           "concept": "c:adjetivos.nuevo",
           "options": [
-            "vieux (personne)",
-            "nouveaux",
-            "Laid",
-            "faible/court"
+            "neuf / nouveau",
+            "âgé (personne)",
+            "bon",
+            "petit"
           ],
           "prompt": "nuevo"
         },
@@ -183,29 +183,87 @@
           "answer": "vieux / ancien",
           "concept": "c:adjetivos.viejo-antiguo",
           "options": [
-            "Mauvais",
-            "jeunes",
             "vieux / ancien",
-            "beau / joli"
+            "beau / joli",
+            "mauvais",
+            "long / haut"
           ],
           "prompt": "viejo / antiguo"
+        },
+        {
+          "answer": "jeune",
+          "concept": "c:adjetivos.joven",
+          "options": [
+            "jeune",
+            "laid",
+            "grand",
+            "bas / court"
+          ],
+          "prompt": "joven"
+        },
+        {
+          "answer": "âgé (personne)",
+          "concept": "c:adjetivos.viejo-persona",
+          "options": [
+            "âgé (personne)",
+            "bon",
+            "petit",
+            "neuf / nouveau"
+          ],
+          "prompt": "viejo (persona)"
+        },
+        {
+          "answer": "beau / joli",
+          "concept": "c:adjetivos.hermoso-bonito",
+          "options": [
+            "beau / joli",
+            "mauvais",
+            "long / haut",
+            "vieux / ancien"
+          ],
+          "prompt": "hermoso / bonito"
+        },
+        {
+          "answer": "laid",
+          "concept": "c:adjetivos.feo",
+          "options": [
+            "laid",
+            "grand",
+            "bas / court",
+            "jeune"
+          ],
+          "prompt": "feo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "fr": "Choisis le mot correct"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Adjectives to describe size, character, state and qualities.",
-    "es": "Adjetivos para describir tamaño, carácter, estado y cualidades."
+    "es": "Adjetivos para describir tamaño, carácter, estado y cualidades.",
+    "fr": "Des adjectifs pour décrire la taille, le caractère, l'état et les qualités.",
+    "de": "Adjektive zur Beschreibung von Größe, Charakter, Zustand und Eigenschaften.",
+    "gl": "Adxectivos para describir o tamaño, o carácter, o estado e as calidades.",
+    "hi": "आकार, स्वभाव, स्थिति और गुण बताने वाले विशेषण।",
+    "it": "Aggettivi per descrivere dimensioni, carattere, stato e qualità.",
+    "ja": "大きさ、性格、状態、性質を表す形容詞を学びます。",
+    "pt": "Adjetivos para descrever tamanho, caráter, estado e qualidades.",
+    "sw": "Vivumishi vya kueleza ukubwa, tabia, hali na sifa.",
+    "ur": "قد، کردار، حالت اور خصوصیات بیان کرنے والی صفات۔",
+    "zh": "学习描述大小、性格、状态和特征的形容词。"
   },
   "generator": "build_lessons",
   "id": "fr-u14-l1",
   "lang": "fr",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Describe with adjectives",
@@ -214,6 +272,46 @@
     "es": [
       "Describir con adjetivos",
       "Opinar sobre cosas y personas"
+    ],
+    "fr": [
+      "Décrire avec des adjectifs",
+      "Donner son avis sur les choses et les personnes"
+    ],
+    "de": [
+      "Mit Adjektiven beschreiben",
+      "Dinge und Personen beurteilen"
+    ],
+    "gl": [
+      "Describir con adxectivos",
+      "Opinar sobre cousas e persoas"
+    ],
+    "hi": [
+      "विशेषणों से वर्णन करना",
+      "चीज़ों और लोगों के बारे में राय देना"
+    ],
+    "it": [
+      "Descrivere usando gli aggettivi",
+      "Esprimere opinioni su cose e persone"
+    ],
+    "ja": [
+      "形容詞を使って描写する",
+      "物や人について意見を述べる"
+    ],
+    "pt": [
+      "Descrever com adjetivos",
+      "Dar opiniões sobre coisas e pessoas"
+    ],
+    "sw": [
+      "Kueleza kwa kutumia vivumishi",
+      "Kutoa maoni kuhusu vitu na watu"
+    ],
+    "ur": [
+      "صفات کے ذریعے وضاحت کرنا",
+      "چیزوں اور لوگوں کے بارے میں رائے دینا"
+    ],
+    "zh": [
+      "使用形容词进行描述",
+      "表达对事物和人物的看法"
     ]
   },
   "tables": [
@@ -226,38 +324,38 @@
       "rows": [
         [
           "bueno",
-          "Good.",
-          "Parfait."
+          "good",
+          "bon"
         ],
         [
           "malo",
           "bad",
-          "Mauvais"
+          "mauvais"
         ],
         [
           "grande",
           "large",
-          "grandes"
+          "grand"
         ],
         [
           "pequeño",
           "small",
-          "petite"
+          "petit"
         ],
         [
           "largo / alto",
-          "long / high",
-          "longue / haute"
+          "long / tall",
+          "long / haut"
         ],
         [
           "bajo / corto",
           "low / short",
-          "faible/court"
+          "bas / court"
         ],
         [
           "nuevo",
           "new",
-          "nouveaux"
+          "neuf / nouveau"
         ],
         [
           "viejo / antiguo",
@@ -267,12 +365,12 @@
         [
           "joven",
           "young",
-          "jeunes"
+          "jeune"
         ],
         [
           "viejo (persona)",
           "old (person)",
-          "vieux (personne)"
+          "âgé (personne)"
         ],
         [
           "hermoso / bonito",
@@ -282,7 +380,7 @@
         [
           "feo",
           "ugly",
-          "Laid"
+          "laid"
         ]
       ],
       "title": "es · en · fr",
@@ -291,7 +389,17 @@
   ],
   "title": {
     "en": "Adjectives",
-    "es": "Los adjetivos"
+    "es": "Los adjetivos",
+    "fr": "Les adjectifs",
+    "de": "Adjektive",
+    "gl": "Os adxectivos",
+    "hi": "विशेषण",
+    "it": "Gli aggettivi",
+    "ja": "形容詞",
+    "pt": "Os adjetivos",
+    "sw": "Vivumishi",
+    "ur": "صفات",
+    "zh": "形容词"
   },
   "unit": 14
 }

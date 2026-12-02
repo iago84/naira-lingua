@@ -30,23 +30,23 @@
     },
     {
       "concept": "c:cuerpo-humano.cabello-pelo",
-      "en": "hair / hair-",
+      "en": "hair",
       "es": "cabello / pelo",
-      "pt": "cabelo / cabelo -",
+      "pt": "cabelo / pelo",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.cara-rostro",
-      "en": "face / side",
+      "en": "face",
       "es": "cara / rostro",
-      "pt": "face / lado",
+      "pt": "rosto / face",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.frente",
-      "en": "front",
+      "en": "forehead",
       "es": "frente",
-      "pt": "frente",
+      "pt": "testa",
       "speaker": "A"
     },
     {
@@ -65,23 +65,23 @@
     },
     {
       "concept": "c:cuerpo-humano.ceja",
-      "en": "Beef",
+      "en": "eyebrow",
       "es": "ceja",
-      "pt": "Carne de bovino",
+      "pt": "sobrancelha",
       "speaker": "B"
     },
     {
       "concept": "c:cuerpo-humano.parpado-pestana",
-      "en": "eyelid / tab",
+      "en": "eyelid / eyelash",
       "es": "párpado / pestaña",
-      "pt": "pálpebra/ aba",
+      "pt": "pálpebra / cílios",
       "speaker": "A"
     },
     {
       "concept": "c:cuerpo-humano.oreja-oido",
-      "en": "ear / ears",
+      "en": "ear",
       "es": "oreja / oído",
-      "pt": "orelha / orelhas",
+      "pt": "orelha",
       "speaker": "B"
     },
     {
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "corpo",
           "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "cuerpo",
+          "answer": "corpo",
           "options": [
-            "olhos",
             "corpo",
-            "frente",
-            "pálpebra/ aba"
-          ],
-          "prompt": "cuerpo"
+            "cabeça",
+            "testa",
+            "sobrancelha"
+          ]
         },
         {
-          "answer": "cabeça",
           "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "cabeza",
+          "answer": "cabeça",
+          "options": [
+            "cabeça",
+            "cabelo / pelo",
+            "olho",
+            "pálpebra / cílios"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabello-pelo",
+          "prompt": "cabello / pelo",
+          "answer": "cabelo / pelo",
+          "options": [
+            "cabelo / pelo",
+            "rosto / face",
+            "olhos",
+            "orelha"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cara-rostro",
+          "prompt": "cara / rostro",
+          "answer": "rosto / face",
+          "options": [
+            "rosto / face",
+            "testa",
+            "sobrancelha",
+            "nariz"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.frente",
+          "prompt": "frente",
+          "answer": "testa",
+          "options": [
+            "testa",
+            "olho",
+            "pálpebra / cílios",
+            "boca"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ojo",
+          "prompt": "ojo",
+          "answer": "olho",
           "options": [
             "olho",
-            "cabeça",
-            "boca",
-            "olhos"
-          ],
-          "prompt": "cabeza"
+            "olhos",
+            "orelha",
+            "corpo"
+          ]
         },
         {
-          "answer": "cabelo / cabelo -",
-          "concept": "c:cuerpo-humano.cabello-pelo",
+          "concept": "c:cuerpo-humano.ojos",
+          "prompt": "ojos",
+          "answer": "olhos",
+          "options": [
+            "olhos",
+            "sobrancelha",
+            "nariz",
+            "cabeça"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.ceja",
+          "prompt": "ceja",
+          "answer": "sobrancelha",
+          "options": [
+            "sobrancelha",
+            "pálpebra / cílios",
+            "boca",
+            "cabelo / pelo"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.parpado-pestana",
+          "prompt": "párpado / pestaña",
+          "answer": "pálpebra / cílios",
+          "options": [
+            "pálpebra / cílios",
+            "orelha",
+            "corpo",
+            "rosto / face"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.oreja-oido",
+          "prompt": "oreja / oído",
+          "answer": "orelha",
+          "options": [
+            "orelha",
+            "nariz",
+            "cabeça",
+            "testa"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.nariz",
+          "prompt": "nariz",
+          "answer": "nariz",
           "options": [
             "nariz",
-            "Carne de bovino",
-            "cabelo / cabelo -",
-            "frente"
-          ],
-          "prompt": "cabello / pelo"
+            "boca",
+            "cabelo / pelo",
+            "olho"
+          ]
         },
         {
-          "answer": "face / lado",
-          "concept": "c:cuerpo-humano.cara-rostro",
+          "concept": "c:cuerpo-humano.boca",
+          "prompt": "boca",
+          "answer": "boca",
           "options": [
+            "boca",
             "corpo",
-            "face / lado",
-            "cabelo / cabelo -",
+            "rosto / face",
             "olhos"
-          ],
-          "prompt": "cara / rostro"
-        },
-        {
-          "answer": "frente",
-          "concept": "c:cuerpo-humano.frente",
-          "options": [
-            "cabelo / cabelo -",
-            "frente",
-            "olho",
-            "olhos"
-          ],
-          "prompt": "frente"
-        },
-        {
-          "answer": "olho",
-          "concept": "c:cuerpo-humano.ojo",
-          "options": [
-            "frente",
-            "olho",
-            "pálpebra/ aba",
-            "cabeça"
-          ],
-          "prompt": "ojo"
-        },
-        {
-          "answer": "olhos",
-          "concept": "c:cuerpo-humano.ojos",
-          "options": [
-            "olhos",
-            "orelha / orelhas",
-            "cabeça",
-            "nariz"
-          ],
-          "prompt": "ojos"
-        },
-        {
-          "answer": "Carne de bovino",
-          "concept": "c:cuerpo-humano.ceja",
-          "options": [
-            "Carne de bovino",
-            "frente",
-            "cabeça",
-            "pálpebra/ aba"
-          ],
-          "prompt": "ceja"
+          ]
         }
       ],
       "title": {
@@ -199,21 +243,74 @@
     }
   ],
   "explanation": {
-    "en": "Parts of the body, useful to talk about health and care.",
-    "es": "Las partes del cuerpo, útiles para hablar de salud y cuidados."
+    "de": "Lerne die Namen wichtiger Körperteile und verwende sie in einfachen Gesprächen über Gesundheit und Pflege.",
+    "en": "Learn the names of important body parts and use them in simple conversations about health and personal care.",
+    "es": "Aprende los nombres de las principales partes del cuerpo y utilízalos en conversaciones sencillas sobre salud y cuidado personal.",
+    "fr": "Apprends le nom des principales parties du corps et utilise-les dans des conversations simples sur la santé et les soins personnels.",
+    "gl": "Aprende os nomes das principais partes do corpo e utilízaos en conversas sinxelas sobre a saúde e o coidado persoal.",
+    "hi": "शरीर के प्रमुख अंगों के नाम सीखें और स्वास्थ्य तथा व्यक्तिगत देखभाल के बारे में सरल बातचीत में उनका उपयोग करें।",
+    "it": "Impara i nomi delle principali parti del corpo e usali in semplici conversazioni sulla salute e sulla cura personale.",
+    "ja": "体の主な部位の名前を学び、健康や身の回りのケアについて簡単な会話で使います。",
+    "pt": "Aprenda os nomes das principais partes do corpo e use-os em conversas simples sobre saúde e cuidados pessoais.",
+    "sw": "Jifunze majina ya sehemu kuu za mwili na uyatumie katika mazungumzo rahisi kuhusu afya na kujitunza.",
+    "ur": "جسم کے اہم حصوں کے نام سیکھیں اور صحت اور ذاتی نگہداشت کے بارے میں سادہ گفتگو میں ان کا استعمال کریں۔",
+    "zh": "学习身体主要部位的名称，并在有关健康和个人护理的简单对话中使用这些词语。"
   },
   "generator": "build_lessons",
   "id": "pt-u5-l1",
   "lang": "pt",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Teile des Körpers benennen",
+      "Über Gesundheit und Pflege sprechen"
+    ],
     "en": [
       "Name parts of the body",
-      "Talk about health"
+      "Talk about health and personal care"
     ],
     "es": [
       "Nombrar las partes del cuerpo",
-      "Hablar de la salud"
+      "Hablar sobre la salud y el cuidado personal"
+    ],
+    "fr": [
+      "Nommer les parties du corps",
+      "Parler de la santé et des soins personnels"
+    ],
+    "gl": [
+      "Nomear as partes do corpo",
+      "Falar sobre a saúde e o coidado persoal"
+    ],
+    "hi": [
+      "शरीर के अंगों के नाम बताना",
+      "स्वास्थ्य और व्यक्तिगत देखभाल के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare le parti del corpo",
+      "Parlare di salute e cura personale"
+    ],
+    "ja": [
+      "体の各部位の名前を言う",
+      "健康や身の回りのケアについて話す"
+    ],
+    "pt": [
+      "Nomear as partes do corpo",
+      "Falar sobre saúde e cuidados pessoais"
+    ],
+    "sw": [
+      "Kutaja sehemu za mwili",
+      "Kuzungumza kuhusu afya na kujitunza"
+    ],
+    "ur": [
+      "جسم کے حصوں کے نام بتانا",
+      "صحت اور ذاتی نگہداشت کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出身体各部位的名称",
+      "谈论健康与个人护理"
     ]
   },
   "tables": [
@@ -236,18 +333,18 @@
         ],
         [
           "cabello / pelo",
-          "hair / hair-",
-          "cabelo / cabelo -"
+          "hair",
+          "cabelo / pelo"
         ],
         [
           "cara / rostro",
-          "face / side",
-          "face / lado"
+          "face",
+          "rosto / face"
         ],
         [
           "frente",
-          "front",
-          "frente"
+          "forehead",
+          "testa"
         ],
         [
           "ojo",
@@ -261,18 +358,18 @@
         ],
         [
           "ceja",
-          "Beef",
-          "Carne de bovino"
+          "eyebrow",
+          "sobrancelha"
         ],
         [
           "párpado / pestaña",
-          "eyelid / tab",
-          "pálpebra/ aba"
+          "eyelid / eyelash",
+          "pálpebra / cílios"
         ],
         [
           "oreja / oído",
-          "ear / ears",
-          "orelha / orelhas"
+          "ear",
+          "orelha"
         ],
         [
           "nariz",
@@ -290,8 +387,18 @@
     }
   ],
   "title": {
+    "de": "Der menschliche Körper",
     "en": "The human body",
-    "es": "El cuerpo humano"
+    "es": "El cuerpo humano",
+    "fr": "Le corps humain",
+    "gl": "O corpo humano",
+    "hi": "मानव शरीर",
+    "it": "Il corpo umano",
+    "ja": "人体",
+    "pt": "O corpo humano",
+    "sw": "Mwili wa binadamu",
+    "ur": "انسانی جسم",
+    "zh": "人体"
   },
   "unit": 5
 }

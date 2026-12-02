@@ -16,16 +16,16 @@
   "dialogue": [
     {
       "concept": "c:verbos-comunes.ser-estar-haber",
-      "en": "be / are",
+      "en": "be",
       "es": "ser / estar / haber",
-      "gl": "ser / estar",
+      "gl": "ser / estar / haber",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.hacer",
       "en": "do",
       "es": "hacer",
-      "gl": "do",
+      "gl": "facer",
       "speaker": "B"
     },
     {
@@ -37,65 +37,65 @@
     },
     {
       "concept": "c:verbos-comunes.venir",
-      "en": "Come",
+      "en": "come",
       "es": "venir",
-      "gl": "Ven",
+      "gl": "vir",
       "speaker": "B"
     },
     {
       "concept": "c:verbos-comunes.ver-mirar",
       "en": "see / watch",
       "es": "ver / mirar",
-      "gl": "Ver / Mirar",
+      "gl": "ver / mirar",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.oir-escuchar",
       "en": "hear / listen",
       "es": "oír / escuchar",
-      "gl": "Escoitar / escoitar",
+      "gl": "oír / escoitar",
       "speaker": "B"
     },
     {
       "concept": "c:verbos-comunes.hablar-decir",
       "en": "speak / say",
       "es": "hablar / decir",
-      "gl": "Fala / Dime",
+      "gl": "falar / dicir",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.decir",
       "en": "say",
       "es": "decir",
-      "gl": "Dicir",
+      "gl": "dicir",
       "speaker": "B"
     },
     {
       "concept": "c:verbos-comunes.preguntar",
       "en": "ask",
       "es": "preguntar",
-      "gl": "Pregunta",
+      "gl": "preguntar",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.contar-explicar",
       "en": "count / explain",
       "es": "contar / explicar",
-      "gl": "Conta / Explicar",
+      "gl": "contar / explicar",
       "speaker": "B"
     },
     {
       "concept": "c:verbos-comunes.entender-comprender",
-      "en": "understand / comprehend",
+      "en": "understand",
       "es": "entender / comprender",
-      "gl": "Entender / comprender",
+      "gl": "entender / comprender",
       "speaker": "A"
     },
     {
       "concept": "c:verbos-comunes.saber-conocer",
-      "en": "know / understand",
+      "en": "know",
       "es": "saber / conocer",
-      "gl": "Coñece / Entendiendo",
+      "gl": "saber / coñecer",
       "speaker": "B"
     }
   ],
@@ -103,24 +103,24 @@
     {
       "items": [
         {
-          "answer": "ser / estar",
+          "answer": "ser / estar / haber",
           "concept": "c:verbos-comunes.ser-estar-haber",
           "options": [
-            "ser / estar",
-            "Ver / Mirar",
-            "Ven",
-            "Pregunta"
+            "ser / estar / haber",
+            "vir",
+            "falar / dicir",
+            "contar / explicar"
           ],
           "prompt": "ser / estar / haber"
         },
         {
-          "answer": "do",
+          "answer": "facer",
           "concept": "c:verbos-comunes.hacer",
           "options": [
-            "Ver / Mirar",
-            "do",
-            "Conta / Explicar",
-            "Dicir"
+            "facer",
+            "ver / mirar",
+            "dicir",
+            "entender / comprender"
           ],
           "prompt": "hacer"
         },
@@ -129,83 +129,141 @@
           "concept": "c:verbos-comunes.ir",
           "options": [
             "ir",
-            "ser / estar",
-            "Entender / comprender",
-            "Ven"
+            "oír / escoitar",
+            "preguntar",
+            "saber / coñecer"
           ],
           "prompt": "ir"
         },
         {
-          "answer": "Ven",
+          "answer": "vir",
           "concept": "c:verbos-comunes.venir",
           "options": [
-            "Dicir",
-            "Ven",
-            "Entender / comprender",
-            "Ver / Mirar"
+            "vir",
+            "falar / dicir",
+            "contar / explicar",
+            "ser / estar / haber"
           ],
           "prompt": "venir"
         },
         {
-          "answer": "Ver / Mirar",
+          "answer": "ver / mirar",
           "concept": "c:verbos-comunes.ver-mirar",
           "options": [
-            "Ver / Mirar",
-            "Fala / Dime",
-            "Coñece / Entendiendo",
-            "ir"
+            "ver / mirar",
+            "dicir",
+            "entender / comprender",
+            "facer"
           ],
           "prompt": "ver / mirar"
         },
         {
-          "answer": "Escoitar / escoitar",
+          "answer": "oír / escoitar",
           "concept": "c:verbos-comunes.oir-escuchar",
           "options": [
-            "Escoitar / escoitar",
-            "Pregunta",
-            "Conta / Explicar",
-            "Entender / comprender"
+            "oír / escoitar",
+            "preguntar",
+            "saber / coñecer",
+            "ir"
           ],
           "prompt": "oír / escuchar"
         },
         {
-          "answer": "Fala / Dime",
+          "answer": "falar / dicir",
           "concept": "c:verbos-comunes.hablar-decir",
           "options": [
-            "Entender / comprender",
-            "Fala / Dime",
-            "ser / estar",
-            "Coñece / Entendiendo"
+            "falar / dicir",
+            "contar / explicar",
+            "ser / estar / haber",
+            "vir"
           ],
           "prompt": "hablar / decir"
         },
         {
-          "answer": "Dicir",
+          "answer": "dicir",
           "concept": "c:verbos-comunes.decir",
           "options": [
-            "ir",
-            "do",
-            "Ver / Mirar",
-            "Dicir"
+            "dicir",
+            "entender / comprender",
+            "facer",
+            "ver / mirar"
           ],
           "prompt": "decir"
+        },
+        {
+          "answer": "preguntar",
+          "concept": "c:verbos-comunes.preguntar",
+          "options": [
+            "preguntar",
+            "saber / coñecer",
+            "ir",
+            "oír / escoitar"
+          ],
+          "prompt": "preguntar"
+        },
+        {
+          "answer": "contar / explicar",
+          "concept": "c:verbos-comunes.contar-explicar",
+          "options": [
+            "contar / explicar",
+            "ser / estar / haber",
+            "vir",
+            "falar / dicir"
+          ],
+          "prompt": "contar / explicar"
+        },
+        {
+          "answer": "entender / comprender",
+          "concept": "c:verbos-comunes.entender-comprender",
+          "options": [
+            "entender / comprender",
+            "facer",
+            "ver / mirar",
+            "dicir"
+          ],
+          "prompt": "entender / comprender"
+        },
+        {
+          "answer": "saber / coñecer",
+          "concept": "c:verbos-comunes.saber-conocer",
+          "options": [
+            "saber / coñecer",
+            "ir",
+            "oír / escoitar",
+            "preguntar"
+          ],
+          "prompt": "saber / conocer"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "gl": "Escolle a palabra correcta"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "The most frequent verbs, the base for building sentences.",
-    "es": "Los verbos más frecuentes, la base para formar frases."
+    "es": "Los verbos más frecuentes, la base para formar frases.",
+    "gl": "Os verbos máis frecuentes, a base para construír frases.",
+    "de": "Häufig verwendete Verben als Grundlage für die Satzbildung.",
+    "fr": "Les verbes les plus fréquents, base de la construction des phrases.",
+    "hi": "वाक्य बनाने का आधार बनने वाली आम क्रियाएँ।",
+    "it": "I verbi più frequenti, la base per costruire le frasi.",
+    "ja": "文を作るための基礎となる、使用頻度の高い動詞を学びます。",
+    "pt": "Os verbos mais frequentes, a base para construir frases.",
+    "sw": "Vitenzi vinavyotumika mara nyingi, msingi wa kuunda sentensi.",
+    "ur": "جملے بنانے کی بنیاد بننے والے عام افعال۔",
+    "zh": "学习构成句子的基础：最常见的动词。"
   },
   "generator": "build_lessons",
   "id": "gl-u13-l1",
   "lang": "gl",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Recognise the most common verbs",
@@ -214,6 +272,46 @@
     "es": [
       "Reconocer los verbos más usados",
       "Nombrar acciones del día a día"
+    ],
+    "gl": [
+      "Recoñecer os verbos máis frecuentes",
+      "Nomear accións cotiás"
+    ],
+    "de": [
+      "Die häufigsten Verben erkennen",
+      "Alltägliche Handlungen benennen"
+    ],
+    "fr": [
+      "Reconnaître les verbes les plus fréquents",
+      "Nommer les actions du quotidien"
+    ],
+    "hi": [
+      "सबसे अधिक इस्तेमाल होने वाली क्रियाएँ पहचानना",
+      "रोज़मर्रा के कामों के नाम बताना"
+    ],
+    "it": [
+      "Riconoscere i verbi più usati",
+      "Nominare le azioni quotidiane"
+    ],
+    "ja": [
+      "よく使われる動詞を認識する",
+      "日常の動作を表す"
+    ],
+    "pt": [
+      "Reconhecer os verbos mais frequentes",
+      "Nomear ações do dia a dia"
+    ],
+    "sw": [
+      "Kutambua vitenzi vinavyotumika sana",
+      "Kutaja shughuli za kila siku"
+    ],
+    "ur": [
+      "زیادہ استعمال ہونے والے افعال پہچاننا",
+      "روزمرہ کے کاموں کے نام بتانا"
+    ],
+    "zh": [
+      "识别最常用的动词",
+      "说出日常活动"
     ]
   },
   "tables": [
@@ -226,13 +324,13 @@
       "rows": [
         [
           "ser / estar / haber",
-          "be / are",
-          "ser / estar"
+          "be",
+          "ser / estar / haber"
         ],
         [
           "hacer",
           "do",
-          "do"
+          "facer"
         ],
         [
           "ir",
@@ -241,48 +339,48 @@
         ],
         [
           "venir",
-          "Come",
-          "Ven"
+          "come",
+          "vir"
         ],
         [
           "ver / mirar",
           "see / watch",
-          "Ver / Mirar"
+          "ver / mirar"
         ],
         [
           "oír / escuchar",
           "hear / listen",
-          "Escoitar / escoitar"
+          "oír / escoitar"
         ],
         [
           "hablar / decir",
           "speak / say",
-          "Fala / Dime"
+          "falar / dicir"
         ],
         [
           "decir",
           "say",
-          "Dicir"
+          "dicir"
         ],
         [
           "preguntar",
           "ask",
-          "Pregunta"
+          "preguntar"
         ],
         [
           "contar / explicar",
           "count / explain",
-          "Conta / Explicar"
+          "contar / explicar"
         ],
         [
           "entender / comprender",
-          "understand / comprehend",
-          "Entender / comprender"
+          "understand",
+          "entender / comprender"
         ],
         [
           "saber / conocer",
-          "know / understand",
-          "Coñece / Entendiendo"
+          "know",
+          "saber / coñecer"
         ]
       ],
       "title": "es · en · gl",
@@ -291,7 +389,17 @@
   ],
   "title": {
     "en": "Common verbs",
-    "es": "Los verbos comunes"
+    "es": "Los verbos comunes",
+    "gl": "Os verbos comúns",
+    "de": "Häufige Verben",
+    "fr": "Les verbes courants",
+    "hi": "सामान्य क्रियाएँ",
+    "it": "I verbi comuni",
+    "ja": "よく使う動詞",
+    "pt": "Os verbos comuns",
+    "sw": "Vitenzi vya kawaida",
+    "ur": "عام افعال",
+    "zh": "常用动词"
   },
   "unit": 13
 }

@@ -31,8 +31,8 @@
     {
       "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
       "en": "class / classroom",
-      "es": "clase / aula / grado",
-      "fr": "cours / salle de classe",
+      "es": "clase / aula",
+      "fr": "classe / salle de classe",
       "speaker": "A"
     },
     {
@@ -46,14 +46,14 @@
       "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
       "en": "curriculum / course",
       "es": "plan de estudios / curso",
-      "fr": "programme / cours",
+      "fr": "programme scolaire / cours",
       "speaker": "A"
     },
     {
       "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
       "en": "subject / topic",
-      "es": "materia / tema / asunto",
-      "fr": "Sujet/sujet",
+      "es": "asignatura / tema",
+      "fr": "matière / sujet",
       "speaker": "B"
     },
     {
@@ -74,7 +74,7 @@
       "concept": "c:educacion-y-aprendizaje.historia",
       "en": "history",
       "es": "historia",
-      "fr": "historique",
+      "fr": "histoire",
       "speaker": "A"
     },
     {
@@ -93,9 +93,9 @@
     },
     {
       "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-      "en": "language / tongue",
+      "en": "language",
       "es": "idioma / lengua",
-      "fr": "langue / langue",
+      "fr": "langue",
       "speaker": "B"
     }
   ],
@@ -106,10 +106,10 @@
           "answer": "éducation",
           "concept": "c:educacion-y-aprendizaje.educacion",
           "options": [
-            "Sujet/sujet",
-            "programme / cours",
-            "langue / langue",
-            "éducation"
+            "éducation",
+            "leçon",
+            "mathématiques",
+            "géographie"
           ],
           "prompt": "educación"
         },
@@ -117,65 +117,65 @@
           "answer": "école",
           "concept": "c:educacion-y-aprendizaje.escuela",
           "options": [
-            "Sujet/sujet",
-            "géographie",
-            "mathématiques",
-            "école"
+            "école",
+            "programme scolaire / cours",
+            "sciences",
+            "littérature"
           ],
           "prompt": "escuela"
         },
         {
-          "answer": "cours / salle de classe",
+          "answer": "classe / salle de classe",
           "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
           "options": [
-            "Sujet/sujet",
-            "géographie",
-            "historique",
-            "cours / salle de classe"
+            "classe / salle de classe",
+            "matière / sujet",
+            "histoire",
+            "langue"
           ],
-          "prompt": "clase / aula / grado"
+          "prompt": "clase / aula"
         },
         {
           "answer": "leçon",
           "concept": "c:educacion-y-aprendizaje.leccion",
           "options": [
-            "historique",
-            "langue / langue",
-            "Sujet/sujet",
-            "leçon"
+            "leçon",
+            "mathématiques",
+            "géographie",
+            "éducation"
           ],
           "prompt": "lección"
         },
         {
-          "answer": "programme / cours",
+          "answer": "programme scolaire / cours",
           "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
           "options": [
-            "école",
-            "géographie",
-            "mathématiques",
-            "programme / cours"
+            "programme scolaire / cours",
+            "sciences",
+            "littérature",
+            "école"
           ],
           "prompt": "plan de estudios / curso"
         },
         {
-          "answer": "Sujet/sujet",
+          "answer": "matière / sujet",
           "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
           "options": [
-            "Sujet/sujet",
-            "école",
-            "géographie",
-            "littérature"
+            "matière / sujet",
+            "histoire",
+            "langue",
+            "classe / salle de classe"
           ],
-          "prompt": "materia / tema / asunto"
+          "prompt": "asignatura / tema"
         },
         {
           "answer": "mathématiques",
           "concept": "c:educacion-y-aprendizaje.matematicas",
           "options": [
-            "langue / langue",
-            "géographie",
             "mathématiques",
-            "école"
+            "géographie",
+            "éducation",
+            "leçon"
           ],
           "prompt": "matemáticas"
         },
@@ -183,12 +183,56 @@
           "answer": "sciences",
           "concept": "c:educacion-y-aprendizaje.ciencia",
           "options": [
-            "éducation",
-            "mathématiques",
-            "langue / langue",
-            "sciences"
+            "sciences",
+            "littérature",
+            "école",
+            "programme scolaire / cours"
           ],
           "prompt": "ciencia"
+        },
+        {
+          "answer": "histoire",
+          "concept": "c:educacion-y-aprendizaje.historia",
+          "options": [
+            "histoire",
+            "langue",
+            "classe / salle de classe",
+            "matière / sujet"
+          ],
+          "prompt": "historia"
+        },
+        {
+          "answer": "géographie",
+          "concept": "c:educacion-y-aprendizaje.geografia",
+          "options": [
+            "géographie",
+            "éducation",
+            "leçon",
+            "mathématiques"
+          ],
+          "prompt": "geografía"
+        },
+        {
+          "answer": "littérature",
+          "concept": "c:educacion-y-aprendizaje.literatura",
+          "options": [
+            "littérature",
+            "école",
+            "programme scolaire / cours",
+            "sciences"
+          ],
+          "prompt": "literatura"
+        },
+        {
+          "answer": "langue",
+          "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+          "options": [
+            "langue",
+            "classe / salle de classe",
+            "matière / sujet",
+            "histoire"
+          ],
+          "prompt": "idioma / lengua"
         }
       ],
       "title": {
@@ -199,21 +243,74 @@
     }
   ],
   "explanation": {
-    "en": "Words from school and learning.",
-    "es": "Palabras de la escuela y del aprendizaje."
+    "en": "Words for school, lessons, subjects and learning.",
+    "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+    "fr": "Vocabulaire de l’école, des cours, des matières et de l’apprentissage.",
+    "de": "Wörter rund um Schule, Unterricht und Lernen.",
+    "gl": "Palabras relacionadas coa escola, as clases e a aprendizaxe.",
+    "hi": "स्कूल, पाठ, विषयों और सीखने से जुड़े शब्द।",
+    "it": "Parole legate alla scuola, alle lezioni, alle materie e all’apprendimento.",
+    "ja": "学校、授業、科目、学習に関する語彙。",
+    "pt": "Palavras relacionadas com a escola, as aulas, as disciplinas e a aprendizagem.",
+    "sw": "Maneno kuhusu shule, masomo, madarasa na kujifunza.",
+    "ur": "اسکول، اسباق، مضامین اور سیکھنے سے متعلق الفاظ۔",
+    "zh": "学习学校、课程、学科和学习活动相关词汇。"
   },
   "generator": "build_lessons",
   "id": "fr-u17-l1",
   "lang": "fr",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Talk about studies",
-      "Name school and its objects"
+      "Talk about education and studies",
+      "Name school subjects and places"
     ],
     "es": [
-      "Hablar de estudios",
-      "Nombrar la escuela y sus objetos"
+      "Hablar de educación y estudios",
+      "Nombrar asignaturas y espacios escolares"
+    ],
+    "fr": [
+      "Parler d’éducation et d’études",
+      "Nommer les matières et les lieux de l’école"
+    ],
+    "de": [
+      "Über das Lernen und die Ausbildung sprechen",
+      "Schule und Unterrichtsfächer benennen"
+    ],
+    "gl": [
+      "Falar de educación e estudos",
+      "Nomear materias e espazos escolares"
+    ],
+    "hi": [
+      "शिक्षा और पढ़ाई के बारे में बात करना",
+      "स्कूल के विषयों और स्थानों के नाम बताना"
+    ],
+    "it": [
+      "Parlare di istruzione e studi",
+      "Nominare le materie e gli ambienti scolastici"
+    ],
+    "ja": [
+      "教育や勉強について話す",
+      "学校の科目や場所の名前を言う"
+    ],
+    "pt": [
+      "Falar sobre educação e estudos",
+      "Nomear disciplinas e espaços escolares"
+    ],
+    "sw": [
+      "Kuzungumza kuhusu elimu na masomo",
+      "Kutaja masomo na maeneo ya shule"
+    ],
+    "ur": [
+      "تعلیم اور پڑھائی کے بارے میں بات کرنا",
+      "اسکول کے مضامین اور جگہوں کے نام بتانا"
+    ],
+    "zh": [
+      "谈论教育和学习",
+      "说出学校科目和场所的名称"
     ]
   },
   "tables": [
@@ -235,9 +332,9 @@
           "école"
         ],
         [
-          "clase / aula / grado",
+          "clase / aula",
           "class / classroom",
-          "cours / salle de classe"
+          "classe / salle de classe"
         ],
         [
           "lección",
@@ -247,12 +344,12 @@
         [
           "plan de estudios / curso",
           "curriculum / course",
-          "programme / cours"
+          "programme scolaire / cours"
         ],
         [
-          "materia / tema / asunto",
+          "asignatura / tema",
           "subject / topic",
-          "Sujet/sujet"
+          "matière / sujet"
         ],
         [
           "matemáticas",
@@ -267,7 +364,7 @@
         [
           "historia",
           "history",
-          "historique"
+          "histoire"
         ],
         [
           "geografía",
@@ -281,8 +378,8 @@
         ],
         [
           "idioma / lengua",
-          "language / tongue",
-          "langue / langue"
+          "language",
+          "langue"
         ]
       ],
       "title": "es · en · fr",
@@ -291,7 +388,17 @@
   ],
   "title": {
     "en": "Education and learning",
-    "es": "La educación y el aprendizaje"
+    "es": "La educación y el aprendizaje",
+    "fr": "L’éducation et l’apprentissage",
+    "de": "Bildung und Lernen",
+    "gl": "A educación e a aprendizaxe",
+    "hi": "शिक्षा और सीखना",
+    "it": "Istruzione e apprendimento",
+    "ja": "教育と学習",
+    "pt": "Educação e aprendizagem",
+    "sw": "Elimu na kujifunza",
+    "ur": "تعلیم اور سیکھنا",
+    "zh": "教育与学习"
   },
   "unit": 17
 }

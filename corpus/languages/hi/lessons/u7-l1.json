@@ -16,43 +16,43 @@
   "dialogue": [
     {
       "concept": "c:casa-y-hogar.casa-hogar",
-      "en": "Home / home",
+      "en": "home / household",
       "es": "casa / hogar",
-      "hi": "घर",
+      "hi": "घर / आवास",
       "speaker": "A",
-      "translit": "ghar"
+      "translit": "ghar / aavaas"
     },
     {
       "concept": "c:casa-y-hogar.edificio-casa",
       "en": "building / house",
       "es": "edificio / casa",
-      "hi": "मकान",
+      "hi": "इमारत / मकान",
       "speaker": "B",
-      "translit": "makān"
+      "translit": "imaarat / makaan"
     },
     {
       "concept": "c:casa-y-hogar.apartamento",
       "en": "apartment",
       "es": "apartamento",
-      "hi": "अपार्टमेंट",
+      "hi": "अपार्टमेंट / फ्लैट",
       "speaker": "A",
-      "translit": "apārṭmeṇṭ"
+      "translit": "apartment / flat"
     },
     {
       "concept": "c:casa-y-hogar.habitacion-cuarto",
-      "en": "room / bedroom",
+      "en": "room",
       "es": "habitación / cuarto",
       "hi": "कमरा",
       "speaker": "B",
-      "translit": "kamrā"
+      "translit": "kamra"
     },
     {
       "concept": "c:casa-y-hogar.sala-de-estar",
       "en": "living room",
       "es": "sala de estar",
-      "hi": "बैठक",
+      "hi": "बैठक कक्ष",
       "speaker": "A",
-      "translit": "baiṭhak"
+      "translit": "baithak kaksh"
     },
     {
       "concept": "c:casa-y-hogar.dormitorio",
@@ -60,31 +60,31 @@
       "es": "dormitorio",
       "hi": "शयनकक्ष",
       "speaker": "B",
-      "translit": "śayanakakṣ"
+      "translit": "shayan kaksh"
     },
     {
       "concept": "c:casa-y-hogar.cocina-habitacion",
-      "en": "kitchen (room)",
-      "es": "cocina (habitación)",
-      "hi": "रसोई",
+      "en": "kitchen",
+      "es": "cocina",
+      "hi": "रसोईघर",
       "speaker": "A",
-      "translit": "rasoī"
+      "translit": "rasoi ghar"
     },
     {
       "concept": "c:casa-y-hogar.bano",
       "en": "bathroom",
       "es": "baño",
-      "hi": "बाथरूम",
+      "hi": "स्नानघर",
       "speaker": "B",
-      "translit": "bāthrūm"
+      "translit": "snaan ghar"
     },
     {
       "concept": "c:casa-y-hogar.inodoro-lavabo",
       "en": "toilet / sink",
       "es": "inodoro / lavabo",
-      "hi": "शौचालय",
+      "hi": "शौचालय / सिंक",
       "speaker": "A",
-      "translit": "śaucālay"
+      "translit": "shauchalay / sink"
     },
     {
       "concept": "c:casa-y-hogar.balcon",
@@ -92,15 +92,15 @@
       "es": "balcón",
       "hi": "बालकनी",
       "speaker": "B",
-      "translit": "bālkanī"
+      "translit": "balkani"
     },
     {
       "concept": "c:casa-y-hogar.techo-azotea",
       "en": "roof / rooftop",
       "es": "techo / azotea",
-      "hi": "छत",
+      "hi": "छत / खुली छत",
       "speaker": "A",
-      "translit": "chat"
+      "translit": "chhat / khuli chhat"
     },
     {
       "concept": "c:casa-y-hogar.pared",
@@ -108,180 +108,315 @@
       "es": "pared",
       "hi": "दीवार",
       "speaker": "B",
-      "translit": "dīvār"
+      "translit": "deevaar"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "घर",
-          "answerTranslit": "ghar",
           "concept": "c:casa-y-hogar.casa-hogar",
-          "optionTranslit": {
-            "अपार्टमेंट": "apārṭmeṇṭ",
-            "घर": "ghar",
-            "छत": "chat",
-            "बैठक": "baiṭhak"
-          },
+          "prompt": "casa / hogar",
+          "answer": "घर / आवास",
           "options": [
-            "छत",
-            "बैठक",
-            "अपार्टमेंट",
-            "घर"
-          ],
-          "prompt": "casa / hogar"
-        },
-        {
-          "answer": "मकान",
-          "answerTranslit": "makān",
-          "concept": "c:casa-y-hogar.edificio-casa",
-          "optionTranslit": {
-            "कमरा": "kamrā",
-            "बालकनी": "bālkanī",
-            "मकान": "makān",
-            "शौचालय": "śaucālay"
-          },
-          "options": [
-            "शौचालय",
-            "मकान",
+            "घर / आवास",
             "कमरा",
+            "रसोईघर",
             "बालकनी"
           ],
-          "prompt": "edificio / casa"
+          "answerTranslit": "ghar / aavaas",
+          "optionTranslit": {
+            "घर / आवास": "ghar / aavaas",
+            "कमरा": "kamra",
+            "रसोईघर": "rasoi ghar",
+            "बालकनी": "balkani"
+          }
         },
         {
-          "answer": "अपार्टमेंट",
-          "answerTranslit": "apārṭmeṇṭ",
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "prompt": "edificio / casa",
+          "answer": "इमारत / मकान",
+          "options": [
+            "इमारत / मकान",
+            "बैठक कक्ष",
+            "स्नानघर",
+            "छत / खुली छत"
+          ],
+          "answerTranslit": "imaarat / makaan",
+          "optionTranslit": {
+            "इमारत / मकान": "imaarat / makaan",
+            "बैठक कक्ष": "baithak kaksh",
+            "स्नानघर": "snaan ghar",
+            "छत / खुली छत": "chhat / khuli chhat"
+          }
+        },
+        {
           "concept": "c:casa-y-hogar.apartamento",
-          "optionTranslit": {
-            "अपार्टमेंट": "apārṭmeṇṭ",
-            "घर": "ghar",
-            "छत": "chat",
-            "शयनकक्ष": "śayanakakṣ"
-          },
+          "prompt": "apartamento",
+          "answer": "अपार्टमेंट / फ्लैट",
           "options": [
+            "अपार्टमेंट / फ्लैट",
             "शयनकक्ष",
-            "अपार्टमेंट",
-            "छत",
-            "घर"
-          ],
-          "prompt": "apartamento"
-        },
-        {
-          "answer": "कमरा",
-          "answerTranslit": "kamrā",
-          "concept": "c:casa-y-hogar.habitacion-cuarto",
-          "optionTranslit": {
-            "कमरा": "kamrā",
-            "दीवार": "dīvār",
-            "बाथरूम": "bāthrūm",
-            "बैठक": "baiṭhak"
-          },
-          "options": [
-            "कमरा",
-            "दीवार",
-            "बैठक",
-            "बाथरूम"
-          ],
-          "prompt": "habitación / cuarto"
-        },
-        {
-          "answer": "बैठक",
-          "answerTranslit": "baiṭhak",
-          "concept": "c:casa-y-hogar.sala-de-estar",
-          "optionTranslit": {
-            "दीवार": "dīvār",
-            "बैठक": "baiṭhak",
-            "शयनकक्ष": "śayanakakṣ",
-            "शौचालय": "śaucālay"
-          },
-          "options": [
-            "शौचालय",
-            "शयनकक्ष",
-            "दीवार",
-            "बैठक"
-          ],
-          "prompt": "sala de estar"
-        },
-        {
-          "answer": "शयनकक्ष",
-          "answerTranslit": "śayanakakṣ",
-          "concept": "c:casa-y-hogar.dormitorio",
-          "optionTranslit": {
-            "अपार्टमेंट": "apārṭmeṇṭ",
-            "दीवार": "dīvār",
-            "बाथरूम": "bāthrūm",
-            "शयनकक्ष": "śayanakakṣ"
-          },
-          "options": [
-            "शयनकक्ष",
-            "अपार्टमेंट",
-            "बाथरूम",
+            "शौचालय / सिंक",
             "दीवार"
           ],
-          "prompt": "dormitorio"
+          "answerTranslit": "apartment / flat",
+          "optionTranslit": {
+            "अपार्टमेंट / फ्लैट": "apartment / flat",
+            "शयनकक्ष": "shayan kaksh",
+            "शौचालय / सिंक": "shauchalay / sink",
+            "दीवार": "deevaar"
+          }
         },
         {
-          "answer": "रसोई",
-          "answerTranslit": "rasoī",
-          "concept": "c:casa-y-hogar.cocina-habitacion",
-          "optionTranslit": {
-            "कमरा": "kamrā",
-            "छत": "chat",
-            "बालकनी": "bālkanī",
-            "रसोई": "rasoī"
-          },
+          "concept": "c:casa-y-hogar.habitacion-cuarto",
+          "prompt": "habitación / cuarto",
+          "answer": "कमरा",
           "options": [
-            "छत",
-            "रसोई",
+            "कमरा",
+            "रसोईघर",
             "बालकनी",
+            "घर / आवास"
+          ],
+          "answerTranslit": "kamra",
+          "optionTranslit": {
+            "कमरा": "kamra",
+            "रसोईघर": "rasoi ghar",
+            "बालकनी": "balkani",
+            "घर / आवास": "ghar / aavaas"
+          }
+        },
+        {
+          "concept": "c:casa-y-hogar.sala-de-estar",
+          "prompt": "sala de estar",
+          "answer": "बैठक कक्ष",
+          "options": [
+            "बैठक कक्ष",
+            "स्नानघर",
+            "छत / खुली छत",
+            "इमारत / मकान"
+          ],
+          "answerTranslit": "baithak kaksh",
+          "optionTranslit": {
+            "बैठक कक्ष": "baithak kaksh",
+            "स्नानघर": "snaan ghar",
+            "छत / खुली छत": "chhat / khuli chhat",
+            "इमारत / मकान": "imaarat / makaan"
+          }
+        },
+        {
+          "concept": "c:casa-y-hogar.dormitorio",
+          "prompt": "dormitorio",
+          "answer": "शयनकक्ष",
+          "options": [
+            "शयनकक्ष",
+            "शौचालय / सिंक",
+            "दीवार",
+            "अपार्टमेंट / फ्लैट"
+          ],
+          "answerTranslit": "shayan kaksh",
+          "optionTranslit": {
+            "शयनकक्ष": "shayan kaksh",
+            "शौचालय / सिंक": "shauchalay / sink",
+            "दीवार": "deevaar",
+            "अपार्टमेंट / फ्लैट": "apartment / flat"
+          }
+        },
+        {
+          "concept": "c:casa-y-hogar.cocina-habitacion",
+          "prompt": "cocina",
+          "answer": "रसोईघर",
+          "options": [
+            "रसोईघर",
+            "बालकनी",
+            "घर / आवास",
             "कमरा"
           ],
-          "prompt": "cocina (habitación)"
+          "answerTranslit": "rasoi ghar",
+          "optionTranslit": {
+            "रसोईघर": "rasoi ghar",
+            "बालकनी": "balkani",
+            "घर / आवास": "ghar / aavaas",
+            "कमरा": "kamra"
+          }
         },
         {
-          "answer": "बाथरूम",
-          "answerTranslit": "bāthrūm",
           "concept": "c:casa-y-hogar.bano",
-          "optionTranslit": {
-            "छत": "chat",
-            "दीवार": "dīvār",
-            "बाथरूम": "bāthrūm",
-            "बैठक": "baiṭhak"
-          },
+          "prompt": "baño",
+          "answer": "स्नानघर",
           "options": [
-            "बाथरूम",
-            "दीवार",
-            "बैठक",
-            "छत"
+            "स्नानघर",
+            "छत / खुली छत",
+            "इमारत / मकान",
+            "बैठक कक्ष"
           ],
-          "prompt": "baño"
+          "answerTranslit": "snaan ghar",
+          "optionTranslit": {
+            "स्नानघर": "snaan ghar",
+            "छत / खुली छत": "chhat / khuli chhat",
+            "इमारत / मकान": "imaarat / makaan",
+            "बैठक कक्ष": "baithak kaksh"
+          }
+        },
+        {
+          "concept": "c:casa-y-hogar.inodoro-lavabo",
+          "prompt": "inodoro / lavabo",
+          "answer": "शौचालय / सिंक",
+          "options": [
+            "शौचालय / सिंक",
+            "दीवार",
+            "अपार्टमेंट / फ्लैट",
+            "शयनकक्ष"
+          ],
+          "answerTranslit": "shauchalay / sink",
+          "optionTranslit": {
+            "शौचालय / सिंक": "shauchalay / sink",
+            "दीवार": "deevaar",
+            "अपार्टमेंट / फ्लैट": "apartment / flat",
+            "शयनकक्ष": "shayan kaksh"
+          }
+        },
+        {
+          "concept": "c:casa-y-hogar.balcon",
+          "prompt": "balcón",
+          "answer": "बालकनी",
+          "options": [
+            "बालकनी",
+            "घर / आवास",
+            "कमरा",
+            "रसोईघर"
+          ],
+          "answerTranslit": "balkani",
+          "optionTranslit": {
+            "बालकनी": "balkani",
+            "घर / आवास": "ghar / aavaas",
+            "कमरा": "kamra",
+            "रसोईघर": "rasoi ghar"
+          }
+        },
+        {
+          "concept": "c:casa-y-hogar.techo-azotea",
+          "prompt": "techo / azotea",
+          "answer": "छत / खुली छत",
+          "options": [
+            "छत / खुली छत",
+            "इमारत / मकान",
+            "बैठक कक्ष",
+            "स्नानघर"
+          ],
+          "answerTranslit": "chhat / khuli chhat",
+          "optionTranslit": {
+            "छत / खुली छत": "chhat / khuli chhat",
+            "इमारत / मकान": "imaarat / makaan",
+            "बैठक कक्ष": "baithak kaksh",
+            "स्नानघर": "snaan ghar"
+          }
+        },
+        {
+          "concept": "c:casa-y-hogar.pared",
+          "prompt": "pared",
+          "answer": "दीवार",
+          "options": [
+            "दीवार",
+            "अपार्टमेंट / फ्लैट",
+            "शयनकक्ष",
+            "शौचालय / सिंक"
+          ],
+          "answerTranslit": "deevaar",
+          "optionTranslit": {
+            "दीवार": "deevaar",
+            "अपार्टमेंट / फ्लैट": "apartment / flat",
+            "शयनकक्ष": "shayan kaksh",
+            "शौचालय / सिंक": "shauchalay / sink"
+          }
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "de": "Wähle das richtige Wort",
+        "fr": "Choisis le mot correct",
+        "gl": "Escolle a palabra correcta",
+        "hi": "सही शब्द चुनें",
+        "it": "Scegli la parola corretta",
+        "ja": "正しい言葉を選びましょう",
+        "pt": "Escolha a palavra correta",
+        "sw": "Chagua neno sahihi",
+        "ur": "درست لفظ منتخب کریں",
+        "zh": "选择正确的词语"
       },
       "type": "choice"
     }
   ],
   "explanation": {
-    "en": "House vocabulary: rooms, furniture and everyday objects.",
-    "es": "Vocabulario de la casa: habitaciones, muebles y objetos cotidianos."
+    "de": "Gebäudeteile und Räume im Haus beschreiben.",
+    "en": "Learn vocabulary for a home, its rooms and basic building features.",
+    "es": "Aprende vocabulario de la vivienda, sus habitaciones y algunos elementos básicos del edificio.",
+    "fr": "Apprends le vocabulaire du logement, de ses pièces et de quelques éléments du bâtiment.",
+    "gl": "Aprende vocabulario da vivenda, das súas habitacións e dalgúns elementos básicos do edificio.",
+    "hi": "घर, उसके कमरों और इमारत के कुछ बुनियादी हिस्सों से जुड़े शब्द सीखें।",
+    "it": "Impara il vocabolario della casa, delle sue stanze e di alcuni elementi fondamentali dell'edificio.",
+    "ja": "家や部屋、建物の基本的な部分を表す語彙を学びます。",
+    "pt": "Aprenda vocabulário sobre a casa, as suas divisões e alguns elementos básicos do edifício.",
+    "sw": "Jifunze msamiati wa nyumba, vyumba vyake na sehemu za msingi za jengo.",
+    "ur": "گھر، اس کے کمروں اور عمارت کے بنیادی حصوں سے متعلق الفاظ سیکھیں۔",
+    "zh": "学习住宅、房间以及建筑基本部分的相关词汇。"
   },
   "generator": "build_lessons",
   "id": "hi-u7-l1",
   "lang": "hi",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Teile und Räume eines Hauses benennen",
+      "Zwischen Räumen und Gebäudeteilen unterscheiden"
+    ],
     "en": [
-      "Name parts of the house",
-      "Describe household objects"
+      "Name common parts and rooms of a home",
+      "Distinguish rooms from basic building features"
     ],
     "es": [
-      "Nombrar partes de la casa",
-      "Describir objetos del hogar"
+      "Nombrar las partes y habitaciones habituales de una vivienda",
+      "Distinguir las habitaciones de los elementos estructurales básicos"
+    ],
+    "fr": [
+      "Nommer les parties et les pièces courantes d’un logement",
+      "Distinguer les pièces des éléments structurels de base"
+    ],
+    "gl": [
+      "Nomear as partes e as habitacións habituais dunha vivenda",
+      "Distinguir as habitacións dos elementos estruturais básicos"
+    ],
+    "hi": [
+      "घर के सामान्य हिस्सों और कमरों के नाम बताना",
+      "कमरों और इमारत के बुनियादी हिस्सों में अंतर करना"
+    ],
+    "it": [
+      "Nominare le parti e le stanze più comuni di un'abitazione",
+      "Distinguere le stanze dagli elementi strutturali di base"
+    ],
+    "ja": [
+      "家の一般的な部分や部屋の名前を言う",
+      "部屋と建物の基本的な部分を区別する"
+    ],
+    "pt": [
+      "Nomear as partes e as divisões mais comuns de uma habitação",
+      "Distinguir as divisões dos elementos estruturais básicos"
+    ],
+    "sw": [
+      "Kutaja sehemu na vyumba vya kawaida vya nyumba",
+      "Kutofautisha vyumba na sehemu za msingi za jengo"
+    ],
+    "ur": [
+      "گھر کے عام حصوں اور کمروں کے نام بتانا",
+      "کمروں اور عمارت کے بنیادی حصوں میں فرق کرنا"
+    ],
+    "zh": [
+      "说出住宅常见部分和房间的名称",
+      "区分房间与建筑的基本部分"
     ]
   },
   "tables": [
@@ -294,28 +429,28 @@
       "rows": [
         [
           "casa / hogar",
-          "Home / home",
-          "घर"
+          "home / household",
+          "घर / आवास"
         ],
         [
           "edificio / casa",
           "building / house",
-          "मकान"
+          "इमारत / मकान"
         ],
         [
           "apartamento",
           "apartment",
-          "अपार्टमेंट"
+          "अपार्टमेंट / फ्लैट"
         ],
         [
           "habitación / cuarto",
-          "room / bedroom",
+          "room",
           "कमरा"
         ],
         [
           "sala de estar",
           "living room",
-          "बैठक"
+          "बैठक कक्ष"
         ],
         [
           "dormitorio",
@@ -323,19 +458,19 @@
           "शयनकक्ष"
         ],
         [
-          "cocina (habitación)",
-          "kitchen (room)",
-          "रसोई"
+          "cocina",
+          "kitchen",
+          "रसोईघर"
         ],
         [
           "baño",
           "bathroom",
-          "बाथरूम"
+          "स्नानघर"
         ],
         [
           "inodoro / lavabo",
           "toilet / sink",
-          "शौचालय"
+          "शौचालय / सिंक"
         ],
         [
           "balcón",
@@ -345,7 +480,7 @@
         [
           "techo / azotea",
           "roof / rooftop",
-          "छत"
+          "छत / खुली छत"
         ],
         [
           "pared",
@@ -358,8 +493,18 @@
     }
   ],
   "title": {
-    "en": "Home and household",
-    "es": "La casa y el hogar"
+    "de": "Haus und Räume",
+    "en": "Home and rooms",
+    "es": "La casa y sus habitaciones",
+    "fr": "La maison et ses pièces",
+    "gl": "A casa e as súas habitacións",
+    "hi": "घर और उसके कमरे",
+    "it": "La casa e le sue stanze",
+    "ja": "家と部屋",
+    "pt": "A casa e as suas divisões",
+    "sw": "Nyumba na vyumba vyake",
+    "ur": "گھر اور اس کے کمرے",
+    "zh": "住宅与房间"
   },
   "unit": 7
 }

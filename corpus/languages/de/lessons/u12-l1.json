@@ -16,35 +16,35 @@
   "dialogue": [
     {
       "concept": "c:trabajo-y-profesiones.trabajo-labor",
-      "de": "Arbeit /",
-      "en": "work /",
+      "de": "Arbeit",
+      "en": "work",
       "es": "trabajo / labor",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.empleo-trabajo",
-      "de": "Beschäftigung/Arbeit",
+      "de": "Beschäftigung / Arbeit",
       "en": "employment / work",
       "es": "empleo / trabajo",
       "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.profesion-oficio",
-      "de": "Beruf/Handel",
+      "de": "Beruf / Gewerbe",
       "en": "profession / trade",
       "es": "profesión / oficio",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
-      "de": "Gewerbe/Beruf",
-      "en": "business / profession",
+      "de": "Geschäft / Beruf",
+      "en": "business / occupation",
       "es": "negocio / profesión",
       "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.empresa-compania",
-      "de": "Unternehmen/Unternehmen",
+      "de": "Unternehmen / Firma",
       "en": "company / enterprise",
       "es": "empresa / compañía",
       "speaker": "A"
@@ -58,14 +58,14 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina-despacho",
-      "de": "Büro/",
-      "en": "office /",
+      "de": "Büro / Arbeitszimmer",
+      "en": "office / study",
       "es": "oficina / despacho",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.dueno-propietario",
-      "de": "Eigentümer/Eigentümer",
+      "de": "Eigentümer",
       "en": "owner / proprietor",
       "es": "dueño / propietario",
       "speaker": "B"
@@ -73,28 +73,28 @@
     {
       "concept": "c:trabajo-y-profesiones.jefe-a",
       "de": "Chef",
-      "en": "Chief",
+      "en": "boss",
       "es": "jefe/a",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.empleado-a",
-      "de": "Arbeitnehmer",
+      "de": "Angestellter",
       "en": "employee",
       "es": "empleado/a",
       "speaker": "B"
     },
     {
       "concept": "c:trabajo-y-profesiones.colega",
-      "de": "- Tut mir leid, Kumpel.",
-      "en": "- I'm sorry, buddy.",
+      "de": "Kollege",
+      "en": "colleague",
       "es": "colega",
       "speaker": "A"
     },
     {
       "concept": "c:trabajo-y-profesiones.equipo",
-      "de": "Ausrüstung",
-      "en": "equipment",
+      "de": "Team",
+      "en": "team",
       "es": "equipo",
       "speaker": "B"
     }
@@ -103,57 +103,57 @@
     {
       "items": [
         {
-          "answer": "Arbeit /",
+          "answer": "Arbeit",
           "concept": "c:trabajo-y-profesiones.trabajo-labor",
           "options": [
-            "Büro/",
-            "Arbeitnehmer",
-            "Arbeit /",
-            "Ausrüstung"
+            "Arbeit",
+            "Geschäft / Beruf",
+            "Büro / Arbeitszimmer",
+            "Angestellter"
           ],
           "prompt": "trabajo / labor"
         },
         {
-          "answer": "Beschäftigung/Arbeit",
+          "answer": "Beschäftigung / Arbeit",
           "concept": "c:trabajo-y-profesiones.empleo-trabajo",
           "options": [
-            "Beschäftigung/Arbeit",
-            "Arbeitnehmer",
-            "Büro",
-            "Unternehmen/Unternehmen"
+            "Beschäftigung / Arbeit",
+            "Unternehmen / Firma",
+            "Eigentümer",
+            "Kollege"
           ],
           "prompt": "empleo / trabajo"
         },
         {
-          "answer": "Beruf/Handel",
+          "answer": "Beruf / Gewerbe",
           "concept": "c:trabajo-y-profesiones.profesion-oficio",
           "options": [
-            "Beruf/Handel",
-            "Arbeit /",
+            "Beruf / Gewerbe",
             "Büro",
-            "Arbeitnehmer"
+            "Chef",
+            "Team"
           ],
           "prompt": "profesión / oficio"
         },
         {
-          "answer": "Gewerbe/Beruf",
+          "answer": "Geschäft / Beruf",
           "concept": "c:trabajo-y-profesiones.negocio-profesion",
           "options": [
-            "Arbeit /",
-            "Chef",
-            "Arbeitnehmer",
-            "Gewerbe/Beruf"
+            "Geschäft / Beruf",
+            "Büro / Arbeitszimmer",
+            "Angestellter",
+            "Arbeit"
           ],
           "prompt": "negocio / profesión"
         },
         {
-          "answer": "Unternehmen/Unternehmen",
+          "answer": "Unternehmen / Firma",
           "concept": "c:trabajo-y-profesiones.empresa-compania",
           "options": [
-            "Unternehmen/Unternehmen",
-            "Gewerbe/Beruf",
-            "Eigentümer/Eigentümer",
-            "Arbeit /"
+            "Unternehmen / Firma",
+            "Eigentümer",
+            "Kollege",
+            "Beschäftigung / Arbeit"
           ],
           "prompt": "empresa / compañía"
         },
@@ -161,51 +161,109 @@
           "answer": "Büro",
           "concept": "c:trabajo-y-profesiones.oficina",
           "options": [
-            "Eigentümer/Eigentümer",
             "Büro",
-            "Ausrüstung",
-            "Büro/"
+            "Chef",
+            "Team",
+            "Beruf / Gewerbe"
           ],
           "prompt": "oficina"
         },
         {
-          "answer": "Büro/",
+          "answer": "Büro / Arbeitszimmer",
           "concept": "c:trabajo-y-profesiones.oficina-despacho",
           "options": [
-            "Beschäftigung/Arbeit",
-            "Büro/",
-            "Arbeit /",
-            "Büro"
+            "Büro / Arbeitszimmer",
+            "Angestellter",
+            "Arbeit",
+            "Geschäft / Beruf"
           ],
           "prompt": "oficina / despacho"
         },
         {
-          "answer": "Eigentümer/Eigentümer",
+          "answer": "Eigentümer",
           "concept": "c:trabajo-y-profesiones.dueno-propietario",
           "options": [
-            "Beruf/Handel",
-            "Büro",
-            "Eigentümer/Eigentümer",
-            "Arbeitnehmer"
+            "Eigentümer",
+            "Kollege",
+            "Beschäftigung / Arbeit",
+            "Unternehmen / Firma"
           ],
           "prompt": "dueño / propietario"
+        },
+        {
+          "answer": "Chef",
+          "concept": "c:trabajo-y-profesiones.jefe-a",
+          "options": [
+            "Chef",
+            "Team",
+            "Beruf / Gewerbe",
+            "Büro"
+          ],
+          "prompt": "jefe/a"
+        },
+        {
+          "answer": "Angestellter",
+          "concept": "c:trabajo-y-profesiones.empleado-a",
+          "options": [
+            "Angestellter",
+            "Arbeit",
+            "Geschäft / Beruf",
+            "Büro / Arbeitszimmer"
+          ],
+          "prompt": "empleado/a"
+        },
+        {
+          "answer": "Kollege",
+          "concept": "c:trabajo-y-profesiones.colega",
+          "options": [
+            "Kollege",
+            "Beschäftigung / Arbeit",
+            "Unternehmen / Firma",
+            "Eigentümer"
+          ],
+          "prompt": "colega"
+        },
+        {
+          "answer": "Team",
+          "concept": "c:trabajo-y-profesiones.equipo",
+          "options": [
+            "Team",
+            "Beruf / Gewerbe",
+            "Büro",
+            "Chef"
+          ],
+          "prompt": "equipo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "de": "Wähle das richtige Wort"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Professions and words from the world of work.",
-    "es": "Profesiones y palabras del mundo laboral."
+    "es": "Profesiones y palabras del mundo laboral.",
+    "de": "Berufe und wichtige Wörter aus der Arbeitswelt.",
+    "fr": "Les professions et le vocabulaire du monde professionnel.",
+    "gl": "Profesións e palabras do mundo laboral.",
+    "hi": "पेशों और कामकाज की दुनिया से जुड़े शब्द।",
+    "it": "Professioni e parole del mondo del lavoro.",
+    "ja": "職業や仕事の世界で使われる基本的な語彙を学びます。",
+    "pt": "Profissões e palavras do mundo profissional.",
+    "sw": "Taaluma na msamiati muhimu wa ulimwengu wa kazi.",
+    "ur": "پیشوں اور کام کی دنیا سے متعلق بنیادی الفاظ۔",
+    "zh": "学习职业和工作领域中的常用词汇。"
   },
   "generator": "build_lessons",
   "id": "de-u12-l1",
   "lang": "de",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Name professions",
@@ -214,6 +272,46 @@
     "es": [
       "Nombrar profesiones",
       "Hablar del trabajo"
+    ],
+    "de": [
+      "Berufe benennen",
+      "Über die Arbeit sprechen"
+    ],
+    "fr": [
+      "Nommer des professions",
+      "Parler du travail"
+    ],
+    "gl": [
+      "Nomear profesións",
+      "Falar do traballo"
+    ],
+    "hi": [
+      "पेशों के नाम बताना",
+      "काम के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare le professioni",
+      "Parlare del lavoro"
+    ],
+    "ja": [
+      "職業の名前を言う",
+      "仕事について話す"
+    ],
+    "pt": [
+      "Nomear profissões",
+      "Falar sobre o trabalho"
+    ],
+    "sw": [
+      "Kutaja taaluma",
+      "Kuzungumza kuhusu kazi"
+    ],
+    "ur": [
+      "پیشوں کے نام بتانا",
+      "کام کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出职业名称",
+      "谈论工作"
     ]
   },
   "tables": [
@@ -226,28 +324,28 @@
       "rows": [
         [
           "trabajo / labor",
-          "work /",
-          "Arbeit /"
+          "work",
+          "Arbeit"
         ],
         [
           "empleo / trabajo",
           "employment / work",
-          "Beschäftigung/Arbeit"
+          "Beschäftigung / Arbeit"
         ],
         [
           "profesión / oficio",
           "profession / trade",
-          "Beruf/Handel"
+          "Beruf / Gewerbe"
         ],
         [
           "negocio / profesión",
-          "business / profession",
-          "Gewerbe/Beruf"
+          "business / occupation",
+          "Geschäft / Beruf"
         ],
         [
           "empresa / compañía",
           "company / enterprise",
-          "Unternehmen/Unternehmen"
+          "Unternehmen / Firma"
         ],
         [
           "oficina",
@@ -256,33 +354,33 @@
         ],
         [
           "oficina / despacho",
-          "office /",
-          "Büro/"
+          "office / study",
+          "Büro / Arbeitszimmer"
         ],
         [
           "dueño / propietario",
           "owner / proprietor",
-          "Eigentümer/Eigentümer"
+          "Eigentümer"
         ],
         [
           "jefe/a",
-          "Chief",
+          "boss",
           "Chef"
         ],
         [
           "empleado/a",
           "employee",
-          "Arbeitnehmer"
+          "Angestellter"
         ],
         [
           "colega",
-          "- I'm sorry, buddy.",
-          "- Tut mir leid, Kumpel."
+          "colleague",
+          "Kollege"
         ],
         [
           "equipo",
-          "equipment",
-          "Ausrüstung"
+          "team",
+          "Team"
         ]
       ],
       "title": "es · en · de",
@@ -291,7 +389,17 @@
   ],
   "title": {
     "en": "Work and professions",
-    "es": "El trabajo y las profesiones"
+    "es": "El trabajo y las profesiones",
+    "de": "Arbeit und Berufe",
+    "fr": "Le travail et les professions",
+    "gl": "O traballo e as profesións",
+    "hi": "काम और पेशे",
+    "it": "Il lavoro e le professioni",
+    "ja": "仕事と職業",
+    "pt": "O trabalho e as profissões",
+    "sw": "Kazi na taaluma",
+    "ur": "کام اور پیشے",
+    "zh": "工作与职业"
   },
   "unit": 12
 }

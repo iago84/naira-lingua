@@ -119,10 +119,10 @@
           "answerTranslit": "sifar",
           "concept": "c:numeros.cero",
           "optionTranslit": {
-            "ایک": "ek",
-            "سات": "saat",
+            "نو": "nau",
             "صفر": "sifar",
-            "نو": "nau"
+            "سات": "saat",
+            "ایک": "ek"
           },
           "options": [
             "نو",
@@ -137,10 +137,10 @@
           "answerTranslit": "ek",
           "concept": "c:numeros.uno",
           "optionTranslit": {
-            "ایک": "ek",
-            "دس": "das",
+            "پانچ": "paanch",
             "دو": "do",
-            "پانچ": "paanch"
+            "دس": "das",
+            "ایک": "ek"
           },
           "options": [
             "پانچ",
@@ -155,10 +155,10 @@
           "answerTranslit": "do",
           "concept": "c:numeros.dos",
           "optionTranslit": {
-            "دو": "do",
+            "چھ": "chhe",
             "نو": "nau",
             "پانچ": "paanch",
-            "چھ": "chhe"
+            "دو": "do"
           },
           "options": [
             "چھ",
@@ -173,10 +173,10 @@
           "answerTranslit": "teen",
           "concept": "c:numeros.tres",
           "optionTranslit": {
-            "تین": "teen",
             "دس": "das",
+            "چھ": "chhe",
             "دو": "do",
-            "چھ": "chhe"
+            "تین": "teen"
           },
           "options": [
             "دس",
@@ -191,10 +191,10 @@
           "answerTranslit": "chaar",
           "concept": "c:numeros.cuatro",
           "optionTranslit": {
-            "آٹھ": "aath",
-            "دس": "das",
+            "چار": "chaar",
             "پانچ": "paanch",
-            "چار": "chaar"
+            "دس": "das",
+            "آٹھ": "aath"
           },
           "options": [
             "چار",
@@ -209,10 +209,10 @@
           "answerTranslit": "paanch",
           "concept": "c:numeros.cinco",
           "optionTranslit": {
-            "سات": "saat",
+            "چار": "chaar",
             "صفر": "sifar",
-            "پانچ": "paanch",
-            "چار": "chaar"
+            "سات": "saat",
+            "پانچ": "paanch"
           },
           "options": [
             "چار",
@@ -228,9 +228,9 @@
           "concept": "c:numeros.seis",
           "optionTranslit": {
             "دو": "do",
-            "صفر": "sifar",
+            "گیارہ": "gyaarah",
             "چھ": "chhe",
-            "گیارہ": "gyaarah"
+            "صفر": "sifar"
           },
           "options": [
             "دو",
@@ -257,6 +257,78 @@
             "چار"
           ],
           "prompt": "siete"
+        },
+        {
+          "concept": "c:numeros.ocho",
+          "prompt": "ocho",
+          "answer": "آٹھ",
+          "options": [
+            "آٹھ",
+            "پانچ",
+            "دس",
+            "دو"
+          ],
+          "answerTranslit": "aath",
+          "optionTranslit": {
+            "آٹھ": "aath",
+            "پانچ": "paanch",
+            "دس": "das",
+            "دو": "do"
+          }
+        },
+        {
+          "concept": "c:numeros.nueve",
+          "prompt": "nueve",
+          "answer": "نو",
+          "options": [
+            "نو",
+            "چھ",
+            "گیارہ",
+            "تین"
+          ],
+          "answerTranslit": "nau",
+          "optionTranslit": {
+            "نو": "nau",
+            "چھ": "chhe",
+            "گیارہ": "gyaarah",
+            "تین": "teen"
+          }
+        },
+        {
+          "concept": "c:numeros.diez",
+          "prompt": "diez",
+          "answer": "دس",
+          "options": [
+            "دس",
+            "سات",
+            "آٹھ",
+            "چار"
+          ],
+          "answerTranslit": "das",
+          "optionTranslit": {
+            "دس": "das",
+            "سات": "saat",
+            "آٹھ": "aath",
+            "چار": "chaar"
+          }
+        },
+        {
+          "concept": "c:numeros.once",
+          "prompt": "once",
+          "answer": "گیارہ",
+          "options": [
+            "گیارہ",
+            "صفر",
+            "نو",
+            "پانچ"
+          ],
+          "answerTranslit": "gyaarah",
+          "optionTranslit": {
+            "گیارہ": "gyaarah",
+            "صفر": "sifar",
+            "نو": "nau",
+            "پانچ": "paanch"
+          }
         }
       ],
       "title": {
@@ -267,22 +339,39 @@
     }
   ],
   "explanation": {
-    "en": "Everyday numbers: used to count, give your age and talk about prices.",
-    "es": "Los números del día a día: sirven para contar, decir la edad y hablar de precios."
+    "de": "Zahlen aus dem Alltag: Man verwendet sie zum Zählen, um das eigene Alter anzugeben und über Preise zu sprechen.",
+    "en": "Everyday numbers used to count, say your age and talk about prices.",
+    "es": "Los números del día a día sirven para contar, decir la edad y hablar de precios.",
+    "fr": "Les nombres du quotidien servent à compter, à donner son âge et à parler des prix.",
+    "gl": "Os números do día a día úsanse para contar, dicir a idade e falar de prezos.",
+    "hi": "रोज़मर्रा की संख्याएँ गिनने, अपनी उम्र बताने और कीमतों के बारे में बात करने के काम आती हैं।",
+    "it": "I numeri di tutti i giorni servono per contare, dire la propria età e parlare dei prezzi.",
+    "ja": "日常で使う数字を学びます。数を数えたり、年齢を伝えたり、値段について話したりするときに使います。",
+    "pt": "Os números do dia a dia são usados para contar, dizer a idade e falar sobre preços.",
+    "sw": "Nambari za kila siku hutumika kuhesabu, kutaja umri wako na kuzungumzia bei.",
+    "ur": "روزمرہ کے اعداد گنتی کرنے، اپنی عمر بتانے اور قیمتوں کے بارے میں بات کرنے کے لیے استعمال ہوتے ہیں۔",
+    "zh": "日常数字用于计数、表达年龄以及谈论价格。"
   },
   "generator": "build_lessons",
   "id": "ur-u2-l1",
   "lang": "ur",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
-    "en": [
-      "Count from zero to ten",
-      "Recognise basic numbers"
-    ],
-    "es": [
-      "Contar del cero al diez",
-      "Reconocer los números básicos"
-    ]
+    "de": "Von null bis elf zählen",
+    "en": "Count from zero to eleven",
+    "es": "Contar del cero al once",
+    "fr": "Compter de zéro à onze",
+    "gl": "Contar do cero ao once",
+    "hi": "शून्य से ग्यारह तक गिनना",
+    "it": "Contare da zero a undici",
+    "ja": "0から11まで数える",
+    "pt": "Contar de zero a onze",
+    "sw": "Kuhesabu kutoka sifuri hadi kumi na moja",
+    "ur": "صفر سے گیارہ تک گنتی کرنا",
+    "zh": "从零数到十一"
   },
   "tables": [
     {
@@ -314,7 +403,7 @@
         ],
         [
           "cuatro",
-          "4",
+          "four",
           "چار"
         ],
         [
@@ -324,7 +413,7 @@
         ],
         [
           "seis",
-          "6",
+          "six",
           "چھ"
         ],
         [
@@ -334,22 +423,22 @@
         ],
         [
           "ocho",
-          "8",
+          "eight",
           "آٹھ"
         ],
         [
           "nueve",
-          "9",
+          "nine",
           "نو"
         ],
         [
           "diez",
-          "10",
+          "ten",
           "دس"
         ],
         [
           "once",
-          "11",
+          "eleven",
           "گیارہ"
         ]
       ],
@@ -358,8 +447,18 @@
     }
   ],
   "title": {
+    "de": "Zahlen",
     "en": "Numbers",
-    "es": "Los números"
+    "es": "Los números",
+    "fr": "Les nombres",
+    "gl": "Os números",
+    "hi": "संख्याएँ",
+    "it": "I numeri",
+    "ja": "数字",
+    "pt": "Os números",
+    "sw": "Nambari",
+    "ur": "اعداد",
+    "zh": "数字"
   },
   "unit": 2
 }

@@ -16,208 +16,307 @@
   "dialogue": [
     {
       "concept": "c:naturaleza-y-clima.naturaleza",
+      "gl": "natureza",
       "en": "nature",
       "es": "naturaleza",
-      "gl": "Natureza",
       "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.arbol",
+      "gl": "árbore",
       "en": "tree",
       "es": "árbol",
-      "gl": "árbore",
       "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.planta",
+      "gl": "planta",
       "en": "plant",
       "es": "planta",
-      "gl": "Planta",
       "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.flor",
+      "gl": "flor",
       "en": "flower",
       "es": "flor",
-      "gl": "Flor",
       "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.hoja",
+      "gl": "folla",
       "en": "leaf",
       "es": "hoja",
-      "gl": "Folla",
       "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.raiz",
+      "gl": "raíz",
       "en": "root",
       "es": "raíz",
-      "gl": "root",
       "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.rama",
+      "gl": "rama",
       "en": "branch",
       "es": "rama",
-      "gl": "rama",
       "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.tronco-tallo",
+      "gl": "tronco / talo",
       "en": "trunk / stem",
       "es": "tronco / tallo",
-      "gl": "Brote / stem",
       "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.semilla",
+      "gl": "semente",
       "en": "seed",
       "es": "semilla",
-      "gl": "sementes",
       "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.hierba-cesped",
-      "en": "grass / lawn",
-      "es": "hierba / césped",
       "gl": "herba / céspede",
+      "en": "grass",
+      "es": "hierba / césped",
       "speaker": "B"
     },
     {
       "concept": "c:naturaleza-y-clima.bosque-selva",
-      "en": "forest / jungle",
-      "es": "bosque / selva",
-      "gl": "Bosque / selva",
+      "gl": "bosque",
+      "en": "forest",
+      "es": "bosque",
       "speaker": "A"
     },
     {
       "concept": "c:naturaleza-y-clima.montana",
+      "gl": "montaña",
       "en": "mountain",
       "es": "montaña",
-      "gl": "montaña",
       "speaker": "B"
     }
   ],
   "exercises": [
     {
-      "items": [
-        {
-          "answer": "Natureza",
-          "concept": "c:naturaleza-y-clima.naturaleza",
-          "options": [
-            "Natureza",
-            "sementes",
-            "Planta",
-            "root"
-          ],
-          "prompt": "naturaleza"
-        },
-        {
-          "answer": "árbore",
-          "concept": "c:naturaleza-y-clima.arbol",
-          "options": [
-            "montaña",
-            "árbore",
-            "Natureza",
-            "rama"
-          ],
-          "prompt": "árbol"
-        },
-        {
-          "answer": "Planta",
-          "concept": "c:naturaleza-y-clima.planta",
-          "options": [
-            "herba / céspede",
-            "árbore",
-            "sementes",
-            "Planta"
-          ],
-          "prompt": "planta"
-        },
-        {
-          "answer": "Flor",
-          "concept": "c:naturaleza-y-clima.flor",
-          "options": [
-            "rama",
-            "Brote / stem",
-            "Bosque / selva",
-            "Flor"
-          ],
-          "prompt": "flor"
-        },
-        {
-          "answer": "Folla",
-          "concept": "c:naturaleza-y-clima.hoja",
-          "options": [
-            "Folla",
-            "árbore",
-            "sementes",
-            "herba / céspede"
-          ],
-          "prompt": "hoja"
-        },
-        {
-          "answer": "root",
-          "concept": "c:naturaleza-y-clima.raiz",
-          "options": [
-            "Brote / stem",
-            "Flor",
-            "rama",
-            "root"
-          ],
-          "prompt": "raíz"
-        },
-        {
-          "answer": "rama",
-          "concept": "c:naturaleza-y-clima.rama",
-          "options": [
-            "Folla",
-            "rama",
-            "herba / céspede",
-            "Planta"
-          ],
-          "prompt": "rama"
-        },
-        {
-          "answer": "Brote / stem",
-          "concept": "c:naturaleza-y-clima.tronco-tallo",
-          "options": [
-            "Brote / stem",
-            "Folla",
-            "sementes",
-            "herba / céspede"
-          ],
-          "prompt": "tronco / tallo"
-        }
-      ],
+      "type": "choice",
       "title": {
         "en": "Choose the correct word",
         "es": "Elige la palabra correcta"
       },
-      "type": "choice"
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.naturaleza",
+          "prompt": "naturaleza",
+          "answer": "natureza",
+          "options": [
+            "árbore",
+            "folla",
+            "semente",
+            "natureza"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.arbol",
+          "prompt": "árbol",
+          "answer": "árbore",
+          "options": [
+            "planta",
+            "raíz",
+            "herba / céspede",
+            "árbore"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.planta",
+          "prompt": "planta",
+          "answer": "planta",
+          "options": [
+            "flor",
+            "rama",
+            "bosque",
+            "planta"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.flor",
+          "prompt": "flor",
+          "answer": "flor",
+          "options": [
+            "folla",
+            "tronco / talo",
+            "montaña",
+            "flor"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.hoja",
+          "prompt": "hoja",
+          "answer": "folla",
+          "options": [
+            "raíz",
+            "semente",
+            "natureza",
+            "folla"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.raiz",
+          "prompt": "raíz",
+          "answer": "raíz",
+          "options": [
+            "rama",
+            "herba / céspede",
+            "árbore",
+            "raíz"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.rama",
+          "prompt": "rama",
+          "answer": "rama",
+          "options": [
+            "tronco / talo",
+            "bosque",
+            "planta",
+            "rama"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.tronco-tallo",
+          "prompt": "tronco / tallo",
+          "answer": "tronco / talo",
+          "options": [
+            "semente",
+            "montaña",
+            "flor",
+            "tronco / talo"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.semilla",
+          "prompt": "semilla",
+          "answer": "semente",
+          "options": [
+            "herba / céspede",
+            "natureza",
+            "folla",
+            "semente"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.hierba-cesped",
+          "prompt": "hierba / césped",
+          "answer": "herba / céspede",
+          "options": [
+            "bosque",
+            "árbore",
+            "raíz",
+            "herba / céspede"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.bosque-selva",
+          "prompt": "bosque",
+          "answer": "bosque",
+          "options": [
+            "montaña",
+            "planta",
+            "rama",
+            "bosque"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.montana",
+          "prompt": "montaña",
+          "answer": "montaña",
+          "options": [
+            "natureza",
+            "flor",
+            "tronco / talo",
+            "montaña"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {
-    "en": "Nature, landscapes and weather to talk about the environment.",
-    "es": "Naturaleza, paisajes y clima para hablar del entorno."
+    "en": "Words for nature, plants and landscapes.",
+    "es": "Palabras para hablar de la naturaleza, las plantas y los paisajes.",
+    "gl": "Vocabulario para falar da natureza, das plantas e das paisaxes.",
+    "de": "Wörter für die Natur, Pflanzen und Landschaften.",
+    "fr": "Vocabulaire de la nature, des plantes et des paysages.",
+    "hi": "प्रकृति, पौधों और प्राकृतिक दृश्यों के बारे में शब्दावली।",
+    "it": "Parole per parlare della natura, delle piante e dei paesaggi.",
+    "ja": "自然、植物、風景について話すための語彙です。",
+    "pt": "Palavras para falar da natureza, das plantas e das paisagens.",
+    "sw": "Maneno ya kuzungumzia asili, mimea na mandhari.",
+    "ur": "فطرت، پودوں اور قدرتی مناظر کے بارے میں الفاظ۔",
+    "zh": "用于谈论自然、植物和风景的词汇。"
   },
   "generator": "build_lessons",
   "id": "gl-u19-l1",
   "lang": "gl",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Name natural elements",
-      "Talk about weather and seasons"
+      "Name elements of nature and parts of plants",
+      "Talk about forests and landscapes"
     ],
     "es": [
-      "Nombrar elementos naturales",
-      "Hablar del tiempo y las estaciones"
+      "Nombrar elementos de la naturaleza y partes de las plantas",
+      "Hablar de bosques y paisajes"
+    ],
+    "gl": [
+      "Nomear elementos da natureza e partes das plantas",
+      "Falar de bosques e paisaxes"
+    ],
+    "de": [
+      "Elemente der Natur und Pflanzenteile benennen",
+      "Über Wälder und Landschaften sprechen"
+    ],
+    "fr": [
+      "Nommer des éléments naturels et les parties des plantes",
+      "Parler des forêts et des paysages"
+    ],
+    "hi": [
+      "प्रकृति के तत्वों और पौधों के भागों के नाम बताना",
+      "जंगलों और प्राकृतिक दृश्यों के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare gli elementi naturali e le parti delle piante",
+      "Parlare di foreste e paesaggi"
+    ],
+    "ja": [
+      "自然の要素や植物の部分の名前を言う",
+      "森や風景について話す"
+    ],
+    "pt": [
+      "Nomear elementos da natureza e partes das plantas",
+      "Falar sobre florestas e paisagens"
+    ],
+    "sw": [
+      "Kutaja vitu vya asili na sehemu za mimea",
+      "Kuzungumzia misitu na mandhari"
+    ],
+    "ur": [
+      "قدرتی عناصر اور پودوں کے حصوں کے نام بتانا",
+      "جنگلات اور قدرتی مناظر کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出自然元素和植物各部分的名称",
+      "谈论森林和自然风景"
     ]
   },
   "tables": [
     {
+      "type": "vocabulary",
+      "title": "es · en · gl",
       "columns": [
         "es",
         "en",
@@ -227,7 +326,7 @@
         [
           "naturaleza",
           "nature",
-          "Natureza"
+          "natureza"
         ],
         [
           "árbol",
@@ -237,22 +336,22 @@
         [
           "planta",
           "plant",
-          "Planta"
+          "planta"
         ],
         [
           "flor",
           "flower",
-          "Flor"
+          "flor"
         ],
         [
           "hoja",
           "leaf",
-          "Folla"
+          "folla"
         ],
         [
           "raíz",
           "root",
-          "root"
+          "raíz"
         ],
         [
           "rama",
@@ -262,36 +361,44 @@
         [
           "tronco / tallo",
           "trunk / stem",
-          "Brote / stem"
+          "tronco / talo"
         ],
         [
           "semilla",
           "seed",
-          "sementes"
+          "semente"
         ],
         [
           "hierba / césped",
-          "grass / lawn",
+          "grass",
           "herba / céspede"
         ],
         [
-          "bosque / selva",
-          "forest / jungle",
-          "Bosque / selva"
+          "bosque",
+          "forest",
+          "bosque"
         ],
         [
           "montaña",
           "mountain",
           "montaña"
         ]
-      ],
-      "title": "es · en · gl",
-      "type": "vocabulary"
+      ]
     }
   ],
   "title": {
-    "en": "Nature and weather",
-    "es": "La naturaleza y el clima"
+    "en": "Nature and landscapes",
+    "es": "Naturaleza y paisajes",
+    "gl": "Natureza e paisaxes",
+    "de": "Natur und Landschaften",
+    "fr": "Nature et paysages",
+    "hi": "प्रकृति और परिदृश्य",
+    "it": "Natura e paesaggi",
+    "ja": "自然と風景",
+    "pt": "Natureza e paisagens",
+    "sw": "Asili na mandhari",
+    "ur": "فطرت اور مناظر",
+    "zh": "自然与风景"
   },
   "unit": 19
 }

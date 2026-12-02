@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://naira-studio.com/schemas/language-pack.schema.json",
+  "title": "NAIRA-LINGUA Language Pack descriptor",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "code", "name", "name_en", "flag", "locale", "script", "direction", "transliteration", "status"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "code": {"type": "string", "pattern": "^[a-z]{2,3}$"},
+    "name": {"type": "string", "minLength": 1},
+    "name_en": {"type": "string", "minLength": 1},
+    "flag": {"type": "string", "minLength": 1},
+    "locale": {"type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$"},
+    "script": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "direction": {"enum": ["ltr", "rtl"]},
+    "transliteration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode"],
+      "properties": {
+        "mode": {"enum": ["none", "manual", "provider"]},
+        "provider": {"type": "string", "minLength": 1},
+        "label": {
+          "type": "object",
+          "additionalProperties": {"type": "string", "minLength": 1}
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"mode": {"const": "provider"}}, "required": ["mode"]},
+          "then": {"required": ["provider"]}
+        },
+        {
+          "if": {"properties": {"mode": {"enum": ["none", "manual"]}}, "required": ["mode"]},
+          "then": {"not": {"required": ["provider"]}}
+        }
+      ]
+    },
+    "status": {"enum": ["draft", "active", "deprecated"]},
+    "region": {"type": "string"},
+    "font_family": {"type": "string"},
+    "writing_system": {"type": "string"},
+    "notes": {"type": "string"}
+  }
+}

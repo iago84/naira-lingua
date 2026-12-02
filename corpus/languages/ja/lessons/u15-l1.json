@@ -16,27 +16,27 @@
   "dialogue": [
     {
       "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-      "en": "shopping / going for purchases",
+      "en": "shopping",
       "es": "compras / ir de compras",
-      "ja": "ショッピング/購入に行く",
+      "ja": "買い物",
       "speaker": "A",
-      "translit": "shoppingu / kounyuu ni iku"
+      "translit": "kaimono"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tienda",
       "en": "shop",
       "es": "tienda",
-      "ja": "ショップ",
+      "ja": "店",
       "speaker": "B",
-      "translit": "shoppu"
+      "translit": "mise"
     },
     {
       "concept": "c:viajes-compras-y-servicios.mercado",
       "en": "market",
       "es": "mercado",
-      "ja": "マーケット",
+      "ja": "市場",
       "speaker": "A",
-      "translit": "maaketto"
+      "translit": "ichiba"
     },
     {
       "concept": "c:viajes-compras-y-servicios.supermercado",
@@ -44,47 +44,47 @@
       "es": "supermercado",
       "ja": "スーパーマーケット",
       "speaker": "B",
-      "translit": "suupaamaaketto"
+      "translit": "sūpāmāketto"
     },
     {
       "concept": "c:viajes-compras-y-servicios.centro-comercial",
       "en": "shopping centre",
       "es": "centro comercial",
-      "ja": "ショッピングセンター",
+      "ja": "ショッピングモール",
       "speaker": "A",
-      "translit": "shoppingusentaa"
+      "translit": "shoppingu mōru"
     },
     {
       "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-      "en": "seller / tenderer",
+      "en": "seller / shop assistant",
       "es": "vendedor / tendero",
-      "ja": "売り手/入札者",
+      "ja": "販売員 / 店員",
       "speaker": "B",
-      "translit": "urite / nyuusatsu mono"
+      "translit": "hanbaiin / ten'in"
     },
     {
       "concept": "c:viajes-compras-y-servicios.cliente-comprador",
       "en": "customer / buyer",
       "es": "cliente / comprador",
-      "ja": "顧客/バイヤー",
+      "ja": "客 / 購入者",
       "speaker": "A",
-      "translit": "kokyaku / baiyaa"
+      "translit": "kyaku / kōnyūsha"
     },
     {
       "concept": "c:viajes-compras-y-servicios.precio",
       "en": "price",
       "es": "precio",
-      "ja": "注文価格",
+      "ja": "価格",
       "speaker": "B",
-      "translit": "chuumon kakaku"
+      "translit": "kakaku"
     },
     {
       "concept": "c:viajes-compras-y-servicios.dinero",
       "en": "money",
       "es": "dinero",
-      "ja": "お金の",
+      "ja": "お金",
       "speaker": "A",
-      "translit": "o kin no"
+      "translit": "okane"
     },
     {
       "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
@@ -92,188 +92,274 @@
       "es": "rupia india (INR)",
       "ja": "インドルピー (INR)",
       "speaker": "B",
-      "translit": "indorupii (INR )"
+      "translit": "indo rūpī"
     },
     {
       "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-      "en": "cash / money in the form of",
+      "en": "cash",
       "es": "efectivo / dinero en efectivo",
-      "ja": "現金/金銭の形態で",
+      "ja": "現金",
       "speaker": "A",
-      "translit": "genkin / kinsen no keitai de"
+      "translit": "genkin"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tarjeta",
       "en": "card",
       "es": "tarjeta",
-      "ja": "チケット",
+      "ja": "カード",
       "speaker": "B",
-      "translit": "chiketto"
+      "translit": "kādo"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "ショッピング/購入に行く",
-          "answerTranslit": "shoppingu / kounyuu ni iku",
+          "answer": "買い物",
           "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-          "optionTranslit": {
-            "ショッピング/購入に行く": "shoppingu / kounyuu ni iku",
-            "ショッピングセンター": "shoppingusentaa",
-            "スーパーマーケット": "suupaamaaketto",
-            "顧客/バイヤー": "kokyaku / baiyaa"
-          },
           "options": [
+            "買い物",
             "スーパーマーケット",
-            "顧客/バイヤー",
-            "ショッピング/購入に行く",
-            "ショッピングセンター"
+            "客 / 購入者",
+            "インドルピー (INR)"
           ],
-          "prompt": "compras / ir de compras"
+          "prompt": "compras / ir de compras",
+          "answerTranslit": "kaimono",
+          "optionTranslit": {
+            "買い物": "kaimono",
+            "スーパーマーケット": "sūpāmāketto",
+            "客 / 購入者": "kyaku / kōnyūsha",
+            "インドルピー (INR)": "indo rūpī"
+          }
         },
         {
-          "answer": "ショップ",
-          "answerTranslit": "shoppu",
+          "answer": "店",
           "concept": "c:viajes-compras-y-servicios.tienda",
-          "optionTranslit": {
-            "ショップ": "shoppu",
-            "チケット": "chiketto",
-            "売り手/入札者": "urite / nyuusatsu mono",
-            "現金/金銭の形態で": "genkin / kinsen no keitai de"
-          },
           "options": [
-            "売り手/入札者",
-            "ショップ",
-            "チケット",
-            "現金/金銭の形態で"
+            "店",
+            "ショッピングモール",
+            "価格",
+            "現金"
           ],
-          "prompt": "tienda"
+          "prompt": "tienda",
+          "answerTranslit": "mise",
+          "optionTranslit": {
+            "店": "mise",
+            "ショッピングモール": "shoppingu mōru",
+            "価格": "kakaku",
+            "現金": "genkin"
+          }
         },
         {
-          "answer": "マーケット",
-          "answerTranslit": "maaketto",
+          "answer": "市場",
           "concept": "c:viajes-compras-y-servicios.mercado",
-          "optionTranslit": {
-            "インドルピー (INR)": "indorupii (INR )",
-            "ショップ": "shoppu",
-            "チケット": "chiketto",
-            "マーケット": "maaketto"
-          },
           "options": [
-            "インドルピー (INR)",
-            "ショップ",
-            "マーケット",
-            "チケット"
+            "市場",
+            "販売員 / 店員",
+            "お金",
+            "カード"
           ],
-          "prompt": "mercado"
+          "prompt": "mercado",
+          "answerTranslit": "ichiba",
+          "optionTranslit": {
+            "市場": "ichiba",
+            "販売員 / 店員": "hanbaiin / ten'in",
+            "お金": "okane",
+            "カード": "kādo"
+          }
         },
         {
           "answer": "スーパーマーケット",
-          "answerTranslit": "suupaamaaketto",
           "concept": "c:viajes-compras-y-servicios.supermercado",
-          "optionTranslit": {
-            "インドルピー (INR)": "indorupii (INR )",
-            "ショップ": "shoppu",
-            "スーパーマーケット": "suupaamaaketto",
-            "注文価格": "chuumon kakaku"
-          },
-          "options": [
-            "インドルピー (INR)",
-            "注文価格",
-            "ショップ",
-            "スーパーマーケット"
-          ],
-          "prompt": "supermercado"
-        },
-        {
-          "answer": "ショッピングセンター",
-          "answerTranslit": "shoppingusentaa",
-          "concept": "c:viajes-compras-y-servicios.centro-comercial",
-          "optionTranslit": {
-            "ショッピングセンター": "shoppingusentaa",
-            "スーパーマーケット": "suupaamaaketto",
-            "マーケット": "maaketto",
-            "売り手/入札者": "urite / nyuusatsu mono"
-          },
           "options": [
             "スーパーマーケット",
-            "売り手/入札者",
-            "ショッピングセンター",
-            "マーケット"
+            "客 / 購入者",
+            "インドルピー (INR)",
+            "買い物"
           ],
-          "prompt": "centro comercial"
+          "prompt": "supermercado",
+          "answerTranslit": "sūpāmāketto",
+          "optionTranslit": {
+            "スーパーマーケット": "sūpāmāketto",
+            "客 / 購入者": "kyaku / kōnyūsha",
+            "インドルピー (INR)": "indo rūpī",
+            "買い物": "kaimono"
+          }
         },
         {
-          "answer": "売り手/入札者",
-          "answerTranslit": "urite / nyuusatsu mono",
-          "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-          "optionTranslit": {
-            "インドルピー (INR)": "indorupii (INR )",
-            "ショッピング/購入に行く": "shoppingu / kounyuu ni iku",
-            "スーパーマーケット": "suupaamaaketto",
-            "売り手/入札者": "urite / nyuusatsu mono"
-          },
+          "answer": "ショッピングモール",
+          "concept": "c:viajes-compras-y-servicios.centro-comercial",
           "options": [
-            "ショッピング/購入に行く",
+            "ショッピングモール",
+            "価格",
+            "現金",
+            "店"
+          ],
+          "prompt": "centro comercial",
+          "answerTranslit": "shoppingu mōru",
+          "optionTranslit": {
+            "ショッピングモール": "shoppingu mōru",
+            "価格": "kakaku",
+            "現金": "genkin",
+            "店": "mise"
+          }
+        },
+        {
+          "answer": "販売員 / 店員",
+          "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
+          "options": [
+            "販売員 / 店員",
+            "お金",
+            "カード",
+            "市場"
+          ],
+          "prompt": "vendedor / tendero",
+          "answerTranslit": "hanbaiin / ten'in",
+          "optionTranslit": {
+            "販売員 / 店員": "hanbaiin / ten'in",
+            "お金": "okane",
+            "カード": "kādo",
+            "市場": "ichiba"
+          }
+        },
+        {
+          "answer": "客 / 購入者",
+          "concept": "c:viajes-compras-y-servicios.cliente-comprador",
+          "options": [
+            "客 / 購入者",
             "インドルピー (INR)",
-            "売り手/入札者",
+            "買い物",
             "スーパーマーケット"
           ],
-          "prompt": "vendedor / tendero"
-        },
-        {
-          "answer": "顧客/バイヤー",
-          "answerTranslit": "kokyaku / baiyaa",
-          "concept": "c:viajes-compras-y-servicios.cliente-comprador",
+          "prompt": "cliente / comprador",
+          "answerTranslit": "kyaku / kōnyūsha",
           "optionTranslit": {
-            "ショッピング/購入に行く": "shoppingu / kounyuu ni iku",
-            "注文価格": "chuumon kakaku",
-            "現金/金銭の形態で": "genkin / kinsen no keitai de",
-            "顧客/バイヤー": "kokyaku / baiyaa"
-          },
-          "options": [
-            "ショッピング/購入に行く",
-            "注文価格",
-            "現金/金銭の形態で",
-            "顧客/バイヤー"
-          ],
-          "prompt": "cliente / comprador"
+            "客 / 購入者": "kyaku / kōnyūsha",
+            "インドルピー (INR)": "indo rūpī",
+            "買い物": "kaimono",
+            "スーパーマーケット": "sūpāmāketto"
+          }
         },
         {
-          "answer": "注文価格",
-          "answerTranslit": "chuumon kakaku",
+          "answer": "価格",
           "concept": "c:viajes-compras-y-servicios.precio",
-          "optionTranslit": {
-            "お金の": "o kin no",
-            "ショッピング/購入に行く": "shoppingu / kounyuu ni iku",
-            "注文価格": "chuumon kakaku",
-            "現金/金銭の形態で": "genkin / kinsen no keitai de"
-          },
           "options": [
-            "お金の",
-            "現金/金銭の形態で",
-            "ショッピング/購入に行く",
-            "注文価格"
+            "価格",
+            "現金",
+            "店",
+            "ショッピングモール"
           ],
-          "prompt": "precio"
+          "prompt": "precio",
+          "answerTranslit": "kakaku",
+          "optionTranslit": {
+            "価格": "kakaku",
+            "現金": "genkin",
+            "店": "mise",
+            "ショッピングモール": "shoppingu mōru"
+          }
+        },
+        {
+          "answer": "お金",
+          "concept": "c:viajes-compras-y-servicios.dinero",
+          "options": [
+            "お金",
+            "カード",
+            "市場",
+            "販売員 / 店員"
+          ],
+          "prompt": "dinero",
+          "answerTranslit": "okane",
+          "optionTranslit": {
+            "お金": "okane",
+            "カード": "kādo",
+            "市場": "ichiba",
+            "販売員 / 店員": "hanbaiin / ten'in"
+          }
+        },
+        {
+          "answer": "インドルピー (INR)",
+          "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+          "options": [
+            "インドルピー (INR)",
+            "買い物",
+            "スーパーマーケット",
+            "客 / 購入者"
+          ],
+          "prompt": "rupia india (INR)",
+          "answerTranslit": "indo rūpī",
+          "optionTranslit": {
+            "インドルピー (INR)": "indo rūpī",
+            "買い物": "kaimono",
+            "スーパーマーケット": "sūpāmāketto",
+            "客 / 購入者": "kyaku / kōnyūsha"
+          }
+        },
+        {
+          "answer": "現金",
+          "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+          "options": [
+            "現金",
+            "店",
+            "ショッピングモール",
+            "価格"
+          ],
+          "prompt": "efectivo / dinero en efectivo",
+          "answerTranslit": "genkin",
+          "optionTranslit": {
+            "現金": "genkin",
+            "店": "mise",
+            "ショッピングモール": "shoppingu mōru",
+            "価格": "kakaku"
+          }
+        },
+        {
+          "answer": "カード",
+          "concept": "c:viajes-compras-y-servicios.tarjeta",
+          "options": [
+            "カード",
+            "市場",
+            "販売員 / 店員",
+            "お金"
+          ],
+          "prompt": "tarjeta",
+          "answerTranslit": "kādo",
+          "optionTranslit": {
+            "カード": "kādo",
+            "市場": "ichiba",
+            "販売員 / 店員": "hanbaiin / ten'in",
+            "お金": "okane"
+          }
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ja": "正しい言葉を選んでください"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Words to shop, pay and use services during a trip.",
-    "es": "Palabras para comprar, pagar y usar servicios durante un viaje."
+    "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
+    "ja": "旅行中に買い物をし、支払いをし、サービスを利用するための語彙を学びます。",
+    "de": "Wörter zum Einkaufen, Bezahlen und zur Nutzung von Dienstleistungen auf Reisen.",
+    "fr": "Des mots pour acheter, payer et utiliser des services pendant un voyage.",
+    "gl": "Vocabulario para mercar, pagar e utilizar servizos durante unha viaxe.",
+    "hi": "यात्रा के दौरान खरीदने, भुगतान करने और सेवाओं का उपयोग करने के शब्द।",
+    "it": "Parole utili per fare acquisti, pagare e usare servizi durante un viaggio.",
+    "pt": "Palavras para comprar, pagar e utilizar serviços durante uma viagem.",
+    "sw": "Maneno ya kununua, kulipa na kutumia huduma wakati wa safari.",
+    "ur": "سفر کے دوران خریدنے، ادائیگی کرنے اور خدمات استعمال کرنے کے الفاظ۔",
+    "zh": "学习旅行期间购物、付款和使用服务时常用的词语。"
   },
   "generator": "build_lessons",
   "id": "ja-u15-l1",
   "lang": "ja",
   "lesson": 1,
+  "level": "A2",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Handle shopping and services",
@@ -282,6 +368,46 @@
     "es": [
       "Resolver compras y servicios",
       "Preguntar precios y horarios"
+    ],
+    "ja": [
+      "買い物やサービスを利用する",
+      "価格や営業時間を尋ねる"
+    ],
+    "de": [
+      "Einkäufe und Dienstleistungen erledigen",
+      "Nach Preisen und Öffnungszeiten fragen"
+    ],
+    "fr": [
+      "Effectuer des achats et utiliser des services",
+      "Demander les prix et les horaires d'ouverture"
+    ],
+    "gl": [
+      "Xestionar compras e servizos",
+      "Preguntar polos prezos e os horarios de apertura"
+    ],
+    "hi": [
+      "खरीदारी और सेवाओं से जुड़े काम करना",
+      "कीमत और खुलने के समय पूछना"
+    ],
+    "it": [
+      "Gestire acquisti e servizi",
+      "Chiedere prezzi e orari di apertura"
+    ],
+    "pt": [
+      "Resolver compras e utilizar serviços",
+      "Perguntar preços e horários de funcionamento"
+    ],
+    "sw": [
+      "Kushughulikia ununuzi na huduma",
+      "Kuuliza bei na saa za kazi"
+    ],
+    "ur": [
+      "خریداری اور خدمات سے متعلق کام کرنا",
+      "قیمت اور اوقاتِ کار پوچھنا"
+    ],
+    "zh": [
+      "处理购物和服务需求",
+      "询问价格和营业时间"
     ]
   },
   "tables": [
@@ -294,18 +420,18 @@
       "rows": [
         [
           "compras / ir de compras",
-          "shopping / going for purchases",
-          "ショッピング/購入に行く"
+          "shopping",
+          "買い物"
         ],
         [
           "tienda",
           "shop",
-          "ショップ"
+          "店"
         ],
         [
           "mercado",
           "market",
-          "マーケット"
+          "市場"
         ],
         [
           "supermercado",
@@ -315,27 +441,27 @@
         [
           "centro comercial",
           "shopping centre",
-          "ショッピングセンター"
+          "ショッピングモール"
         ],
         [
           "vendedor / tendero",
-          "seller / tenderer",
-          "売り手/入札者"
+          "seller / shop assistant",
+          "販売員 / 店員"
         ],
         [
           "cliente / comprador",
           "customer / buyer",
-          "顧客/バイヤー"
+          "客 / 購入者"
         ],
         [
           "precio",
           "price",
-          "注文価格"
+          "価格"
         ],
         [
           "dinero",
           "money",
-          "お金の"
+          "お金"
         ],
         [
           "rupia india (INR)",
@@ -344,13 +470,13 @@
         ],
         [
           "efectivo / dinero en efectivo",
-          "cash / money in the form of",
-          "現金/金銭の形態で"
+          "cash",
+          "現金"
         ],
         [
           "tarjeta",
           "card",
-          "チケット"
+          "カード"
         ]
       ],
       "title": "es · en · ja",
@@ -359,7 +485,17 @@
   ],
   "title": {
     "en": "Travel, shopping and services",
-    "es": "Viajes, compras y servicios"
+    "es": "Viajes, compras y servicios",
+    "ja": "旅行、買い物、サービス",
+    "de": "Reisen, Einkaufen und Dienstleistungen",
+    "fr": "Voyages, achats et services",
+    "gl": "Viaxes, compras e servizos",
+    "hi": "यात्रा, खरीदारी और सेवाएँ",
+    "it": "Viaggi, acquisti e servizi",
+    "pt": "Viagens, compras e serviços",
+    "sw": "Safari, ununuzi na huduma",
+    "ur": "سفر، خریداری اور خدمات",
+    "zh": "旅行、购物与服务"
   },
   "unit": 15
 }

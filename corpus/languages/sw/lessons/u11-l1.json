@@ -19,42 +19,42 @@
       "en": "clothing",
       "es": "ropa",
       "speaker": "A",
-      "sw": "nguo / mavazi"
+      "sw": "nguo"
     },
     {
       "concept": "c:ropa-y-accesorios.camisa",
       "en": "shirt",
       "es": "camisa",
       "speaker": "B",
-      "sw": "shati / kamisa"
+      "sw": "shati"
     },
     {
       "concept": "c:ropa-y-accesorios.camiseta",
       "en": "T-shirt",
       "es": "camiseta",
       "speaker": "A",
-      "sw": "fulana / tishati"
+      "sw": "fulana"
     },
     {
       "concept": "c:ropa-y-accesorios.pantalon",
-      "en": "Pants",
+      "en": "trousers",
       "es": "pantalón",
       "speaker": "B",
-      "sw": "suruali / kaptura"
+      "sw": "suruali"
     },
     {
       "concept": "c:ropa-y-accesorios.vaqueros-jeans",
-      "en": "jeans / jans",
+      "en": "jeans",
       "es": "vaqueros / jeans",
       "speaker": "A",
-      "sw": "jeans / suruali ya denim"
+      "sw": "jeans"
     },
     {
       "concept": "c:ropa-y-accesorios.pantalones-cortos",
-      "en": "Short pants",
+      "en": "shorts",
       "es": "pantalones cortos",
       "speaker": "B",
-      "sw": "pantalones"
+      "sw": "kaptula"
     },
     {
       "concept": "c:ropa-y-accesorios.falda",
@@ -65,10 +65,10 @@
     },
     {
       "concept": "c:ropa-y-accesorios.vestido",
-      "en": "dress up",
+      "en": "dress",
       "es": "vestido",
       "speaker": "B",
-      "sw": "gauni / vazi"
+      "sw": "gauni"
     },
     {
       "concept": "c:ropa-y-accesorios.sari",
@@ -82,7 +82,7 @@
       "en": "salwar kameez",
       "es": "salwar kameez",
       "speaker": "B",
-      "sw": "salwar"
+      "sw": "salwar kameez"
     },
     {
       "concept": "c:ropa-y-accesorios.kurta",
@@ -96,75 +96,75 @@
       "en": "pajamas",
       "es": "pijama",
       "speaker": "B",
-      "sw": "nguo za kulalia / pajama"
+      "sw": "nguo za kulalia"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "nguo / mavazi",
+          "answer": "nguo",
           "concept": "c:ropa-y-accesorios.ropa",
           "options": [
-            "jeans / suruali ya denim",
-            "gauni / vazi",
-            "fulana / tishati",
-            "nguo / mavazi"
+            "nguo",
+            "suruali",
+            "sketi",
+            "salwar kameez"
           ],
           "prompt": "ropa"
         },
         {
-          "answer": "shati / kamisa",
+          "answer": "shati",
           "concept": "c:ropa-y-accesorios.camisa",
           "options": [
-            "shati / kamisa",
-            "pantalones",
-            "nguo za kulalia / pajama",
-            "gauni / vazi"
+            "shati",
+            "jeans",
+            "gauni",
+            "kurta"
           ],
           "prompt": "camisa"
         },
         {
-          "answer": "fulana / tishati",
+          "answer": "fulana",
           "concept": "c:ropa-y-accesorios.camiseta",
           "options": [
-            "fulana / tishati",
-            "nguo za kulalia / pajama",
-            "gauni / vazi",
-            "kurta"
+            "fulana",
+            "kaptula",
+            "sari",
+            "nguo za kulalia"
           ],
           "prompt": "camiseta"
         },
         {
-          "answer": "suruali / kaptura",
+          "answer": "suruali",
           "concept": "c:ropa-y-accesorios.pantalon",
           "options": [
-            "nguo / mavazi",
-            "suruali / kaptura",
-            "nguo za kulalia / pajama",
-            "salwar"
+            "suruali",
+            "sketi",
+            "salwar kameez",
+            "nguo"
           ],
           "prompt": "pantalón"
         },
         {
-          "answer": "jeans / suruali ya denim",
+          "answer": "jeans",
           "concept": "c:ropa-y-accesorios.vaqueros-jeans",
           "options": [
-            "sari",
-            "fulana / tishati",
-            "jeans / suruali ya denim",
-            "sketi"
+            "jeans",
+            "gauni",
+            "kurta",
+            "shati"
           ],
           "prompt": "vaqueros / jeans"
         },
         {
-          "answer": "pantalones",
+          "answer": "kaptula",
           "concept": "c:ropa-y-accesorios.pantalones-cortos",
           "options": [
-            "fulana / tishati",
-            "pantalones",
-            "suruali / kaptura",
-            "kurta"
+            "kaptula",
+            "sari",
+            "nguo za kulalia",
+            "fulana"
           ],
           "prompt": "pantalones cortos"
         },
@@ -173,39 +173,97 @@
           "concept": "c:ropa-y-accesorios.falda",
           "options": [
             "sketi",
-            "gauni / vazi",
-            "sari",
-            "nguo / mavazi"
+            "salwar kameez",
+            "nguo",
+            "suruali"
           ],
           "prompt": "falda"
         },
         {
-          "answer": "gauni / vazi",
+          "answer": "gauni",
           "concept": "c:ropa-y-accesorios.vestido",
           "options": [
-            "nguo / mavazi",
-            "gauni / vazi",
-            "nguo za kulalia / pajama",
-            "suruali / kaptura"
+            "gauni",
+            "kurta",
+            "shati",
+            "jeans"
           ],
           "prompt": "vestido"
+        },
+        {
+          "answer": "sari",
+          "concept": "c:ropa-y-accesorios.sari",
+          "options": [
+            "sari",
+            "nguo za kulalia",
+            "fulana",
+            "kaptula"
+          ],
+          "prompt": "sari"
+        },
+        {
+          "answer": "salwar kameez",
+          "concept": "c:ropa-y-accesorios.salwar-kameez",
+          "options": [
+            "salwar kameez",
+            "nguo",
+            "suruali",
+            "sketi"
+          ],
+          "prompt": "salwar kameez"
+        },
+        {
+          "answer": "kurta",
+          "concept": "c:ropa-y-accesorios.kurta",
+          "options": [
+            "kurta",
+            "shati",
+            "jeans",
+            "gauni"
+          ],
+          "prompt": "kurta"
+        },
+        {
+          "answer": "nguo za kulalia",
+          "concept": "c:ropa-y-accesorios.pijama",
+          "options": [
+            "nguo za kulalia",
+            "fulana",
+            "kaptula",
+            "sari"
+          ],
+          "prompt": "pijama"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "sw": "Chagua neno sahihi"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Clothes and accessories, with words useful for clothes shopping.",
-    "es": "Prendas y accesorios, con palabras útiles para comprar ropa."
+    "es": "Prendas y accesorios, con palabras útiles para comprar ropa.",
+    "sw": "Majina ya nguo na vifaa vyake, pamoja na maneno muhimu ya kununua nguo.",
+    "de": "Kleidungsstücke und Accessoires sowie nützliche Wörter für den Kleidungskauf.",
+    "fr": "Vêtements et accessoires, avec des mots utiles pour faire du shopping.",
+    "gl": "Prendas e accesorios, con palabras útiles para mercar roupa.",
+    "hi": "कपड़ों और सहायक वस्तुओं के शब्द, जो कपड़े खरीदते समय काम आते हैं।",
+    "it": "Capi di abbigliamento e accessori, con parole utili per fare acquisti.",
+    "ja": "衣服やアクセサリーに関する語彙と、服を買うときに役立つ表現を学びます。",
+    "pt": "Peças de roupa e acessórios, com palavras úteis para fazer compras.",
+    "ur": "لباس اور لوازمات کے الفاظ، جو کپڑے خریدتے وقت کام آتے ہیں۔",
+    "zh": "学习服装和配饰词汇，以及购买衣物时常用的表达。"
   },
   "generator": "build_lessons",
   "id": "sw-u11-l1",
   "lang": "sw",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Name clothes",
@@ -214,6 +272,46 @@
     "es": [
       "Nombrar prendas de ropa",
       "Ir de compras"
+    ],
+    "sw": [
+      "Kutaja aina za nguo",
+      "Kwenda kununua nguo"
+    ],
+    "de": [
+      "Kleidungsstücke benennen",
+      "Kleidung einkaufen"
+    ],
+    "fr": [
+      "Nommer des vêtements",
+      "Faire des achats"
+    ],
+    "gl": [
+      "Nomear prendas de roupa",
+      "Ir de compras"
+    ],
+    "hi": [
+      "कपड़ों के नाम बताना",
+      "खरीदारी करना"
+    ],
+    "it": [
+      "Nominare i capi di abbigliamento",
+      "Fare acquisti"
+    ],
+    "ja": [
+      "衣服の名前を言う",
+      "買い物をする"
+    ],
+    "pt": [
+      "Nomear peças de roupa",
+      "Ir às compras"
+    ],
+    "ur": [
+      "لباس کے نام بتانا",
+      "خریداری کرنا"
+    ],
+    "zh": [
+      "说出服装的名称",
+      "进行购物"
     ]
   },
   "tables": [
@@ -227,32 +325,32 @@
         [
           "ropa",
           "clothing",
-          "nguo / mavazi"
+          "nguo"
         ],
         [
           "camisa",
           "shirt",
-          "shati / kamisa"
+          "shati"
         ],
         [
           "camiseta",
           "T-shirt",
-          "fulana / tishati"
+          "fulana"
         ],
         [
           "pantalón",
-          "Pants",
-          "suruali / kaptura"
+          "trousers",
+          "suruali"
         ],
         [
           "vaqueros / jeans",
-          "jeans / jans",
-          "jeans / suruali ya denim"
+          "jeans",
+          "jeans"
         ],
         [
           "pantalones cortos",
-          "Short pants",
-          "pantalones"
+          "shorts",
+          "kaptula"
         ],
         [
           "falda",
@@ -261,8 +359,8 @@
         ],
         [
           "vestido",
-          "dress up",
-          "gauni / vazi"
+          "dress",
+          "gauni"
         ],
         [
           "sari",
@@ -272,7 +370,7 @@
         [
           "salwar kameez",
           "salwar kameez",
-          "salwar"
+          "salwar kameez"
         ],
         [
           "kurta",
@@ -282,7 +380,7 @@
         [
           "pijama",
           "pajamas",
-          "nguo za kulalia / pajama"
+          "nguo za kulalia"
         ]
       ],
       "title": "es · en · sw",
@@ -291,7 +389,17 @@
   ],
   "title": {
     "en": "Clothing and accessories",
-    "es": "La ropa y los accesorios"
+    "es": "La ropa y los accesorios",
+    "sw": "Nguo na vifaa vya ziada",
+    "de": "Kleidung und Accessoires",
+    "fr": "Les vêtements et les accessoires",
+    "gl": "A roupa e os accesorios",
+    "hi": "कपड़े और सहायक वस्तुएँ",
+    "it": "Abbigliamento e accessori",
+    "ja": "衣服とアクセサリー",
+    "pt": "Vestuário e acessórios",
+    "ur": "لباس اور لوازمات",
+    "zh": "服装与配饰"
   },
   "unit": 11
 }

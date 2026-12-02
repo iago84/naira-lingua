@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:tiempo-y-calendario.tiempo-hora",
-      "en": "time / hour",
+      "en": "time",
       "es": "tiempo / hora",
       "speaker": "A"
     },
@@ -34,20 +34,20 @@
     },
     {
       "concept": "c:tiempo-y-calendario.segundo-tiempo",
-      "en": "second (time)",
-      "es": "segundo (tiempo)",
+      "en": "second (unit of time)",
+      "es": "segundo (unidad de tiempo)",
       "speaker": "B"
     },
     {
       "concept": "c:tiempo-y-calendario.hora-duracion",
-      "en": "time (duration)",
+      "en": "hour (duration)",
       "es": "hora (duración)",
       "speaker": "A"
     },
     {
       "concept": "c:tiempo-y-calendario.manana-temprano",
       "en": "morning",
-      "es": "mañana (temprano)",
+      "es": "mañana (por la mañana)",
       "speaker": "B"
     },
     {
@@ -58,8 +58,8 @@
     },
     {
       "concept": "c:tiempo-y-calendario.tarde-atardecer",
-      "en": "late / evening",
-      "es": "tarde / atardecer",
+      "en": "evening",
+      "es": "atardecer / noche",
       "speaker": "B"
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "concept": "c:tiempo-y-calendario.hoy",
-      "en": "Today",
+      "en": "today",
       "es": "hoy",
       "speaker": "B"
     }
@@ -91,117 +91,224 @@
     {
       "items": [
         {
-          "answer": "time / hour",
           "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "prompt": "tiempo / hora",
+          "answer": "time",
           "options": [
-            "morning",
-            "Today",
-            "time / hour",
-            "minute"
-          ],
-          "prompt": "tiempo / hora"
-        },
-        {
-          "answer": "clock / time",
-          "concept": "c:tiempo-y-calendario.reloj-hora",
-          "options": [
-            "clock / time",
+            "time",
+            "second (unit of time)",
             "noon / afternoon",
-            "night",
             "midnight"
-          ],
-          "prompt": "reloj / hora"
+          ]
         },
         {
-          "answer": "minute",
-          "concept": "c:tiempo-y-calendario.minuto",
+          "concept": "c:tiempo-y-calendario.reloj-hora",
+          "prompt": "reloj / hora",
+          "answer": "clock / time",
           "options": [
-            "noon / afternoon",
-            "second (time)",
-            "minute",
-            "day"
-          ],
-          "prompt": "minuto"
-        },
-        {
-          "answer": "second (time)",
-          "concept": "c:tiempo-y-calendario.segundo-tiempo",
-          "options": [
-            "second (time)",
-            "night",
-            "midnight",
-            "day"
-          ],
-          "prompt": "segundo (tiempo)"
-        },
-        {
-          "answer": "time (duration)",
-          "concept": "c:tiempo-y-calendario.hora-duracion",
-          "options": [
-            "second (time)",
             "clock / time",
-            "time (duration)",
-            "minute"
-          ],
-          "prompt": "hora (duración)"
+            "hour (duration)",
+            "evening",
+            "day"
+          ]
         },
         {
-          "answer": "morning",
+          "concept": "c:tiempo-y-calendario.minuto",
+          "prompt": "minuto",
+          "answer": "minute",
+          "options": [
+            "minute",
+            "morning",
+            "night",
+            "today"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.segundo-tiempo",
+          "prompt": "segundo (unidad de tiempo)",
+          "answer": "second (unit of time)",
+          "options": [
+            "second (unit of time)",
+            "noon / afternoon",
+            "midnight",
+            "time"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.hora-duracion",
+          "prompt": "hora (duración)",
+          "answer": "hour (duration)",
+          "options": [
+            "hour (duration)",
+            "evening",
+            "day",
+            "clock / time"
+          ]
+        },
+        {
           "concept": "c:tiempo-y-calendario.manana-temprano",
+          "prompt": "mañana (por la mañana)",
+          "answer": "morning",
           "options": [
             "morning",
-            "day",
-            "time / hour",
-            "noon / afternoon"
-          ],
-          "prompt": "mañana (temprano)"
-        },
-        {
-          "answer": "noon / afternoon",
-          "concept": "c:tiempo-y-calendario.mediodia-tarde",
-          "options": [
-            "time / hour",
-            "minute",
-            "noon / afternoon",
-            "Today"
-          ],
-          "prompt": "mediodía / tarde"
-        },
-        {
-          "answer": "late / evening",
-          "concept": "c:tiempo-y-calendario.tarde-atardecer",
-          "options": [
-            "clock / time",
-            "noon / afternoon",
-            "late / evening",
+            "night",
+            "today",
             "minute"
-          ],
-          "prompt": "tarde / atardecer"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.mediodia-tarde",
+          "prompt": "mediodía / tarde",
+          "answer": "noon / afternoon",
+          "options": [
+            "noon / afternoon",
+            "midnight",
+            "time",
+            "second (unit of time)"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.tarde-atardecer",
+          "prompt": "atardecer / noche",
+          "answer": "evening",
+          "options": [
+            "evening",
+            "day",
+            "clock / time",
+            "hour (duration)"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.noche",
+          "prompt": "noche",
+          "answer": "night",
+          "options": [
+            "night",
+            "today",
+            "minute",
+            "morning"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.medianoche",
+          "prompt": "medianoche",
+          "answer": "midnight",
+          "options": [
+            "midnight",
+            "time",
+            "second (unit of time)",
+            "noon / afternoon"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.dia",
+          "prompt": "día",
+          "answer": "day",
+          "options": [
+            "day",
+            "clock / time",
+            "hour (duration)",
+            "evening"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.hoy",
+          "prompt": "hoy",
+          "answer": "today",
+          "options": [
+            "today",
+            "minute",
+            "morning",
+            "night"
+          ]
         }
       ],
       "title": {
-        "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "de": "Wähle die richtige Übersetzung",
+        "en": "Choose the correct translation",
+        "es": "Elige la traducción correcta",
+        "fr": "Choisis la bonne traduction",
+        "gl": "Escolle a tradución correcta",
+        "hi": "सही अनुवाद चुनें",
+        "it": "Scegli la traduzione corretta",
+        "ja": "正しい訳を選びましょう",
+        "pt": "Escolha a tradução correta",
+        "sw": "Chagua tafsiri sahihi",
+        "ur": "درست ترجمہ منتخب کریں",
+        "zh": "选择正确的译文"
       },
       "type": "choice"
     }
   ],
   "explanation": {
-    "en": "Words to place actions in time: days, months and seasons.",
-    "es": "Palabras para situar acciones en el tiempo: días, meses y estaciones."
+    "de": "Lerne Wörter für Zeit, Uhr, Zeiteinheiten und Tageszeiten.",
+    "en": "Learn vocabulary for time, clocks, units of time and parts of the day.",
+    "es": "Aprende vocabulario para hablar del tiempo, el reloj, las unidades de duración y los distintos momentos del día.",
+    "fr": "Apprends le vocabulaire de l’heure, de l’horloge, des unités de temps et des moments de la journée.",
+    "gl": "Aprende vocabulario para falar do tempo, do reloxo, das unidades de duración e dos distintos momentos do día.",
+    "hi": "समय, घड़ी, समय की इकाइयों और दिन के अलग-अलग पहरों से जुड़े शब्द सीखें।",
+    "it": "Impara il vocabolario per parlare del tempo, dell’orologio, delle unità di durata e dei diversi momenti della giornata.",
+    "ja": "時間、時計、時間の単位、一日のさまざまな時間帯を表す語彙を学びます。",
+    "pt": "Aprenda vocabulário para falar do tempo, do relógio, das unidades de duração e dos diferentes momentos do dia.",
+    "sw": "Jifunze msamiati wa wakati, saa, vipimo vya muda na sehemu mbalimbali za siku.",
+    "ur": "وقت، گھڑی، وقت کی اکائیوں اور دن کے مختلف اوقات سے متعلق الفاظ سیکھیں۔",
+    "zh": "学习时间、时钟、时间单位以及一天中不同时段的相关词汇。"
   },
   "generator": "build_lessons",
   "id": "en-u8-l1",
   "lang": "en",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Über Zeitangaben und Tageszeiten sprechen",
+      "Zeiteinheiten unterscheiden und Tageszeiten benennen"
+    ],
     "en": [
-      "Say days, months and seasons",
-      "Talk about dates"
+      "Talk about time and different times of day",
+      "Distinguish units of time and identify parts of the day"
     ],
     "es": [
-      "Decir días, meses y estaciones",
-      "Hablar de fechas"
+      "Hablar de la hora, las unidades de tiempo y los momentos del día",
+      "Distinguir las unidades de tiempo e identificar los momentos del día"
+    ],
+    "fr": [
+      "Parler de l’heure, des unités de temps et des moments de la journée",
+      "Distinguer les unités de temps et nommer les moments de la journée"
+    ],
+    "gl": [
+      "Falar da hora, das unidades de tempo e dos momentos do día",
+      "Distinguir as unidades de tempo e identificar os momentos do día"
+    ],
+    "hi": [
+      "समय, समय की इकाइयों और दिन के अलग-अलग पहरों के बारे में बात करना",
+      "समय की इकाइयों में अंतर करना और दिन के अलग-अलग पहरों की पहचान करना"
+    ],
+    "it": [
+      "Parlare dell’ora, delle unità di tempo e dei momenti della giornata",
+      "Distinguere le unità di tempo e riconoscere i momenti della giornata"
+    ],
+    "ja": [
+      "時刻、時間の単位、一日の時間帯について話す",
+      "時間の単位を区別し、一日の時間帯を見分ける"
+    ],
+    "pt": [
+      "Falar sobre as horas, as unidades de tempo e os momentos do dia",
+      "Distinguir as unidades de tempo e identificar os momentos do dia"
+    ],
+    "sw": [
+      "Kuzungumzia wakati, vipimo vya muda na nyakati za siku",
+      "Kutofautisha vipimo vya muda na kutambua nyakati za siku"
+    ],
+    "ur": [
+      "وقت، وقت کی اکائیوں اور دن کے مختلف اوقات کے بارے میں بات کرنا",
+      "وقت کی اکائیوں میں فرق کرنا اور دن کے مختلف اوقات کی شناخت کرنا"
+    ],
+    "zh": [
+      "谈论时间、时间单位和一天中的不同时段",
+      "区分时间单位并辨认一天中的不同时段"
     ]
   },
   "tables": [
@@ -213,7 +320,7 @@
       "rows": [
         [
           "tiempo / hora",
-          "time / hour"
+          "time"
         ],
         [
           "reloj / hora",
@@ -224,15 +331,15 @@
           "minute"
         ],
         [
-          "segundo (tiempo)",
-          "second (time)"
+          "segundo (unidad de tiempo)",
+          "second (unit of time)"
         ],
         [
           "hora (duración)",
-          "time (duration)"
+          "hour (duration)"
         ],
         [
-          "mañana (temprano)",
+          "mañana (por la mañana)",
           "morning"
         ],
         [
@@ -240,8 +347,8 @@
           "noon / afternoon"
         ],
         [
-          "tarde / atardecer",
-          "late / evening"
+          "atardecer / noche",
+          "evening"
         ],
         [
           "noche",
@@ -257,7 +364,7 @@
         ],
         [
           "hoy",
-          "Today"
+          "today"
         ]
       ],
       "title": "es · en",
@@ -265,8 +372,18 @@
     }
   ],
   "title": {
-    "en": "Time and calendar",
-    "es": "El tiempo y el calendario"
+    "de": "Zeit und Tageszeiten",
+    "en": "Time and times of day",
+    "es": "La hora y los momentos del día",
+    "fr": "L’heure et les moments de la journée",
+    "gl": "A hora e os momentos do día",
+    "hi": "समय और दिन के अलग-अलग पहर",
+    "it": "L’ora e i momenti della giornata",
+    "ja": "時間と一日の時間帯",
+    "pt": "A hora e os momentos do dia",
+    "sw": "Wakati na nyakati za siku",
+    "ur": "وقت اور دن کے مختلف اوقات",
+    "zh": "时间与一天中的时段"
   },
   "unit": 8
 }

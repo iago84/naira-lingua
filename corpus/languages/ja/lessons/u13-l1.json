@@ -16,59 +16,59 @@
   "dialogue": [
     {
       "concept": "c:verbos-comunes.ser-estar-haber",
-      "en": "be / are",
+      "en": "be",
       "es": "ser / estar / haber",
-      "ja": "は /",
+      "ja": "である / いる / ある",
       "speaker": "A",
-      "translit": "ha /"
+      "translit": "de aru / iru / aru"
     },
     {
       "concept": "c:verbos-comunes.hacer",
       "en": "do",
       "es": "hacer",
-      "ja": "やる",
+      "ja": "する",
       "speaker": "B",
-      "translit": "yaru"
+      "translit": "suru"
     },
     {
       "concept": "c:verbos-comunes.ir",
       "en": "go",
       "es": "ir",
-      "ja": "ふりがな",
+      "ja": "行く",
       "speaker": "A",
-      "translit": "furigana"
+      "translit": "iku"
     },
     {
       "concept": "c:verbos-comunes.venir",
-      "en": "Come",
+      "en": "come",
       "es": "venir",
-      "ja": "おすすめ",
+      "ja": "来る",
       "speaker": "B",
-      "translit": "osusume"
+      "translit": "kuru"
     },
     {
       "concept": "c:verbos-comunes.ver-mirar",
       "en": "see / watch",
       "es": "ver / mirar",
-      "ja": "見る / watch",
+      "ja": "見る / 観る",
       "speaker": "A",
-      "translit": "miru / watch"
+      "translit": "miru / miru"
     },
     {
       "concept": "c:verbos-comunes.oir-escuchar",
       "en": "hear / listen",
       "es": "oír / escuchar",
-      "ja": "聴く/聞く",
+      "ja": "聞く / 聴く",
       "speaker": "B",
-      "translit": "kiku / kiku"
+      "translit": "kiku"
     },
     {
       "concept": "c:verbos-comunes.hablar-decir",
       "en": "speak / say",
       "es": "hablar / decir",
-      "ja": "話す/言う",
+      "ja": "話す / 述べる",
       "speaker": "A",
-      "translit": "hanasu / iu"
+      "translit": "hanasu / noberu"
     },
     {
       "concept": "c:verbos-comunes.decir",
@@ -82,198 +82,284 @@
       "concept": "c:verbos-comunes.preguntar",
       "en": "ask",
       "es": "preguntar",
-      "ja": "リクエスト",
+      "ja": "尋ねる",
       "speaker": "A",
-      "translit": "rikuesuto"
+      "translit": "tazuneru"
     },
     {
       "concept": "c:verbos-comunes.contar-explicar",
       "en": "count / explain",
       "es": "contar / explicar",
-      "ja": "カウント/説明",
+      "ja": "数える / 説明する",
       "speaker": "B",
-      "translit": "kaunto / setsumei"
+      "translit": "kazoeru / setsumei suru"
     },
     {
       "concept": "c:verbos-comunes.entender-comprender",
-      "en": "understand / comprehend",
+      "en": "understand",
       "es": "entender / comprender",
-      "ja": "理解/補完",
+      "ja": "理解する",
       "speaker": "A",
-      "translit": "rikai / hokan"
+      "translit": "rikai suru"
     },
     {
       "concept": "c:verbos-comunes.saber-conocer",
-      "en": "know / understand",
+      "en": "know",
       "es": "saber / conocer",
-      "ja": "知る・理解する",
+      "ja": "知る / 知り合う",
       "speaker": "B",
-      "translit": "shiru ・ rikai suru"
+      "translit": "shiru / shiriau"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "は /",
-          "answerTranslit": "ha /",
+          "answer": "である / いる / ある",
           "concept": "c:verbos-comunes.ser-estar-haber",
-          "optionTranslit": {
-            "おすすめ": "osusume",
-            "は /": "ha /",
-            "リクエスト": "rikuesuto",
-            "見る / watch": "miru / watch"
-          },
           "options": [
-            "は /",
-            "見る / watch",
-            "おすすめ",
-            "リクエスト"
+            "である / いる / ある",
+            "来る",
+            "話す / 述べる",
+            "数える / 説明する"
           ],
-          "prompt": "ser / estar / haber"
+          "prompt": "ser / estar / haber",
+          "answerTranslit": "de aru / iru / aru",
+          "optionTranslit": {
+            "である / いる / ある": "de aru / iru / aru",
+            "来る": "kuru",
+            "話す / 述べる": "hanasu / noberu",
+            "数える / 説明する": "kazoeru / setsumei suru"
+          }
         },
         {
-          "answer": "やる",
-          "answerTranslit": "yaru",
+          "answer": "する",
           "concept": "c:verbos-comunes.hacer",
-          "optionTranslit": {
-            "やる": "yaru",
-            "カウント/説明": "kaunto / setsumei",
-            "見る / watch": "miru / watch",
-            "言う": "iu"
-          },
           "options": [
-            "見る / watch",
-            "やる",
-            "カウント/説明",
-            "言う"
-          ],
-          "prompt": "hacer"
-        },
-        {
-          "answer": "ふりがな",
-          "answerTranslit": "furigana",
-          "concept": "c:verbos-comunes.ir",
-          "optionTranslit": {
-            "おすすめ": "osusume",
-            "は /": "ha /",
-            "ふりがな": "furigana",
-            "理解/補完": "rikai / hokan"
-          },
-          "options": [
-            "ふりがな",
-            "は /",
-            "理解/補完",
-            "おすすめ"
-          ],
-          "prompt": "ir"
-        },
-        {
-          "answer": "おすすめ",
-          "answerTranslit": "osusume",
-          "concept": "c:verbos-comunes.venir",
-          "optionTranslit": {
-            "おすすめ": "osusume",
-            "理解/補完": "rikai / hokan",
-            "見る / watch": "miru / watch",
-            "言う": "iu"
-          },
-          "options": [
+            "する",
+            "見る / 観る",
             "言う",
-            "おすすめ",
-            "理解/補完",
-            "見る / watch"
+            "理解する"
           ],
-          "prompt": "venir"
+          "prompt": "hacer",
+          "answerTranslit": "suru",
+          "optionTranslit": {
+            "する": "suru",
+            "見る / 観る": "miru / miru",
+            "言う": "iu",
+            "理解する": "rikai suru"
+          }
         },
         {
-          "answer": "見る / watch",
-          "answerTranslit": "miru / watch",
+          "answer": "行く",
+          "concept": "c:verbos-comunes.ir",
+          "options": [
+            "行く",
+            "聞く / 聴く",
+            "尋ねる",
+            "知る / 知り合う"
+          ],
+          "prompt": "ir",
+          "answerTranslit": "iku",
+          "optionTranslit": {
+            "行く": "iku",
+            "聞く / 聴く": "kiku",
+            "尋ねる": "tazuneru",
+            "知る / 知り合う": "shiru / shiriau"
+          }
+        },
+        {
+          "answer": "来る",
+          "concept": "c:verbos-comunes.venir",
+          "options": [
+            "来る",
+            "話す / 述べる",
+            "数える / 説明する",
+            "である / いる / ある"
+          ],
+          "prompt": "venir",
+          "answerTranslit": "kuru",
+          "optionTranslit": {
+            "来る": "kuru",
+            "話す / 述べる": "hanasu / noberu",
+            "数える / 説明する": "kazoeru / setsumei suru",
+            "である / いる / ある": "de aru / iru / aru"
+          }
+        },
+        {
+          "answer": "見る / 観る",
           "concept": "c:verbos-comunes.ver-mirar",
-          "optionTranslit": {
-            "ふりがな": "furigana",
-            "知る・理解する": "shiru ・ rikai suru",
-            "見る / watch": "miru / watch",
-            "話す/言う": "hanasu / iu"
-          },
           "options": [
-            "見る / watch",
-            "話す/言う",
-            "知る・理解する",
-            "ふりがな"
+            "見る / 観る",
+            "言う",
+            "理解する",
+            "する"
           ],
-          "prompt": "ver / mirar"
+          "prompt": "ver / mirar",
+          "answerTranslit": "miru / miru",
+          "optionTranslit": {
+            "見る / 観る": "miru / miru",
+            "言う": "iu",
+            "理解する": "rikai suru",
+            "する": "suru"
+          }
         },
         {
-          "answer": "聴く/聞く",
-          "answerTranslit": "kiku / kiku",
+          "answer": "聞く / 聴く",
           "concept": "c:verbos-comunes.oir-escuchar",
-          "optionTranslit": {
-            "カウント/説明": "kaunto / setsumei",
-            "リクエスト": "rikuesuto",
-            "理解/補完": "rikai / hokan",
-            "聴く/聞く": "kiku / kiku"
-          },
           "options": [
-            "聴く/聞く",
-            "リクエスト",
-            "カウント/説明",
-            "理解/補完"
+            "聞く / 聴く",
+            "尋ねる",
+            "知る / 知り合う",
+            "行く"
           ],
-          "prompt": "oír / escuchar"
+          "prompt": "oír / escuchar",
+          "answerTranslit": "kiku",
+          "optionTranslit": {
+            "聞く / 聴く": "kiku",
+            "尋ねる": "tazuneru",
+            "知る / 知り合う": "shiru / shiriau",
+            "行く": "iku"
+          }
         },
         {
-          "answer": "話す/言う",
-          "answerTranslit": "hanasu / iu",
+          "answer": "話す / 述べる",
           "concept": "c:verbos-comunes.hablar-decir",
-          "optionTranslit": {
-            "は /": "ha /",
-            "理解/補完": "rikai / hokan",
-            "知る・理解する": "shiru ・ rikai suru",
-            "話す/言う": "hanasu / iu"
-          },
           "options": [
-            "理解/補完",
-            "話す/言う",
-            "は /",
-            "知る・理解する"
+            "話す / 述べる",
+            "数える / 説明する",
+            "である / いる / ある",
+            "来る"
           ],
-          "prompt": "hablar / decir"
+          "prompt": "hablar / decir",
+          "answerTranslit": "hanasu / noberu",
+          "optionTranslit": {
+            "話す / 述べる": "hanasu / noberu",
+            "数える / 説明する": "kazoeru / setsumei suru",
+            "である / いる / ある": "de aru / iru / aru",
+            "来る": "kuru"
+          }
         },
         {
           "answer": "言う",
-          "answerTranslit": "iu",
           "concept": "c:verbos-comunes.decir",
-          "optionTranslit": {
-            "ふりがな": "furigana",
-            "やる": "yaru",
-            "見る / watch": "miru / watch",
-            "言う": "iu"
-          },
           "options": [
-            "ふりがな",
-            "やる",
-            "見る / watch",
+            "言う",
+            "理解する",
+            "する",
+            "見る / 観る"
+          ],
+          "prompt": "decir",
+          "answerTranslit": "iu",
+          "optionTranslit": {
+            "言う": "iu",
+            "理解する": "rikai suru",
+            "する": "suru",
+            "見る / 観る": "miru / miru"
+          }
+        },
+        {
+          "answer": "尋ねる",
+          "concept": "c:verbos-comunes.preguntar",
+          "options": [
+            "尋ねる",
+            "知る / 知り合う",
+            "行く",
+            "聞く / 聴く"
+          ],
+          "prompt": "preguntar",
+          "answerTranslit": "tazuneru",
+          "optionTranslit": {
+            "尋ねる": "tazuneru",
+            "知る / 知り合う": "shiru / shiriau",
+            "行く": "iku",
+            "聞く / 聴く": "kiku"
+          }
+        },
+        {
+          "answer": "数える / 説明する",
+          "concept": "c:verbos-comunes.contar-explicar",
+          "options": [
+            "数える / 説明する",
+            "である / いる / ある",
+            "来る",
+            "話す / 述べる"
+          ],
+          "prompt": "contar / explicar",
+          "answerTranslit": "kazoeru / setsumei suru",
+          "optionTranslit": {
+            "数える / 説明する": "kazoeru / setsumei suru",
+            "である / いる / ある": "de aru / iru / aru",
+            "来る": "kuru",
+            "話す / 述べる": "hanasu / noberu"
+          }
+        },
+        {
+          "answer": "理解する",
+          "concept": "c:verbos-comunes.entender-comprender",
+          "options": [
+            "理解する",
+            "する",
+            "見る / 観る",
             "言う"
           ],
-          "prompt": "decir"
+          "prompt": "entender / comprender",
+          "answerTranslit": "rikai suru",
+          "optionTranslit": {
+            "理解する": "rikai suru",
+            "する": "suru",
+            "見る / 観る": "miru / miru",
+            "言う": "iu"
+          }
+        },
+        {
+          "answer": "知る / 知り合う",
+          "concept": "c:verbos-comunes.saber-conocer",
+          "options": [
+            "知る / 知り合う",
+            "行く",
+            "聞く / 聴く",
+            "尋ねる"
+          ],
+          "prompt": "saber / conocer",
+          "answerTranslit": "shiru / shiriau",
+          "optionTranslit": {
+            "知る / 知り合う": "shiru / shiriau",
+            "行く": "iku",
+            "聞く / 聴く": "kiku",
+            "尋ねる": "tazuneru"
+          }
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ja": "正しい言葉を選んでください"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "The most frequent verbs, the base for building sentences.",
-    "es": "Los verbos más frecuentes, la base para formar frases."
+    "es": "Los verbos más frecuentes, la base para formar frases.",
+    "ja": "文を作るための基礎となる、使用頻度の高い動詞を学びます。",
+    "de": "Häufig verwendete Verben als Grundlage für die Satzbildung.",
+    "fr": "Les verbes les plus fréquents, base de la construction des phrases.",
+    "gl": "Os verbos máis frecuentes, a base para construír frases.",
+    "hi": "वाक्य बनाने का आधार बनने वाली आम क्रियाएँ।",
+    "it": "I verbi più frequenti, la base per costruire le frasi.",
+    "pt": "Os verbos mais frequentes, a base para construir frases.",
+    "sw": "Vitenzi vinavyotumika mara nyingi, msingi wa kuunda sentensi.",
+    "ur": "جملے بنانے کی بنیاد بننے والے عام افعال۔",
+    "zh": "学习构成句子的基础：最常见的动词。"
   },
   "generator": "build_lessons",
   "id": "ja-u13-l1",
   "lang": "ja",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Recognise the most common verbs",
@@ -282,6 +368,46 @@
     "es": [
       "Reconocer los verbos más usados",
       "Nombrar acciones del día a día"
+    ],
+    "ja": [
+      "よく使われる動詞を認識する",
+      "日常の動作を表す"
+    ],
+    "de": [
+      "Die häufigsten Verben erkennen",
+      "Alltägliche Handlungen benennen"
+    ],
+    "fr": [
+      "Reconnaître les verbes les plus fréquents",
+      "Nommer les actions du quotidien"
+    ],
+    "gl": [
+      "Recoñecer os verbos máis frecuentes",
+      "Nomear accións cotiás"
+    ],
+    "hi": [
+      "सबसे अधिक इस्तेमाल होने वाली क्रियाएँ पहचानना",
+      "रोज़मर्रा के कामों के नाम बताना"
+    ],
+    "it": [
+      "Riconoscere i verbi più usati",
+      "Nominare le azioni quotidiane"
+    ],
+    "pt": [
+      "Reconhecer os verbos mais frequentes",
+      "Nomear ações do dia a dia"
+    ],
+    "sw": [
+      "Kutambua vitenzi vinavyotumika sana",
+      "Kutaja shughuli za kila siku"
+    ],
+    "ur": [
+      "زیادہ استعمال ہونے والے افعال پہچاننا",
+      "روزمرہ کے کاموں کے نام بتانا"
+    ],
+    "zh": [
+      "识别最常用的动词",
+      "说出日常活动"
     ]
   },
   "tables": [
@@ -294,38 +420,38 @@
       "rows": [
         [
           "ser / estar / haber",
-          "be / are",
-          "は /"
+          "be",
+          "である / いる / ある"
         ],
         [
           "hacer",
           "do",
-          "やる"
+          "する"
         ],
         [
           "ir",
           "go",
-          "ふりがな"
+          "行く"
         ],
         [
           "venir",
-          "Come",
-          "おすすめ"
+          "come",
+          "来る"
         ],
         [
           "ver / mirar",
           "see / watch",
-          "見る / watch"
+          "見る / 観る"
         ],
         [
           "oír / escuchar",
           "hear / listen",
-          "聴く/聞く"
+          "聞く / 聴く"
         ],
         [
           "hablar / decir",
           "speak / say",
-          "話す/言う"
+          "話す / 述べる"
         ],
         [
           "decir",
@@ -335,22 +461,22 @@
         [
           "preguntar",
           "ask",
-          "リクエスト"
+          "尋ねる"
         ],
         [
           "contar / explicar",
           "count / explain",
-          "カウント/説明"
+          "数える / 説明する"
         ],
         [
           "entender / comprender",
-          "understand / comprehend",
-          "理解/補完"
+          "understand",
+          "理解する"
         ],
         [
           "saber / conocer",
-          "know / understand",
-          "知る・理解する"
+          "know",
+          "知る / 知り合う"
         ]
       ],
       "title": "es · en · ja",
@@ -359,7 +485,17 @@
   ],
   "title": {
     "en": "Common verbs",
-    "es": "Los verbos comunes"
+    "es": "Los verbos comunes",
+    "ja": "よく使う動詞",
+    "de": "Häufige Verben",
+    "fr": "Les verbes courants",
+    "gl": "Os verbos comúns",
+    "hi": "सामान्य क्रियाएँ",
+    "it": "I verbi comuni",
+    "pt": "Os verbos comuns",
+    "sw": "Vitenzi vya kawaida",
+    "ur": "عام افعال",
+    "zh": "常用动词"
   },
   "unit": 13
 }

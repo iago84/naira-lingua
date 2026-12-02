@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:adjetivos.bueno",
-      "en": "Good.",
+      "en": "good",
       "es": "bueno",
       "speaker": "A",
       "translit": "achha",
@@ -28,7 +28,7 @@
       "es": "malo",
       "speaker": "B",
       "translit": "bura / kharaab",
-      "ur": "برا / خراب"
+      "ur": "برا"
     },
     {
       "concept": "c:adjetivos.grande",
@@ -48,19 +48,19 @@
     },
     {
       "concept": "c:adjetivos.largo-alto",
-      "en": "long / high",
+      "en": "long / tall",
       "es": "largo / alto",
       "speaker": "A",
-      "translit": "lambā",
-      "ur": "لںبا"
+      "translit": "lambā / ūñchā",
+      "ur": "لمبا / اونچا"
     },
     {
       "concept": "c:adjetivos.bajo-corto",
       "en": "low / short",
       "es": "bajo / corto",
       "speaker": "B",
-      "translit": "choṭā (ū̃cāī)",
-      "ur": "چھوٹا (اوںچاای)"
+      "translit": "nīchā / chhoṭā",
+      "ur": "نیچا / چھوٹا"
     },
     {
       "concept": "c:adjetivos.nuevo",
@@ -68,39 +68,39 @@
       "es": "nuevo",
       "speaker": "A",
       "translit": "naya",
-      "ur": "نیا — nuevo"
+      "ur": "نیا"
     },
     {
       "concept": "c:adjetivos.viejo-antiguo",
       "en": "old / ancient",
       "es": "viejo / antiguo",
       "speaker": "B",
-      "translit": "purānā",
-      "ur": "پُرانا"
+      "translit": "purānā / qadīm",
+      "ur": "پرانا / قدیم"
     },
     {
       "concept": "c:adjetivos.joven",
       "en": "young",
       "es": "joven",
       "speaker": "A",
-      "translit": "yuvā",
-      "ur": "یوا — joven"
+      "translit": "jawān",
+      "ur": "جوان"
     },
     {
       "concept": "c:adjetivos.viejo-persona",
       "en": "old (person)",
       "es": "viejo (persona)",
       "speaker": "B",
-      "translit": "būṛhā",
-      "ur": "بوڈھا"
+      "translit": "umr-rasīda (shakhs)",
+      "ur": "عمر رسیدہ (شخص)"
     },
     {
       "concept": "c:adjetivos.hermoso-bonito",
       "en": "beautiful / pretty",
       "es": "hermoso / bonito",
       "speaker": "A",
-      "translit": "sundar",
-      "ur": "سُںدر"
+      "translit": "khūbsūrat",
+      "ur": "خوبصورت"
     },
     {
       "concept": "c:adjetivos.feo",
@@ -108,7 +108,7 @@
       "es": "feo",
       "speaker": "B",
       "translit": "badsūrat",
-      "ur": "بدسورت"
+      "ur": "بدصورت"
     }
   ],
   "exercises": [
@@ -116,164 +116,250 @@
       "items": [
         {
           "answer": "اچھا",
-          "answerTranslit": "achha",
           "concept": "c:adjetivos.bueno",
+          "options": [
+            "اچھا",
+            "چھوٹا",
+            "نیا",
+            "عمر رسیدہ (شخص)"
+          ],
+          "prompt": "bueno",
+          "answerTranslit": "achha",
           "optionTranslit": {
             "اچھا": "achha",
-            "نیا — nuevo": "naya",
-            "چھوٹا (اوںچاای)": "choṭā (ū̃cāī)",
-            "یوا — joven": "yuvā"
-          },
-          "options": [
-            "یوا — joven",
-            "نیا — nuevo",
-            "چھوٹا (اوںچاای)",
-            "اچھا"
-          ],
-          "prompt": "bueno"
+            "چھوٹا": "chhota",
+            "نیا": "naya",
+            "عمر رسیدہ (شخص)": "umr-rasīda (shakhs)"
+          }
         },
         {
-          "answer": "برا / خراب",
-          "answerTranslit": "bura / kharaab",
+          "answer": "برا",
           "concept": "c:adjetivos.malo",
-          "optionTranslit": {
-            "برا / خراب": "bura / kharaab",
-            "نیا — nuevo": "naya",
-            "چھوٹا": "chhota",
-            "چھوٹا (اوںچاای)": "choṭā (ū̃cāī)"
-          },
           "options": [
-            "چھوٹا",
-            "چھوٹا (اوںچاای)",
-            "برا / خراب",
-            "نیا — nuevo"
+            "برا",
+            "لمبا / اونچا",
+            "پرانا / قدیم",
+            "خوبصورت"
           ],
-          "prompt": "malo"
+          "prompt": "malo",
+          "answerTranslit": "bura / kharaab",
+          "optionTranslit": {
+            "برا": "bura / kharaab",
+            "لمبا / اونچا": "lambā / ūñchā",
+            "پرانا / قدیم": "purānā / qadīm",
+            "خوبصورت": "khūbsūrat"
+          }
         },
         {
           "answer": "بڑا",
-          "answerTranslit": "bada",
           "concept": "c:adjetivos.grande",
-          "optionTranslit": {
-            "اچھا": "achha",
-            "برا / خراب": "bura / kharaab",
-            "بڑا": "bada",
-            "لںبا": "lambā"
-          },
           "options": [
-            "لںبا",
-            "اچھا",
-            "برا / خراب",
-            "بڑا"
+            "بڑا",
+            "نیچا / چھوٹا",
+            "جوان",
+            "بدصورت"
           ],
-          "prompt": "grande"
+          "prompt": "grande",
+          "answerTranslit": "bada",
+          "optionTranslit": {
+            "بڑا": "bada",
+            "نیچا / چھوٹا": "nīchā / chhoṭā",
+            "جوان": "jawān",
+            "بدصورت": "badsūrat"
+          }
         },
         {
           "answer": "چھوٹا",
-          "answerTranslit": "chhota",
           "concept": "c:adjetivos.pequeno",
-          "optionTranslit": {
-            "برا / خراب": "bura / kharaab",
-            "بوڈھا": "būṛhā",
-            "نیا — nuevo": "naya",
-            "چھوٹا": "chhota"
-          },
           "options": [
-            "برا / خراب",
             "چھوٹا",
-            "نیا — nuevo",
-            "بوڈھا"
+            "نیا",
+            "عمر رسیدہ (شخص)",
+            "اچھا"
           ],
-          "prompt": "pequeño"
+          "prompt": "pequeño",
+          "answerTranslit": "chhota",
+          "optionTranslit": {
+            "چھوٹا": "chhota",
+            "نیا": "naya",
+            "عمر رسیدہ (شخص)": "umr-rasīda (shakhs)",
+            "اچھا": "achha"
+          }
         },
         {
-          "answer": "لںبا",
-          "answerTranslit": "lambā",
+          "answer": "لمبا / اونچا",
           "concept": "c:adjetivos.largo-alto",
-          "optionTranslit": {
-            "اچھا": "achha",
-            "سُںدر": "sundar",
-            "لںبا": "lambā",
-            "یوا — joven": "yuvā"
-          },
           "options": [
-            "لںبا",
-            "اچھا",
-            "یوا — joven",
-            "سُںدر"
+            "لمبا / اونچا",
+            "پرانا / قدیم",
+            "خوبصورت",
+            "برا"
           ],
-          "prompt": "largo / alto"
+          "prompt": "largo / alto",
+          "answerTranslit": "lambā / ūñchā",
+          "optionTranslit": {
+            "لمبا / اونچا": "lambā / ūñchā",
+            "پرانا / قدیم": "purānā / qadīm",
+            "خوبصورت": "khūbsūrat",
+            "برا": "bura / kharaab"
+          }
         },
         {
-          "answer": "چھوٹا (اوںچاای)",
-          "answerTranslit": "choṭā (ū̃cāī)",
+          "answer": "نیچا / چھوٹا",
           "concept": "c:adjetivos.bajo-corto",
-          "optionTranslit": {
-            "بڑا": "bada",
-            "لںبا": "lambā",
-            "پُرانا": "purānā",
-            "چھوٹا (اوںچاای)": "choṭā (ū̃cāī)"
-          },
           "options": [
-            "بڑا",
-            "لںبا",
-            "چھوٹا (اوںچاای)",
-            "پُرانا"
+            "نیچا / چھوٹا",
+            "جوان",
+            "بدصورت",
+            "بڑا"
           ],
-          "prompt": "bajo / corto"
+          "prompt": "bajo / corto",
+          "answerTranslit": "nīchā / chhoṭā",
+          "optionTranslit": {
+            "نیچا / چھوٹا": "nīchā / chhoṭā",
+            "جوان": "jawān",
+            "بدصورت": "badsūrat",
+            "بڑا": "bada"
+          }
         },
         {
-          "answer": "نیا — nuevo",
-          "answerTranslit": "naya",
+          "answer": "نیا",
           "concept": "c:adjetivos.nuevo",
-          "optionTranslit": {
-            "بدسورت": "badsūrat",
-            "بوڈھا": "būṛhā",
-            "نیا — nuevo": "naya",
-            "چھوٹا (اوںچاای)": "choṭā (ū̃cāī)"
-          },
           "options": [
-            "بوڈھا",
-            "نیا — nuevo",
-            "بدسورت",
-            "چھوٹا (اوںچاای)"
+            "نیا",
+            "عمر رسیدہ (شخص)",
+            "اچھا",
+            "چھوٹا"
           ],
-          "prompt": "nuevo"
+          "prompt": "nuevo",
+          "answerTranslit": "naya",
+          "optionTranslit": {
+            "نیا": "naya",
+            "عمر رسیدہ (شخص)": "umr-rasīda (shakhs)",
+            "اچھا": "achha",
+            "چھوٹا": "chhota"
+          }
         },
         {
-          "answer": "پُرانا",
-          "answerTranslit": "purānā",
+          "answer": "پرانا / قدیم",
           "concept": "c:adjetivos.viejo-antiguo",
-          "optionTranslit": {
-            "برا / خراب": "bura / kharaab",
-            "سُںدر": "sundar",
-            "پُرانا": "purānā",
-            "یوا — joven": "yuvā"
-          },
           "options": [
-            "برا / خراب",
-            "یوا — joven",
-            "پُرانا",
-            "سُںدر"
+            "پرانا / قدیم",
+            "خوبصورت",
+            "برا",
+            "لمبا / اونچا"
           ],
-          "prompt": "viejo / antiguo"
+          "prompt": "viejo / antiguo",
+          "answerTranslit": "purānā / qadīm",
+          "optionTranslit": {
+            "پرانا / قدیم": "purānā / qadīm",
+            "خوبصورت": "khūbsūrat",
+            "برا": "bura / kharaab",
+            "لمبا / اونچا": "lambā / ūñchā"
+          }
+        },
+        {
+          "answer": "جوان",
+          "concept": "c:adjetivos.joven",
+          "options": [
+            "جوان",
+            "بدصورت",
+            "بڑا",
+            "نیچا / چھوٹا"
+          ],
+          "prompt": "joven",
+          "answerTranslit": "jawān",
+          "optionTranslit": {
+            "جوان": "jawān",
+            "بدصورت": "badsūrat",
+            "بڑا": "bada",
+            "نیچا / چھوٹا": "nīchā / chhoṭā"
+          }
+        },
+        {
+          "answer": "عمر رسیدہ (شخص)",
+          "concept": "c:adjetivos.viejo-persona",
+          "options": [
+            "عمر رسیدہ (شخص)",
+            "اچھا",
+            "چھوٹا",
+            "نیا"
+          ],
+          "prompt": "viejo (persona)",
+          "answerTranslit": "umr-rasīda (shakhs)",
+          "optionTranslit": {
+            "عمر رسیدہ (شخص)": "umr-rasīda (shakhs)",
+            "اچھا": "achha",
+            "چھوٹا": "chhota",
+            "نیا": "naya"
+          }
+        },
+        {
+          "answer": "خوبصورت",
+          "concept": "c:adjetivos.hermoso-bonito",
+          "options": [
+            "خوبصورت",
+            "برا",
+            "لمبا / اونچا",
+            "پرانا / قدیم"
+          ],
+          "prompt": "hermoso / bonito",
+          "answerTranslit": "khūbsūrat",
+          "optionTranslit": {
+            "خوبصورت": "khūbsūrat",
+            "برا": "bura / kharaab",
+            "لمبا / اونچا": "lambā / ūñchā",
+            "پرانا / قدیم": "purānā / qadīm"
+          }
+        },
+        {
+          "answer": "بدصورت",
+          "concept": "c:adjetivos.feo",
+          "options": [
+            "بدصورت",
+            "بڑا",
+            "نیچا / چھوٹا",
+            "جوان"
+          ],
+          "prompt": "feo",
+          "answerTranslit": "badsūrat",
+          "optionTranslit": {
+            "بدصورت": "badsūrat",
+            "بڑا": "bada",
+            "نیچا / چھوٹا": "nīchā / chhoṭā",
+            "جوان": "jawān"
+          }
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ur": "درست لفظ منتخب کریں"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Adjectives to describe size, character, state and qualities.",
-    "es": "Adjetivos para describir tamaño, carácter, estado y cualidades."
+    "es": "Adjetivos para describir tamaño, carácter, estado y cualidades.",
+    "ur": "قد، کردار، حالت اور خصوصیات بیان کرنے والی صفات۔",
+    "de": "Adjektive zur Beschreibung von Größe, Charakter, Zustand und Eigenschaften.",
+    "fr": "Des adjectifs pour décrire la taille, le caractère, l'état et les qualités.",
+    "gl": "Adxectivos para describir o tamaño, o carácter, o estado e as calidades.",
+    "hi": "आकार, स्वभाव, स्थिति और गुण बताने वाले विशेषण।",
+    "it": "Aggettivi per descrivere dimensioni, carattere, stato e qualità.",
+    "ja": "大きさ、性格、状態、性質を表す形容詞を学びます。",
+    "pt": "Adjetivos para descrever tamanho, caráter, estado e qualidades.",
+    "sw": "Vivumishi vya kueleza ukubwa, tabia, hali na sifa.",
+    "zh": "学习描述大小、性格、状态和特征的形容词。"
   },
   "generator": "build_lessons",
   "id": "ur-u14-l1",
   "lang": "ur",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Describe with adjectives",
@@ -282,6 +368,46 @@
     "es": [
       "Describir con adjetivos",
       "Opinar sobre cosas y personas"
+    ],
+    "ur": [
+      "صفات کے ذریعے وضاحت کرنا",
+      "چیزوں اور لوگوں کے بارے میں رائے دینا"
+    ],
+    "de": [
+      "Mit Adjektiven beschreiben",
+      "Dinge und Personen beurteilen"
+    ],
+    "fr": [
+      "Décrire avec des adjectifs",
+      "Donner son avis sur les choses et les personnes"
+    ],
+    "gl": [
+      "Describir con adxectivos",
+      "Opinar sobre cousas e persoas"
+    ],
+    "hi": [
+      "विशेषणों से वर्णन करना",
+      "चीज़ों और लोगों के बारे में राय देना"
+    ],
+    "it": [
+      "Descrivere usando gli aggettivi",
+      "Esprimere opinioni su cose e persone"
+    ],
+    "ja": [
+      "形容詞を使って描写する",
+      "物や人について意見を述べる"
+    ],
+    "pt": [
+      "Descrever com adjetivos",
+      "Dar opiniões sobre coisas e pessoas"
+    ],
+    "sw": [
+      "Kueleza kwa kutumia vivumishi",
+      "Kutoa maoni kuhusu vitu na watu"
+    ],
+    "zh": [
+      "使用形容词进行描述",
+      "表达对事物和人物的看法"
     ]
   },
   "tables": [
@@ -294,13 +420,13 @@
       "rows": [
         [
           "bueno",
-          "Good.",
+          "good",
           "اچھا"
         ],
         [
           "malo",
           "bad",
-          "برا / خراب"
+          "برا"
         ],
         [
           "grande",
@@ -314,43 +440,43 @@
         ],
         [
           "largo / alto",
-          "long / high",
-          "لںبا"
+          "long / tall",
+          "لمبا / اونچا"
         ],
         [
           "bajo / corto",
           "low / short",
-          "چھوٹا (اوںچاای)"
+          "نیچا / چھوٹا"
         ],
         [
           "nuevo",
           "new",
-          "نیا — nuevo"
+          "نیا"
         ],
         [
           "viejo / antiguo",
           "old / ancient",
-          "پُرانا"
+          "پرانا / قدیم"
         ],
         [
           "joven",
           "young",
-          "یوا — joven"
+          "جوان"
         ],
         [
           "viejo (persona)",
           "old (person)",
-          "بوڈھا"
+          "عمر رسیدہ (شخص)"
         ],
         [
           "hermoso / bonito",
           "beautiful / pretty",
-          "سُںدر"
+          "خوبصورت"
         ],
         [
           "feo",
           "ugly",
-          "بدسورت"
+          "بدصورت"
         ]
       ],
       "title": "es · en · ur",
@@ -359,7 +485,17 @@
   ],
   "title": {
     "en": "Adjectives",
-    "es": "Los adjetivos"
+    "es": "Los adjetivos",
+    "ur": "صفات",
+    "de": "Adjektive",
+    "fr": "Les adjectifs",
+    "gl": "Os adxectivos",
+    "hi": "विशेषण",
+    "it": "Gli aggettivi",
+    "ja": "形容詞",
+    "pt": "Os adjetivos",
+    "sw": "Vivumishi",
+    "zh": "形容词"
   },
   "unit": 14
 }

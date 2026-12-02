@@ -28,3 +28,14 @@ test("langLabel combina bandera y nombre", () => {
 test("el corpus de idiomas cubre 12 lenguas", () => {
   assert.equal(Object.keys(LANGS).length, 12);
 });
+
+
+test("langInfo admite códigos de idioma de tres letras", () => {
+  LANGS.abc = { name: "Example", flag: "🌐", rtl: false };
+  try {
+    assert.equal(langInfo("abc").name, "Example");
+    assert.equal(langInfo("abc-XY").name, "Example");
+  } finally {
+    delete LANGS.abc;
+  }
+});

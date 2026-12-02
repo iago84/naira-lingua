@@ -44,7 +44,7 @@
     },
     {
       "concept": "c:familia-y-personas.hijo",
-      "de": "Kind",
+      "de": "Sohn",
       "en": "child",
       "es": "hijo",
       "speaker": "A"
@@ -79,7 +79,7 @@
     },
     {
       "concept": "c:familia-y-personas.hermanos",
-      "de": "Brüder",
+      "de": "Geschwister",
       "en": "brothers",
       "es": "hermanos",
       "speaker": "B"
@@ -93,7 +93,7 @@
     },
     {
       "concept": "c:familia-y-personas.abuela-paterna",
-      "de": "Großmutter des Vaters",
+      "de": "Großmutter väterlicherseits",
       "en": "Father's grandmother",
       "es": "abuela paterna",
       "speaker": "B"
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "Familie",
           "concept": "c:familia-y-personas.familia",
+          "prompt": "familia",
+          "answer": "Familie",
           "options": [
-            "Brüder",
-            "Bruder",
-            "Großmutter des Vaters",
-            "Familie"
-          ],
-          "prompt": "familia"
-        },
-        {
-          "answer": "Mutter",
-          "concept": "c:familia-y-personas.madre",
-          "options": [
-            "Großmutter des Vaters",
-            "Tochter",
             "Familie",
-            "Mutter"
-          ],
-          "prompt": "madre"
-        },
-        {
-          "answer": "Vater",
-          "concept": "c:familia-y-personas.padre",
-          "options": [
-            "Großmutter des Vaters",
-            "Brüder",
+            "Mutter",
             "Vater",
-            "Eltern"
-          ],
-          "prompt": "padre"
+            "Kind"
+          ]
         },
         {
-          "answer": "Eltern",
-          "concept": "c:familia-y-personas.padres",
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "madre",
+          "answer": "Mutter",
           "options": [
+            "Mutter",
+            "Vater",
+            "Tochter",
+            "Schwester"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.padre",
+          "prompt": "padre",
+          "answer": "Vater",
+          "options": [
+            "Vater",
+            "Mutter",
             "Bruder",
+            "Großvater väterlicherseits"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.padres",
+          "prompt": "padres",
+          "answer": "Eltern",
+          "options": [
             "Eltern",
             "Familie",
-            "Kind"
-          ],
-          "prompt": "padres"
+            "Geschwister",
+            "Mutter"
+          ]
         },
         {
-          "answer": "Kind",
           "concept": "c:familia-y-personas.hijo",
+          "prompt": "hijo",
+          "answer": "Sohn",
           "options": [
+            "Sohn",
             "Tochter",
-            "Großvater väterlicherseits",
-            "Mutter",
-            "Kind"
-          ],
-          "prompt": "hijo"
+            "Kind",
+            "Bruder"
+          ]
         },
         {
-          "answer": "Tochter",
           "concept": "c:familia-y-personas.hija",
+          "prompt": "hija",
+          "answer": "Tochter",
           "options": [
-            "Kind",
             "Tochter",
-            "Mutter",
-            "Eltern"
-          ],
-          "prompt": "hija"
+            "Sohn",
+            "Schwester",
+            "Kind"
+          ]
         },
         {
-          "answer": "Kind",
           "concept": "c:familia-y-personas.nino-a",
+          "prompt": "niño/a",
+          "answer": "Kind",
           "options": [
             "Kind",
-            "Brüder",
-            "Großvater väterlicherseits",
-            "Eltern"
-          ],
-          "prompt": "niño/a"
+            "Sohn",
+            "Tochter",
+            "Mutter"
+          ]
         },
         {
-          "answer": "Bruder",
           "concept": "c:familia-y-personas.hermano",
+          "prompt": "hermano",
+          "answer": "Bruder",
           "options": [
-            "Mutter",
             "Bruder",
-            "Kind",
-            "Brüder"
-          ],
-          "prompt": "hermano"
+            "Schwester",
+            "Vater",
+            "Geschwister"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermana",
+          "prompt": "hermana",
+          "answer": "Schwester",
+          "options": [
+            "Schwester",
+            "Bruder",
+            "Mutter",
+            "Tochter"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermanos",
+          "prompt": "hermanos",
+          "answer": "Geschwister",
+          "options": [
+            "Geschwister",
+            "Bruder",
+            "Schwester",
+            "Eltern"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "prompt": "abuelo paterno",
+          "answer": "Großvater väterlicherseits",
+          "options": [
+            "Großvater väterlicherseits",
+            "Vater",
+            "Großmutter väterlicherseits",
+            "Mutter"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuela-paterna",
+          "prompt": "abuela paterna",
+          "answer": "Großmutter väterlicherseits",
+          "options": [
+            "Großmutter väterlicherseits",
+            "Mutter",
+            "Großvater väterlicherseits",
+            "Tochter"
+          ]
         }
       ],
       "title": {
@@ -199,14 +243,31 @@
     }
   ],
   "explanation": {
+    "de": "Wörter, um über die Familie und die Menschen im eigenen Umfeld zu sprechen.",
     "en": "Words to refer to family and the people around you.",
-    "es": "Palabras para referirse a la familia y a las personas cercanas."
+    "es": "Palabras para referirse a la familia y a las personas cercanas.",
+    "fr": "Des mots pour parler de la famille et des personnes de son entourage.",
+    "gl": "Palabras para referirse á familia e ás persoas da contorna.",
+    "hi": "परिवार और अपने आसपास के लोगों के लिए इस्तेमाल होने वाले शब्द।",
+    "it": "Parole per riferirsi alla famiglia e alle persone che ci circondano.",
+    "ja": "家族や身近な人々を指すときに使う言葉です。",
+    "pt": "Palavras para se referir à família e às pessoas próximas.",
+    "sw": "Maneno ya kurejelea familia na watu walio karibu nawe.",
+    "ur": "خاندان اور اپنے اردگرد کے لوگوں کے لیے استعمال ہونے والے الفاظ۔",
+    "zh": "用来指称家庭成员和身边人们的词语。"
   },
   "generator": "build_lessons",
   "id": "de-u4-l1",
   "lang": "de",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Familienmitglieder benennen",
+      "Über Menschen sprechen"
+    ],
     "en": [
       "Name family members",
       "Talk about people"
@@ -214,6 +275,42 @@
     "es": [
       "Nombrar a los miembros de la familia",
       "Hablar de personas"
+    ],
+    "fr": [
+      "Nommer les membres de la famille",
+      "Parler des personnes"
+    ],
+    "gl": [
+      "Nomear os membros da familia",
+      "Falar das persoas"
+    ],
+    "hi": [
+      "परिवार के सदस्यों के नाम बताना",
+      "लोगों के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare i membri della famiglia",
+      "Parlare delle persone"
+    ],
+    "ja": [
+      "家族の人を言う",
+      "人について話す"
+    ],
+    "pt": [
+      "Nomear os membros da família",
+      "Falar sobre pessoas"
+    ],
+    "sw": [
+      "Kutaja wanafamilia",
+      "Kuzungumzia watu"
+    ],
+    "ur": [
+      "خاندان کے افراد کے نام بتانا",
+      "لوگوں کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出家庭成员的称呼",
+      "谈论人物"
     ]
   },
   "tables": [
@@ -246,8 +343,8 @@
         ],
         [
           "hijo",
-          "child",
-          "Kind"
+          "son",
+          "Sohn"
         ],
         [
           "hija",
@@ -271,8 +368,8 @@
         ],
         [
           "hermanos",
-          "brothers",
-          "Brüder"
+          "siblings",
+          "Geschwister"
         ],
         [
           "abuelo paterno",
@@ -281,8 +378,8 @@
         ],
         [
           "abuela paterna",
-          "Father's grandmother",
-          "Großmutter des Vaters"
+          "paternal grandmother",
+          "Großmutter väterlicherseits"
         ]
       ],
       "title": "es · en · de",
@@ -290,8 +387,18 @@
     }
   ],
   "title": {
+    "de": "Familie und Menschen",
     "en": "Family and people",
-    "es": "La familia y las personas"
+    "es": "La familia y las personas",
+    "fr": "La famille et les personnes",
+    "gl": "A familia e as persoas",
+    "hi": "परिवार और लोग",
+    "it": "La famiglia e le persone",
+    "ja": "家族と人々",
+    "pt": "A família e as pessoas",
+    "sw": "Familia na watu",
+    "ur": "خاندان اور لوگ",
+    "zh": "家庭与人物"
   },
   "unit": 4
 }

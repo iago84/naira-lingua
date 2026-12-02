@@ -18,21 +18,21 @@
       "concept": "c:familia-y-personas.familia",
       "en": "Family",
       "es": "familia",
-      "it": "Famiglia",
+      "it": "famiglia",
       "speaker": "A"
     },
     {
       "concept": "c:familia-y-personas.madre",
       "en": "Mother",
       "es": "madre",
-      "it": "Madre",
+      "it": "madre",
       "speaker": "B"
     },
     {
       "concept": "c:familia-y-personas.padre",
       "en": "Father",
       "es": "padre",
-      "it": "Padre",
+      "it": "padre",
       "speaker": "A"
     },
     {
@@ -46,21 +46,21 @@
       "concept": "c:familia-y-personas.hijo",
       "en": "child",
       "es": "hijo",
-      "it": "bambino",
+      "it": "figlio",
       "speaker": "A"
     },
     {
       "concept": "c:familia-y-personas.hija",
       "en": "daughter",
       "es": "hija",
-      "it": "figlia di una donna",
+      "it": "figlia",
       "speaker": "B"
     },
     {
       "concept": "c:familia-y-personas.nino-a",
       "en": "child",
       "es": "niño/a",
-      "it": "bambino",
+      "it": "bambino/a",
       "speaker": "A"
     },
     {
@@ -81,21 +81,21 @@
       "concept": "c:familia-y-personas.hermanos",
       "en": "brothers",
       "es": "hermanos",
-      "it": "fratelli",
+      "it": "fratelli e sorelle",
       "speaker": "B"
     },
     {
       "concept": "c:familia-y-personas.abuelo-paterno",
       "en": "paternal grandfather",
       "es": "abuelo paterno",
-      "it": "nonno paterna",
+      "it": "nonno paterno",
       "speaker": "A"
     },
     {
       "concept": "c:familia-y-personas.abuela-paterna",
       "en": "Father's grandmother",
       "es": "abuela paterna",
-      "it": "La nonna del padre",
+      "it": "nonna paterna",
       "speaker": "B"
     }
   ],
@@ -103,92 +103,136 @@
     {
       "items": [
         {
-          "answer": "Famiglia",
           "concept": "c:familia-y-personas.familia",
+          "prompt": "familia",
+          "answer": "famiglia",
           "options": [
-            "fratelli",
-            "fratello",
-            "La nonna del padre",
-            "Famiglia"
-          ],
-          "prompt": "familia"
+            "famiglia",
+            "madre",
+            "padre",
+            "bambino/a"
+          ]
         },
         {
-          "answer": "Madre",
           "concept": "c:familia-y-personas.madre",
+          "prompt": "madre",
+          "answer": "madre",
           "options": [
-            "La nonna del padre",
-            "figlia di una donna",
-            "Famiglia",
-            "Madre"
-          ],
-          "prompt": "madre"
+            "madre",
+            "padre",
+            "figlia",
+            "sorella"
+          ]
         },
         {
-          "answer": "Padre",
           "concept": "c:familia-y-personas.padre",
+          "prompt": "padre",
+          "answer": "padre",
           "options": [
-            "La nonna del padre",
-            "fratelli",
-            "Padre",
-            "genitori"
-          ],
-          "prompt": "padre"
+            "padre",
+            "madre",
+            "fratello",
+            "nonno paterno"
+          ]
         },
         {
-          "answer": "genitori",
           "concept": "c:familia-y-personas.padres",
+          "prompt": "padres",
+          "answer": "genitori",
           "options": [
-            "fratello",
             "genitori",
-            "Famiglia",
-            "bambino"
-          ],
-          "prompt": "padres"
+            "famiglia",
+            "fratelli e sorelle",
+            "madre"
+          ]
         },
         {
-          "answer": "bambino",
           "concept": "c:familia-y-personas.hijo",
+          "prompt": "hijo",
+          "answer": "figlio",
           "options": [
-            "figlia di una donna",
-            "nonno paterna",
-            "Madre",
-            "bambino"
-          ],
-          "prompt": "hijo"
+            "figlio",
+            "figlia",
+            "bambino/a",
+            "fratello"
+          ]
         },
         {
-          "answer": "figlia di una donna",
           "concept": "c:familia-y-personas.hija",
+          "prompt": "hija",
+          "answer": "figlia",
           "options": [
-            "bambino",
-            "figlia di una donna",
-            "Madre",
-            "genitori"
-          ],
-          "prompt": "hija"
+            "figlia",
+            "figlio",
+            "sorella",
+            "bambino/a"
+          ]
         },
         {
-          "answer": "bambino",
           "concept": "c:familia-y-personas.nino-a",
+          "prompt": "niño/a",
+          "answer": "bambino/a",
           "options": [
-            "bambino",
-            "fratelli",
-            "nonno paterna",
-            "genitori"
-          ],
-          "prompt": "niño/a"
+            "bambino/a",
+            "figlio",
+            "figlia",
+            "madre"
+          ]
         },
         {
-          "answer": "fratello",
           "concept": "c:familia-y-personas.hermano",
+          "prompt": "hermano",
+          "answer": "fratello",
           "options": [
-            "Madre",
             "fratello",
-            "bambino",
-            "fratelli"
-          ],
-          "prompt": "hermano"
+            "sorella",
+            "padre",
+            "fratelli e sorelle"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermana",
+          "prompt": "hermana",
+          "answer": "sorella",
+          "options": [
+            "sorella",
+            "fratello",
+            "madre",
+            "figlia"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.hermanos",
+          "prompt": "hermanos",
+          "answer": "fratelli e sorelle",
+          "options": [
+            "fratelli e sorelle",
+            "fratello",
+            "sorella",
+            "genitori"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "prompt": "abuelo paterno",
+          "answer": "nonno paterno",
+          "options": [
+            "nonno paterno",
+            "padre",
+            "nonna paterna",
+            "madre"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.abuela-paterna",
+          "prompt": "abuela paterna",
+          "answer": "nonna paterna",
+          "options": [
+            "nonna paterna",
+            "madre",
+            "nonno paterno",
+            "figlia"
+          ]
         }
       ],
       "title": {
@@ -199,14 +243,31 @@
     }
   ],
   "explanation": {
+    "de": "Wörter, um über die Familie und die Menschen im eigenen Umfeld zu sprechen.",
     "en": "Words to refer to family and the people around you.",
-    "es": "Palabras para referirse a la familia y a las personas cercanas."
+    "es": "Palabras para referirse a la familia y a las personas cercanas.",
+    "fr": "Des mots pour parler de la famille et des personnes de son entourage.",
+    "gl": "Palabras para referirse á familia e ás persoas da contorna.",
+    "hi": "परिवार और अपने आसपास के लोगों के लिए इस्तेमाल होने वाले शब्द।",
+    "it": "Parole per riferirsi alla famiglia e alle persone che ci circondano.",
+    "ja": "家族や身近な人々を指すときに使う言葉です。",
+    "pt": "Palavras para se referir à família e às pessoas próximas.",
+    "sw": "Maneno ya kurejelea familia na watu walio karibu nawe.",
+    "ur": "خاندان اور اپنے اردگرد کے لوگوں کے لیے استعمال ہونے والے الفاظ۔",
+    "zh": "用来指称家庭成员和身边人们的词语。"
   },
   "generator": "build_lessons",
   "id": "it-u4-l1",
   "lang": "it",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Familienmitglieder benennen",
+      "Über Menschen sprechen"
+    ],
     "en": [
       "Name family members",
       "Talk about people"
@@ -214,6 +275,42 @@
     "es": [
       "Nombrar a los miembros de la familia",
       "Hablar de personas"
+    ],
+    "fr": [
+      "Nommer les membres de la famille",
+      "Parler des personnes"
+    ],
+    "gl": [
+      "Nomear os membros da familia",
+      "Falar das persoas"
+    ],
+    "hi": [
+      "परिवार के सदस्यों के नाम बताना",
+      "लोगों के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare i membri della famiglia",
+      "Parlare delle persone"
+    ],
+    "ja": [
+      "家族の人を言う",
+      "人について話す"
+    ],
+    "pt": [
+      "Nomear os membros da família",
+      "Falar sobre pessoas"
+    ],
+    "sw": [
+      "Kutaja wanafamilia",
+      "Kuzungumzia watu"
+    ],
+    "ur": [
+      "خاندان کے افراد کے نام بتانا",
+      "لوگوں کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出家庭成员的称呼",
+      "谈论人物"
     ]
   },
   "tables": [
@@ -227,17 +324,17 @@
         [
           "familia",
           "Family",
-          "Famiglia"
+          "famiglia"
         ],
         [
           "madre",
           "Mother",
-          "Madre"
+          "madre"
         ],
         [
           "padre",
           "Father",
-          "Padre"
+          "padre"
         ],
         [
           "padres",
@@ -246,18 +343,18 @@
         ],
         [
           "hijo",
-          "child",
-          "bambino"
+          "son",
+          "figlio"
         ],
         [
           "hija",
           "daughter",
-          "figlia di una donna"
+          "figlia"
         ],
         [
           "niño/a",
           "child",
-          "bambino"
+          "bambino/a"
         ],
         [
           "hermano",
@@ -271,18 +368,18 @@
         ],
         [
           "hermanos",
-          "brothers",
-          "fratelli"
+          "siblings",
+          "fratelli e sorelle"
         ],
         [
           "abuelo paterno",
           "paternal grandfather",
-          "nonno paterna"
+          "nonno paterno"
         ],
         [
           "abuela paterna",
-          "Father's grandmother",
-          "La nonna del padre"
+          "paternal grandmother",
+          "nonna paterna"
         ]
       ],
       "title": "es · en · it",
@@ -290,8 +387,18 @@
     }
   ],
   "title": {
+    "de": "Familie und Menschen",
     "en": "Family and people",
-    "es": "La familia y las personas"
+    "es": "La familia y las personas",
+    "fr": "La famille et les personnes",
+    "gl": "A familia e as persoas",
+    "hi": "परिवार और लोग",
+    "it": "La famiglia e le persone",
+    "ja": "家族と人々",
+    "pt": "A família e as pessoas",
+    "sw": "Familia na watu",
+    "ur": "خاندان اور لوگ",
+    "zh": "家庭与人物"
   },
   "unit": 4
 }

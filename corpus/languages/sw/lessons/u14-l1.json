@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:adjetivos.bueno",
-      "en": "Good.",
+      "en": "good",
       "es": "bueno",
       "speaker": "A",
       "sw": "nzuri"
@@ -33,7 +33,7 @@
       "en": "large",
       "es": "grande",
       "speaker": "A",
-      "sw": "mkubwa"
+      "sw": "kubwa"
     },
     {
       "concept": "c:adjetivos.pequeno",
@@ -44,17 +44,17 @@
     },
     {
       "concept": "c:adjetivos.largo-alto",
-      "en": "long / high",
+      "en": "long / tall",
       "es": "largo / alto",
       "speaker": "A",
-      "sw": "mrefu"
+      "sw": "refu / ndefu"
     },
     {
       "concept": "c:adjetivos.bajo-corto",
       "en": "low / short",
       "es": "bajo / corto",
       "speaker": "B",
-      "sw": "mfupi"
+      "sw": "fupi / chini"
     },
     {
       "concept": "c:adjetivos.nuevo",
@@ -68,35 +68,35 @@
       "en": "old / ancient",
       "es": "viejo / antiguo",
       "speaker": "B",
-      "sw": "zamani"
+      "sw": "ya zamani / ya kale"
     },
     {
       "concept": "c:adjetivos.joven",
       "en": "young",
       "es": "joven",
       "speaker": "A",
-      "sw": "kijana"
+      "sw": "mchanga"
     },
     {
       "concept": "c:adjetivos.viejo-persona",
       "en": "old (person)",
       "es": "viejo (persona)",
       "speaker": "B",
-      "sw": "chakavu / iliyotumika"
+      "sw": "mzee (mtu)"
     },
     {
       "concept": "c:adjetivos.hermoso-bonito",
       "en": "beautiful / pretty",
       "es": "hermoso / bonito",
       "speaker": "A",
-      "sw": "mzuri"
+      "sw": "mrembo / nzuri"
     },
     {
       "concept": "c:adjetivos.feo",
       "en": "ugly",
       "es": "feo",
       "speaker": "B",
-      "sw": "mbaya / kibaya"
+      "sw": "mbaya / isiyopendeza"
     }
   ],
   "exercises": [
@@ -106,10 +106,10 @@
           "answer": "nzuri",
           "concept": "c:adjetivos.bueno",
           "options": [
-            "kijana",
+            "nzuri",
+            "ndogo",
             "mpya",
-            "mfupi",
-            "nzuri"
+            "mzee (mtu)"
           ],
           "prompt": "bueno"
         },
@@ -117,21 +117,21 @@
           "answer": "mbaya",
           "concept": "c:adjetivos.malo",
           "options": [
-            "ndogo",
-            "mfupi",
             "mbaya",
-            "mpya"
+            "refu / ndefu",
+            "ya zamani / ya kale",
+            "mrembo / nzuri"
           ],
           "prompt": "malo"
         },
         {
-          "answer": "mkubwa",
+          "answer": "kubwa",
           "concept": "c:adjetivos.grande",
           "options": [
-            "mrefu",
-            "nzuri",
-            "mbaya",
-            "mkubwa"
+            "kubwa",
+            "fupi / chini",
+            "mchanga",
+            "mbaya / isiyopendeza"
           ],
           "prompt": "grande"
         },
@@ -139,32 +139,32 @@
           "answer": "ndogo",
           "concept": "c:adjetivos.pequeno",
           "options": [
-            "mbaya",
             "ndogo",
             "mpya",
-            "chakavu / iliyotumika"
+            "mzee (mtu)",
+            "nzuri"
           ],
           "prompt": "pequeño"
         },
         {
-          "answer": "mrefu",
+          "answer": "refu / ndefu",
           "concept": "c:adjetivos.largo-alto",
           "options": [
-            "mrefu",
-            "nzuri",
-            "kijana",
-            "mzuri"
+            "refu / ndefu",
+            "ya zamani / ya kale",
+            "mrembo / nzuri",
+            "mbaya"
           ],
           "prompt": "largo / alto"
         },
         {
-          "answer": "mfupi",
+          "answer": "fupi / chini",
           "concept": "c:adjetivos.bajo-corto",
           "options": [
-            "mkubwa",
-            "mrefu",
-            "mfupi",
-            "zamani"
+            "fupi / chini",
+            "mchanga",
+            "mbaya / isiyopendeza",
+            "kubwa"
           ],
           "prompt": "bajo / corto"
         },
@@ -172,40 +172,98 @@
           "answer": "mpya",
           "concept": "c:adjetivos.nuevo",
           "options": [
-            "chakavu / iliyotumika",
             "mpya",
-            "mbaya / kibaya",
-            "mfupi"
+            "mzee (mtu)",
+            "nzuri",
+            "ndogo"
           ],
           "prompt": "nuevo"
         },
         {
-          "answer": "zamani",
+          "answer": "ya zamani / ya kale",
           "concept": "c:adjetivos.viejo-antiguo",
           "options": [
+            "ya zamani / ya kale",
+            "mrembo / nzuri",
             "mbaya",
-            "kijana",
-            "zamani",
-            "mzuri"
+            "refu / ndefu"
           ],
           "prompt": "viejo / antiguo"
+        },
+        {
+          "answer": "mchanga",
+          "concept": "c:adjetivos.joven",
+          "options": [
+            "mchanga",
+            "mbaya / isiyopendeza",
+            "kubwa",
+            "fupi / chini"
+          ],
+          "prompt": "joven"
+        },
+        {
+          "answer": "mzee (mtu)",
+          "concept": "c:adjetivos.viejo-persona",
+          "options": [
+            "mzee (mtu)",
+            "nzuri",
+            "ndogo",
+            "mpya"
+          ],
+          "prompt": "viejo (persona)"
+        },
+        {
+          "answer": "mrembo / nzuri",
+          "concept": "c:adjetivos.hermoso-bonito",
+          "options": [
+            "mrembo / nzuri",
+            "mbaya",
+            "refu / ndefu",
+            "ya zamani / ya kale"
+          ],
+          "prompt": "hermoso / bonito"
+        },
+        {
+          "answer": "mbaya / isiyopendeza",
+          "concept": "c:adjetivos.feo",
+          "options": [
+            "mbaya / isiyopendeza",
+            "kubwa",
+            "fupi / chini",
+            "mchanga"
+          ],
+          "prompt": "feo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "sw": "Chagua neno sahihi"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Adjectives to describe size, character, state and qualities.",
-    "es": "Adjetivos para describir tamaño, carácter, estado y cualidades."
+    "es": "Adjetivos para describir tamaño, carácter, estado y cualidades.",
+    "sw": "Vivumishi vya kueleza ukubwa, tabia, hali na sifa.",
+    "de": "Adjektive zur Beschreibung von Größe, Charakter, Zustand und Eigenschaften.",
+    "fr": "Des adjectifs pour décrire la taille, le caractère, l'état et les qualités.",
+    "gl": "Adxectivos para describir o tamaño, o carácter, o estado e as calidades.",
+    "hi": "आकार, स्वभाव, स्थिति और गुण बताने वाले विशेषण।",
+    "it": "Aggettivi per descrivere dimensioni, carattere, stato e qualità.",
+    "ja": "大きさ、性格、状態、性質を表す形容詞を学びます。",
+    "pt": "Adjetivos para descrever tamanho, caráter, estado e qualidades.",
+    "ur": "قد، کردار، حالت اور خصوصیات بیان کرنے والی صفات۔",
+    "zh": "学习描述大小、性格、状态和特征的形容词。"
   },
   "generator": "build_lessons",
   "id": "sw-u14-l1",
   "lang": "sw",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Describe with adjectives",
@@ -214,6 +272,46 @@
     "es": [
       "Describir con adjetivos",
       "Opinar sobre cosas y personas"
+    ],
+    "sw": [
+      "Kueleza kwa kutumia vivumishi",
+      "Kutoa maoni kuhusu vitu na watu"
+    ],
+    "de": [
+      "Mit Adjektiven beschreiben",
+      "Dinge und Personen beurteilen"
+    ],
+    "fr": [
+      "Décrire avec des adjectifs",
+      "Donner son avis sur les choses et les personnes"
+    ],
+    "gl": [
+      "Describir con adxectivos",
+      "Opinar sobre cousas e persoas"
+    ],
+    "hi": [
+      "विशेषणों से वर्णन करना",
+      "चीज़ों और लोगों के बारे में राय देना"
+    ],
+    "it": [
+      "Descrivere usando gli aggettivi",
+      "Esprimere opinioni su cose e persone"
+    ],
+    "ja": [
+      "形容詞を使って描写する",
+      "物や人について意見を述べる"
+    ],
+    "pt": [
+      "Descrever com adjetivos",
+      "Dar opiniões sobre coisas e pessoas"
+    ],
+    "ur": [
+      "صفات کے ذریعے وضاحت کرنا",
+      "چیزوں اور لوگوں کے بارے میں رائے دینا"
+    ],
+    "zh": [
+      "使用形容词进行描述",
+      "表达对事物和人物的看法"
     ]
   },
   "tables": [
@@ -226,7 +324,7 @@
       "rows": [
         [
           "bueno",
-          "Good.",
+          "good",
           "nzuri"
         ],
         [
@@ -237,7 +335,7 @@
         [
           "grande",
           "large",
-          "mkubwa"
+          "kubwa"
         ],
         [
           "pequeño",
@@ -246,13 +344,13 @@
         ],
         [
           "largo / alto",
-          "long / high",
-          "mrefu"
+          "long / tall",
+          "refu / ndefu"
         ],
         [
           "bajo / corto",
           "low / short",
-          "mfupi"
+          "fupi / chini"
         ],
         [
           "nuevo",
@@ -262,27 +360,27 @@
         [
           "viejo / antiguo",
           "old / ancient",
-          "zamani"
+          "ya zamani / ya kale"
         ],
         [
           "joven",
           "young",
-          "kijana"
+          "mchanga"
         ],
         [
           "viejo (persona)",
           "old (person)",
-          "chakavu / iliyotumika"
+          "mzee (mtu)"
         ],
         [
           "hermoso / bonito",
           "beautiful / pretty",
-          "mzuri"
+          "mrembo / nzuri"
         ],
         [
           "feo",
           "ugly",
-          "mbaya / kibaya"
+          "mbaya / isiyopendeza"
         ]
       ],
       "title": "es · en · sw",
@@ -291,7 +389,17 @@
   ],
   "title": {
     "en": "Adjectives",
-    "es": "Los adjetivos"
+    "es": "Los adjetivos",
+    "sw": "Vivumishi",
+    "de": "Adjektive",
+    "fr": "Les adjectifs",
+    "gl": "Os adxectivos",
+    "hi": "विशेषण",
+    "it": "Gli aggettivi",
+    "ja": "形容詞",
+    "pt": "Os adjetivos",
+    "ur": "صفات",
+    "zh": "形容词"
   },
   "unit": 14
 }

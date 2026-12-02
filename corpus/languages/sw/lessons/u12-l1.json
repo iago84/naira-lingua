@@ -16,7 +16,7 @@
   "dialogue": [
     {
       "concept": "c:trabajo-y-profesiones.trabajo-labor",
-      "en": "work /",
+      "en": "work",
       "es": "trabajo / labor",
       "speaker": "A",
       "sw": "kazi"
@@ -26,21 +26,21 @@
       "en": "employment / work",
       "es": "empleo / trabajo",
       "speaker": "B",
-      "sw": "kazi"
+      "sw": "ajira"
     },
     {
       "concept": "c:trabajo-y-profesiones.profesion-oficio",
       "en": "profession / trade",
       "es": "profesión / oficio",
       "speaker": "A",
-      "sw": "utaalamu"
+      "sw": "taaluma / ufundi"
     },
     {
       "concept": "c:trabajo-y-profesiones.negocio-profesion",
-      "en": "business / profession",
+      "en": "business / occupation",
       "es": "negocio / profesión",
       "speaker": "B",
-      "sw": "biashara"
+      "sw": "biashara / shughuli"
     },
     {
       "concept": "c:trabajo-y-profesiones.empresa-compania",
@@ -58,10 +58,10 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.oficina-despacho",
-      "en": "office /",
+      "en": "office / study",
       "es": "oficina / despacho",
       "speaker": "A",
-      "sw": "ofisi"
+      "sw": "chumba cha kazi"
     },
     {
       "concept": "c:trabajo-y-profesiones.dueno-propietario",
@@ -72,28 +72,28 @@
     },
     {
       "concept": "c:trabajo-y-profesiones.jefe-a",
-      "en": "Chief",
+      "en": "boss",
       "es": "jefe/a",
       "speaker": "A",
-      "sw": "mkuu"
+      "sw": "bosi"
     },
     {
       "concept": "c:trabajo-y-profesiones.empleado-a",
       "en": "employee",
       "es": "empleado/a",
       "speaker": "B",
-      "sw": "mfanyakazi / mwajiriwa"
+      "sw": "mfanyakazi"
     },
     {
       "concept": "c:trabajo-y-profesiones.colega",
-      "en": "- I'm sorry, buddy.",
+      "en": "colleague",
       "es": "colega",
       "speaker": "A",
-      "sw": "mfanyakazi mwenzake"
+      "sw": "mwenzako kazini"
     },
     {
       "concept": "c:trabajo-y-profesiones.equipo",
-      "en": "equipment",
+      "en": "team",
       "es": "equipo",
       "speaker": "B",
       "sw": "timu"
@@ -106,43 +106,43 @@
           "answer": "kazi",
           "concept": "c:trabajo-y-profesiones.trabajo-labor",
           "options": [
-            "timu",
-            "ofisi",
             "kazi",
-            "mkuu"
+            "biashara / shughuli",
+            "chumba cha kazi",
+            "mfanyakazi"
           ],
           "prompt": "trabajo / labor"
         },
         {
-          "answer": "kazi",
+          "answer": "ajira",
           "concept": "c:trabajo-y-profesiones.empleo-trabajo",
           "options": [
-            "kazi",
-            "mfanyakazi mwenzake",
+            "ajira",
+            "kampuni",
             "mmiliki",
-            "ofisi"
+            "mwenzako kazini"
           ],
           "prompt": "empleo / trabajo"
         },
         {
-          "answer": "utaalamu",
+          "answer": "taaluma / ufundi",
           "concept": "c:trabajo-y-profesiones.profesion-oficio",
           "options": [
-            "utaalamu",
-            "kazi",
-            "mmiliki",
+            "taaluma / ufundi",
+            "ofisi",
+            "bosi",
             "timu"
           ],
           "prompt": "profesión / oficio"
         },
         {
-          "answer": "biashara",
+          "answer": "biashara / shughuli",
           "concept": "c:trabajo-y-profesiones.negocio-profesion",
           "options": [
-            "kazi",
-            "mfanyakazi / mwajiriwa",
-            "mfanyakazi mwenzake",
-            "biashara"
+            "biashara / shughuli",
+            "chumba cha kazi",
+            "mfanyakazi",
+            "kazi"
           ],
           "prompt": "negocio / profesión"
         },
@@ -151,9 +151,9 @@
           "concept": "c:trabajo-y-profesiones.empresa-compania",
           "options": [
             "kampuni",
-            "utaalamu",
-            "mfanyakazi / mwajiriwa",
-            "kazi"
+            "mmiliki",
+            "mwenzako kazini",
+            "ajira"
           ],
           "prompt": "empresa / compañía"
         },
@@ -161,21 +161,21 @@
           "answer": "ofisi",
           "concept": "c:trabajo-y-profesiones.oficina",
           "options": [
-            "mmiliki",
             "ofisi",
-            "mkuu",
-            "mfanyakazi / mwajiriwa"
+            "bosi",
+            "timu",
+            "taaluma / ufundi"
           ],
           "prompt": "oficina"
         },
         {
-          "answer": "ofisi",
+          "answer": "chumba cha kazi",
           "concept": "c:trabajo-y-profesiones.oficina-despacho",
           "options": [
-            "ofisi",
-            "mkuu",
-            "timu",
-            "kazi"
+            "chumba cha kazi",
+            "mfanyakazi",
+            "kazi",
+            "biashara / shughuli"
           ],
           "prompt": "oficina / despacho"
         },
@@ -183,29 +183,87 @@
           "answer": "mmiliki",
           "concept": "c:trabajo-y-profesiones.dueno-propietario",
           "options": [
-            "timu",
-            "mfanyakazi / mwajiriwa",
             "mmiliki",
-            "mkuu"
+            "mwenzako kazini",
+            "ajira",
+            "kampuni"
           ],
           "prompt": "dueño / propietario"
+        },
+        {
+          "answer": "bosi",
+          "concept": "c:trabajo-y-profesiones.jefe-a",
+          "options": [
+            "bosi",
+            "timu",
+            "taaluma / ufundi",
+            "ofisi"
+          ],
+          "prompt": "jefe/a"
+        },
+        {
+          "answer": "mfanyakazi",
+          "concept": "c:trabajo-y-profesiones.empleado-a",
+          "options": [
+            "mfanyakazi",
+            "kazi",
+            "biashara / shughuli",
+            "chumba cha kazi"
+          ],
+          "prompt": "empleado/a"
+        },
+        {
+          "answer": "mwenzako kazini",
+          "concept": "c:trabajo-y-profesiones.colega",
+          "options": [
+            "mwenzako kazini",
+            "ajira",
+            "kampuni",
+            "mmiliki"
+          ],
+          "prompt": "colega"
+        },
+        {
+          "answer": "timu",
+          "concept": "c:trabajo-y-profesiones.equipo",
+          "options": [
+            "timu",
+            "taaluma / ufundi",
+            "ofisi",
+            "bosi"
+          ],
+          "prompt": "equipo"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "sw": "Chagua neno sahihi"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Professions and words from the world of work.",
-    "es": "Profesiones y palabras del mundo laboral."
+    "es": "Profesiones y palabras del mundo laboral.",
+    "sw": "Taaluma na msamiati muhimu wa ulimwengu wa kazi.",
+    "de": "Berufe und wichtige Wörter aus der Arbeitswelt.",
+    "fr": "Les professions et le vocabulaire du monde professionnel.",
+    "gl": "Profesións e palabras do mundo laboral.",
+    "hi": "पेशों और कामकाज की दुनिया से जुड़े शब्द।",
+    "it": "Professioni e parole del mondo del lavoro.",
+    "ja": "職業や仕事の世界で使われる基本的な語彙を学びます。",
+    "pt": "Profissões e palavras do mundo profissional.",
+    "ur": "پیشوں اور کام کی دنیا سے متعلق بنیادی الفاظ۔",
+    "zh": "学习职业和工作领域中的常用词汇。"
   },
   "generator": "build_lessons",
   "id": "sw-u12-l1",
   "lang": "sw",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Name professions",
@@ -214,6 +272,46 @@
     "es": [
       "Nombrar profesiones",
       "Hablar del trabajo"
+    ],
+    "sw": [
+      "Kutaja taaluma",
+      "Kuzungumza kuhusu kazi"
+    ],
+    "de": [
+      "Berufe benennen",
+      "Über die Arbeit sprechen"
+    ],
+    "fr": [
+      "Nommer des professions",
+      "Parler du travail"
+    ],
+    "gl": [
+      "Nomear profesións",
+      "Falar do traballo"
+    ],
+    "hi": [
+      "पेशों के नाम बताना",
+      "काम के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare le professioni",
+      "Parlare del lavoro"
+    ],
+    "ja": [
+      "職業の名前を言う",
+      "仕事について話す"
+    ],
+    "pt": [
+      "Nomear profissões",
+      "Falar sobre o trabalho"
+    ],
+    "ur": [
+      "پیشوں کے نام بتانا",
+      "کام کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出职业名称",
+      "谈论工作"
     ]
   },
   "tables": [
@@ -226,23 +324,23 @@
       "rows": [
         [
           "trabajo / labor",
-          "work /",
+          "work",
           "kazi"
         ],
         [
           "empleo / trabajo",
           "employment / work",
-          "kazi"
+          "ajira"
         ],
         [
           "profesión / oficio",
           "profession / trade",
-          "utaalamu"
+          "taaluma / ufundi"
         ],
         [
           "negocio / profesión",
-          "business / profession",
-          "biashara"
+          "business / occupation",
+          "biashara / shughuli"
         ],
         [
           "empresa / compañía",
@@ -256,8 +354,8 @@
         ],
         [
           "oficina / despacho",
-          "office /",
-          "ofisi"
+          "office / study",
+          "chumba cha kazi"
         ],
         [
           "dueño / propietario",
@@ -266,22 +364,22 @@
         ],
         [
           "jefe/a",
-          "Chief",
-          "mkuu"
+          "boss",
+          "bosi"
         ],
         [
           "empleado/a",
           "employee",
-          "mfanyakazi / mwajiriwa"
+          "mfanyakazi"
         ],
         [
           "colega",
-          "- I'm sorry, buddy.",
-          "mfanyakazi mwenzake"
+          "colleague",
+          "mwenzako kazini"
         ],
         [
           "equipo",
-          "equipment",
+          "team",
           "timu"
         ]
       ],
@@ -291,7 +389,17 @@
   ],
   "title": {
     "en": "Work and professions",
-    "es": "El trabajo y las profesiones"
+    "es": "El trabajo y las profesiones",
+    "sw": "Kazi na taaluma",
+    "de": "Arbeit und Berufe",
+    "fr": "Le travail et les professions",
+    "gl": "O traballo e as profesións",
+    "hi": "काम और पेशे",
+    "it": "Il lavoro e le professioni",
+    "ja": "仕事と職業",
+    "pt": "O trabalho e as profissões",
+    "ur": "کام اور پیشے",
+    "zh": "工作与职业"
   },
   "unit": 12
 }

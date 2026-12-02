@@ -33,9 +33,9 @@
       "concept": "c:saludos-y-expresiones.buenas-tardes",
       "en": "Good afternoon.",
       "es": "buenas tardes",
-      "hi": "शुभ संध्या",
+      "hi": "शुभ दोपहर",
       "speaker": "A",
-      "translit": "śubh sandhyā"
+      "translit": "śubh dopahar"
     },
     {
       "concept": "c:saludos-y-expresiones.buenas-noches",
@@ -110,16 +110,16 @@
           "answerTranslit": "namaste",
           "concept": "c:saludos-y-expresiones.hola",
           "optionTranslit": {
-            "कृपया": "kripayā",
-            "नमस्ते": "namaste",
             "फिर मिलेंगे": "phir milenge",
-            "शुभ संध्या": "śubh sandhyā"
+            "नमस्ते": "namaste",
+            "कृपया": "kripayā",
+            "शुभ दोपहर": "śubh dopahar"
           },
           "options": [
             "फिर मिलेंगे",
             "नमस्ते",
             "कृपया",
-            "शुभ संध्या"
+            "शुभ दोपहर"
           ],
           "prompt": "hola"
         },
@@ -128,10 +128,10 @@
           "answerTranslit": "śubh prabhāt",
           "concept": "c:saludos-y-expresiones.buenos-dias",
           "optionTranslit": {
-            "कृपया": "kripayā",
+            "हाँ": "hā̃",
             "माफ़ कीजिए": "māf kījie",
             "शुभ प्रभात": "śubh prabhāt",
-            "हाँ": "hā̃"
+            "कृपया": "kripayā"
           },
           "options": [
             "हाँ",
@@ -142,17 +142,17 @@
           "prompt": "buenos días"
         },
         {
-          "answer": "शुभ संध्या",
-          "answerTranslit": "śubh sandhyā",
+          "answer": "शुभ दोपहर",
+          "answerTranslit": "śubh dopahar",
           "concept": "c:saludos-y-expresiones.buenas-tardes",
           "optionTranslit": {
-            "अलविदा": "alvidā",
-            "धन्यवाद": "dhanyavād",
+            "शुभ दोपहर": "śubh dopahar",
             "फिर मिलेंगे": "phir milenge",
-            "शुभ संध्या": "śubh sandhyā"
+            "अलविदा": "alvidā",
+            "धन्यवाद": "dhanyavād"
           },
           "options": [
-            "शुभ संध्या",
+            "शुभ दोपहर",
             "फिर मिलेंगे",
             "अलविदा",
             "धन्यवाद"
@@ -164,10 +164,10 @@
           "answerTranslit": "śubh rātri",
           "concept": "c:saludos-y-expresiones.buenas-noches",
           "optionTranslit": {
-            "अलविदा": "alvidā",
-            "नमस्ते": "namaste",
             "फिर मिलेंगे": "phir milenge",
-            "शुभ रात्रि": "śubh rātri"
+            "नमस्ते": "namaste",
+            "शुभ रात्रि": "śubh rātri",
+            "अलविदा": "alvidā"
           },
           "options": [
             "फिर मिलेंगे",
@@ -183,15 +183,15 @@
           "concept": "c:saludos-y-expresiones.gracias",
           "optionTranslit": {
             "धन्यवाद": "dhanyavād",
-            "नमस्ते": "namaste",
             "फिर मिलेंगे": "phir milenge",
-            "शुभ संध्या": "śubh sandhyā"
+            "नमस्ते": "namaste",
+            "शुभ दोपहर": "śubh dopahar"
           },
           "options": [
             "धन्यवाद",
             "फिर मिलेंगे",
             "नमस्ते",
-            "शुभ संध्या"
+            "शुभ दोपहर"
           ],
           "prompt": "gracias"
         },
@@ -202,8 +202,8 @@
           "optionTranslit": {
             "कृपया": "kripayā",
             "धन्यवाद": "dhanyavād",
-            "नमस्ते": "namaste",
-            "शुभ प्रभात": "śubh prabhāt"
+            "शुभ प्रभात": "śubh prabhāt",
+            "नमस्ते": "namaste"
           },
           "options": [
             "कृपया",
@@ -219,9 +219,9 @@
           "concept": "c:saludos-y-expresiones.perdon-disculpe",
           "optionTranslit": {
             "नमस्ते": "namaste",
-            "नहीं": "nahī̃",
+            "माफ़ कीजिए": "māf kījie",
             "फिर मिलेंगे": "phir milenge",
-            "माफ़ कीजिए": "māf kījie"
+            "नहीं": "nahī̃"
           },
           "options": [
             "नमस्ते",
@@ -237,9 +237,9 @@
           "concept": "c:saludos-y-expresiones.adios",
           "optionTranslit": {
             "अलविदा": "alvidā",
-            "नहीं": "nahī̃",
+            "माफ़ कीजिए": "māf kījie",
             "फिर मिलेंगे": "phir milenge",
-            "माफ़ कीजिए": "māf kījie"
+            "नहीं": "nahī̃"
           },
           "options": [
             "अलविदा",
@@ -248,6 +248,60 @@
             "नहीं"
           ],
           "prompt": "adiós"
+        },
+        {
+          "answer": "फिर मिलेंगे",
+          "concept": "c:saludos-y-expresiones.hasta-luego",
+          "options": [
+            "फिर मिलेंगे",
+            "नमस्ते",
+            "अलविदा",
+            "धन्यवाद"
+          ],
+          "prompt": "hasta luego",
+          "answerTranslit": "phir milenge",
+          "optionTranslit": {
+            "फिर मिलेंगे": "phir milenge",
+            "नमस्ते": "namaste",
+            "अलविदा": "alvidā",
+            "धन्यवाद": "dhanyavād"
+          }
+        },
+        {
+          "answer": "हाँ",
+          "concept": "c:saludos-y-expresiones.si",
+          "options": [
+            "हाँ",
+            "नहीं",
+            "कृपया",
+            "धन्यवाद"
+          ],
+          "prompt": "sí",
+          "answerTranslit": "hā̃",
+          "optionTranslit": {
+            "हाँ": "hā̃",
+            "नहीं": "nahī̃",
+            "कृपया": "kripayā",
+            "धन्यवाद": "dhanyavād"
+          }
+        },
+        {
+          "answer": "नहीं",
+          "concept": "c:saludos-y-expresiones.no",
+          "options": [
+            "नहीं",
+            "हाँ",
+            "कृपया",
+            "माफ़ कीजिए"
+          ],
+          "prompt": "no",
+          "answerTranslit": "nahī̃",
+          "optionTranslit": {
+            "नहीं": "nahī̃",
+            "हाँ": "hā̃",
+            "कृपया": "kripayā",
+            "माफ़ कीजिए": "māf kījie"
+          }
         }
       ],
       "title": {
@@ -258,21 +312,74 @@
     }
   ],
   "explanation": {
-    "en": "Basic courtesy expressions to open and close a conversation.",
-    "es": "Expresiones básicas de cortesía para abrir y cerrar una conversación."
+    "de": "Grundlegende Höflichkeitsformeln, um ein Gespräch zu beginnen und zu beenden.",
+    "en": "Basic courtesy expressions for starting and ending a conversation.",
+    "es": "Expresiones básicas de cortesía para iniciar y terminar una conversación.",
+    "fr": "Expressions de politesse de base pour commencer et terminer une conversation.",
+    "gl": "Expresións básicas de cortesía para iniciar e rematar unha conversa.",
+    "hi": "बातचीत शुरू करने और समाप्त करने के लिए शिष्टाचार के बुनियादी अभिव्यक्तियाँ।",
+    "it": "Espressioni di cortesia di base per iniziare e concludere una conversazione.",
+    "ja": "会話を始めたり終えたりするときに使う基本的な礼儀表現です。",
+    "pt": "Expressões básicas de cortesia para iniciar e terminar uma conversa.",
+    "sw": "Maneno ya msingi ya adabu ya kuanzisha na kumaliza mazungumzo.",
+    "ur": "گفتگو شروع کرنے اور ختم کرنے کے لیے شائستگی کے بنیادی جملے۔",
+    "zh": "用于开始和结束对话的基本礼貌表达。"
   },
   "generator": "build_lessons",
   "id": "hi-u1-l1",
   "lang": "hi",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Begrüßen und sich verabschieden",
+      "Sich bedanken und höflich bitten"
+    ],
     "en": [
       "Greet and say goodbye",
-      "Thank and say please"
+      "Thank people and make polite requests"
     ],
     "es": [
       "Saludar y despedirse",
-      "Dar las gracias y pedir por favor"
+      "Dar las gracias y pedir las cosas por favor"
+    ],
+    "fr": [
+      "Saluer et prendre congé",
+      "Remercier et formuler une demande polie"
+    ],
+    "gl": [
+      "Saudar e despedirse",
+      "Dar as grazas e pedir as cousas por favor"
+    ],
+    "hi": [
+      "अभिवादन करना और विदा लेना",
+      "धन्यवाद देना और कृपया कहकर अनुरोध करना"
+    ],
+    "it": [
+      "Salutare e congedarsi",
+      "Ringraziare e fare richieste con cortesia"
+    ],
+    "ja": [
+      "あいさつをして別れを告げる",
+      "感謝を伝え、丁寧にお願いする"
+    ],
+    "pt": [
+      "Cumprimentar e despedir-se",
+      "Agradecer e fazer pedidos com educação"
+    ],
+    "sw": [
+      "Kusalimia na kuagana",
+      "Kushukuru na kuomba kwa adabu"
+    ],
+    "ur": [
+      "سلام کرنا اور رخصت ہونا",
+      "شکریہ ادا کرنا اور مؤدبانہ درخواست کرنا"
+    ],
+    "zh": [
+      "学会问候和告别",
+      "学会致谢并礼貌地提出请求"
     ]
   },
   "tables": [
@@ -296,7 +403,7 @@
         [
           "buenas tardes",
           "Good afternoon.",
-          "शुभ संध्या"
+          "शुभ दोपहर"
         ],
         [
           "buenas noches",
@@ -344,8 +451,18 @@
     }
   ],
   "title": {
+    "de": "Begrüßungen und Höflichkeit",
     "en": "Greetings and courtesy",
-    "es": "Saludos y cortesía"
+    "es": "Saludos y cortesía",
+    "fr": "Salutations et formules de politesse",
+    "gl": "Saúdos e cortesía",
+    "hi": "अभिवादन और शिष्टाचार",
+    "it": "Saluti e cortesia",
+    "ja": "あいさつと礼儀表現",
+    "pt": "Saudações e cortesia",
+    "sw": "Salamu na adabu",
+    "ur": "سلام اور شائستگی",
+    "zh": "问候与礼貌用语"
   },
   "unit": 1
 }

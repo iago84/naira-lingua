@@ -16,264 +16,350 @@
   "dialogue": [
     {
       "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-      "en": "shopping / going for purchases",
+      "en": "shopping",
       "es": "compras / ir de compras",
       "speaker": "A",
-      "translit": "gòu mǎi /  zhǔn bèi gòu mǎi",
-      "zh": "购买/ 准备购买"
+      "zh": "购物",
+      "translit": "gòuwù"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tienda",
       "en": "shop",
       "es": "tienda",
       "speaker": "B",
-      "translit": "shāng diàn",
-      "zh": "商店"
+      "zh": "商店",
+      "translit": "shāngdiàn"
     },
     {
       "concept": "c:viajes-compras-y-servicios.mercado",
       "en": "market",
       "es": "mercado",
       "speaker": "A",
-      "translit": "shì chǎng",
-      "zh": "市场"
+      "zh": "市场",
+      "translit": "shìchǎng"
     },
     {
       "concept": "c:viajes-compras-y-servicios.supermercado",
       "en": "supermarket",
       "es": "supermercado",
       "speaker": "B",
-      "translit": "chāo shì",
-      "zh": "超市"
+      "zh": "超市",
+      "translit": "chāoshì"
     },
     {
       "concept": "c:viajes-compras-y-servicios.centro-comercial",
       "en": "shopping centre",
       "es": "centro comercial",
       "speaker": "A",
-      "translit": "gòu wù zhōng xīn",
-      "zh": "购物中心"
+      "zh": "购物中心",
+      "translit": "gòuwù zhōngxīn"
     },
     {
       "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-      "en": "seller / tenderer",
+      "en": "seller / shop assistant",
       "es": "vendedor / tendero",
       "speaker": "B",
-      "translit": "mài fāng / tóu biāo rén",
-      "zh": "卖方/投标人"
+      "zh": "卖家 / 店员",
+      "translit": "màijiā / diànyuán"
     },
     {
       "concept": "c:viajes-compras-y-servicios.cliente-comprador",
       "en": "customer / buyer",
       "es": "cliente / comprador",
       "speaker": "A",
-      "translit": "kè hù / mǎi fāng",
-      "zh": "客户/买方"
+      "zh": "顾客 / 买家",
+      "translit": "gùkè / mǎijiā"
     },
     {
       "concept": "c:viajes-compras-y-servicios.precio",
       "en": "price",
       "es": "precio",
       "speaker": "B",
-      "translit": "jià gé",
-      "zh": "价格"
+      "zh": "价格",
+      "translit": "jiàgé"
     },
     {
       "concept": "c:viajes-compras-y-servicios.dinero",
       "en": "money",
       "es": "dinero",
       "speaker": "A",
-      "translit": "qián",
-      "zh": "钱"
+      "zh": "钱",
+      "translit": "qián"
     },
     {
       "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
       "en": "Indian rupee (INR)",
       "es": "rupia india (INR)",
       "speaker": "B",
-      "translit": "yìn dù lú bǐ ( INR)",
-      "zh": "印度卢比( INR)"
+      "zh": "印度卢比 (INR)",
+      "translit": "yìndù lúbǐ"
     },
     {
       "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-      "en": "cash / money in the form of",
+      "en": "cash",
       "es": "efectivo / dinero en efectivo",
       "speaker": "A",
-      "translit": "xiàn jīn / yǐ xià liè xíng shì zhī fù de kuǎn xiàng :",
-      "zh": "现金/以下列形式支付的款项:"
+      "zh": "现金",
+      "translit": "xiànjīn"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tarjeta",
       "en": "card",
       "es": "tarjeta",
       "speaker": "B",
-      "translit": "zhǐ pái",
-      "zh": "纸牌"
+      "zh": "卡片",
+      "translit": "kǎpiàn"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "购买/ 准备购买",
-          "answerTranslit": "gòu mǎi /  zhǔn bèi gòu mǎi",
+          "answer": "购物",
           "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-          "optionTranslit": {
-            "客户/买方": "kè hù / mǎi fāng",
-            "购买/ 准备购买": "gòu mǎi /  zhǔn bèi gòu mǎi",
-            "购物中心": "gòu wù zhōng xīn",
-            "超市": "chāo shì"
-          },
           "options": [
+            "购物",
             "超市",
-            "客户/买方",
-            "购买/ 准备购买",
-            "购物中心"
+            "顾客 / 买家",
+            "印度卢比 (INR)"
           ],
-          "prompt": "compras / ir de compras"
+          "prompt": "compras / ir de compras",
+          "answerTranslit": "gòuwù",
+          "optionTranslit": {
+            "购物": "gòuwù",
+            "超市": "chāoshì",
+            "顾客 / 买家": "gùkè / mǎijiā",
+            "印度卢比 (INR)": "yìndù lúbǐ"
+          }
         },
         {
           "answer": "商店",
-          "answerTranslit": "shāng diàn",
           "concept": "c:viajes-compras-y-servicios.tienda",
-          "optionTranslit": {
-            "卖方/投标人": "mài fāng / tóu biāo rén",
-            "商店": "shāng diàn",
-            "现金/以下列形式支付的款项:": "xiàn jīn / yǐ xià liè xíng shì zhī fù de kuǎn xiàng :",
-            "纸牌": "zhǐ pái"
-          },
           "options": [
-            "卖方/投标人",
             "商店",
-            "纸牌",
-            "现金/以下列形式支付的款项:"
+            "购物中心",
+            "价格",
+            "现金"
           ],
-          "prompt": "tienda"
+          "prompt": "tienda",
+          "answerTranslit": "shāngdiàn",
+          "optionTranslit": {
+            "商店": "shāngdiàn",
+            "购物中心": "gòuwù zhōngxīn",
+            "价格": "jiàgé",
+            "现金": "xiànjīn"
+          }
         },
         {
           "answer": "市场",
-          "answerTranslit": "shì chǎng",
           "concept": "c:viajes-compras-y-servicios.mercado",
-          "optionTranslit": {
-            "印度卢比( INR)": "yìn dù lú bǐ ( INR)",
-            "商店": "shāng diàn",
-            "市场": "shì chǎng",
-            "纸牌": "zhǐ pái"
-          },
           "options": [
-            "印度卢比( INR)",
-            "商店",
             "市场",
-            "纸牌"
+            "卖家 / 店员",
+            "钱",
+            "卡片"
           ],
-          "prompt": "mercado"
+          "prompt": "mercado",
+          "answerTranslit": "shìchǎng",
+          "optionTranslit": {
+            "市场": "shìchǎng",
+            "卖家 / 店员": "màijiā / diànyuán",
+            "钱": "qián",
+            "卡片": "kǎpiàn"
+          }
         },
         {
           "answer": "超市",
-          "answerTranslit": "chāo shì",
           "concept": "c:viajes-compras-y-servicios.supermercado",
-          "optionTranslit": {
-            "价格": "jià gé",
-            "印度卢比( INR)": "yìn dù lú bǐ ( INR)",
-            "商店": "shāng diàn",
-            "超市": "chāo shì"
-          },
           "options": [
-            "印度卢比( INR)",
-            "价格",
-            "商店",
-            "超市"
+            "超市",
+            "顾客 / 买家",
+            "印度卢比 (INR)",
+            "购物"
           ],
-          "prompt": "supermercado"
+          "prompt": "supermercado",
+          "answerTranslit": "chāoshì",
+          "optionTranslit": {
+            "超市": "chāoshì",
+            "顾客 / 买家": "gùkè / mǎijiā",
+            "印度卢比 (INR)": "yìndù lúbǐ",
+            "购物": "gòuwù"
+          }
         },
         {
           "answer": "购物中心",
-          "answerTranslit": "gòu wù zhōng xīn",
           "concept": "c:viajes-compras-y-servicios.centro-comercial",
-          "optionTranslit": {
-            "卖方/投标人": "mài fāng / tóu biāo rén",
-            "市场": "shì chǎng",
-            "购物中心": "gòu wù zhōng xīn",
-            "超市": "chāo shì"
-          },
           "options": [
-            "超市",
-            "卖方/投标人",
             "购物中心",
+            "价格",
+            "现金",
+            "商店"
+          ],
+          "prompt": "centro comercial",
+          "answerTranslit": "gòuwù zhōngxīn",
+          "optionTranslit": {
+            "购物中心": "gòuwù zhōngxīn",
+            "价格": "jiàgé",
+            "现金": "xiànjīn",
+            "商店": "shāngdiàn"
+          }
+        },
+        {
+          "answer": "卖家 / 店员",
+          "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
+          "options": [
+            "卖家 / 店员",
+            "钱",
+            "卡片",
             "市场"
           ],
-          "prompt": "centro comercial"
+          "prompt": "vendedor / tendero",
+          "answerTranslit": "màijiā / diànyuán",
+          "optionTranslit": {
+            "卖家 / 店员": "màijiā / diànyuán",
+            "钱": "qián",
+            "卡片": "kǎpiàn",
+            "市场": "shìchǎng"
+          }
         },
         {
-          "answer": "卖方/投标人",
-          "answerTranslit": "mài fāng / tóu biāo rén",
-          "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-          "optionTranslit": {
-            "卖方/投标人": "mài fāng / tóu biāo rén",
-            "印度卢比( INR)": "yìn dù lú bǐ ( INR)",
-            "购买/ 准备购买": "gòu mǎi /  zhǔn bèi gòu mǎi",
-            "超市": "chāo shì"
-          },
+          "answer": "顾客 / 买家",
+          "concept": "c:viajes-compras-y-servicios.cliente-comprador",
           "options": [
-            "购买/ 准备购买",
-            "印度卢比( INR)",
-            "卖方/投标人",
+            "顾客 / 买家",
+            "印度卢比 (INR)",
+            "购物",
             "超市"
           ],
-          "prompt": "vendedor / tendero"
-        },
-        {
-          "answer": "客户/买方",
-          "answerTranslit": "kè hù / mǎi fāng",
-          "concept": "c:viajes-compras-y-servicios.cliente-comprador",
+          "prompt": "cliente / comprador",
+          "answerTranslit": "gùkè / mǎijiā",
           "optionTranslit": {
-            "价格": "jià gé",
-            "客户/买方": "kè hù / mǎi fāng",
-            "现金/以下列形式支付的款项:": "xiàn jīn / yǐ xià liè xíng shì zhī fù de kuǎn xiàng :",
-            "购买/ 准备购买": "gòu mǎi /  zhǔn bèi gòu mǎi"
-          },
-          "options": [
-            "购买/ 准备购买",
-            "价格",
-            "现金/以下列形式支付的款项:",
-            "客户/买方"
-          ],
-          "prompt": "cliente / comprador"
+            "顾客 / 买家": "gùkè / mǎijiā",
+            "印度卢比 (INR)": "yìndù lúbǐ",
+            "购物": "gòuwù",
+            "超市": "chāoshì"
+          }
         },
         {
           "answer": "价格",
-          "answerTranslit": "jià gé",
           "concept": "c:viajes-compras-y-servicios.precio",
+          "options": [
+            "价格",
+            "现金",
+            "商店",
+            "购物中心"
+          ],
+          "prompt": "precio",
+          "answerTranslit": "jiàgé",
           "optionTranslit": {
-            "价格": "jià gé",
-            "现金/以下列形式支付的款项:": "xiàn jīn / yǐ xià liè xíng shì zhī fù de kuǎn xiàng :",
-            "购买/ 准备购买": "gòu mǎi /  zhǔn bèi gòu mǎi",
-            "钱": "qián"
-          },
+            "价格": "jiàgé",
+            "现金": "xiànjīn",
+            "商店": "shāngdiàn",
+            "购物中心": "gòuwù zhōngxīn"
+          }
+        },
+        {
+          "answer": "钱",
+          "concept": "c:viajes-compras-y-servicios.dinero",
           "options": [
             "钱",
-            "现金/以下列形式支付的款项:",
-            "购买/ 准备购买",
+            "卡片",
+            "市场",
+            "卖家 / 店员"
+          ],
+          "prompt": "dinero",
+          "answerTranslit": "qián",
+          "optionTranslit": {
+            "钱": "qián",
+            "卡片": "kǎpiàn",
+            "市场": "shìchǎng",
+            "卖家 / 店员": "màijiā / diànyuán"
+          }
+        },
+        {
+          "answer": "印度卢比 (INR)",
+          "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+          "options": [
+            "印度卢比 (INR)",
+            "购物",
+            "超市",
+            "顾客 / 买家"
+          ],
+          "prompt": "rupia india (INR)",
+          "answerTranslit": "yìndù lúbǐ",
+          "optionTranslit": {
+            "印度卢比 (INR)": "yìndù lúbǐ",
+            "购物": "gòuwù",
+            "超市": "chāoshì",
+            "顾客 / 买家": "gùkè / mǎijiā"
+          }
+        },
+        {
+          "answer": "现金",
+          "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+          "options": [
+            "现金",
+            "商店",
+            "购物中心",
             "价格"
           ],
-          "prompt": "precio"
+          "prompt": "efectivo / dinero en efectivo",
+          "answerTranslit": "xiànjīn",
+          "optionTranslit": {
+            "现金": "xiànjīn",
+            "商店": "shāngdiàn",
+            "购物中心": "gòuwù zhōngxīn",
+            "价格": "jiàgé"
+          }
+        },
+        {
+          "answer": "卡片",
+          "concept": "c:viajes-compras-y-servicios.tarjeta",
+          "options": [
+            "卡片",
+            "市场",
+            "卖家 / 店员",
+            "钱"
+          ],
+          "prompt": "tarjeta",
+          "answerTranslit": "kǎpiàn",
+          "optionTranslit": {
+            "卡片": "kǎpiàn",
+            "市场": "shìchǎng",
+            "卖家 / 店员": "màijiā / diànyuán",
+            "钱": "qián"
+          }
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "zh": "选择正确的词语"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Words to shop, pay and use services during a trip.",
-    "es": "Palabras para comprar, pagar y usar servicios durante un viaje."
+    "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
+    "zh": "学习旅行期间购物、付款和使用服务时常用的词语。",
+    "de": "Wörter zum Einkaufen, Bezahlen und zur Nutzung von Dienstleistungen auf Reisen.",
+    "fr": "Des mots pour acheter, payer et utiliser des services pendant un voyage.",
+    "gl": "Vocabulario para mercar, pagar e utilizar servizos durante unha viaxe.",
+    "hi": "यात्रा के दौरान खरीदने, भुगतान करने और सेवाओं का उपयोग करने के शब्द।",
+    "it": "Parole utili per fare acquisti, pagare e usare servizi durante un viaggio.",
+    "ja": "旅行中に買い物をし、支払いをし、サービスを利用するための語彙を学びます。",
+    "pt": "Palavras para comprar, pagar e utilizar serviços durante uma viagem.",
+    "sw": "Maneno ya kununua, kulipa na kutumia huduma wakati wa safari.",
+    "ur": "سفر کے دوران خریدنے، ادائیگی کرنے اور خدمات استعمال کرنے کے الفاظ۔"
   },
   "generator": "build_lessons",
   "id": "zh-u15-l1",
   "lang": "zh",
   "lesson": 1,
+  "level": "A2",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Handle shopping and services",
@@ -282,6 +368,46 @@
     "es": [
       "Resolver compras y servicios",
       "Preguntar precios y horarios"
+    ],
+    "zh": [
+      "处理购物和服务需求",
+      "询问价格和营业时间"
+    ],
+    "de": [
+      "Einkäufe und Dienstleistungen erledigen",
+      "Nach Preisen und Öffnungszeiten fragen"
+    ],
+    "fr": [
+      "Effectuer des achats et utiliser des services",
+      "Demander les prix et les horaires d'ouverture"
+    ],
+    "gl": [
+      "Xestionar compras e servizos",
+      "Preguntar polos prezos e os horarios de apertura"
+    ],
+    "hi": [
+      "खरीदारी और सेवाओं से जुड़े काम करना",
+      "कीमत और खुलने के समय पूछना"
+    ],
+    "it": [
+      "Gestire acquisti e servizi",
+      "Chiedere prezzi e orari di apertura"
+    ],
+    "ja": [
+      "買い物やサービスを利用する",
+      "価格や営業時間を尋ねる"
+    ],
+    "pt": [
+      "Resolver compras e utilizar serviços",
+      "Perguntar preços e horários de funcionamento"
+    ],
+    "sw": [
+      "Kushughulikia ununuzi na huduma",
+      "Kuuliza bei na saa za kazi"
+    ],
+    "ur": [
+      "خریداری اور خدمات سے متعلق کام کرنا",
+      "قیمت اور اوقاتِ کار پوچھنا"
     ]
   },
   "tables": [
@@ -294,8 +420,8 @@
       "rows": [
         [
           "compras / ir de compras",
-          "shopping / going for purchases",
-          "购买/ 准备购买"
+          "shopping",
+          "购物"
         ],
         [
           "tienda",
@@ -319,13 +445,13 @@
         ],
         [
           "vendedor / tendero",
-          "seller / tenderer",
-          "卖方/投标人"
+          "seller / shop assistant",
+          "卖家 / 店员"
         ],
         [
           "cliente / comprador",
           "customer / buyer",
-          "客户/买方"
+          "顾客 / 买家"
         ],
         [
           "precio",
@@ -340,17 +466,17 @@
         [
           "rupia india (INR)",
           "Indian rupee (INR)",
-          "印度卢比( INR)"
+          "印度卢比 (INR)"
         ],
         [
           "efectivo / dinero en efectivo",
-          "cash / money in the form of",
-          "现金/以下列形式支付的款项:"
+          "cash",
+          "现金"
         ],
         [
           "tarjeta",
           "card",
-          "纸牌"
+          "卡片"
         ]
       ],
       "title": "es · en · zh",
@@ -359,7 +485,17 @@
   ],
   "title": {
     "en": "Travel, shopping and services",
-    "es": "Viajes, compras y servicios"
+    "es": "Viajes, compras y servicios",
+    "zh": "旅行、购物与服务",
+    "de": "Reisen, Einkaufen und Dienstleistungen",
+    "fr": "Voyages, achats et services",
+    "gl": "Viaxes, compras e servizos",
+    "hi": "यात्रा, खरीदारी और सेवाएँ",
+    "it": "Viaggi, acquisti e servizi",
+    "ja": "旅行、買い物、サービス",
+    "pt": "Viagens, compras e serviços",
+    "sw": "Safari, ununuzi na huduma",
+    "ur": "سفر، خریداری اور خدمات"
   },
   "unit": 15
 }

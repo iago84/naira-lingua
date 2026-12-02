@@ -115,148 +115,220 @@
     {
       "items": [
         {
-          "answer": "परिवार",
-          "answerTranslit": "parivār",
           "concept": "c:familia-y-personas.familia",
-          "optionTranslit": {
-            "दादा": "dādā",
-            "दादी": "dādī",
-            "परिवार": "parivār",
-            "बच्चा": "baccā"
-          },
+          "prompt": "familia",
+          "answer": "परिवार",
           "options": [
-            "दादा",
-            "बच्चा",
-            "दादी",
-            "परिवार"
+            "परिवार",
+            "माँ",
+            "पिता",
+            "बच्चा"
           ],
-          "prompt": "familia"
+          "answerTranslit": "parivār",
+          "optionTranslit": {
+            "परिवार": "parivār",
+            "माँ": "mā̃",
+            "पिता": "pitā",
+            "बच्चा": "baccā"
+          }
         },
         {
-          "answer": "माँ",
-          "answerTranslit": "mā̃",
           "concept": "c:familia-y-personas.madre",
-          "optionTranslit": {
-            "दादी": "dādī",
-            "परिवार": "parivār",
-            "बेटी": "beṭī",
-            "माँ": "mā̃"
-          },
+          "prompt": "madre",
+          "answer": "माँ",
           "options": [
-            "दादी",
+            "माँ",
+            "पिता",
             "बेटी",
+            "बहन"
+          ],
+          "answerTranslit": "mā̃",
+          "optionTranslit": {
+            "माँ": "mā̃",
+            "पिता": "pitā",
+            "बेटी": "beṭī",
+            "बहन": "bahan"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.padre",
+          "prompt": "padre",
+          "answer": "पिता",
+          "options": [
+            "पिता",
+            "माँ",
+            "भाई",
+            "दादा"
+          ],
+          "answerTranslit": "pitā",
+          "optionTranslit": {
+            "पिता": "pitā",
+            "माँ": "mā̃",
+            "भाई": "bhāī",
+            "दादा": "dādā"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.padres",
+          "prompt": "padres",
+          "answer": "माता-पिता",
+          "options": [
+            "माता-पिता",
             "परिवार",
+            "भाई-बहन",
             "माँ"
           ],
-          "prompt": "madre"
+          "answerTranslit": "mātā-pitā",
+          "optionTranslit": {
+            "माता-पिता": "mātā-pitā",
+            "परिवार": "parivār",
+            "भाई-बहन": "bhāī-bahan",
+            "माँ": "mā̃"
+          }
         },
         {
-          "answer": "पिता",
-          "answerTranslit": "pitā",
-          "concept": "c:familia-y-personas.padre",
+          "concept": "c:familia-y-personas.hijo",
+          "prompt": "hijo",
+          "answer": "बेटा",
+          "options": [
+            "बेटा",
+            "बेटी",
+            "बच्चा",
+            "भाई"
+          ],
+          "answerTranslit": "beṭā",
+          "optionTranslit": {
+            "बेटा": "beṭā",
+            "बेटी": "beṭī",
+            "बच्चा": "baccā",
+            "भाई": "bhāī"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hija",
+          "prompt": "hija",
+          "answer": "बेटी",
+          "options": [
+            "बेटी",
+            "बेटा",
+            "बहन",
+            "बच्चा"
+          ],
+          "answerTranslit": "beṭī",
+          "optionTranslit": {
+            "बेटी": "beṭī",
+            "बेटा": "beṭā",
+            "बहन": "bahan",
+            "बच्चा": "baccā"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.nino-a",
+          "prompt": "niño/a",
+          "answer": "बच्चा",
+          "options": [
+            "बच्चा",
+            "बेटा",
+            "बेटी",
+            "माँ"
+          ],
+          "answerTranslit": "baccā",
+          "optionTranslit": {
+            "बच्चा": "baccā",
+            "बेटा": "beṭā",
+            "बेटी": "beṭī",
+            "माँ": "mā̃"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hermano",
+          "prompt": "hermano",
+          "answer": "भाई",
+          "options": [
+            "भाई",
+            "बहन",
+            "पिता",
+            "भाई-बहन"
+          ],
+          "answerTranslit": "bhāī",
+          "optionTranslit": {
+            "भाई": "bhāī",
+            "बहन": "bahan",
+            "पिता": "pitā",
+            "भाई-बहन": "bhāī-bahan"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hermana",
+          "prompt": "hermana",
+          "answer": "बहन",
+          "options": [
+            "बहन",
+            "भाई",
+            "माँ",
+            "बेटी"
+          ],
+          "answerTranslit": "bahan",
+          "optionTranslit": {
+            "बहन": "bahan",
+            "भाई": "bhāī",
+            "माँ": "mā̃",
+            "बेटी": "beṭī"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.hermanos",
+          "prompt": "hermanos",
+          "answer": "भाई-बहन",
+          "options": [
+            "भाई-बहन",
+            "भाई",
+            "बहन",
+            "माता-पिता"
+          ],
+          "answerTranslit": "bhāī-bahan",
+          "optionTranslit": {
+            "भाई-बहन": "bhāī-bahan",
+            "भाई": "bhāī",
+            "बहन": "bahan",
+            "माता-पिता": "mātā-pitā"
+          }
+        },
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "prompt": "abuelo paterno",
+          "answer": "दादा",
+          "options": [
+            "दादा",
+            "पिता",
+            "दादी",
+            "माँ"
+          ],
+          "answerTranslit": "dādā",
           "optionTranslit": {
             "दादा": "dādā",
             "पिता": "pitā",
-            "बहन": "bahan",
-            "माता-पिता": "mātā-pitā"
-          },
-          "options": [
-            "दादा",
-            "बहन",
-            "पिता",
-            "माता-पिता"
-          ],
-          "prompt": "padre"
-        },
-        {
-          "answer": "माता-पिता",
-          "answerTranslit": "mātā-pitā",
-          "concept": "c:familia-y-personas.padres",
-          "optionTranslit": {
-            "परिवार": "parivār",
-            "बच्चा": "baccā",
-            "बेटा": "beṭā",
-            "माता-पिता": "mātā-pitā"
-          },
-          "options": [
-            "बच्चा",
-            "माता-पिता",
-            "परिवार",
-            "बेटा"
-          ],
-          "prompt": "padres"
-        },
-        {
-          "answer": "बेटा",
-          "answerTranslit": "beṭā",
-          "concept": "c:familia-y-personas.hijo",
-          "optionTranslit": {
-            "बेटा": "beṭā",
-            "बेटी": "beṭī",
-            "भाई-बहन": "bhāī-bahan",
+            "दादी": "dādī",
             "माँ": "mā̃"
-          },
-          "options": [
-            "बेटी",
-            "भाई-बहन",
-            "माँ",
-            "बेटा"
-          ],
-          "prompt": "hijo"
+          }
         },
         {
-          "answer": "बेटी",
-          "answerTranslit": "beṭī",
-          "concept": "c:familia-y-personas.hija",
+          "concept": "c:familia-y-personas.abuela-paterna",
+          "prompt": "abuela paterna",
+          "answer": "दादी",
+          "options": [
+            "दादी",
+            "माँ",
+            "दादा",
+            "बेटी"
+          ],
+          "answerTranslit": "dādī",
           "optionTranslit": {
             "दादी": "dādī",
-            "बेटा": "beṭā",
-            "बेटी": "beṭī",
-            "माता-पिता": "mātā-pitā"
-          },
-          "options": [
-            "बेटी",
-            "माता-पिता",
-            "बेटा",
-            "दादी"
-          ],
-          "prompt": "hija"
-        },
-        {
-          "answer": "बच्चा",
-          "answerTranslit": "baccā",
-          "concept": "c:familia-y-personas.nino-a",
-          "optionTranslit": {
+            "माँ": "mā̃",
             "दादा": "dādā",
-            "बच्चा": "baccā",
-            "बहन": "bahan",
-            "माता-पिता": "mātā-pitā"
-          },
-          "options": [
-            "बच्चा",
-            "बहन",
-            "दादा",
-            "माता-पिता"
-          ],
-          "prompt": "niño/a"
-        },
-        {
-          "answer": "भाई",
-          "answerTranslit": "bhāī",
-          "concept": "c:familia-y-personas.hermano",
-          "optionTranslit": {
-            "बहन": "bahan",
-            "बेटा": "beṭā",
-            "भाई": "bhāī",
-            "माँ": "mā̃"
-          },
-          "options": [
-            "माँ",
-            "भाई",
-            "बेटा",
-            "बहन"
-          ],
-          "prompt": "hermano"
+            "बेटी": "beṭī"
+          }
         }
       ],
       "title": {
@@ -267,14 +339,31 @@
     }
   ],
   "explanation": {
+    "de": "Wörter, um über die Familie und die Menschen im eigenen Umfeld zu sprechen.",
     "en": "Words to refer to family and the people around you.",
-    "es": "Palabras para referirse a la familia y a las personas cercanas."
+    "es": "Palabras para referirse a la familia y a las personas cercanas.",
+    "fr": "Des mots pour parler de la famille et des personnes de son entourage.",
+    "gl": "Palabras para referirse á familia e ás persoas da contorna.",
+    "hi": "परिवार और अपने आसपास के लोगों के लिए इस्तेमाल होने वाले शब्द।",
+    "it": "Parole per riferirsi alla famiglia e alle persone che ci circondano.",
+    "ja": "家族や身近な人々を指すときに使う言葉です。",
+    "pt": "Palavras para se referir à família e às pessoas próximas.",
+    "sw": "Maneno ya kurejelea familia na watu walio karibu nawe.",
+    "ur": "خاندان اور اپنے اردگرد کے لوگوں کے لیے استعمال ہونے والے الفاظ۔",
+    "zh": "用来指称家庭成员和身边人们的词语。"
   },
   "generator": "build_lessons",
   "id": "hi-u4-l1",
   "lang": "hi",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
+    "de": [
+      "Familienmitglieder benennen",
+      "Über Menschen sprechen"
+    ],
     "en": [
       "Name family members",
       "Talk about people"
@@ -282,6 +371,42 @@
     "es": [
       "Nombrar a los miembros de la familia",
       "Hablar de personas"
+    ],
+    "fr": [
+      "Nommer les membres de la famille",
+      "Parler des personnes"
+    ],
+    "gl": [
+      "Nomear os membros da familia",
+      "Falar das persoas"
+    ],
+    "hi": [
+      "परिवार के सदस्यों के नाम बताना",
+      "लोगों के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare i membri della famiglia",
+      "Parlare delle persone"
+    ],
+    "ja": [
+      "家族の人を言う",
+      "人について話す"
+    ],
+    "pt": [
+      "Nomear os membros da família",
+      "Falar sobre pessoas"
+    ],
+    "sw": [
+      "Kutaja wanafamilia",
+      "Kuzungumzia watu"
+    ],
+    "ur": [
+      "خاندان کے افراد کے نام بتانا",
+      "لوگوں کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出家庭成员的称呼",
+      "谈论人物"
     ]
   },
   "tables": [
@@ -314,7 +439,7 @@
         ],
         [
           "hijo",
-          "child",
+          "son",
           "बेटा"
         ],
         [
@@ -339,7 +464,7 @@
         ],
         [
           "hermanos",
-          "brothers",
+          "siblings",
           "भाई-बहन"
         ],
         [
@@ -349,7 +474,7 @@
         ],
         [
           "abuela paterna",
-          "Father's grandmother",
+          "paternal grandmother",
           "दादी"
         ]
       ],
@@ -358,8 +483,18 @@
     }
   ],
   "title": {
+    "de": "Familie und Menschen",
     "en": "Family and people",
-    "es": "La familia y las personas"
+    "es": "La familia y las personas",
+    "fr": "La famille et les personnes",
+    "gl": "A familia e as persoas",
+    "hi": "परिवार और लोग",
+    "it": "La famiglia e le persone",
+    "ja": "家族と人々",
+    "pt": "A família e as pessoas",
+    "sw": "Familia na watu",
+    "ur": "خاندان اور لوگ",
+    "zh": "家庭与人物"
   },
   "unit": 4
 }

@@ -1,25 +1,14 @@
-"""Gate de calidad del contenido: detecta artefactos de traducción automática.
-
-El corpus se completa con traducción por lotes (Argos/LibreTranslate), que a
-veces produce salidas degeneradas: repeticiones («Desculpe-me, desculpe-me»),
-paréntesis huérfanos («(informal)»), frases encadenadas en idiomas CJK
-(«早上好,我刚从你那回来») o términos sin traducir. Este módulo las detecta y
-emite un recuento por idioma para priorizar el curado humano.
-
-Por defecto sólo **informa** (no bloquea el build); con ``--strict`` falla si
-hay cualquier aviso, para usarlo como puerta estricta cuando el corpus esté
-limpio.
-"""
+"""Gate diagnóstico de calidad léxica; informa sin reescribir el corpus."""
 from __future__ import annotations
-import re, sys
+
+import re
+import sys
 from collections import Counter
 from pathlib import Path
+
 from . import common
 
 CJK_LANGS = ("zh", "ja")
-# Lenguas donde una forma idéntica al español es plausible (cognados, préstamos:
-# «verde»→gl/pt, «rosa»→it, «beige»→fr/de): ahí la coincidencia NO es señal fiable
-# de «sin traducir». La señal real está en las lenguas léxicamente distantes (sw).
 COGNATE_OK = {"es", "en", "gl", "pt", "it", "fr", "ca", "de"}
 SPLIT = re.compile(r"[,;/|，、;；]+")
 PAREN_ONLY = re.compile(r"^[(\[].*[)\]]\.?$")
@@ -31,25 +20,29 @@ def _norm(text) -> str:
 
 
 def _segments(term: str) -> list[str]:
-    return [p for p in (_norm(p) for p in SPLIT.split(term)) if p]
+    return [part for part in (_norm(part) for part in SPLIT.split(term)) if part]
 
 
-def issues(term_row: dict, gloss_es: str | None = None, lang: str | None = None) -> list[str]:
-    """Avisos de calidad para un término (puede devolver varios o ninguno)."""
-    term = str(term_row.get("term") or "")
+def issues(term_row: dict, gloss_es: str | None = None,
+           lang: str | None = None) -> list[str]:
+    """Return deterministic diagnostics for one term without modifying it."""
+    term = term_row.get("term")
     lang = lang or term_row.get("lang")
+    if not isinstance(term, str) or not term.strip():
+        return ["vacío"]
+
     text = term.strip()
     out: list[str] = []
-    if not text:
-        return ["vacío"]
+    if not any(char.isalnum() for char in text):
+        out.append("placeholder")
     if PAREN_ONLY.match(text):
         out.append("solo-paréntesis")
-    # Si la glosa ya empaqueta sinónimos («morado / violeta»), que el destino los
-    # colapse en una sola palabra es lo esperable, no un artefacto.
+
     if "/" not in str(gloss_es or ""):
         segments = _segments(text)
         if len(segments) >= 2 and len(set(segments)) < len(segments):
             out.append("repetición")
+
     if "\n" in term:
         out.append("salto-de-línea")
     if lang in CJK_LANGS and re.search(r"[,，、;；]", text):
@@ -63,39 +56,44 @@ def issues(term_row: dict, gloss_es: str | None = None, lang: str | None = None)
 
 
 def analyze(corpus_dir, show=0) -> dict:
-    """Recorre el corpus y devuelve ``{lang: Counter(avisos)}`` (+ muestras)."""
+    """Return diagnostic counts by language and optional examples."""
     corpus = Path(corpus_dir)
-    concepts = {c["id"]: c for c in common.read_jsonl(corpus / "concepts.jsonl")}
-    langs_dir = corpus / "languages"
+    concepts = {
+        concept["id"]: concept
+        for concept in common.read_jsonl(corpus / "concepts.jsonl")
+    }
+    languages_dir = corpus / "languages"
     by_lang: dict[str, Counter] = {}
     samples: dict[str, list] = {}
-    for lang_dir in sorted(p for p in langs_dir.iterdir() if p.is_dir()):
-        lg = lang_dir.name
+    for language_dir in sorted(path for path in languages_dir.iterdir() if path.is_dir()):
+        lang = language_dir.name
         counts: Counter = Counter()
         picked: list = []
-        for row in common.read_jsonl(lang_dir / "terms.jsonl"):
-            found = issues(row, concepts.get(row.get("concept"), {}).get("gloss_es"), lg)
+        for row in common.read_jsonl(language_dir / "terms.jsonl"):
+            found = issues(
+                row, concepts.get(row.get("concept"), {}).get("gloss_es"), lang
+            )
             if found:
                 counts.update(found)
                 if len(picked) < show:
                     picked.append((row.get("concept"), row.get("term"), found))
-        by_lang[lg] = counts
-        samples[lg] = picked
+        by_lang[lang] = counts
+        samples[lang] = picked
     return {"by_lang": by_lang, "samples": samples}
 
 
 def run(corpus_dir, show=0, fail_on=None) -> int:
     report = analyze(corpus_dir, show=show)
     by_lang = report["by_lang"]
-    total = sum(sum(c.values()) for c in by_lang.values())
-    print(f"calidad: {total} avisos en {sum(1 for c in by_lang.values() if c)} idiomas")
-    for lg in sorted(by_lang):
-        counts = by_lang[lg]
+    total = sum(sum(counts.values()) for counts in by_lang.values())
+    print(f"calidad: {total} avisos en {sum(1 for counts in by_lang.values() if counts)} idiomas")
+    for lang in sorted(by_lang):
+        counts = by_lang[lang]
         if counts:
-            print(f"  {lg}: {sum(counts.values())} {dict(counts)}")
-    for lg in sorted(report["samples"]):
-        for concept, term, found in report["samples"][lg]:
-            print(f"    [{lg}] {concept} = {term!r} -> {found}")
+            print(f"  {lang}: {sum(counts.values())} {dict(counts)}")
+    for lang in sorted(report["samples"]):
+        for concept, term, found in report["samples"][lang]:
+            print(f"    [{lang}] {concept} = {term!r} -> {found}")
     if fail_on is not None and total > fail_on:
         return 1
     return 0
@@ -103,6 +101,7 @@ def run(corpus_dir, show=0, fail_on=None) -> int:
 
 def main(argv=None) -> int:
     import argparse
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("corpus", nargs="?", default="corpus")
     parser.add_argument("--show", type=int, default=0,

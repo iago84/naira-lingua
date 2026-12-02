@@ -53,21 +53,23 @@ def test_build_lesson_prefers_verified_term():
     assert lesson["dialogue"][0]["fr"] == "bonjour"
 
 
-def test_scaffolding_is_translated_to_lesson_language():
-    terms = {"es": [_term("c:g.hola", "es", "hola")],
-             "ja": [_term("c:g.hola", "ja", "こんにちは")]}
-    seen = {}
+def test_scaffolding_remains_static_without_external_translation():
+    terms = {
+        "es": [_term("c:g.hola", "es", "hola")],
+        "ja": [_term("c:g.hola", "ja", "こんにちは")],
+    }
+    lesson = build_lessons.build_lesson(CONCEPTS, terms, "ja", THEME)
+    assert lesson["title"] == {"es": "Saludos", "en": "Greetings"}
+    assert "ja" not in lesson["title"]
+    assert validate_lessons.validate_lesson(lesson) == []
 
-    def translate(texts):
-        seen["texts"] = list(texts)
-        return ["タイトル", "あいさつする", "きほん"]
 
-    lesson = build_lessons.build_lesson(CONCEPTS, terms, "ja", THEME,
-                                        translate=translate)
-    assert seen["texts"] == ["Saludos", "Saludar", "Básico"]
-    assert lesson["title"]["ja"] == "タイトル"
-    assert lesson["objectives"]["ja"] == ["あいさつする"]
-    assert lesson["explanation"]["ja"] == "きほん"
+def test_builder_has_no_external_translation_engine():
+    import inspect
+    source = inspect.getsource(build_lessons)
+    assert "ArgoTranslator" not in source
+    assert "--engine" not in source
+    assert "translate_for" not in source
 
 
 def test_themes_have_distinct_ids_and_scaffolding():
@@ -75,3 +77,43 @@ def test_themes_have_distinct_ids_and_scaffolding():
     assert len(ids) == len(set(ids))
     for t in build_lessons.THEMES:
         assert t["title"]["es"] and t["explanation"]["es"]
+
+
+def _prepare_builder_repo(tmp_path):
+    import json
+    lang_dir = tmp_path / "corpus" / "languages" / "fr"
+    (lang_dir / "lessons").mkdir(parents=True)
+    (lang_dir / "terms.jsonl").write_text(
+        "\n".join(json.dumps(row, ensure_ascii=False) for row in [
+            _term("c:g.hola", "fr", "bonjour"),
+            _term("c:g.adios", "fr", "au revoir"),
+        ]) + "\n", encoding="utf-8"
+    )
+    (tmp_path / "corpus" / "concepts.jsonl").write_text(
+        "\n".join(json.dumps(row, ensure_ascii=False) for row in CONCEPTS) + "\n",
+        encoding="utf-8"
+    )
+    return lang_dir
+
+
+def test_run_preserves_existing_lesson_files_by_default(tmp_path):
+    import json
+    lang_dir = _prepare_builder_repo(tmp_path)
+    existing = {"id": "fr-u1-l1", "lang": "fr", "custom_exercises": ["preserve-me"]}
+    target = lang_dir / "lessons" / "u1-l1.json"
+    target.write_text(json.dumps(existing), encoding="utf-8")
+
+    build_lessons.run(tmp_path, langs=["fr"], themes=[THEME])
+    assert json.loads(target.read_text(encoding="utf-8")) == existing
+
+
+def test_run_can_overwrite_only_when_explicitly_requested(tmp_path):
+    import json
+    lang_dir = _prepare_builder_repo(tmp_path)
+    target = lang_dir / "lessons" / "u1-l1.json"
+    target.write_text(json.dumps({"id": "old"}), encoding="utf-8")
+
+    build_lessons.run(tmp_path, langs=["fr"], themes=[THEME], overwrite=True)
+    generated = json.loads(target.read_text(encoding="utf-8"))
+    assert generated["id"] == "fr-u1-l1"
+    assert generated["generator"] == "build_lessons"

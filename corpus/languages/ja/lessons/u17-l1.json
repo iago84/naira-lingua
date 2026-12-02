@@ -18,49 +18,49 @@
       "concept": "c:educacion-y-aprendizaje.educacion",
       "en": "education",
       "es": "educación",
-      "ja": "教育・研修",
+      "ja": "教育",
       "speaker": "A",
-      "translit": "kyouiku ・ kenshuu"
+      "translit": "kyōiku"
     },
     {
       "concept": "c:educacion-y-aprendizaje.escuela",
       "en": "school",
       "es": "escuela",
-      "ja": "スクール",
+      "ja": "学校",
       "speaker": "B",
-      "translit": "sukuuru"
+      "translit": "gakkō"
     },
     {
       "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
       "en": "class / classroom",
-      "es": "clase / aula / grado",
-      "ja": "教室・授業",
+      "es": "clase / aula",
+      "ja": "クラス / 教室",
       "speaker": "A",
-      "translit": "kyoushitsu ・ jugyou"
+      "translit": "kurasu / kyōshitsu"
     },
     {
       "concept": "c:educacion-y-aprendizaje.leccion",
       "en": "lesson",
       "es": "lección",
-      "ja": "レッスン",
+      "ja": "授業",
       "speaker": "B",
-      "translit": "ressun"
+      "translit": "jugyō"
     },
     {
       "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
       "en": "curriculum / course",
       "es": "plan de estudios / curso",
-      "ja": "カリキュラム・コース",
+      "ja": "カリキュラム / コース",
       "speaker": "A",
-      "translit": "karikyuramu・koosu"
+      "translit": "karikyuramu / kōsu"
     },
     {
       "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
       "en": "subject / topic",
-      "es": "materia / tema / asunto",
-      "ja": "トピック/テーマ",
+      "es": "asignatura / tema",
+      "ja": "科目 / テーマ",
       "speaker": "B",
-      "translit": "topikku / teema"
+      "translit": "kamoku / tēma"
     },
     {
       "concept": "c:educacion-y-aprendizaje.matematicas",
@@ -68,195 +68,267 @@
       "es": "matemáticas",
       "ja": "数学",
       "speaker": "A",
-      "translit": "suugaku"
+      "translit": "sūgaku"
     },
     {
       "concept": "c:educacion-y-aprendizaje.ciencia",
       "en": "science",
       "es": "ciencia",
-      "ja": "科学分野",
+      "ja": "科学",
       "speaker": "B",
-      "translit": "kagakubunya"
+      "translit": "kagaku"
     },
     {
       "concept": "c:educacion-y-aprendizaje.historia",
       "en": "history",
       "es": "historia",
-      "ja": "歴史・文化",
+      "ja": "歴史",
       "speaker": "A",
-      "translit": "rekishi ・ bunka"
+      "translit": "rekishi"
     },
     {
       "concept": "c:educacion-y-aprendizaje.geografia",
       "en": "geography",
       "es": "geografía",
-      "ja": "地理学",
+      "ja": "地理",
       "speaker": "B",
-      "translit": "chirigaku"
+      "translit": "chiri"
     },
     {
       "concept": "c:educacion-y-aprendizaje.literatura",
       "en": "literature",
       "es": "literatura",
-      "ja": "文献",
+      "ja": "文学",
       "speaker": "A",
-      "translit": "bunken"
+      "translit": "bungaku"
     },
     {
       "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-      "en": "language / tongue",
+      "en": "language",
       "es": "idioma / lengua",
-      "ja": "言語/舌",
+      "ja": "言語",
       "speaker": "B",
-      "translit": "gengo / shita"
+      "translit": "gengo"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "教育・研修",
-          "answerTranslit": "kyouiku ・ kenshuu",
+          "answer": "教育",
           "concept": "c:educacion-y-aprendizaje.educacion",
-          "optionTranslit": {
-            "カリキュラム・コース": "karikyuramu・koosu",
-            "トピック/テーマ": "topikku / teema",
-            "教育・研修": "kyouiku ・ kenshuu",
-            "言語/舌": "gengo / shita"
-          },
           "options": [
-            "トピック/テーマ",
-            "カリキュラム・コース",
-            "言語/舌",
-            "教育・研修"
+            "教育",
+            "授業",
+            "数学",
+            "地理"
           ],
-          "prompt": "educación"
+          "prompt": "educación",
+          "answerTranslit": "kyōiku",
+          "optionTranslit": {
+            "教育": "kyōiku",
+            "授業": "jugyō",
+            "数学": "sūgaku",
+            "地理": "chiri"
+          }
         },
         {
-          "answer": "スクール",
-          "answerTranslit": "sukuuru",
+          "answer": "学校",
           "concept": "c:educacion-y-aprendizaje.escuela",
-          "optionTranslit": {
-            "スクール": "sukuuru",
-            "トピック/テーマ": "topikku / teema",
-            "地理学": "chirigaku",
-            "数学": "suugaku"
-          },
           "options": [
-            "トピック/テーマ",
-            "地理学",
-            "数学",
-            "スクール"
+            "学校",
+            "カリキュラム / コース",
+            "科学",
+            "文学"
           ],
-          "prompt": "escuela"
+          "prompt": "escuela",
+          "answerTranslit": "gakkō",
+          "optionTranslit": {
+            "学校": "gakkō",
+            "カリキュラム / コース": "karikyuramu / kōsu",
+            "科学": "kagaku",
+            "文学": "bungaku"
+          }
         },
         {
-          "answer": "教室・授業",
-          "answerTranslit": "kyoushitsu ・ jugyou",
+          "answer": "クラス / 教室",
           "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
-          "optionTranslit": {
-            "トピック/テーマ": "topikku / teema",
-            "地理学": "chirigaku",
-            "教室・授業": "kyoushitsu ・ jugyou",
-            "歴史・文化": "rekishi ・ bunka"
-          },
           "options": [
-            "トピック/テーマ",
-            "地理学",
-            "歴史・文化",
-            "教室・授業"
+            "クラス / 教室",
+            "科目 / テーマ",
+            "歴史",
+            "言語"
           ],
-          "prompt": "clase / aula / grado"
+          "prompt": "clase / aula",
+          "answerTranslit": "kurasu / kyōshitsu",
+          "optionTranslit": {
+            "クラス / 教室": "kurasu / kyōshitsu",
+            "科目 / テーマ": "kamoku / tēma",
+            "歴史": "rekishi",
+            "言語": "gengo"
+          }
         },
         {
-          "answer": "レッスン",
-          "answerTranslit": "ressun",
+          "answer": "授業",
           "concept": "c:educacion-y-aprendizaje.leccion",
-          "optionTranslit": {
-            "トピック/テーマ": "topikku / teema",
-            "レッスン": "ressun",
-            "歴史・文化": "rekishi ・ bunka",
-            "言語/舌": "gengo / shita"
-          },
           "options": [
-            "歴史・文化",
-            "言語/舌",
-            "トピック/テーマ",
-            "レッスン"
-          ],
-          "prompt": "lección"
-        },
-        {
-          "answer": "カリキュラム・コース",
-          "answerTranslit": "karikyuramu・koosu",
-          "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
-          "optionTranslit": {
-            "カリキュラム・コース": "karikyuramu・koosu",
-            "スクール": "sukuuru",
-            "地理学": "chirigaku",
-            "数学": "suugaku"
-          },
-          "options": [
-            "スクール",
-            "地理学",
+            "授業",
             "数学",
-            "カリキュラム・コース"
+            "地理",
+            "教育"
           ],
-          "prompt": "plan de estudios / curso"
+          "prompt": "lección",
+          "answerTranslit": "jugyō",
+          "optionTranslit": {
+            "授業": "jugyō",
+            "数学": "sūgaku",
+            "地理": "chiri",
+            "教育": "kyōiku"
+          }
         },
         {
-          "answer": "トピック/テーマ",
-          "answerTranslit": "topikku / teema",
-          "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
-          "optionTranslit": {
-            "スクール": "sukuuru",
-            "トピック/テーマ": "topikku / teema",
-            "地理学": "chirigaku",
-            "文献": "bunken"
-          },
+          "answer": "カリキュラム / コース",
+          "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
           "options": [
-            "トピック/テーマ",
-            "スクール",
-            "地理学",
-            "文献"
+            "カリキュラム / コース",
+            "科学",
+            "文学",
+            "学校"
           ],
-          "prompt": "materia / tema / asunto"
+          "prompt": "plan de estudios / curso",
+          "answerTranslit": "karikyuramu / kōsu",
+          "optionTranslit": {
+            "カリキュラム / コース": "karikyuramu / kōsu",
+            "科学": "kagaku",
+            "文学": "bungaku",
+            "学校": "gakkō"
+          }
+        },
+        {
+          "answer": "科目 / テーマ",
+          "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
+          "options": [
+            "科目 / テーマ",
+            "歴史",
+            "言語",
+            "クラス / 教室"
+          ],
+          "prompt": "asignatura / tema",
+          "answerTranslit": "kamoku / tēma",
+          "optionTranslit": {
+            "科目 / テーマ": "kamoku / tēma",
+            "歴史": "rekishi",
+            "言語": "gengo",
+            "クラス / 教室": "kurasu / kyōshitsu"
+          }
         },
         {
           "answer": "数学",
-          "answerTranslit": "suugaku",
           "concept": "c:educacion-y-aprendizaje.matematicas",
-          "optionTranslit": {
-            "スクール": "sukuuru",
-            "地理学": "chirigaku",
-            "数学": "suugaku",
-            "言語/舌": "gengo / shita"
-          },
           "options": [
-            "言語/舌",
-            "地理学",
             "数学",
-            "スクール"
+            "地理",
+            "教育",
+            "授業"
           ],
-          "prompt": "matemáticas"
+          "prompt": "matemáticas",
+          "answerTranslit": "sūgaku",
+          "optionTranslit": {
+            "数学": "sūgaku",
+            "地理": "chiri",
+            "教育": "kyōiku",
+            "授業": "jugyō"
+          }
         },
         {
-          "answer": "科学分野",
-          "answerTranslit": "kagakubunya",
+          "answer": "科学",
           "concept": "c:educacion-y-aprendizaje.ciencia",
-          "optionTranslit": {
-            "教育・研修": "kyouiku ・ kenshuu",
-            "数学": "suugaku",
-            "科学分野": "kagakubunya",
-            "言語/舌": "gengo / shita"
-          },
           "options": [
-            "教育・研修",
-            "数学",
-            "言語/舌",
-            "科学分野"
+            "科学",
+            "文学",
+            "学校",
+            "カリキュラム / コース"
           ],
-          "prompt": "ciencia"
+          "prompt": "ciencia",
+          "answerTranslit": "kagaku",
+          "optionTranslit": {
+            "科学": "kagaku",
+            "文学": "bungaku",
+            "学校": "gakkō",
+            "カリキュラム / コース": "karikyuramu / kōsu"
+          }
+        },
+        {
+          "answer": "歴史",
+          "concept": "c:educacion-y-aprendizaje.historia",
+          "options": [
+            "歴史",
+            "言語",
+            "クラス / 教室",
+            "科目 / テーマ"
+          ],
+          "prompt": "historia",
+          "answerTranslit": "rekishi",
+          "optionTranslit": {
+            "歴史": "rekishi",
+            "言語": "gengo",
+            "クラス / 教室": "kurasu / kyōshitsu",
+            "科目 / テーマ": "kamoku / tēma"
+          }
+        },
+        {
+          "answer": "地理",
+          "concept": "c:educacion-y-aprendizaje.geografia",
+          "options": [
+            "地理",
+            "教育",
+            "授業",
+            "数学"
+          ],
+          "prompt": "geografía",
+          "answerTranslit": "chiri",
+          "optionTranslit": {
+            "地理": "chiri",
+            "教育": "kyōiku",
+            "授業": "jugyō",
+            "数学": "sūgaku"
+          }
+        },
+        {
+          "answer": "文学",
+          "concept": "c:educacion-y-aprendizaje.literatura",
+          "options": [
+            "文学",
+            "学校",
+            "カリキュラム / コース",
+            "科学"
+          ],
+          "prompt": "literatura",
+          "answerTranslit": "bungaku",
+          "optionTranslit": {
+            "文学": "bungaku",
+            "学校": "gakkō",
+            "カリキュラム / コース": "karikyuramu / kōsu",
+            "科学": "kagaku"
+          }
+        },
+        {
+          "answer": "言語",
+          "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+          "options": [
+            "言語",
+            "クラス / 教室",
+            "科目 / テーマ",
+            "歴史"
+          ],
+          "prompt": "idioma / lengua",
+          "answerTranslit": "gengo",
+          "optionTranslit": {
+            "言語": "gengo",
+            "クラス / 教室": "kurasu / kyōshitsu",
+            "科目 / テーマ": "kamoku / tēma",
+            "歴史": "rekishi"
+          }
         }
       ],
       "title": {
@@ -267,21 +339,74 @@
     }
   ],
   "explanation": {
-    "en": "Words from school and learning.",
-    "es": "Palabras de la escuela y del aprendizaje."
+    "en": "Words for school, lessons, subjects and learning.",
+    "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+    "ja": "学校、授業、科目、学習に関する語彙。",
+    "de": "Wörter rund um Schule, Unterricht und Lernen.",
+    "fr": "Vocabulaire de l’école, des cours, des matières et de l’apprentissage.",
+    "gl": "Palabras relacionadas coa escola, as clases e a aprendizaxe.",
+    "hi": "स्कूल, पाठ, विषयों और सीखने से जुड़े शब्द।",
+    "it": "Parole legate alla scuola, alle lezioni, alle materie e all’apprendimento.",
+    "pt": "Palavras relacionadas com a escola, as aulas, as disciplinas e a aprendizagem.",
+    "sw": "Maneno kuhusu shule, masomo, madarasa na kujifunza.",
+    "ur": "اسکول، اسباق، مضامین اور سیکھنے سے متعلق الفاظ۔",
+    "zh": "学习学校、课程、学科和学习活动相关词汇。"
   },
   "generator": "build_lessons",
   "id": "ja-u17-l1",
   "lang": "ja",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Talk about studies",
-      "Name school and its objects"
+      "Talk about education and studies",
+      "Name school subjects and places"
     ],
     "es": [
-      "Hablar de estudios",
-      "Nombrar la escuela y sus objetos"
+      "Hablar de educación y estudios",
+      "Nombrar asignaturas y espacios escolares"
+    ],
+    "ja": [
+      "教育や勉強について話す",
+      "学校の科目や場所の名前を言う"
+    ],
+    "de": [
+      "Über das Lernen und die Ausbildung sprechen",
+      "Schule und Unterrichtsfächer benennen"
+    ],
+    "fr": [
+      "Parler d’éducation et d’études",
+      "Nommer les matières et les lieux de l’école"
+    ],
+    "gl": [
+      "Falar de educación e estudos",
+      "Nomear materias e espazos escolares"
+    ],
+    "hi": [
+      "शिक्षा और पढ़ाई के बारे में बात करना",
+      "स्कूल के विषयों और स्थानों के नाम बताना"
+    ],
+    "it": [
+      "Parlare di istruzione e studi",
+      "Nominare le materie e gli ambienti scolastici"
+    ],
+    "pt": [
+      "Falar sobre educação e estudos",
+      "Nomear disciplinas e espaços escolares"
+    ],
+    "sw": [
+      "Kuzungumza kuhusu elimu na masomo",
+      "Kutaja masomo na maeneo ya shule"
+    ],
+    "ur": [
+      "تعلیم اور پڑھائی کے بارے میں بات کرنا",
+      "اسکول کے مضامین اور جگہوں کے نام بتانا"
+    ],
+    "zh": [
+      "谈论教育和学习",
+      "说出学校科目和场所的名称"
     ]
   },
   "tables": [
@@ -295,32 +420,32 @@
         [
           "educación",
           "education",
-          "教育・研修"
+          "教育"
         ],
         [
           "escuela",
           "school",
-          "スクール"
+          "学校"
         ],
         [
-          "clase / aula / grado",
+          "clase / aula",
           "class / classroom",
-          "教室・授業"
+          "クラス / 教室"
         ],
         [
           "lección",
           "lesson",
-          "レッスン"
+          "授業"
         ],
         [
           "plan de estudios / curso",
           "curriculum / course",
-          "カリキュラム・コース"
+          "カリキュラム / コース"
         ],
         [
-          "materia / tema / asunto",
+          "asignatura / tema",
           "subject / topic",
-          "トピック/テーマ"
+          "科目 / テーマ"
         ],
         [
           "matemáticas",
@@ -330,27 +455,27 @@
         [
           "ciencia",
           "science",
-          "科学分野"
+          "科学"
         ],
         [
           "historia",
           "history",
-          "歴史・文化"
+          "歴史"
         ],
         [
           "geografía",
           "geography",
-          "地理学"
+          "地理"
         ],
         [
           "literatura",
           "literature",
-          "文献"
+          "文学"
         ],
         [
           "idioma / lengua",
-          "language / tongue",
-          "言語/舌"
+          "language",
+          "言語"
         ]
       ],
       "title": "es · en · ja",
@@ -359,7 +484,17 @@
   ],
   "title": {
     "en": "Education and learning",
-    "es": "La educación y el aprendizaje"
+    "es": "La educación y el aprendizaje",
+    "ja": "教育と学習",
+    "de": "Bildung und Lernen",
+    "fr": "L’éducation et l’apprentissage",
+    "gl": "A educación e a aprendizaxe",
+    "hi": "शिक्षा और सीखना",
+    "it": "Istruzione e apprendimento",
+    "pt": "Educação e aprendizagem",
+    "sw": "Elimu na kujifunza",
+    "ur": "تعلیم اور سیکھنا",
+    "zh": "教育与学习"
   },
   "unit": 17
 }

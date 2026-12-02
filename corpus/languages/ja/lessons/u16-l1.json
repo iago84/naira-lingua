@@ -18,33 +18,33 @@
       "concept": "c:transporte-y-viajes.viaje",
       "en": "travel",
       "es": "viaje",
-      "ja": "旅行案内",
+      "ja": "旅行",
       "speaker": "A",
-      "translit": "ryokou annai"
+      "translit": "ryokō"
     },
     {
       "concept": "c:transporte-y-viajes.viaje-trayecto",
-      "en": "travel / journey",
-      "es": "viaje / trayecto",
-      "ja": "旅行・旅",
+      "en": "journey",
+      "es": "trayecto",
+      "ja": "道のり",
       "speaker": "B",
-      "translit": "ryokou ・ tabi"
+      "translit": "michinori"
     },
     {
       "concept": "c:transporte-y-viajes.turismo",
       "en": "tourism",
       "es": "turismo",
-      "ja": "観光案内",
+      "ja": "観光",
       "speaker": "A",
-      "translit": "kankouannai"
+      "translit": "kankō"
     },
     {
       "concept": "c:transporte-y-viajes.coche-auto",
-      "en": "car / vehicle",
-      "es": "coche / auto",
-      "ja": "車/車",
+      "en": "car",
+      "es": "coche",
+      "ja": "車",
       "speaker": "B",
-      "translit": "kuruma / kuruma"
+      "translit": "kuruma"
     },
     {
       "concept": "c:transporte-y-viajes.taxi",
@@ -52,15 +52,15 @@
       "es": "taxi",
       "ja": "タクシー",
       "speaker": "A",
-      "translit": "takushii"
+      "translit": "takushī"
     },
     {
       "concept": "c:transporte-y-viajes.autobus",
       "en": "bus",
       "es": "autobús",
-      "ja": "バスバス",
+      "ja": "バス",
       "speaker": "B",
-      "translit": "basubasu"
+      "translit": "basu"
     },
     {
       "concept": "c:transporte-y-viajes.tren",
@@ -72,35 +72,35 @@
     },
     {
       "concept": "c:transporte-y-viajes.metro",
-      "en": "Subway",
+      "en": "subway",
       "es": "metro",
-      "ja": "地下鉄:",
+      "ja": "地下鉄",
       "speaker": "B",
-      "translit": "chikatetsu :"
+      "translit": "chikatetsu"
     },
     {
       "concept": "c:transporte-y-viajes.avion",
-      "en": "aircraft",
+      "en": "airplane",
       "es": "avión",
-      "ja": "航空機用",
+      "ja": "飛行機",
       "speaker": "A",
-      "translit": "koukuukiyou"
+      "translit": "hikōki"
     },
     {
       "concept": "c:transporte-y-viajes.barco-avion",
       "en": "boat / aircraft",
       "es": "barco / avión",
-      "ja": "ボート/航空機",
+      "ja": "船 / 飛行機",
       "speaker": "B",
-      "translit": "booto / koukuuki"
+      "translit": "fune / hikōki"
     },
     {
       "concept": "c:transporte-y-viajes.barco-bote",
       "en": "boat / ship",
-      "es": "barco / bote",
-      "ja": "ボート/船",
+      "es": "barco / buque",
+      "ja": "船 / 船舶",
       "speaker": "A",
-      "translit": "booto / fune"
+      "translit": "fune / senpaku"
     },
     {
       "concept": "c:transporte-y-viajes.bicicleta",
@@ -115,148 +115,220 @@
     {
       "items": [
         {
-          "answer": "旅行案内",
-          "answerTranslit": "ryokou annai",
+          "answer": "旅行",
           "concept": "c:transporte-y-viajes.viaje",
-          "optionTranslit": {
-            "タクシー": "takushii",
-            "ボート/航空機": "booto / koukuuki",
-            "ボート/船": "booto / fune",
-            "旅行案内": "ryokou annai"
-          },
           "options": [
-            "タクシー",
-            "ボート/航空機",
-            "ボート/船",
-            "旅行案内"
+            "旅行",
+            "車",
+            "電車",
+            "船 / 飛行機"
           ],
-          "prompt": "viaje"
+          "prompt": "viaje",
+          "answerTranslit": "ryokō",
+          "optionTranslit": {
+            "旅行": "ryokō",
+            "車": "kuruma",
+            "電車": "densha",
+            "船 / 飛行機": "fune / hikōki"
+          }
         },
         {
-          "answer": "旅行・旅",
-          "answerTranslit": "ryokou ・ tabi",
+          "answer": "道のり",
           "concept": "c:transporte-y-viajes.viaje-trayecto",
-          "optionTranslit": {
-            "ボート/船": "booto / fune",
-            "地下鉄:": "chikatetsu :",
-            "旅行・旅": "ryokou ・ tabi",
-            "観光案内": "kankouannai"
-          },
           "options": [
-            "地下鉄:",
-            "観光案内",
-            "ボート/船",
-            "旅行・旅"
+            "道のり",
+            "タクシー",
+            "地下鉄",
+            "船 / 船舶"
           ],
-          "prompt": "viaje / trayecto"
+          "prompt": "trayecto",
+          "answerTranslit": "michinori",
+          "optionTranslit": {
+            "道のり": "michinori",
+            "タクシー": "takushī",
+            "地下鉄": "chikatetsu",
+            "船 / 船舶": "fune / senpaku"
+          }
         },
         {
-          "answer": "観光案内",
-          "answerTranslit": "kankouannai",
+          "answer": "観光",
           "concept": "c:transporte-y-viajes.turismo",
-          "optionTranslit": {
-            "ボート/航空機": "booto / koukuuki",
-            "地下鉄:": "chikatetsu :",
-            "旅行・旅": "ryokou ・ tabi",
-            "観光案内": "kankouannai"
-          },
           "options": [
-            "旅行・旅",
-            "ボート/航空機",
-            "地下鉄:",
-            "観光案内"
+            "観光",
+            "バス",
+            "飛行機",
+            "自転車"
           ],
-          "prompt": "turismo"
+          "prompt": "turismo",
+          "answerTranslit": "kankō",
+          "optionTranslit": {
+            "観光": "kankō",
+            "バス": "basu",
+            "飛行機": "hikōki",
+            "自転車": "jitensha"
+          }
         },
         {
-          "answer": "車/車",
-          "answerTranslit": "kuruma / kuruma",
+          "answer": "車",
           "concept": "c:transporte-y-viajes.coche-auto",
-          "optionTranslit": {
-            "ボート/航空機": "booto / koukuuki",
-            "旅行案内": "ryokou annai",
-            "航空機用": "koukuukiyou",
-            "車/車": "kuruma / kuruma"
-          },
           "options": [
-            "車/車",
-            "航空機用",
-            "ボート/航空機",
-            "旅行案内"
+            "車",
+            "電車",
+            "船 / 飛行機",
+            "旅行"
           ],
-          "prompt": "coche / auto"
+          "prompt": "coche",
+          "answerTranslit": "kuruma",
+          "optionTranslit": {
+            "車": "kuruma",
+            "電車": "densha",
+            "船 / 飛行機": "fune / hikōki",
+            "旅行": "ryokō"
+          }
         },
         {
           "answer": "タクシー",
-          "answerTranslit": "takushii",
           "concept": "c:transporte-y-viajes.taxi",
-          "optionTranslit": {
-            "タクシー": "takushii",
-            "旅行・旅": "ryokou ・ tabi",
-            "旅行案内": "ryokou annai",
-            "観光案内": "kankouannai"
-          },
           "options": [
-            "旅行案内",
-            "観光案内",
             "タクシー",
-            "旅行・旅"
+            "地下鉄",
+            "船 / 船舶",
+            "道のり"
           ],
-          "prompt": "taxi"
+          "prompt": "taxi",
+          "answerTranslit": "takushī",
+          "optionTranslit": {
+            "タクシー": "takushī",
+            "地下鉄": "chikatetsu",
+            "船 / 船舶": "fune / senpaku",
+            "道のり": "michinori"
+          }
         },
         {
-          "answer": "バスバス",
-          "answerTranslit": "basubasu",
+          "answer": "バス",
           "concept": "c:transporte-y-viajes.autobus",
-          "optionTranslit": {
-            "タクシー": "takushii",
-            "バスバス": "basubasu",
-            "自転車": "jitensha",
-            "車/車": "kuruma / kuruma"
-          },
           "options": [
-            "車/車",
-            "タクシー",
-            "バスバス",
-            "自転車"
+            "バス",
+            "飛行機",
+            "自転車",
+            "観光"
           ],
-          "prompt": "autobús"
+          "prompt": "autobús",
+          "answerTranslit": "basu",
+          "optionTranslit": {
+            "バス": "basu",
+            "飛行機": "hikōki",
+            "自転車": "jitensha",
+            "観光": "kankō"
+          }
         },
         {
           "answer": "電車",
-          "answerTranslit": "densha",
           "concept": "c:transporte-y-viajes.tren",
-          "optionTranslit": {
-            "バスバス": "basubasu",
-            "ボート/航空機": "booto / koukuuki",
-            "自転車": "jitensha",
-            "電車": "densha"
-          },
           "options": [
-            "ボート/航空機",
-            "バスバス",
             "電車",
-            "自転車"
+            "船 / 飛行機",
+            "旅行",
+            "車"
           ],
-          "prompt": "tren"
+          "prompt": "tren",
+          "answerTranslit": "densha",
+          "optionTranslit": {
+            "電車": "densha",
+            "船 / 飛行機": "fune / hikōki",
+            "旅行": "ryokō",
+            "車": "kuruma"
+          }
         },
         {
-          "answer": "地下鉄:",
-          "answerTranslit": "chikatetsu :",
+          "answer": "地下鉄",
           "concept": "c:transporte-y-viajes.metro",
-          "optionTranslit": {
-            "ボート/航空機": "booto / koukuuki",
-            "地下鉄:": "chikatetsu :",
-            "旅行案内": "ryokou annai",
-            "航空機用": "koukuukiyou"
-          },
           "options": [
-            "旅行案内",
-            "地下鉄:",
-            "ボート/航空機",
-            "航空機用"
+            "地下鉄",
+            "船 / 船舶",
+            "道のり",
+            "タクシー"
           ],
-          "prompt": "metro"
+          "prompt": "metro",
+          "answerTranslit": "chikatetsu",
+          "optionTranslit": {
+            "地下鉄": "chikatetsu",
+            "船 / 船舶": "fune / senpaku",
+            "道のり": "michinori",
+            "タクシー": "takushī"
+          }
+        },
+        {
+          "answer": "飛行機",
+          "concept": "c:transporte-y-viajes.avion",
+          "options": [
+            "飛行機",
+            "自転車",
+            "観光",
+            "バス"
+          ],
+          "prompt": "avión",
+          "answerTranslit": "hikōki",
+          "optionTranslit": {
+            "飛行機": "hikōki",
+            "自転車": "jitensha",
+            "観光": "kankō",
+            "バス": "basu"
+          }
+        },
+        {
+          "answer": "船 / 飛行機",
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "options": [
+            "船 / 飛行機",
+            "旅行",
+            "車",
+            "電車"
+          ],
+          "prompt": "barco / avión",
+          "answerTranslit": "fune / hikōki",
+          "optionTranslit": {
+            "船 / 飛行機": "fune / hikōki",
+            "旅行": "ryokō",
+            "車": "kuruma",
+            "電車": "densha"
+          }
+        },
+        {
+          "answer": "船 / 船舶",
+          "concept": "c:transporte-y-viajes.barco-bote",
+          "options": [
+            "船 / 船舶",
+            "道のり",
+            "タクシー",
+            "地下鉄"
+          ],
+          "prompt": "barco / buque",
+          "answerTranslit": "fune / senpaku",
+          "optionTranslit": {
+            "船 / 船舶": "fune / senpaku",
+            "道のり": "michinori",
+            "タクシー": "takushī",
+            "地下鉄": "chikatetsu"
+          }
+        },
+        {
+          "answer": "自転車",
+          "concept": "c:transporte-y-viajes.bicicleta",
+          "options": [
+            "自転車",
+            "観光",
+            "バス",
+            "飛行機"
+          ],
+          "prompt": "bicicleta",
+          "answerTranslit": "jitensha",
+          "optionTranslit": {
+            "自転車": "jitensha",
+            "観光": "kankō",
+            "バス": "basu",
+            "飛行機": "hikōki"
+          }
         }
       ],
       "title": {
@@ -267,21 +339,74 @@
     }
   ],
   "explanation": {
-    "en": "Means of transport and words useful to get around.",
-    "es": "Medios de transporte y palabras útiles para desplazarse."
+    "en": "Words for transport, journeys and everyday ways of getting around.",
+    "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+    "ja": "交通手段、移動、日常の旅行に関する語彙。",
+    "de": "Wörter für Verkehrsmittel und alltägliche Wege.",
+    "fr": "Vocabulaire des moyens de transport, des trajets et des voyages du quotidien.",
+    "gl": "Palabras sobre medios de transporte, traxectos e viaxes cotiás.",
+    "hi": "यातायात के साधनों, सफ़र और रोज़मर्रा के आवागमन से जुड़े शब्द।",
+    "it": "Parole per i mezzi di trasporto, gli spostamenti e i viaggi quotidiani.",
+    "pt": "Palavras sobre meios de transporte, trajetos e viagens do dia a dia.",
+    "sw": "Maneno kuhusu vyombo vya usafiri, safari na njia za kila siku.",
+    "ur": "ذرائع آمدورفت، راستوں اور روزمرہ کے سفر سے متعلق الفاظ۔",
+    "zh": "学习交通工具、行程和日常出行相关词汇。"
   },
   "generator": "build_lessons",
   "id": "ja-u16-l1",
   "lang": "ja",
   "lesson": 1,
+  "level": "A2",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Name means of transport",
-      "Get around and travel"
+      "Talk about getting around and travelling"
     ],
     "es": [
       "Nombrar medios de transporte",
-      "Moverse y viajar"
+      "Hablar de desplazamientos y viajes"
+    ],
+    "ja": [
+      "交通手段の名前を言う",
+      "移動や旅行について話す"
+    ],
+    "de": [
+      "Verkehrsmittel benennen",
+      "Über Fortbewegung und Reisen sprechen"
+    ],
+    "fr": [
+      "Nommer les moyens de transport",
+      "Parler des déplacements et des voyages"
+    ],
+    "gl": [
+      "Nomear medios de transporte",
+      "Falar de desprazamentos e viaxes"
+    ],
+    "hi": [
+      "यातायात के साधनों के नाम बताना",
+      "आने-जाने और यात्रा के बारे में बात करना"
+    ],
+    "it": [
+      "Nominare i mezzi di trasporto",
+      "Parlare degli spostamenti e dei viaggi"
+    ],
+    "pt": [
+      "Nomear meios de transporte",
+      "Falar sobre deslocações e viagens"
+    ],
+    "sw": [
+      "Kutaja njia za usafiri",
+      "Kuzungumza kuhusu kwenda sehemu mbalimbali na kusafiri"
+    ],
+    "ur": [
+      "ذرائع آمدورفت کے نام بتانا",
+      "آنے جانے اور سفر کے بارے میں بات کرنا"
+    ],
+    "zh": [
+      "说出交通工具的名称",
+      "谈论出行和旅行"
     ]
   },
   "tables": [
@@ -295,22 +420,22 @@
         [
           "viaje",
           "travel",
-          "旅行案内"
+          "旅行"
         ],
         [
-          "viaje / trayecto",
-          "travel / journey",
-          "旅行・旅"
+          "trayecto",
+          "journey",
+          "道のり"
         ],
         [
           "turismo",
           "tourism",
-          "観光案内"
+          "観光"
         ],
         [
-          "coche / auto",
-          "car / vehicle",
-          "車/車"
+          "coche",
+          "car",
+          "車"
         ],
         [
           "taxi",
@@ -320,7 +445,7 @@
         [
           "autobús",
           "bus",
-          "バスバス"
+          "バス"
         ],
         [
           "tren",
@@ -329,23 +454,23 @@
         ],
         [
           "metro",
-          "Subway",
-          "地下鉄:"
+          "subway",
+          "地下鉄"
         ],
         [
           "avión",
-          "aircraft",
-          "航空機用"
+          "airplane",
+          "飛行機"
         ],
         [
           "barco / avión",
           "boat / aircraft",
-          "ボート/航空機"
+          "船 / 飛行機"
         ],
         [
-          "barco / bote",
+          "barco / buque",
           "boat / ship",
-          "ボート/船"
+          "船 / 船舶"
         ],
         [
           "bicicleta",
@@ -359,7 +484,17 @@
   ],
   "title": {
     "en": "Transport and travel",
-    "es": "El transporte y los viajes"
+    "es": "El transporte y los viajes",
+    "ja": "交通と旅行",
+    "de": "Verkehr und Reisen",
+    "fr": "Les transports et les voyages",
+    "gl": "O transporte e as viaxes",
+    "hi": "यातायात और यात्रा",
+    "it": "I trasporti e i viaggi",
+    "pt": "Transportes e viagens",
+    "sw": "Usafiri na safari",
+    "ur": "آمدورفت اور سفر",
+    "zh": "交通与旅行"
   },
   "unit": 16
 }

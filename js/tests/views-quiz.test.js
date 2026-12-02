@@ -64,3 +64,25 @@ test("renderQuiz oculta la transliteración si está desactivada", () => {
   assert.doesNotMatch(off, /konnichiwa/);
   assert.doesNotMatch(off, /opt-translit/);
 });
+
+
+test("buildQuestions carries lexical stress into prompt and option hints", () => {
+  const pairs = [
+    { concept: "a", domain: "saludos", src: "молоко", srcStress: "молоко́",
+      tgt: "milk", tgtStress: "" },
+    { concept: "b", domain: "saludos", src: "вода", srcStress: "вода́",
+      tgt: "water", tgtStress: "" },
+    { concept: "c", domain: "saludos", src: "дом", srcStress: "дом",
+      tgt: "house", tgtStress: "" },
+  ];
+  const question = buildQuestions(pairs, () => 0.5)[0];
+  assert.equal(question.promptStress, "молоко́");
+});
+
+test("renderQuiz displays explicit lexical stress annotations", () => {
+  const q = { prompt: "молоко", promptStress: "молоко́", answer: "milk",
+    options: ["milk", "water"], optionStress: { water: "вода́" } };
+  const html = renderQuiz({ t: tt, q, i: 0, total: 1, chosen: null });
+  assert.match(html, /молоко́/);
+  assert.match(html, /вода́/);
+});

@@ -16,9 +16,9 @@
   "dialogue": [
     {
       "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-      "en": "shopping / going for purchases",
+      "en": "shopping",
       "es": "compras / ir de compras",
-      "it": "shopping / andare per acquisti",
+      "it": "acquisti / fare shopping",
       "speaker": "A"
     },
     {
@@ -51,9 +51,9 @@
     },
     {
       "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-      "en": "seller / tenderer",
+      "en": "seller / shop assistant",
       "es": "vendedor / tendero",
-      "it": "venditore / offerente",
+      "it": "venditore / negoziante",
       "speaker": "B"
     },
     {
@@ -74,28 +74,28 @@
       "concept": "c:viajes-compras-y-servicios.dinero",
       "en": "money",
       "es": "dinero",
-      "it": "soldi",
+      "it": "denaro",
       "speaker": "A"
     },
     {
       "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
       "en": "Indian rupee (INR)",
       "es": "rupia india (INR)",
-      "it": "Rupia indiana (INR)",
+      "it": "rupia indiana (INR)",
       "speaker": "B"
     },
     {
       "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-      "en": "cash / money in the form of",
+      "en": "cash",
       "es": "efectivo / dinero en efectivo",
-      "it": "contanti / denaro sotto forma di",
+      "it": "contanti",
       "speaker": "A"
     },
     {
       "concept": "c:viajes-compras-y-servicios.tarjeta",
       "en": "card",
       "es": "tarjeta",
-      "it": "carta di credito",
+      "it": "carta",
       "speaker": "B"
     }
   ],
@@ -103,13 +103,13 @@
     {
       "items": [
         {
-          "answer": "shopping / andare per acquisti",
+          "answer": "acquisti / fare shopping",
           "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
           "options": [
+            "acquisti / fare shopping",
             "supermercato",
             "cliente / acquirente",
-            "shopping / andare per acquisti",
-            "centro commerciale"
+            "rupia indiana (INR)"
           ],
           "prompt": "compras / ir de compras"
         },
@@ -117,10 +117,10 @@
           "answer": "negozio",
           "concept": "c:viajes-compras-y-servicios.tienda",
           "options": [
-            "venditore / offerente",
             "negozio",
-            "carta di credito",
-            "contanti / denaro sotto forma di"
+            "centro commerciale",
+            "prezzo",
+            "contanti"
           ],
           "prompt": "tienda"
         },
@@ -128,10 +128,10 @@
           "answer": "mercato",
           "concept": "c:viajes-compras-y-servicios.mercado",
           "options": [
-            "Rupia indiana (INR)",
-            "negozio",
             "mercato",
-            "carta di credito"
+            "venditore / negoziante",
+            "denaro",
+            "carta"
           ],
           "prompt": "mercado"
         },
@@ -139,10 +139,10 @@
           "answer": "supermercato",
           "concept": "c:viajes-compras-y-servicios.supermercado",
           "options": [
-            "Rupia indiana (INR)",
-            "prezzo",
-            "negozio",
-            "supermercato"
+            "supermercato",
+            "cliente / acquirente",
+            "rupia indiana (INR)",
+            "acquisti / fare shopping"
           ],
           "prompt": "supermercado"
         },
@@ -150,21 +150,21 @@
           "answer": "centro commerciale",
           "concept": "c:viajes-compras-y-servicios.centro-comercial",
           "options": [
-            "supermercato",
-            "venditore / offerente",
             "centro commerciale",
-            "mercato"
+            "prezzo",
+            "contanti",
+            "negozio"
           ],
           "prompt": "centro comercial"
         },
         {
-          "answer": "venditore / offerente",
+          "answer": "venditore / negoziante",
           "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
           "options": [
-            "shopping / andare per acquisti",
-            "Rupia indiana (INR)",
-            "venditore / offerente",
-            "supermercato"
+            "venditore / negoziante",
+            "denaro",
+            "carta",
+            "mercato"
           ],
           "prompt": "vendedor / tendero"
         },
@@ -172,10 +172,10 @@
           "answer": "cliente / acquirente",
           "concept": "c:viajes-compras-y-servicios.cliente-comprador",
           "options": [
-            "shopping / andare per acquisti",
-            "prezzo",
-            "contanti / denaro sotto forma di",
-            "cliente / acquirente"
+            "cliente / acquirente",
+            "rupia indiana (INR)",
+            "acquisti / fare shopping",
+            "supermercato"
           ],
           "prompt": "cliente / comprador"
         },
@@ -183,29 +183,87 @@
           "answer": "prezzo",
           "concept": "c:viajes-compras-y-servicios.precio",
           "options": [
-            "soldi",
-            "contanti / denaro sotto forma di",
-            "shopping / andare per acquisti",
-            "prezzo"
+            "prezzo",
+            "contanti",
+            "negozio",
+            "centro commerciale"
           ],
           "prompt": "precio"
+        },
+        {
+          "answer": "denaro",
+          "concept": "c:viajes-compras-y-servicios.dinero",
+          "options": [
+            "denaro",
+            "carta",
+            "mercato",
+            "venditore / negoziante"
+          ],
+          "prompt": "dinero"
+        },
+        {
+          "answer": "rupia indiana (INR)",
+          "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+          "options": [
+            "rupia indiana (INR)",
+            "acquisti / fare shopping",
+            "supermercato",
+            "cliente / acquirente"
+          ],
+          "prompt": "rupia india (INR)"
+        },
+        {
+          "answer": "contanti",
+          "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+          "options": [
+            "contanti",
+            "negozio",
+            "centro commerciale",
+            "prezzo"
+          ],
+          "prompt": "efectivo / dinero en efectivo"
+        },
+        {
+          "answer": "carta",
+          "concept": "c:viajes-compras-y-servicios.tarjeta",
+          "options": [
+            "carta",
+            "mercato",
+            "venditore / negoziante",
+            "denaro"
+          ],
+          "prompt": "tarjeta"
         }
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "it": "Scegli la parola corretta"
       },
       "type": "choice"
     }
   ],
   "explanation": {
     "en": "Words to shop, pay and use services during a trip.",
-    "es": "Palabras para comprar, pagar y usar servicios durante un viaje."
+    "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
+    "it": "Parole utili per fare acquisti, pagare e usare servizi durante un viaggio.",
+    "de": "Wörter zum Einkaufen, Bezahlen und zur Nutzung von Dienstleistungen auf Reisen.",
+    "fr": "Des mots pour acheter, payer et utiliser des services pendant un voyage.",
+    "gl": "Vocabulario para mercar, pagar e utilizar servizos durante unha viaxe.",
+    "hi": "यात्रा के दौरान खरीदने, भुगतान करने और सेवाओं का उपयोग करने के शब्द।",
+    "ja": "旅行中に買い物をし、支払いをし、サービスを利用するための語彙を学びます。",
+    "pt": "Palavras para comprar, pagar e utilizar serviços durante uma viagem.",
+    "sw": "Maneno ya kununua, kulipa na kutumia huduma wakati wa safari.",
+    "ur": "سفر کے دوران خریدنے، ادائیگی کرنے اور خدمات استعمال کرنے کے الفاظ۔",
+    "zh": "学习旅行期间购物、付款和使用服务时常用的词语。"
   },
   "generator": "build_lessons",
   "id": "it-u15-l1",
   "lang": "it",
   "lesson": 1,
+  "level": "A2",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
       "Handle shopping and services",
@@ -214,6 +272,46 @@
     "es": [
       "Resolver compras y servicios",
       "Preguntar precios y horarios"
+    ],
+    "it": [
+      "Gestire acquisti e servizi",
+      "Chiedere prezzi e orari di apertura"
+    ],
+    "de": [
+      "Einkäufe und Dienstleistungen erledigen",
+      "Nach Preisen und Öffnungszeiten fragen"
+    ],
+    "fr": [
+      "Effectuer des achats et utiliser des services",
+      "Demander les prix et les horaires d'ouverture"
+    ],
+    "gl": [
+      "Xestionar compras e servizos",
+      "Preguntar polos prezos e os horarios de apertura"
+    ],
+    "hi": [
+      "खरीदारी और सेवाओं से जुड़े काम करना",
+      "कीमत और खुलने के समय पूछना"
+    ],
+    "ja": [
+      "買い物やサービスを利用する",
+      "価格や営業時間を尋ねる"
+    ],
+    "pt": [
+      "Resolver compras e utilizar serviços",
+      "Perguntar preços e horários de funcionamento"
+    ],
+    "sw": [
+      "Kushughulikia ununuzi na huduma",
+      "Kuuliza bei na saa za kazi"
+    ],
+    "ur": [
+      "خریداری اور خدمات سے متعلق کام کرنا",
+      "قیمت اور اوقاتِ کار پوچھنا"
+    ],
+    "zh": [
+      "处理购物和服务需求",
+      "询问价格和营业时间"
     ]
   },
   "tables": [
@@ -226,8 +324,8 @@
       "rows": [
         [
           "compras / ir de compras",
-          "shopping / going for purchases",
-          "shopping / andare per acquisti"
+          "shopping",
+          "acquisti / fare shopping"
         ],
         [
           "tienda",
@@ -251,8 +349,8 @@
         ],
         [
           "vendedor / tendero",
-          "seller / tenderer",
-          "venditore / offerente"
+          "seller / shop assistant",
+          "venditore / negoziante"
         ],
         [
           "cliente / comprador",
@@ -267,22 +365,22 @@
         [
           "dinero",
           "money",
-          "soldi"
+          "denaro"
         ],
         [
           "rupia india (INR)",
           "Indian rupee (INR)",
-          "Rupia indiana (INR)"
+          "rupia indiana (INR)"
         ],
         [
           "efectivo / dinero en efectivo",
-          "cash / money in the form of",
-          "contanti / denaro sotto forma di"
+          "cash",
+          "contanti"
         ],
         [
           "tarjeta",
           "card",
-          "carta di credito"
+          "carta"
         ]
       ],
       "title": "es · en · it",
@@ -291,7 +389,17 @@
   ],
   "title": {
     "en": "Travel, shopping and services",
-    "es": "Viajes, compras y servicios"
+    "es": "Viajes, compras y servicios",
+    "it": "Viaggi, acquisti e servizi",
+    "de": "Reisen, Einkaufen und Dienstleistungen",
+    "fr": "Voyages, achats et services",
+    "gl": "Viaxes, compras e servizos",
+    "hi": "यात्रा, खरीदारी और सेवाएँ",
+    "ja": "旅行、買い物、サービス",
+    "pt": "Viagens, compras e serviços",
+    "sw": "Safari, ununuzi na huduma",
+    "ur": "سفر، خریداری اور خدمات",
+    "zh": "旅行、购物与服务"
   },
   "unit": 15
 }

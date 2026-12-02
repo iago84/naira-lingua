@@ -171,6 +171,39 @@
               "No."
             ],
             "prompt": "adiós"
+          },
+          {
+            "answer": "See you later.",
+            "concept": "c:saludos-y-expresiones.hasta-luego",
+            "options": [
+              "See you later.",
+              "Hello.",
+              "Bye.",
+              "Thank you."
+            ],
+            "prompt": "hasta luego"
+          },
+          {
+            "answer": "Yes",
+            "concept": "c:saludos-y-expresiones.si",
+            "options": [
+              "Yes",
+              "No.",
+              "Please.",
+              "Thank you."
+            ],
+            "prompt": "sí"
+          },
+          {
+            "answer": "No.",
+            "concept": "c:saludos-y-expresiones.no",
+            "options": [
+              "No.",
+              "Yes",
+              "Please.",
+              "Excuse me / excuse"
+            ],
+            "prompt": "no"
           }
         ],
         "title": {
@@ -181,21 +214,74 @@
       }
     ],
     "explanation": {
-      "en": "Basic courtesy expressions to open and close a conversation.",
-      "es": "Expresiones básicas de cortesía para abrir y cerrar una conversación."
+      "de": "Grundlegende Höflichkeitsformeln, um ein Gespräch zu beginnen und zu beenden.",
+      "en": "Basic courtesy expressions for starting and ending a conversation.",
+      "es": "Expresiones básicas de cortesía para iniciar y terminar una conversación.",
+      "fr": "Expressions de politesse de base pour commencer et terminer une conversation.",
+      "gl": "Expresións básicas de cortesía para iniciar e rematar unha conversa.",
+      "hi": "बातचीत शुरू करने और समाप्त करने के लिए शिष्टाचार के बुनियादी अभिव्यक्तियाँ।",
+      "it": "Espressioni di cortesia di base per iniziare e concludere una conversazione.",
+      "ja": "会話を始めたり終えたりするときに使う基本的な礼儀表現です。",
+      "pt": "Expressões básicas de cortesia para iniciar e terminar uma conversa.",
+      "sw": "Maneno ya msingi ya adabu ya kuanzisha na kumaliza mazungumzo.",
+      "ur": "گفتگو شروع کرنے اور ختم کرنے کے لیے شائستگی کے بنیادی جملے۔",
+      "zh": "用于开始和结束对话的基本礼貌表达。"
     },
     "generator": "build_lessons",
     "id": "en-u1-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Begrüßen und sich verabschieden",
+        "Sich bedanken und höflich bitten"
+      ],
       "en": [
         "Greet and say goodbye",
-        "Thank and say please"
+        "Thank people and make polite requests"
       ],
       "es": [
         "Saludar y despedirse",
-        "Dar las gracias y pedir por favor"
+        "Dar las gracias y pedir las cosas por favor"
+      ],
+      "fr": [
+        "Saluer et prendre congé",
+        "Remercier et formuler une demande polie"
+      ],
+      "gl": [
+        "Saudar e despedirse",
+        "Dar as grazas e pedir as cousas por favor"
+      ],
+      "hi": [
+        "अभिवादन करना और विदा लेना",
+        "धन्यवाद देना और कृपया कहकर अनुरोध करना"
+      ],
+      "it": [
+        "Salutare e congedarsi",
+        "Ringraziare e fare richieste con cortesia"
+      ],
+      "ja": [
+        "あいさつをして別れを告げる",
+        "感謝を伝え、丁寧にお願いする"
+      ],
+      "pt": [
+        "Cumprimentar e despedir-se",
+        "Agradecer e fazer pedidos com educação"
+      ],
+      "sw": [
+        "Kusalimia na kuagana",
+        "Kushukuru na kuomba kwa adabu"
+      ],
+      "ur": [
+        "سلام کرنا اور رخصت ہونا",
+        "شکریہ ادا کرنا اور مؤدبانہ درخواست کرنا"
+      ],
+      "zh": [
+        "学会问候和告别",
+        "学会致谢并礼貌地提出请求"
       ]
     },
     "tables": [
@@ -255,8 +341,18 @@
       }
     ],
     "title": {
+      "de": "Begrüßungen und Höflichkeit",
       "en": "Greetings and courtesy",
-      "es": "Saludos y cortesía"
+      "es": "Saludos y cortesía",
+      "fr": "Salutations et formules de politesse",
+      "gl": "Saúdos e cortesía",
+      "hi": "अभिवादन और शिष्टाचार",
+      "it": "Saluti e cortesia",
+      "ja": "あいさつと礼儀表現",
+      "pt": "Saudações e cortesia",
+      "sw": "Salamu na adabu",
+      "ur": "سلام اور شائستگی",
+      "zh": "问候与礼貌用语"
     },
     "unit": 1
   },
@@ -296,7 +392,7 @@
       },
       {
         "concept": "c:ciudad-y-lugares.estado-provincia",
-        "en": "State / province",
+        "en": "state / province",
         "es": "estado / provincia",
         "speaker": "B"
       },
@@ -314,7 +410,7 @@
       },
       {
         "concept": "c:ciudad-y-lugares.calle-carretera",
-        "en": "Street / road",
+        "en": "street / road",
         "es": "calle / carretera",
         "speaker": "A"
       },
@@ -326,7 +422,7 @@
       },
       {
         "concept": "c:ciudad-y-lugares.cruce-interseccion",
-        "en": "cross / intersection",
+        "en": "crossroads / intersection",
         "es": "cruce / intersección",
         "speaker": "A"
       },
@@ -338,7 +434,7 @@
       },
       {
         "concept": "c:ciudad-y-lugares.plaza",
-        "en": "square",
+        "en": "square / plaza",
         "es": "plaza",
         "speaker": "A"
       },
@@ -356,10 +452,10 @@
             "answer": "city",
             "concept": "c:ciudad-y-lugares.ciudad",
             "options": [
-              "country",
-              "area / zone",
-              "bridge",
-              "city"
+              "city",
+              "state / province",
+              "street / road",
+              "bridge"
             ],
             "prompt": "ciudad"
           },
@@ -367,10 +463,10 @@
             "answer": "village / town",
             "concept": "c:ciudad-y-lugares.pueblo-aldea",
             "options": [
-              "capital",
               "village / town",
-              "bridge",
-              "square"
+              "capital",
+              "alley",
+              "square / plaza"
             ],
             "prompt": "pueblo / aldea"
           },
@@ -378,21 +474,21 @@
             "answer": "country",
             "concept": "c:ciudad-y-lugares.pais",
             "options": [
-              "Street / road",
               "country",
-              "State / province",
-              "alley"
+              "area / zone",
+              "crossroads / intersection",
+              "market"
             ],
             "prompt": "país"
           },
           {
-            "answer": "State / province",
+            "answer": "state / province",
             "concept": "c:ciudad-y-lugares.estado-provincia",
             "options": [
-              "market",
-              "city",
-              "State / province",
-              "cross / intersection"
+              "state / province",
+              "street / road",
+              "bridge",
+              "city"
             ],
             "prompt": "estado / provincia"
           },
@@ -400,10 +496,10 @@
             "answer": "capital",
             "concept": "c:ciudad-y-lugares.capital",
             "options": [
-              "bridge",
-              "State / province",
               "capital",
-              "square"
+              "alley",
+              "square / plaza",
+              "village / town"
             ],
             "prompt": "capital"
           },
@@ -411,21 +507,21 @@
             "answer": "area / zone",
             "concept": "c:ciudad-y-lugares.zona-area",
             "options": [
-              "Street / road",
-              "State / province",
-              "country",
-              "area / zone"
+              "area / zone",
+              "crossroads / intersection",
+              "market",
+              "country"
             ],
             "prompt": "zona / área"
           },
           {
-            "answer": "Street / road",
+            "answer": "street / road",
             "concept": "c:ciudad-y-lugares.calle-carretera",
             "options": [
-              "country",
-              "Street / road",
+              "street / road",
+              "bridge",
               "city",
-              "bridge"
+              "state / province"
             ],
             "prompt": "calle / carretera"
           },
@@ -433,37 +529,144 @@
             "answer": "alley",
             "concept": "c:ciudad-y-lugares.callejon",
             "options": [
-              "square",
-              "area / zone",
               "alley",
-              "Street / road"
+              "square / plaza",
+              "village / town",
+              "capital"
             ],
             "prompt": "callejón"
+          },
+          {
+            "answer": "crossroads / intersection",
+            "concept": "c:ciudad-y-lugares.cruce-interseccion",
+            "options": [
+              "crossroads / intersection",
+              "market",
+              "country",
+              "area / zone"
+            ],
+            "prompt": "cruce / intersección"
+          },
+          {
+            "answer": "bridge",
+            "concept": "c:ciudad-y-lugares.puente",
+            "options": [
+              "bridge",
+              "city",
+              "state / province",
+              "street / road"
+            ],
+            "prompt": "puente"
+          },
+          {
+            "answer": "square / plaza",
+            "concept": "c:ciudad-y-lugares.plaza",
+            "options": [
+              "square / plaza",
+              "village / town",
+              "capital",
+              "alley"
+            ],
+            "prompt": "plaza"
+          },
+          {
+            "answer": "market",
+            "concept": "c:ciudad-y-lugares.mercado",
+            "options": [
+              "market",
+              "country",
+              "area / zone",
+              "crossroads / intersection"
+            ],
+            "prompt": "mercado"
           }
         ],
         "title": {
+          "de": "Wähle das richtige Wort",
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "fr": "Choisis le mot correct",
+          "gl": "Escolle a palabra correcta",
+          "hi": "सही शब्द चुनें",
+          "it": "Scegli la parola corretta",
+          "ja": "正しい言葉を選んでください",
+          "pt": "Escolha a palavra correta",
+          "sw": "Chagua neno sahihi",
+          "ur": "درست لفظ منتخب کریں",
+          "zh": "选择正确的词语"
         },
         "type": "choice"
       }
     ],
     "explanation": {
-      "en": "Places in the city to move around and ask for directions.",
-      "es": "Lugares de la ciudad para moverse y pedir indicaciones."
+      "de": "Lerne Wörter für Städte, Stadtteile, Straßen und wichtige öffentliche Orte. Diese Begriffe helfen dir, dich zu orientieren und nach dem Weg zu fragen.",
+      "en": "Learn words for cities, neighbourhoods, streets and important public places. Use them to find your way around and ask for directions.",
+      "es": "Aprende palabras para hablar de ciudades, zonas, calles y espacios públicos. Te ayudarán a orientarte y a preguntar cómo llegar a un lugar.",
+      "fr": "Apprends le vocabulaire des villes, des quartiers, des rues et des lieux publics. Il te permettra de te repérer et de demander ton chemin.",
+      "gl": "Aprende vocabulario sobre cidades, zonas, rúas e espazos públicos. Axudarache a orientarte e a preguntar como chegar a un lugar.",
+      "hi": "शहरों, क्षेत्रों, सड़कों और सार्वजनिक स्थानों से जुड़े शब्द सीखें। इनकी मदद से आप रास्ता समझ सकते हैं और दिशा पूछ सकते हैं।",
+      "it": "Impara il lessico relativo a città, zone, strade e luoghi pubblici. Ti aiuterà a orientarti e a chiedere indicazioni.",
+      "ja": "都市、地域、通り、公共の場所に関する語彙を学びます。道を確認したり、行き方を尋ねたりするときに役立ちます。",
+      "pt": "Aprenda vocabulário sobre cidades, zonas, ruas e espaços públicos. Estas palavras ajudam a orientar-se e a pedir indicações.",
+      "sw": "Jifunze msamiati wa miji, maeneo, barabara na sehemu za umma. Utakusaidia kujua ulipo na kuuliza njia.",
+      "ur": "شہروں، علاقوں، سڑکوں اور عوامی مقامات کے الفاظ سیکھیں۔ یہ الفاظ راستہ سمجھنے اور راستہ پوچھنے میں مدد دیں گے۔",
+      "zh": "学习有关城市、区域、街道和公共场所的词汇。这些词语能帮助你辨认方向并询问路线。"
     },
     "generator": "build_lessons",
     "id": "en-u10-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Wichtige Orte und Bereiche einer Stadt benennen",
+        "Nach dem Weg fragen und Ortsangaben verstehen"
+      ],
       "en": [
-        "Name places in the city",
-        "Ask for directions"
+        "Name important places and areas in a city",
+        "Ask for directions and understand location terms"
       ],
       "es": [
-        "Nombrar lugares de la ciudad",
-        "Pedir direcciones"
+        "Nombrar lugares y zonas importantes de una ciudad",
+        "Preguntar cómo llegar y entender indicaciones"
+      ],
+      "fr": [
+        "Nommer les lieux et les zones importants d’une ville",
+        "Demander son chemin et comprendre les indications"
+      ],
+      "gl": [
+        "Nomear lugares e zonas importantes dunha cidade",
+        "Preguntar como chegar e comprender indicacións"
+      ],
+      "hi": [
+        "शहर के महत्वपूर्ण स्थानों और क्षेत्रों के नाम बताना",
+        "रास्ता पूछना और स्थान बताने वाले शब्द समझना"
+      ],
+      "it": [
+        "Nominare i luoghi e le zone principali di una città",
+        "Chiedere indicazioni e comprendere le indicazioni stradali"
+      ],
+      "ja": [
+        "街の主な場所や地域の名前を言う",
+        "道を尋ね、場所を示す表現を理解する"
+      ],
+      "pt": [
+        "Nomear os lugares e as zonas importantes de uma cidade",
+        "Pedir indicações e compreender referências de localização"
+      ],
+      "sw": [
+        "Kutaja maeneo muhimu ya jiji",
+        "Kuuliza njia na kuelewa maelezo ya mahali"
+      ],
+      "ur": [
+        "شہر کے اہم مقامات اور علاقوں کے نام بتانا",
+        "راستہ پوچھنا اور جگہ سے متعلق الفاظ سمجھنا"
+      ],
+      "zh": [
+        "说出城市中重要地点和区域的名称",
+        "询问路线并理解方位和地点表达"
       ]
     },
     "tables": [
@@ -487,7 +690,7 @@
           ],
           [
             "estado / provincia",
-            "State / province"
+            "state / province"
           ],
           [
             "capital",
@@ -499,7 +702,7 @@
           ],
           [
             "calle / carretera",
-            "Street / road"
+            "street / road"
           ],
           [
             "callejón",
@@ -507,7 +710,7 @@
           ],
           [
             "cruce / intersección",
-            "cross / intersection"
+            "crossroads / intersection"
           ],
           [
             "puente",
@@ -515,7 +718,7 @@
           ],
           [
             "plaza",
-            "square"
+            "square / plaza"
           ],
           [
             "mercado",
@@ -527,8 +730,18 @@
       }
     ],
     "title": {
-      "en": "City and places",
-      "es": "La ciudad y los lugares"
+      "de": "Die Stadt und ihre Orte",
+      "en": "The city and places",
+      "es": "La ciudad y los lugares",
+      "fr": "La ville et les lieux",
+      "gl": "A cidade e os lugares",
+      "hi": "शहर और उसके स्थान",
+      "it": "La città e i luoghi",
+      "ja": "街と場所",
+      "pt": "A cidade e os lugares",
+      "sw": "Jiji na maeneo yake",
+      "ur": "شہر اور اس کے مقامات",
+      "zh": "城市与地点"
     },
     "unit": 10
   },
@@ -568,19 +781,19 @@
       },
       {
         "concept": "c:ropa-y-accesorios.pantalon",
-        "en": "Pants",
+        "en": "trousers",
         "es": "pantalón",
         "speaker": "B"
       },
       {
         "concept": "c:ropa-y-accesorios.vaqueros-jeans",
-        "en": "jeans / jans",
+        "en": "jeans",
         "es": "vaqueros / jeans",
         "speaker": "A"
       },
       {
         "concept": "c:ropa-y-accesorios.pantalones-cortos",
-        "en": "Short pants",
+        "en": "shorts",
         "es": "pantalones cortos",
         "speaker": "B"
       },
@@ -592,7 +805,7 @@
       },
       {
         "concept": "c:ropa-y-accesorios.vestido",
-        "en": "dress up",
+        "en": "dress",
         "es": "vestido",
         "speaker": "B"
       },
@@ -628,10 +841,10 @@
             "answer": "clothing",
             "concept": "c:ropa-y-accesorios.ropa",
             "options": [
-              "jeans / jans",
-              "dress up",
-              "T-shirt",
-              "clothing"
+              "clothing",
+              "trousers",
+              "skirt",
+              "salwar kameez"
             ],
             "prompt": "ropa"
           },
@@ -640,9 +853,9 @@
             "concept": "c:ropa-y-accesorios.camisa",
             "options": [
               "shirt",
-              "Short pants",
-              "pajamas",
-              "dress up"
+              "jeans",
+              "dress",
+              "kurta"
             ],
             "prompt": "camisa"
           },
@@ -651,42 +864,42 @@
             "concept": "c:ropa-y-accesorios.camiseta",
             "options": [
               "T-shirt",
-              "pajamas",
-              "dress up",
-              "kurta"
+              "shorts",
+              "sari",
+              "pajamas"
             ],
             "prompt": "camiseta"
           },
           {
-            "answer": "Pants",
+            "answer": "trousers",
             "concept": "c:ropa-y-accesorios.pantalon",
             "options": [
-              "clothing",
-              "Pants",
-              "pajamas",
-              "salwar kameez"
+              "trousers",
+              "skirt",
+              "salwar kameez",
+              "clothing"
             ],
             "prompt": "pantalón"
           },
           {
-            "answer": "jeans / jans",
+            "answer": "jeans",
             "concept": "c:ropa-y-accesorios.vaqueros-jeans",
             "options": [
-              "sari",
-              "T-shirt",
-              "jeans / jans",
-              "skirt"
+              "jeans",
+              "dress",
+              "kurta",
+              "shirt"
             ],
             "prompt": "vaqueros / jeans"
           },
           {
-            "answer": "Short pants",
+            "answer": "shorts",
             "concept": "c:ropa-y-accesorios.pantalones-cortos",
             "options": [
-              "T-shirt",
-              "Short pants",
-              "Pants",
-              "kurta"
+              "shorts",
+              "sari",
+              "pajamas",
+              "T-shirt"
             ],
             "prompt": "pantalones cortos"
           },
@@ -695,22 +908,66 @@
             "concept": "c:ropa-y-accesorios.falda",
             "options": [
               "skirt",
-              "dress up",
-              "sari",
-              "clothing"
+              "salwar kameez",
+              "clothing",
+              "trousers"
             ],
             "prompt": "falda"
           },
           {
-            "answer": "dress up",
+            "answer": "dress",
             "concept": "c:ropa-y-accesorios.vestido",
             "options": [
-              "clothing",
-              "dress up",
-              "pajamas",
-              "Pants"
+              "dress",
+              "kurta",
+              "shirt",
+              "jeans"
             ],
             "prompt": "vestido"
+          },
+          {
+            "answer": "sari",
+            "concept": "c:ropa-y-accesorios.sari",
+            "options": [
+              "sari",
+              "pajamas",
+              "T-shirt",
+              "shorts"
+            ],
+            "prompt": "sari"
+          },
+          {
+            "answer": "salwar kameez",
+            "concept": "c:ropa-y-accesorios.salwar-kameez",
+            "options": [
+              "salwar kameez",
+              "clothing",
+              "trousers",
+              "skirt"
+            ],
+            "prompt": "salwar kameez"
+          },
+          {
+            "answer": "kurta",
+            "concept": "c:ropa-y-accesorios.kurta",
+            "options": [
+              "kurta",
+              "shirt",
+              "jeans",
+              "dress"
+            ],
+            "prompt": "kurta"
+          },
+          {
+            "answer": "pajamas",
+            "concept": "c:ropa-y-accesorios.pijama",
+            "options": [
+              "pajamas",
+              "T-shirt",
+              "shorts",
+              "sari"
+            ],
+            "prompt": "pijama"
           }
         ],
         "title": {
@@ -721,14 +978,31 @@
       }
     ],
     "explanation": {
+      "de": "Kleidungsstücke und Accessoires sowie nützliche Wörter für den Kleidungskauf.",
       "en": "Clothes and accessories, with words useful for clothes shopping.",
-      "es": "Prendas y accesorios, con palabras útiles para comprar ropa."
+      "es": "Prendas y accesorios, con palabras útiles para comprar ropa.",
+      "fr": "Vêtements et accessoires, avec des mots utiles pour faire du shopping.",
+      "gl": "Prendas e accesorios, con palabras útiles para mercar roupa.",
+      "hi": "कपड़ों और सहायक वस्तुओं के शब्द, जो कपड़े खरीदते समय काम आते हैं।",
+      "it": "Capi di abbigliamento e accessori, con parole utili per fare acquisti.",
+      "ja": "衣服やアクセサリーに関する語彙と、服を買うときに役立つ表現を学びます。",
+      "pt": "Peças de roupa e acessórios, com palavras úteis para fazer compras.",
+      "sw": "Majina ya nguo na vifaa vyake, pamoja na maneno muhimu ya kununua nguo.",
+      "ur": "لباس اور لوازمات کے الفاظ، جو کپڑے خریدتے وقت کام آتے ہیں۔",
+      "zh": "学习服装和配饰词汇，以及购买衣物时常用的表达。"
     },
     "generator": "build_lessons",
     "id": "en-u11-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Kleidungsstücke benennen",
+        "Kleidung einkaufen"
+      ],
       "en": [
         "Name clothes",
         "Go shopping"
@@ -736,6 +1010,42 @@
       "es": [
         "Nombrar prendas de ropa",
         "Ir de compras"
+      ],
+      "fr": [
+        "Nommer des vêtements",
+        "Faire des achats"
+      ],
+      "gl": [
+        "Nomear prendas de roupa",
+        "Ir de compras"
+      ],
+      "hi": [
+        "कपड़ों के नाम बताना",
+        "खरीदारी करना"
+      ],
+      "it": [
+        "Nominare i capi di abbigliamento",
+        "Fare acquisti"
+      ],
+      "ja": [
+        "衣服の名前を言う",
+        "買い物をする"
+      ],
+      "pt": [
+        "Nomear peças de roupa",
+        "Ir às compras"
+      ],
+      "sw": [
+        "Kutaja aina za nguo",
+        "Kwenda kununua nguo"
+      ],
+      "ur": [
+        "لباس کے نام بتانا",
+        "خریداری کرنا"
+      ],
+      "zh": [
+        "说出服装的名称",
+        "进行购物"
       ]
     },
     "tables": [
@@ -759,15 +1069,15 @@
           ],
           [
             "pantalón",
-            "Pants"
+            "trousers"
           ],
           [
             "vaqueros / jeans",
-            "jeans / jans"
+            "jeans"
           ],
           [
             "pantalones cortos",
-            "Short pants"
+            "shorts"
           ],
           [
             "falda",
@@ -775,7 +1085,7 @@
           ],
           [
             "vestido",
-            "dress up"
+            "dress"
           ],
           [
             "sari",
@@ -799,8 +1109,18 @@
       }
     ],
     "title": {
+      "de": "Kleidung und Accessoires",
       "en": "Clothing and accessories",
-      "es": "La ropa y los accesorios"
+      "es": "La ropa y los accesorios",
+      "fr": "Les vêtements et les accessoires",
+      "gl": "A roupa e os accesorios",
+      "hi": "कपड़े और सहायक वस्तुएँ",
+      "it": "Abbigliamento e accessori",
+      "ja": "衣服とアクセサリー",
+      "pt": "Vestuário e acessórios",
+      "sw": "Nguo na vifaa vya ziada",
+      "ur": "لباس اور لوازمات",
+      "zh": "服装与配饰"
     },
     "unit": 11
   },
@@ -822,7 +1142,7 @@
     "dialogue": [
       {
         "concept": "c:trabajo-y-profesiones.trabajo-labor",
-        "en": "work /",
+        "en": "work",
         "es": "trabajo / labor",
         "speaker": "A"
       },
@@ -840,7 +1160,7 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.negocio-profesion",
-        "en": "business / profession",
+        "en": "business / occupation",
         "es": "negocio / profesión",
         "speaker": "B"
       },
@@ -858,7 +1178,7 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.oficina-despacho",
-        "en": "office /",
+        "en": "office / study",
         "es": "oficina / despacho",
         "speaker": "A"
       },
@@ -870,7 +1190,7 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.jefe-a",
-        "en": "Chief",
+        "en": "boss",
         "es": "jefe/a",
         "speaker": "A"
       },
@@ -882,13 +1202,13 @@
       },
       {
         "concept": "c:trabajo-y-profesiones.colega",
-        "en": "- I'm sorry, buddy.",
+        "en": "colleague",
         "es": "colega",
         "speaker": "A"
       },
       {
         "concept": "c:trabajo-y-profesiones.equipo",
-        "en": "equipment",
+        "en": "team",
         "es": "equipo",
         "speaker": "B"
       }
@@ -897,13 +1217,13 @@
       {
         "items": [
           {
-            "answer": "work /",
+            "answer": "work",
             "concept": "c:trabajo-y-profesiones.trabajo-labor",
             "options": [
-              "office /",
-              "employee",
-              "work /",
-              "equipment"
+              "work",
+              "business / occupation",
+              "office / study",
+              "employee"
             ],
             "prompt": "trabajo / labor"
           },
@@ -912,9 +1232,9 @@
             "concept": "c:trabajo-y-profesiones.empleo-trabajo",
             "options": [
               "employment / work",
-              "employee",
-              "office",
-              "company / enterprise"
+              "company / enterprise",
+              "owner / proprietor",
+              "colleague"
             ],
             "prompt": "empleo / trabajo"
           },
@@ -923,20 +1243,20 @@
             "concept": "c:trabajo-y-profesiones.profesion-oficio",
             "options": [
               "profession / trade",
-              "work /",
               "office",
-              "employee"
+              "boss",
+              "team"
             ],
             "prompt": "profesión / oficio"
           },
           {
-            "answer": "business / profession",
+            "answer": "business / occupation",
             "concept": "c:trabajo-y-profesiones.negocio-profesion",
             "options": [
-              "work /",
-              "Chief",
+              "business / occupation",
+              "office / study",
               "employee",
-              "business / profession"
+              "work"
             ],
             "prompt": "negocio / profesión"
           },
@@ -945,9 +1265,9 @@
             "concept": "c:trabajo-y-profesiones.empresa-compania",
             "options": [
               "company / enterprise",
-              "business / profession",
               "owner / proprietor",
-              "work /"
+              "colleague",
+              "employment / work"
             ],
             "prompt": "empresa / compañía"
           },
@@ -955,21 +1275,21 @@
             "answer": "office",
             "concept": "c:trabajo-y-profesiones.oficina",
             "options": [
-              "owner / proprietor",
               "office",
-              "equipment",
-              "office /"
+              "boss",
+              "team",
+              "profession / trade"
             ],
             "prompt": "oficina"
           },
           {
-            "answer": "office /",
+            "answer": "office / study",
             "concept": "c:trabajo-y-profesiones.oficina-despacho",
             "options": [
-              "employment / work",
-              "office /",
-              "work /",
-              "office"
+              "office / study",
+              "employee",
+              "work",
+              "business / occupation"
             ],
             "prompt": "oficina / despacho"
           },
@@ -977,12 +1297,56 @@
             "answer": "owner / proprietor",
             "concept": "c:trabajo-y-profesiones.dueno-propietario",
             "options": [
-              "profession / trade",
-              "office",
               "owner / proprietor",
-              "employee"
+              "colleague",
+              "employment / work",
+              "company / enterprise"
             ],
             "prompt": "dueño / propietario"
+          },
+          {
+            "answer": "boss",
+            "concept": "c:trabajo-y-profesiones.jefe-a",
+            "options": [
+              "boss",
+              "team",
+              "profession / trade",
+              "office"
+            ],
+            "prompt": "jefe/a"
+          },
+          {
+            "answer": "employee",
+            "concept": "c:trabajo-y-profesiones.empleado-a",
+            "options": [
+              "employee",
+              "work",
+              "business / occupation",
+              "office / study"
+            ],
+            "prompt": "empleado/a"
+          },
+          {
+            "answer": "colleague",
+            "concept": "c:trabajo-y-profesiones.colega",
+            "options": [
+              "colleague",
+              "employment / work",
+              "company / enterprise",
+              "owner / proprietor"
+            ],
+            "prompt": "colega"
+          },
+          {
+            "answer": "team",
+            "concept": "c:trabajo-y-profesiones.equipo",
+            "options": [
+              "team",
+              "profession / trade",
+              "office",
+              "boss"
+            ],
+            "prompt": "equipo"
           }
         ],
         "title": {
@@ -993,14 +1357,31 @@
       }
     ],
     "explanation": {
+      "de": "Berufe und wichtige Wörter aus der Arbeitswelt.",
       "en": "Professions and words from the world of work.",
-      "es": "Profesiones y palabras del mundo laboral."
+      "es": "Profesiones y palabras del mundo laboral.",
+      "fr": "Les professions et le vocabulaire du monde professionnel.",
+      "gl": "Profesións e palabras do mundo laboral.",
+      "hi": "पेशों और कामकाज की दुनिया से जुड़े शब्द।",
+      "it": "Professioni e parole del mondo del lavoro.",
+      "ja": "職業や仕事の世界で使われる基本的な語彙を学びます。",
+      "pt": "Profissões e palavras do mundo profissional.",
+      "sw": "Taaluma na msamiati muhimu wa ulimwengu wa kazi.",
+      "ur": "پیشوں اور کام کی دنیا سے متعلق بنیادی الفاظ۔",
+      "zh": "学习职业和工作领域中的常用词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u12-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Berufe benennen",
+        "Über die Arbeit sprechen"
+      ],
       "en": [
         "Name professions",
         "Talk about work"
@@ -1008,6 +1389,42 @@
       "es": [
         "Nombrar profesiones",
         "Hablar del trabajo"
+      ],
+      "fr": [
+        "Nommer des professions",
+        "Parler du travail"
+      ],
+      "gl": [
+        "Nomear profesións",
+        "Falar do traballo"
+      ],
+      "hi": [
+        "पेशों के नाम बताना",
+        "काम के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare le professioni",
+        "Parlare del lavoro"
+      ],
+      "ja": [
+        "職業の名前を言う",
+        "仕事について話す"
+      ],
+      "pt": [
+        "Nomear profissões",
+        "Falar sobre o trabalho"
+      ],
+      "sw": [
+        "Kutaja taaluma",
+        "Kuzungumza kuhusu kazi"
+      ],
+      "ur": [
+        "پیشوں کے نام بتانا",
+        "کام کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出职业名称",
+        "谈论工作"
       ]
     },
     "tables": [
@@ -1019,7 +1436,7 @@
         "rows": [
           [
             "trabajo / labor",
-            "work /"
+            "work"
           ],
           [
             "empleo / trabajo",
@@ -1031,7 +1448,7 @@
           ],
           [
             "negocio / profesión",
-            "business / profession"
+            "business / occupation"
           ],
           [
             "empresa / compañía",
@@ -1043,7 +1460,7 @@
           ],
           [
             "oficina / despacho",
-            "office /"
+            "office / study"
           ],
           [
             "dueño / propietario",
@@ -1051,7 +1468,7 @@
           ],
           [
             "jefe/a",
-            "Chief"
+            "boss"
           ],
           [
             "empleado/a",
@@ -1059,11 +1476,11 @@
           ],
           [
             "colega",
-            "- I'm sorry, buddy."
+            "colleague"
           ],
           [
             "equipo",
-            "equipment"
+            "team"
           ]
         ],
         "title": "es · en",
@@ -1071,8 +1488,18 @@
       }
     ],
     "title": {
+      "de": "Arbeit und Berufe",
       "en": "Work and professions",
-      "es": "El trabajo y las profesiones"
+      "es": "El trabajo y las profesiones",
+      "fr": "Le travail et les professions",
+      "gl": "O traballo e as profesións",
+      "hi": "काम और पेशे",
+      "it": "Il lavoro e le professioni",
+      "ja": "仕事と職業",
+      "pt": "O trabalho e as profissões",
+      "sw": "Kazi na taaluma",
+      "ur": "کام اور پیشے",
+      "zh": "工作与职业"
     },
     "unit": 12
   },
@@ -1094,7 +1521,7 @@
     "dialogue": [
       {
         "concept": "c:verbos-comunes.ser-estar-haber",
-        "en": "be / are",
+        "en": "be",
         "es": "ser / estar / haber",
         "speaker": "A"
       },
@@ -1112,7 +1539,7 @@
       },
       {
         "concept": "c:verbos-comunes.venir",
-        "en": "Come",
+        "en": "come",
         "es": "venir",
         "speaker": "B"
       },
@@ -1154,13 +1581,13 @@
       },
       {
         "concept": "c:verbos-comunes.entender-comprender",
-        "en": "understand / comprehend",
+        "en": "understand",
         "es": "entender / comprender",
         "speaker": "A"
       },
       {
         "concept": "c:verbos-comunes.saber-conocer",
-        "en": "know / understand",
+        "en": "know",
         "es": "saber / conocer",
         "speaker": "B"
       }
@@ -1169,13 +1596,13 @@
       {
         "items": [
           {
-            "answer": "be / are",
+            "answer": "be",
             "concept": "c:verbos-comunes.ser-estar-haber",
             "options": [
-              "be / are",
-              "see / watch",
-              "Come",
-              "ask"
+              "be",
+              "come",
+              "speak / say",
+              "count / explain"
             ],
             "prompt": "ser / estar / haber"
           },
@@ -1183,10 +1610,10 @@
             "answer": "do",
             "concept": "c:verbos-comunes.hacer",
             "options": [
-              "see / watch",
               "do",
-              "count / explain",
-              "say"
+              "see / watch",
+              "say",
+              "understand"
             ],
             "prompt": "hacer"
           },
@@ -1195,20 +1622,20 @@
             "concept": "c:verbos-comunes.ir",
             "options": [
               "go",
-              "be / are",
-              "understand / comprehend",
-              "Come"
+              "hear / listen",
+              "ask",
+              "know"
             ],
             "prompt": "ir"
           },
           {
-            "answer": "Come",
+            "answer": "come",
             "concept": "c:verbos-comunes.venir",
             "options": [
-              "say",
-              "Come",
-              "understand / comprehend",
-              "see / watch"
+              "come",
+              "speak / say",
+              "count / explain",
+              "be"
             ],
             "prompt": "venir"
           },
@@ -1217,9 +1644,9 @@
             "concept": "c:verbos-comunes.ver-mirar",
             "options": [
               "see / watch",
-              "speak / say",
-              "know / understand",
-              "go"
+              "say",
+              "understand",
+              "do"
             ],
             "prompt": "ver / mirar"
           },
@@ -1229,8 +1656,8 @@
             "options": [
               "hear / listen",
               "ask",
-              "count / explain",
-              "understand / comprehend"
+              "know",
+              "go"
             ],
             "prompt": "oír / escuchar"
           },
@@ -1238,10 +1665,10 @@
             "answer": "speak / say",
             "concept": "c:verbos-comunes.hablar-decir",
             "options": [
-              "understand / comprehend",
               "speak / say",
-              "be / are",
-              "know / understand"
+              "count / explain",
+              "be",
+              "come"
             ],
             "prompt": "hablar / decir"
           },
@@ -1249,12 +1676,56 @@
             "answer": "say",
             "concept": "c:verbos-comunes.decir",
             "options": [
+              "say",
+              "understand",
+              "do",
+              "see / watch"
+            ],
+            "prompt": "decir"
+          },
+          {
+            "answer": "ask",
+            "concept": "c:verbos-comunes.preguntar",
+            "options": [
+              "ask",
+              "know",
               "go",
+              "hear / listen"
+            ],
+            "prompt": "preguntar"
+          },
+          {
+            "answer": "count / explain",
+            "concept": "c:verbos-comunes.contar-explicar",
+            "options": [
+              "count / explain",
+              "be",
+              "come",
+              "speak / say"
+            ],
+            "prompt": "contar / explicar"
+          },
+          {
+            "answer": "understand",
+            "concept": "c:verbos-comunes.entender-comprender",
+            "options": [
+              "understand",
               "do",
               "see / watch",
               "say"
             ],
-            "prompt": "decir"
+            "prompt": "entender / comprender"
+          },
+          {
+            "answer": "know",
+            "concept": "c:verbos-comunes.saber-conocer",
+            "options": [
+              "know",
+              "go",
+              "hear / listen",
+              "ask"
+            ],
+            "prompt": "saber / conocer"
           }
         ],
         "title": {
@@ -1265,14 +1736,31 @@
       }
     ],
     "explanation": {
+      "de": "Häufig verwendete Verben als Grundlage für die Satzbildung.",
       "en": "The most frequent verbs, the base for building sentences.",
-      "es": "Los verbos más frecuentes, la base para formar frases."
+      "es": "Los verbos más frecuentes, la base para formar frases.",
+      "fr": "Les verbes les plus fréquents, base de la construction des phrases.",
+      "gl": "Os verbos máis frecuentes, a base para construír frases.",
+      "hi": "वाक्य बनाने का आधार बनने वाली आम क्रियाएँ।",
+      "it": "I verbi più frequenti, la base per costruire le frasi.",
+      "ja": "文を作るための基礎となる、使用頻度の高い動詞を学びます。",
+      "pt": "Os verbos mais frequentes, a base para construir frases.",
+      "sw": "Vitenzi vinavyotumika mara nyingi, msingi wa kuunda sentensi.",
+      "ur": "جملے بنانے کی بنیاد بننے والے عام افعال۔",
+      "zh": "学习构成句子的基础：最常见的动词。"
     },
     "generator": "build_lessons",
     "id": "en-u13-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Die häufigsten Verben erkennen",
+        "Alltägliche Handlungen benennen"
+      ],
       "en": [
         "Recognise the most common verbs",
         "Name everyday actions"
@@ -1280,6 +1768,42 @@
       "es": [
         "Reconocer los verbos más usados",
         "Nombrar acciones del día a día"
+      ],
+      "fr": [
+        "Reconnaître les verbes les plus fréquents",
+        "Nommer les actions du quotidien"
+      ],
+      "gl": [
+        "Recoñecer os verbos máis frecuentes",
+        "Nomear accións cotiás"
+      ],
+      "hi": [
+        "सबसे अधिक इस्तेमाल होने वाली क्रियाएँ पहचानना",
+        "रोज़मर्रा के कामों के नाम बताना"
+      ],
+      "it": [
+        "Riconoscere i verbi più usati",
+        "Nominare le azioni quotidiane"
+      ],
+      "ja": [
+        "よく使われる動詞を認識する",
+        "日常の動作を表す"
+      ],
+      "pt": [
+        "Reconhecer os verbos mais frequentes",
+        "Nomear ações do dia a dia"
+      ],
+      "sw": [
+        "Kutambua vitenzi vinavyotumika sana",
+        "Kutaja shughuli za kila siku"
+      ],
+      "ur": [
+        "زیادہ استعمال ہونے والے افعال پہچاننا",
+        "روزمرہ کے کاموں کے نام بتانا"
+      ],
+      "zh": [
+        "识别最常用的动词",
+        "说出日常活动"
       ]
     },
     "tables": [
@@ -1291,7 +1815,7 @@
         "rows": [
           [
             "ser / estar / haber",
-            "be / are"
+            "be"
           ],
           [
             "hacer",
@@ -1303,7 +1827,7 @@
           ],
           [
             "venir",
-            "Come"
+            "come"
           ],
           [
             "ver / mirar",
@@ -1331,11 +1855,11 @@
           ],
           [
             "entender / comprender",
-            "understand / comprehend"
+            "understand"
           ],
           [
             "saber / conocer",
-            "know / understand"
+            "know"
           ]
         ],
         "title": "es · en",
@@ -1343,8 +1867,18 @@
       }
     ],
     "title": {
+      "de": "Häufige Verben",
       "en": "Common verbs",
-      "es": "Los verbos comunes"
+      "es": "Los verbos comunes",
+      "fr": "Les verbes courants",
+      "gl": "Os verbos comúns",
+      "hi": "सामान्य क्रियाएँ",
+      "it": "I verbi comuni",
+      "ja": "よく使う動詞",
+      "pt": "Os verbos comuns",
+      "sw": "Vitenzi vya kawaida",
+      "ur": "عام افعال",
+      "zh": "常用动词"
     },
     "unit": 13
   },
@@ -1366,7 +1900,7 @@
     "dialogue": [
       {
         "concept": "c:adjetivos.bueno",
-        "en": "Good.",
+        "en": "good",
         "es": "bueno",
         "speaker": "A"
       },
@@ -1390,7 +1924,7 @@
       },
       {
         "concept": "c:adjetivos.largo-alto",
-        "en": "long / high",
+        "en": "long / tall",
         "es": "largo / alto",
         "speaker": "A"
       },
@@ -1441,13 +1975,13 @@
       {
         "items": [
           {
-            "answer": "Good.",
+            "answer": "good",
             "concept": "c:adjetivos.bueno",
             "options": [
-              "young",
+              "good",
+              "small",
               "new",
-              "low / short",
-              "Good."
+              "old (person)"
             ],
             "prompt": "bueno"
           },
@@ -1455,10 +1989,10 @@
             "answer": "bad",
             "concept": "c:adjetivos.malo",
             "options": [
-              "small",
-              "low / short",
               "bad",
-              "new"
+              "long / tall",
+              "old / ancient",
+              "beautiful / pretty"
             ],
             "prompt": "malo"
           },
@@ -1466,10 +2000,10 @@
             "answer": "large",
             "concept": "c:adjetivos.grande",
             "options": [
-              "long / high",
-              "Good.",
-              "bad",
-              "large"
+              "large",
+              "low / short",
+              "young",
+              "ugly"
             ],
             "prompt": "grande"
           },
@@ -1477,21 +2011,21 @@
             "answer": "small",
             "concept": "c:adjetivos.pequeno",
             "options": [
-              "bad",
               "small",
               "new",
-              "old (person)"
+              "old (person)",
+              "good"
             ],
             "prompt": "pequeño"
           },
           {
-            "answer": "long / high",
+            "answer": "long / tall",
             "concept": "c:adjetivos.largo-alto",
             "options": [
-              "long / high",
-              "Good.",
-              "young",
-              "beautiful / pretty"
+              "long / tall",
+              "old / ancient",
+              "beautiful / pretty",
+              "bad"
             ],
             "prompt": "largo / alto"
           },
@@ -1499,10 +2033,10 @@
             "answer": "low / short",
             "concept": "c:adjetivos.bajo-corto",
             "options": [
-              "large",
-              "long / high",
               "low / short",
-              "old / ancient"
+              "young",
+              "ugly",
+              "large"
             ],
             "prompt": "bajo / corto"
           },
@@ -1510,10 +2044,10 @@
             "answer": "new",
             "concept": "c:adjetivos.nuevo",
             "options": [
-              "old (person)",
               "new",
-              "ugly",
-              "low / short"
+              "old (person)",
+              "good",
+              "small"
             ],
             "prompt": "nuevo"
           },
@@ -1521,12 +2055,56 @@
             "answer": "old / ancient",
             "concept": "c:adjetivos.viejo-antiguo",
             "options": [
-              "bad",
-              "young",
               "old / ancient",
-              "beautiful / pretty"
+              "beautiful / pretty",
+              "bad",
+              "long / tall"
             ],
             "prompt": "viejo / antiguo"
+          },
+          {
+            "answer": "young",
+            "concept": "c:adjetivos.joven",
+            "options": [
+              "young",
+              "ugly",
+              "large",
+              "low / short"
+            ],
+            "prompt": "joven"
+          },
+          {
+            "answer": "old (person)",
+            "concept": "c:adjetivos.viejo-persona",
+            "options": [
+              "old (person)",
+              "good",
+              "small",
+              "new"
+            ],
+            "prompt": "viejo (persona)"
+          },
+          {
+            "answer": "beautiful / pretty",
+            "concept": "c:adjetivos.hermoso-bonito",
+            "options": [
+              "beautiful / pretty",
+              "bad",
+              "long / tall",
+              "old / ancient"
+            ],
+            "prompt": "hermoso / bonito"
+          },
+          {
+            "answer": "ugly",
+            "concept": "c:adjetivos.feo",
+            "options": [
+              "ugly",
+              "large",
+              "low / short",
+              "young"
+            ],
+            "prompt": "feo"
           }
         ],
         "title": {
@@ -1537,14 +2115,31 @@
       }
     ],
     "explanation": {
+      "de": "Adjektive zur Beschreibung von Größe, Charakter, Zustand und Eigenschaften.",
       "en": "Adjectives to describe size, character, state and qualities.",
-      "es": "Adjetivos para describir tamaño, carácter, estado y cualidades."
+      "es": "Adjetivos para describir tamaño, carácter, estado y cualidades.",
+      "fr": "Des adjectifs pour décrire la taille, le caractère, l'état et les qualités.",
+      "gl": "Adxectivos para describir o tamaño, o carácter, o estado e as calidades.",
+      "hi": "आकार, स्वभाव, स्थिति और गुण बताने वाले विशेषण।",
+      "it": "Aggettivi per descrivere dimensioni, carattere, stato e qualità.",
+      "ja": "大きさ、性格、状態、性質を表す形容詞を学びます。",
+      "pt": "Adjetivos para descrever tamanho, caráter, estado e qualidades.",
+      "sw": "Vivumishi vya kueleza ukubwa, tabia, hali na sifa.",
+      "ur": "قد، کردار، حالت اور خصوصیات بیان کرنے والی صفات۔",
+      "zh": "学习描述大小、性格、状态和特征的形容词。"
     },
     "generator": "build_lessons",
     "id": "en-u14-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Mit Adjektiven beschreiben",
+        "Dinge und Personen beurteilen"
+      ],
       "en": [
         "Describe with adjectives",
         "Give opinions about things and people"
@@ -1552,6 +2147,42 @@
       "es": [
         "Describir con adjetivos",
         "Opinar sobre cosas y personas"
+      ],
+      "fr": [
+        "Décrire avec des adjectifs",
+        "Donner son avis sur les choses et les personnes"
+      ],
+      "gl": [
+        "Describir con adxectivos",
+        "Opinar sobre cousas e persoas"
+      ],
+      "hi": [
+        "विशेषणों से वर्णन करना",
+        "चीज़ों और लोगों के बारे में राय देना"
+      ],
+      "it": [
+        "Descrivere usando gli aggettivi",
+        "Esprimere opinioni su cose e persone"
+      ],
+      "ja": [
+        "形容詞を使って描写する",
+        "物や人について意見を述べる"
+      ],
+      "pt": [
+        "Descrever com adjetivos",
+        "Dar opiniões sobre coisas e pessoas"
+      ],
+      "sw": [
+        "Kueleza kwa kutumia vivumishi",
+        "Kutoa maoni kuhusu vitu na watu"
+      ],
+      "ur": [
+        "صفات کے ذریعے وضاحت کرنا",
+        "چیزوں اور لوگوں کے بارے میں رائے دینا"
+      ],
+      "zh": [
+        "使用形容词进行描述",
+        "表达对事物和人物的看法"
       ]
     },
     "tables": [
@@ -1563,7 +2194,7 @@
         "rows": [
           [
             "bueno",
-            "Good."
+            "good"
           ],
           [
             "malo",
@@ -1579,7 +2210,7 @@
           ],
           [
             "largo / alto",
-            "long / high"
+            "long / tall"
           ],
           [
             "bajo / corto",
@@ -1615,8 +2246,18 @@
       }
     ],
     "title": {
+      "de": "Adjektive",
       "en": "Adjectives",
-      "es": "Los adjetivos"
+      "es": "Los adjetivos",
+      "fr": "Les adjectifs",
+      "gl": "Os adxectivos",
+      "hi": "विशेषण",
+      "it": "Gli aggettivi",
+      "ja": "形容詞",
+      "pt": "Os adjetivos",
+      "sw": "Vivumishi",
+      "ur": "صفات",
+      "zh": "形容词"
     },
     "unit": 14
   },
@@ -1638,7 +2279,7 @@
     "dialogue": [
       {
         "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
-        "en": "shopping / going for purchases",
+        "en": "shopping",
         "es": "compras / ir de compras",
         "speaker": "A"
       },
@@ -1668,7 +2309,7 @@
       },
       {
         "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
-        "en": "seller / tenderer",
+        "en": "seller / shop assistant",
         "es": "vendedor / tendero",
         "speaker": "B"
       },
@@ -1698,7 +2339,7 @@
       },
       {
         "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
-        "en": "cash / money in the form of",
+        "en": "cash",
         "es": "efectivo / dinero en efectivo",
         "speaker": "A"
       },
@@ -1713,13 +2354,13 @@
       {
         "items": [
           {
-            "answer": "shopping / going for purchases",
+            "answer": "shopping",
             "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
             "options": [
+              "shopping",
               "supermarket",
               "customer / buyer",
-              "shopping / going for purchases",
-              "shopping centre"
+              "Indian rupee (INR)"
             ],
             "prompt": "compras / ir de compras"
           },
@@ -1727,10 +2368,10 @@
             "answer": "shop",
             "concept": "c:viajes-compras-y-servicios.tienda",
             "options": [
-              "seller / tenderer",
               "shop",
-              "card",
-              "cash / money in the form of"
+              "shopping centre",
+              "price",
+              "cash"
             ],
             "prompt": "tienda"
           },
@@ -1738,9 +2379,9 @@
             "answer": "market",
             "concept": "c:viajes-compras-y-servicios.mercado",
             "options": [
-              "Indian rupee (INR)",
-              "shop",
               "market",
+              "seller / shop assistant",
+              "money",
               "card"
             ],
             "prompt": "mercado"
@@ -1749,10 +2390,10 @@
             "answer": "supermarket",
             "concept": "c:viajes-compras-y-servicios.supermercado",
             "options": [
+              "supermarket",
+              "customer / buyer",
               "Indian rupee (INR)",
-              "price",
-              "shop",
-              "supermarket"
+              "shopping"
             ],
             "prompt": "supermercado"
           },
@@ -1760,21 +2401,21 @@
             "answer": "shopping centre",
             "concept": "c:viajes-compras-y-servicios.centro-comercial",
             "options": [
-              "supermarket",
-              "seller / tenderer",
               "shopping centre",
-              "market"
+              "price",
+              "cash",
+              "shop"
             ],
             "prompt": "centro comercial"
           },
           {
-            "answer": "seller / tenderer",
+            "answer": "seller / shop assistant",
             "concept": "c:viajes-compras-y-servicios.vendedor-tendero",
             "options": [
-              "shopping / going for purchases",
-              "Indian rupee (INR)",
-              "seller / tenderer",
-              "supermarket"
+              "seller / shop assistant",
+              "money",
+              "card",
+              "market"
             ],
             "prompt": "vendedor / tendero"
           },
@@ -1782,10 +2423,10 @@
             "answer": "customer / buyer",
             "concept": "c:viajes-compras-y-servicios.cliente-comprador",
             "options": [
-              "shopping / going for purchases",
-              "price",
-              "cash / money in the form of",
-              "customer / buyer"
+              "customer / buyer",
+              "Indian rupee (INR)",
+              "shopping",
+              "supermarket"
             ],
             "prompt": "cliente / comprador"
           },
@@ -1793,12 +2434,56 @@
             "answer": "price",
             "concept": "c:viajes-compras-y-servicios.precio",
             "options": [
-              "money",
-              "cash / money in the form of",
-              "shopping / going for purchases",
-              "price"
+              "price",
+              "cash",
+              "shop",
+              "shopping centre"
             ],
             "prompt": "precio"
+          },
+          {
+            "answer": "money",
+            "concept": "c:viajes-compras-y-servicios.dinero",
+            "options": [
+              "money",
+              "card",
+              "market",
+              "seller / shop assistant"
+            ],
+            "prompt": "dinero"
+          },
+          {
+            "answer": "Indian rupee (INR)",
+            "concept": "c:viajes-compras-y-servicios.rupia-india-inr",
+            "options": [
+              "Indian rupee (INR)",
+              "shopping",
+              "supermarket",
+              "customer / buyer"
+            ],
+            "prompt": "rupia india (INR)"
+          },
+          {
+            "answer": "cash",
+            "concept": "c:viajes-compras-y-servicios.efectivo-dinero-en-efectivo",
+            "options": [
+              "cash",
+              "shop",
+              "shopping centre",
+              "price"
+            ],
+            "prompt": "efectivo / dinero en efectivo"
+          },
+          {
+            "answer": "card",
+            "concept": "c:viajes-compras-y-servicios.tarjeta",
+            "options": [
+              "card",
+              "market",
+              "seller / shop assistant",
+              "money"
+            ],
+            "prompt": "tarjeta"
           }
         ],
         "title": {
@@ -1809,14 +2494,31 @@
       }
     ],
     "explanation": {
+      "de": "Wörter zum Einkaufen, Bezahlen und zur Nutzung von Dienstleistungen auf Reisen.",
       "en": "Words to shop, pay and use services during a trip.",
-      "es": "Palabras para comprar, pagar y usar servicios durante un viaje."
+      "es": "Palabras para comprar, pagar y usar servicios durante un viaje.",
+      "fr": "Des mots pour acheter, payer et utiliser des services pendant un voyage.",
+      "gl": "Vocabulario para mercar, pagar e utilizar servizos durante unha viaxe.",
+      "hi": "यात्रा के दौरान खरीदने, भुगतान करने और सेवाओं का उपयोग करने के शब्द।",
+      "it": "Parole utili per fare acquisti, pagare e usare servizi durante un viaggio.",
+      "ja": "旅行中に買い物をし、支払いをし、サービスを利用するための語彙を学びます。",
+      "pt": "Palavras para comprar, pagar e utilizar serviços durante uma viagem.",
+      "sw": "Maneno ya kununua, kulipa na kutumia huduma wakati wa safari.",
+      "ur": "سفر کے دوران خریدنے، ادائیگی کرنے اور خدمات استعمال کرنے کے الفاظ۔",
+      "zh": "学习旅行期间购物、付款和使用服务时常用的词语。"
     },
     "generator": "build_lessons",
     "id": "en-u15-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A2",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Einkäufe und Dienstleistungen erledigen",
+        "Nach Preisen und Öffnungszeiten fragen"
+      ],
       "en": [
         "Handle shopping and services",
         "Ask about prices and opening hours"
@@ -1824,6 +2526,42 @@
       "es": [
         "Resolver compras y servicios",
         "Preguntar precios y horarios"
+      ],
+      "fr": [
+        "Effectuer des achats et utiliser des services",
+        "Demander les prix et les horaires d'ouverture"
+      ],
+      "gl": [
+        "Xestionar compras e servizos",
+        "Preguntar polos prezos e os horarios de apertura"
+      ],
+      "hi": [
+        "खरीदारी और सेवाओं से जुड़े काम करना",
+        "कीमत और खुलने के समय पूछना"
+      ],
+      "it": [
+        "Gestire acquisti e servizi",
+        "Chiedere prezzi e orari di apertura"
+      ],
+      "ja": [
+        "買い物やサービスを利用する",
+        "価格や営業時間を尋ねる"
+      ],
+      "pt": [
+        "Resolver compras e utilizar serviços",
+        "Perguntar preços e horários de funcionamento"
+      ],
+      "sw": [
+        "Kushughulikia ununuzi na huduma",
+        "Kuuliza bei na saa za kazi"
+      ],
+      "ur": [
+        "خریداری اور خدمات سے متعلق کام کرنا",
+        "قیمت اور اوقاتِ کار پوچھنا"
+      ],
+      "zh": [
+        "处理购物和服务需求",
+        "询问价格和营业时间"
       ]
     },
     "tables": [
@@ -1835,7 +2573,7 @@
         "rows": [
           [
             "compras / ir de compras",
-            "shopping / going for purchases"
+            "shopping"
           ],
           [
             "tienda",
@@ -1855,7 +2593,7 @@
           ],
           [
             "vendedor / tendero",
-            "seller / tenderer"
+            "seller / shop assistant"
           ],
           [
             "cliente / comprador",
@@ -1875,7 +2613,7 @@
           ],
           [
             "efectivo / dinero en efectivo",
-            "cash / money in the form of"
+            "cash"
           ],
           [
             "tarjeta",
@@ -1887,8 +2625,18 @@
       }
     ],
     "title": {
+      "de": "Reisen, Einkaufen und Dienstleistungen",
       "en": "Travel, shopping and services",
-      "es": "Viajes, compras y servicios"
+      "es": "Viajes, compras y servicios",
+      "fr": "Voyages, achats et services",
+      "gl": "Viaxes, compras e servizos",
+      "hi": "यात्रा, खरीदारी और सेवाएँ",
+      "it": "Viaggi, acquisti e servizi",
+      "ja": "旅行、買い物、サービス",
+      "pt": "Viagens, compras e serviços",
+      "sw": "Safari, ununuzi na huduma",
+      "ur": "سفر، خریداری اور خدمات",
+      "zh": "旅行、购物与服务"
     },
     "unit": 15
   },
@@ -1916,8 +2664,8 @@
       },
       {
         "concept": "c:transporte-y-viajes.viaje-trayecto",
-        "en": "travel / journey",
-        "es": "viaje / trayecto",
+        "en": "journey",
+        "es": "trayecto",
         "speaker": "B"
       },
       {
@@ -1928,8 +2676,8 @@
       },
       {
         "concept": "c:transporte-y-viajes.coche-auto",
-        "en": "car / vehicle",
-        "es": "coche / auto",
+        "en": "car",
+        "es": "coche",
         "speaker": "B"
       },
       {
@@ -1952,13 +2700,13 @@
       },
       {
         "concept": "c:transporte-y-viajes.metro",
-        "en": "Subway",
+        "en": "subway",
         "es": "metro",
         "speaker": "B"
       },
       {
         "concept": "c:transporte-y-viajes.avion",
-        "en": "aircraft",
+        "en": "airplane",
         "es": "avión",
         "speaker": "A"
       },
@@ -1971,7 +2719,7 @@
       {
         "concept": "c:transporte-y-viajes.barco-bote",
         "en": "boat / ship",
-        "es": "barco / bote",
+        "es": "barco / buque",
         "speaker": "A"
       },
       {
@@ -1988,54 +2736,54 @@
             "answer": "travel",
             "concept": "c:transporte-y-viajes.viaje",
             "options": [
-              "taxi",
-              "boat / aircraft",
-              "boat / ship",
-              "travel"
+              "travel",
+              "car",
+              "train",
+              "boat / aircraft"
             ],
             "prompt": "viaje"
           },
           {
-            "answer": "travel / journey",
+            "answer": "journey",
             "concept": "c:transporte-y-viajes.viaje-trayecto",
             "options": [
-              "Subway",
-              "tourism",
-              "boat / ship",
-              "travel / journey"
+              "journey",
+              "taxi",
+              "subway",
+              "boat / ship"
             ],
-            "prompt": "viaje / trayecto"
+            "prompt": "trayecto"
           },
           {
             "answer": "tourism",
             "concept": "c:transporte-y-viajes.turismo",
             "options": [
-              "travel / journey",
-              "boat / aircraft",
-              "Subway",
-              "tourism"
+              "tourism",
+              "bus",
+              "airplane",
+              "bicycle"
             ],
             "prompt": "turismo"
           },
           {
-            "answer": "car / vehicle",
+            "answer": "car",
             "concept": "c:transporte-y-viajes.coche-auto",
             "options": [
-              "car / vehicle",
-              "aircraft",
+              "car",
+              "train",
               "boat / aircraft",
               "travel"
             ],
-            "prompt": "coche / auto"
+            "prompt": "coche"
           },
           {
             "answer": "taxi",
             "concept": "c:transporte-y-viajes.taxi",
             "options": [
-              "travel",
-              "tourism",
               "taxi",
-              "travel / journey"
+              "subway",
+              "boat / ship",
+              "journey"
             ],
             "prompt": "taxi"
           },
@@ -2043,10 +2791,10 @@
             "answer": "bus",
             "concept": "c:transporte-y-viajes.autobus",
             "options": [
-              "car / vehicle",
-              "taxi",
               "bus",
-              "bicycle"
+              "airplane",
+              "bicycle",
+              "tourism"
             ],
             "prompt": "autobús"
           },
@@ -2054,23 +2802,67 @@
             "answer": "train",
             "concept": "c:transporte-y-viajes.tren",
             "options": [
-              "boat / aircraft",
-              "bus",
               "train",
-              "bicycle"
+              "boat / aircraft",
+              "travel",
+              "car"
             ],
             "prompt": "tren"
           },
           {
-            "answer": "Subway",
+            "answer": "subway",
             "concept": "c:transporte-y-viajes.metro",
             "options": [
-              "travel",
-              "Subway",
-              "boat / aircraft",
-              "aircraft"
+              "subway",
+              "boat / ship",
+              "journey",
+              "taxi"
             ],
             "prompt": "metro"
+          },
+          {
+            "answer": "airplane",
+            "concept": "c:transporte-y-viajes.avion",
+            "options": [
+              "airplane",
+              "bicycle",
+              "tourism",
+              "bus"
+            ],
+            "prompt": "avión"
+          },
+          {
+            "answer": "boat / aircraft",
+            "concept": "c:transporte-y-viajes.barco-avion",
+            "options": [
+              "boat / aircraft",
+              "travel",
+              "car",
+              "train"
+            ],
+            "prompt": "barco / avión"
+          },
+          {
+            "answer": "boat / ship",
+            "concept": "c:transporte-y-viajes.barco-bote",
+            "options": [
+              "boat / ship",
+              "journey",
+              "taxi",
+              "subway"
+            ],
+            "prompt": "barco / buque"
+          },
+          {
+            "answer": "bicycle",
+            "concept": "c:transporte-y-viajes.bicicleta",
+            "options": [
+              "bicycle",
+              "tourism",
+              "bus",
+              "airplane"
+            ],
+            "prompt": "bicicleta"
           }
         ],
         "title": {
@@ -2081,21 +2873,74 @@
       }
     ],
     "explanation": {
-      "en": "Means of transport and words useful to get around.",
-      "es": "Medios de transporte y palabras útiles para desplazarse."
+      "de": "Wörter für Verkehrsmittel und alltägliche Wege.",
+      "en": "Words for transport, journeys and everyday ways of getting around.",
+      "es": "Palabras para los medios de transporte, los trayectos y los viajes cotidianos.",
+      "fr": "Vocabulaire des moyens de transport, des trajets et des voyages du quotidien.",
+      "gl": "Palabras sobre medios de transporte, traxectos e viaxes cotiás.",
+      "hi": "यातायात के साधनों, सफ़र और रोज़मर्रा के आवागमन से जुड़े शब्द।",
+      "it": "Parole per i mezzi di trasporto, gli spostamenti e i viaggi quotidiani.",
+      "ja": "交通手段、移動、日常の旅行に関する語彙。",
+      "pt": "Palavras sobre meios de transporte, trajetos e viagens do dia a dia.",
+      "sw": "Maneno kuhusu vyombo vya usafiri, safari na njia za kila siku.",
+      "ur": "ذرائع آمدورفت، راستوں اور روزمرہ کے سفر سے متعلق الفاظ۔",
+      "zh": "学习交通工具、行程和日常出行相关词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u16-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A2",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Verkehrsmittel benennen",
+        "Über Fortbewegung und Reisen sprechen"
+      ],
       "en": [
         "Name means of transport",
-        "Get around and travel"
+        "Talk about getting around and travelling"
       ],
       "es": [
         "Nombrar medios de transporte",
-        "Moverse y viajar"
+        "Hablar de desplazamientos y viajes"
+      ],
+      "fr": [
+        "Nommer les moyens de transport",
+        "Parler des déplacements et des voyages"
+      ],
+      "gl": [
+        "Nomear medios de transporte",
+        "Falar de desprazamentos e viaxes"
+      ],
+      "hi": [
+        "यातायात के साधनों के नाम बताना",
+        "आने-जाने और यात्रा के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare i mezzi di trasporto",
+        "Parlare degli spostamenti e dei viaggi"
+      ],
+      "ja": [
+        "交通手段の名前を言う",
+        "移動や旅行について話す"
+      ],
+      "pt": [
+        "Nomear meios de transporte",
+        "Falar sobre deslocações e viagens"
+      ],
+      "sw": [
+        "Kutaja njia za usafiri",
+        "Kuzungumza kuhusu kwenda sehemu mbalimbali na kusafiri"
+      ],
+      "ur": [
+        "ذرائع آمدورفت کے نام بتانا",
+        "آنے جانے اور سفر کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出交通工具的名称",
+        "谈论出行和旅行"
       ]
     },
     "tables": [
@@ -2110,16 +2955,16 @@
             "travel"
           ],
           [
-            "viaje / trayecto",
-            "travel / journey"
+            "trayecto",
+            "journey"
           ],
           [
             "turismo",
             "tourism"
           ],
           [
-            "coche / auto",
-            "car / vehicle"
+            "coche",
+            "car"
           ],
           [
             "taxi",
@@ -2135,18 +2980,18 @@
           ],
           [
             "metro",
-            "Subway"
+            "subway"
           ],
           [
             "avión",
-            "aircraft"
+            "airplane"
           ],
           [
             "barco / avión",
             "boat / aircraft"
           ],
           [
-            "barco / bote",
+            "barco / buque",
             "boat / ship"
           ],
           [
@@ -2159,8 +3004,18 @@
       }
     ],
     "title": {
+      "de": "Verkehr und Reisen",
       "en": "Transport and travel",
-      "es": "El transporte y los viajes"
+      "es": "El transporte y los viajes",
+      "fr": "Les transports et les voyages",
+      "gl": "O transporte e as viaxes",
+      "hi": "यातायात और यात्रा",
+      "it": "I trasporti e i viaggi",
+      "ja": "交通と旅行",
+      "pt": "Transportes e viagens",
+      "sw": "Usafiri na safari",
+      "ur": "آمدورفت اور سفر",
+      "zh": "交通与旅行"
     },
     "unit": 16
   },
@@ -2195,7 +3050,7 @@
       {
         "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
         "en": "class / classroom",
-        "es": "clase / aula / grado",
+        "es": "clase / aula",
         "speaker": "A"
       },
       {
@@ -2213,7 +3068,7 @@
       {
         "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
         "en": "subject / topic",
-        "es": "materia / tema / asunto",
+        "es": "asignatura / tema",
         "speaker": "B"
       },
       {
@@ -2248,7 +3103,7 @@
       },
       {
         "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-        "en": "language / tongue",
+        "en": "language",
         "es": "idioma / lengua",
         "speaker": "B"
       }
@@ -2260,10 +3115,10 @@
             "answer": "education",
             "concept": "c:educacion-y-aprendizaje.educacion",
             "options": [
-              "subject / topic",
-              "curriculum / course",
-              "language / tongue",
-              "education"
+              "education",
+              "lesson",
+              "mathematics",
+              "geography"
             ],
             "prompt": "educación"
           },
@@ -2271,10 +3126,10 @@
             "answer": "school",
             "concept": "c:educacion-y-aprendizaje.escuela",
             "options": [
-              "subject / topic",
-              "geography",
-              "mathematics",
-              "school"
+              "school",
+              "curriculum / course",
+              "science",
+              "literature"
             ],
             "prompt": "escuela"
           },
@@ -2282,21 +3137,21 @@
             "answer": "class / classroom",
             "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
             "options": [
+              "class / classroom",
               "subject / topic",
-              "geography",
               "history",
-              "class / classroom"
+              "language"
             ],
-            "prompt": "clase / aula / grado"
+            "prompt": "clase / aula"
           },
           {
             "answer": "lesson",
             "concept": "c:educacion-y-aprendizaje.leccion",
             "options": [
-              "history",
-              "language / tongue",
-              "subject / topic",
-              "lesson"
+              "lesson",
+              "mathematics",
+              "geography",
+              "education"
             ],
             "prompt": "lección"
           },
@@ -2304,10 +3159,10 @@
             "answer": "curriculum / course",
             "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
             "options": [
-              "school",
-              "geography",
-              "mathematics",
-              "curriculum / course"
+              "curriculum / course",
+              "science",
+              "literature",
+              "school"
             ],
             "prompt": "plan de estudios / curso"
           },
@@ -2316,20 +3171,20 @@
             "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
             "options": [
               "subject / topic",
-              "school",
-              "geography",
-              "literature"
+              "history",
+              "language",
+              "class / classroom"
             ],
-            "prompt": "materia / tema / asunto"
+            "prompt": "asignatura / tema"
           },
           {
             "answer": "mathematics",
             "concept": "c:educacion-y-aprendizaje.matematicas",
             "options": [
-              "language / tongue",
-              "geography",
               "mathematics",
-              "school"
+              "geography",
+              "education",
+              "lesson"
             ],
             "prompt": "matemáticas"
           },
@@ -2337,12 +3192,56 @@
             "answer": "science",
             "concept": "c:educacion-y-aprendizaje.ciencia",
             "options": [
-              "education",
-              "mathematics",
-              "language / tongue",
-              "science"
+              "science",
+              "literature",
+              "school",
+              "curriculum / course"
             ],
             "prompt": "ciencia"
+          },
+          {
+            "answer": "history",
+            "concept": "c:educacion-y-aprendizaje.historia",
+            "options": [
+              "history",
+              "language",
+              "class / classroom",
+              "subject / topic"
+            ],
+            "prompt": "historia"
+          },
+          {
+            "answer": "geography",
+            "concept": "c:educacion-y-aprendizaje.geografia",
+            "options": [
+              "geography",
+              "education",
+              "lesson",
+              "mathematics"
+            ],
+            "prompt": "geografía"
+          },
+          {
+            "answer": "literature",
+            "concept": "c:educacion-y-aprendizaje.literatura",
+            "options": [
+              "literature",
+              "school",
+              "curriculum / course",
+              "science"
+            ],
+            "prompt": "literatura"
+          },
+          {
+            "answer": "language",
+            "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+            "options": [
+              "language",
+              "class / classroom",
+              "subject / topic",
+              "history"
+            ],
+            "prompt": "idioma / lengua"
           }
         ],
         "title": {
@@ -2353,21 +3252,74 @@
       }
     ],
     "explanation": {
-      "en": "Words from school and learning.",
-      "es": "Palabras de la escuela y del aprendizaje."
+      "de": "Wörter rund um Schule, Unterricht und Lernen.",
+      "en": "Words for school, lessons, subjects and learning.",
+      "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+      "fr": "Vocabulaire de l’école, des cours, des matières et de l’apprentissage.",
+      "gl": "Palabras relacionadas coa escola, as clases e a aprendizaxe.",
+      "hi": "स्कूल, पाठ, विषयों और सीखने से जुड़े शब्द।",
+      "it": "Parole legate alla scuola, alle lezioni, alle materie e all’apprendimento.",
+      "ja": "学校、授業、科目、学習に関する語彙。",
+      "pt": "Palavras relacionadas com a escola, as aulas, as disciplinas e a aprendizagem.",
+      "sw": "Maneno kuhusu shule, masomo, madarasa na kujifunza.",
+      "ur": "اسکول، اسباق، مضامین اور سیکھنے سے متعلق الفاظ۔",
+      "zh": "学习学校、课程、学科和学习活动相关词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u17-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Über das Lernen und die Ausbildung sprechen",
+        "Schule und Unterrichtsfächer benennen"
+      ],
       "en": [
-        "Talk about studies",
-        "Name school and its objects"
+        "Talk about education and studies",
+        "Name school subjects and places"
       ],
       "es": [
-        "Hablar de estudios",
-        "Nombrar la escuela y sus objetos"
+        "Hablar de educación y estudios",
+        "Nombrar asignaturas y espacios escolares"
+      ],
+      "fr": [
+        "Parler d’éducation et d’études",
+        "Nommer les matières et les lieux de l’école"
+      ],
+      "gl": [
+        "Falar de educación e estudos",
+        "Nomear materias e espazos escolares"
+      ],
+      "hi": [
+        "शिक्षा और पढ़ाई के बारे में बात करना",
+        "स्कूल के विषयों और स्थानों के नाम बताना"
+      ],
+      "it": [
+        "Parlare di istruzione e studi",
+        "Nominare le materie e gli ambienti scolastici"
+      ],
+      "ja": [
+        "教育や勉強について話す",
+        "学校の科目や場所の名前を言う"
+      ],
+      "pt": [
+        "Falar sobre educação e estudos",
+        "Nomear disciplinas e espaços escolares"
+      ],
+      "sw": [
+        "Kuzungumza kuhusu elimu na masomo",
+        "Kutaja masomo na maeneo ya shule"
+      ],
+      "ur": [
+        "تعلیم اور پڑھائی کے بارے میں بات کرنا",
+        "اسکول کے مضامین اور جگہوں کے نام بتانا"
+      ],
+      "zh": [
+        "谈论教育和学习",
+        "说出学校科目和场所的名称"
       ]
     },
     "tables": [
@@ -2386,7 +3338,7 @@
             "school"
           ],
           [
-            "clase / aula / grado",
+            "clase / aula",
             "class / classroom"
           ],
           [
@@ -2398,7 +3350,7 @@
             "curriculum / course"
           ],
           [
-            "materia / tema / asunto",
+            "asignatura / tema",
             "subject / topic"
           ],
           [
@@ -2423,7 +3375,7 @@
           ],
           [
             "idioma / lengua",
-            "language / tongue"
+            "language"
           ]
         ],
         "title": "es · en",
@@ -2431,8 +3383,18 @@
       }
     ],
     "title": {
+      "de": "Bildung und Lernen",
       "en": "Education and learning",
-      "es": "La educación y el aprendizaje"
+      "es": "La educación y el aprendizaje",
+      "fr": "L’éducation et l’apprentissage",
+      "gl": "A educación e a aprendizaxe",
+      "hi": "शिक्षा और सीखना",
+      "it": "Istruzione e apprendimento",
+      "ja": "教育と学習",
+      "pt": "Educação e aprendizagem",
+      "sw": "Elimu na kujifunza",
+      "ur": "تعلیم اور سیکھنا",
+      "zh": "教育与学习"
     },
     "unit": 17
   },
@@ -2460,14 +3422,14 @@
       },
       {
         "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
-        "en": "computer / PC",
+        "en": "computer",
         "es": "computadora / ordenador",
         "speaker": "B"
       },
       {
         "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
-        "en": "laptop / laptop",
-        "es": "portátil / laptop",
+        "en": "laptop",
+        "es": "portátil",
         "speaker": "A"
       },
       {
@@ -2478,7 +3440,7 @@
       },
       {
         "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
-        "en": "mobile / cell phone",
+        "en": "mobile phone",
         "es": "teléfono móvil / celular",
         "speaker": "A"
       },
@@ -2502,7 +3464,7 @@
       },
       {
         "concept": "c:tecnologia-y-comunicacion.raton-informatica",
-        "en": "mouse (computer)",
+        "en": "computer mouse",
         "es": "ratón (informática)",
         "speaker": "A"
       },
@@ -2532,54 +3494,54 @@
             "answer": "technology",
             "concept": "c:tecnologia-y-comunicacion.tecnologia",
             "options": [
-              "technology",
-              "computer / PC",
-              "laptop / laptop",
-              "mouse (computer)"
+              "computer",
+              "mobile phone",
+              "computer mouse",
+              "technology"
             ],
             "prompt": "tecnología"
           },
           {
-            "answer": "computer / PC",
+            "answer": "computer",
             "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
             "options": [
-              "laptop / laptop",
-              "keyboard",
-              "tablet",
-              "computer / PC"
+              "laptop",
+              "phone",
+              "printer",
+              "computer"
             ],
             "prompt": "computadora / ordenador"
           },
           {
-            "answer": "laptop / laptop",
+            "answer": "laptop",
             "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
             "options": [
-              "technology",
-              "laptop / laptop",
-              "mobile / cell phone",
-              "phone"
+              "tablet",
+              "screen",
+              "camera",
+              "laptop"
             ],
-            "prompt": "portátil / laptop"
+            "prompt": "portátil"
           },
           {
             "answer": "tablet",
             "concept": "c:tecnologia-y-comunicacion.tableta",
             "options": [
+              "mobile phone",
+              "keyboard",
               "microphone",
-              "printer",
-              "phone",
               "tablet"
             ],
             "prompt": "tableta"
           },
           {
-            "answer": "mobile / cell phone",
+            "answer": "mobile phone",
             "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
             "options": [
-              "keyboard",
-              "computer / PC",
-              "tablet",
-              "mobile / cell phone"
+              "phone",
+              "computer mouse",
+              "technology",
+              "mobile phone"
             ],
             "prompt": "teléfono móvil / celular"
           },
@@ -2587,10 +3549,10 @@
             "answer": "phone",
             "concept": "c:tecnologia-y-comunicacion.telefono",
             "options": [
+              "screen",
               "printer",
-              "laptop / laptop",
-              "phone",
-              "keyboard"
+              "computer",
+              "phone"
             ],
             "prompt": "teléfono"
           },
@@ -2598,10 +3560,10 @@
             "answer": "screen",
             "concept": "c:tecnologia-y-comunicacion.pantalla",
             "options": [
-              "technology",
               "keyboard",
-              "screen",
-              "camera"
+              "camera",
+              "laptop",
+              "screen"
             ],
             "prompt": "pantalla"
           },
@@ -2609,12 +3571,56 @@
             "answer": "keyboard",
             "concept": "c:tecnologia-y-comunicacion.teclado",
             "options": [
+              "computer mouse",
+              "microphone",
               "tablet",
-              "screen",
-              "keyboard",
-              "computer / PC"
+              "keyboard"
             ],
             "prompt": "teclado"
+          },
+          {
+            "answer": "computer mouse",
+            "concept": "c:tecnologia-y-comunicacion.raton-informatica",
+            "options": [
+              "printer",
+              "technology",
+              "mobile phone",
+              "computer mouse"
+            ],
+            "prompt": "ratón (informática)"
+          },
+          {
+            "answer": "printer",
+            "concept": "c:tecnologia-y-comunicacion.impresora",
+            "options": [
+              "camera",
+              "computer",
+              "phone",
+              "printer"
+            ],
+            "prompt": "impresora"
+          },
+          {
+            "answer": "camera",
+            "concept": "c:tecnologia-y-comunicacion.camara",
+            "options": [
+              "microphone",
+              "laptop",
+              "screen",
+              "camera"
+            ],
+            "prompt": "cámara"
+          },
+          {
+            "answer": "microphone",
+            "concept": "c:tecnologia-y-comunicacion.microfono",
+            "options": [
+              "technology",
+              "tablet",
+              "keyboard",
+              "microphone"
+            ],
+            "prompt": "micrófono"
           }
         ],
         "title": {
@@ -2625,86 +3631,162 @@
       }
     ],
     "explanation": {
-      "en": "Devices, internet and everyday communication.",
-      "es": "Aparatos, internet y comunicación del día a día."
+      "de": "Geräte benennen und über digitale Kommunikation sprechen.",
+      "en": "Name everyday devices and talk about digital communication.",
+      "es": "Nombrar dispositivos cotidianos y hablar de comunicación digital.",
+      "fr": "Nommer les appareils courants et parler de communication numérique.",
+      "gl": "Nomear dispositivos habituais e falar de comunicación dixital.",
+      "hi": "रोज़मर्रा के उपकरणों के नाम बताना और डिजिटल संचार के बारे में बात करना।",
+      "it": "Nominare i dispositivi di uso comune e parlare di comunicazione digitale.",
+      "ja": "身近な機器の名前を覚え、デジタル通信について話します。",
+      "pt": "Nomear dispositivos do dia a dia e falar sobre comunicação digital.",
+      "sw": "Kutaja vifaa vya kila siku na kuzungumzia mawasiliano ya kidijitali.",
+      "ur": "روزمرہ کے آلات کے نام بتانا اور ڈیجیٹل رابطے کے بارے میں بات کرنا۔",
+      "zh": "学习常见设备名称，并谈论数字通信。"
     },
     "generator": "build_lessons",
     "id": "en-u18-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A2",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Alltägliche technische Geräte benennen",
+        "Über Telefon und digitale Kommunikation sprechen"
+      ],
       "en": [
-        "Name devices and services",
-        "Talk on the phone and online"
+        "Name common technology devices",
+        "Talk about phone and digital communication"
       ],
       "es": [
-        "Nombrar aparatos y servicios",
-        "Hablar por teléfono e internet"
+        "Nombrar dispositivos tecnológicos habituales",
+        "Hablar del teléfono y la comunicación digital"
+      ],
+      "fr": [
+        "Nommer les appareils technologiques courants",
+        "Parler du téléphone et de la communication numérique"
+      ],
+      "gl": [
+        "Nomear dispositivos tecnolóxicos habituais",
+        "Falar do teléfono e da comunicación dixital"
+      ],
+      "hi": [
+        "आम तकनीकी उपकरणों के नाम बताना",
+        "फ़ोन और डिजिटल संचार के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare i dispositivi tecnologici più comuni",
+        "Parlare del telefono e della comunicazione digitale"
+      ],
+      "ja": [
+        "身近なテクノロジー機器の名前を言う",
+        "電話やデジタル通信について話す"
+      ],
+      "pt": [
+        "Nomear dispositivos tecnológicos comuns",
+        "Falar sobre o telefone e a comunicação digital"
+      ],
+      "sw": [
+        "Kutaja vifaa vya teknolojia vinavyotumika kila siku",
+        "Kuzungumzia simu na mawasiliano ya kidijitali"
+      ],
+      "ur": [
+        "عام تکنیکی آلات کے نام بتانا",
+        "فون اور ڈیجیٹل رابطے کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出常见科技设备的名称",
+        "谈论电话和数字通信"
       ]
     },
     "tables": [
       {
         "columns": [
           "es",
+          "en",
           "en"
         ],
         "rows": [
           [
             "tecnología",
+            "technology",
             "technology"
           ],
           [
             "computadora / ordenador",
-            "computer / PC"
+            "computer",
+            "computer"
           ],
           [
-            "portátil / laptop",
-            "laptop / laptop"
+            "portátil",
+            "laptop",
+            "laptop"
           ],
           [
             "tableta",
+            "tablet",
             "tablet"
           ],
           [
             "teléfono móvil / celular",
-            "mobile / cell phone"
+            "mobile phone",
+            "mobile phone"
           ],
           [
             "teléfono",
+            "phone",
             "phone"
           ],
           [
             "pantalla",
+            "screen",
             "screen"
           ],
           [
             "teclado",
+            "keyboard",
             "keyboard"
           ],
           [
             "ratón (informática)",
-            "mouse (computer)"
+            "computer mouse",
+            "computer mouse"
           ],
           [
             "impresora",
+            "printer",
             "printer"
           ],
           [
             "cámara",
+            "camera",
             "camera"
           ],
           [
             "micrófono",
+            "microphone",
             "microphone"
           ]
         ],
-        "title": "es · en",
+        "title": "es · en · en",
         "type": "vocabulary"
       }
     ],
     "title": {
+      "de": "Technologie und Kommunikation",
       "en": "Technology and communication",
-      "es": "La tecnología y la comunicación"
+      "es": "Tecnología y comunicación",
+      "fr": "Technologie et communication",
+      "gl": "Tecnoloxía e comunicación",
+      "hi": "प्रौद्योगिकी और संचार",
+      "it": "Tecnologia e comunicazione",
+      "ja": "テクノロジーとコミュニケーション",
+      "pt": "Tecnologia e comunicação",
+      "sw": "Teknolojia na mawasiliano",
+      "ur": "ٹیکنالوجی اور مواصلات",
+      "zh": "科技与通信"
     },
     "unit": 18
   },
@@ -2780,14 +3862,14 @@
       },
       {
         "concept": "c:naturaleza-y-clima.hierba-cesped",
-        "en": "grass / lawn",
+        "en": "grass",
         "es": "hierba / césped",
         "speaker": "B"
       },
       {
         "concept": "c:naturaleza-y-clima.bosque-selva",
-        "en": "forest / jungle",
-        "es": "bosque / selva",
+        "en": "forest",
+        "es": "bosque",
         "speaker": "A"
       },
       {
@@ -2804,10 +3886,10 @@
             "answer": "nature",
             "concept": "c:naturaleza-y-clima.naturaleza",
             "options": [
-              "nature",
+              "tree",
+              "leaf",
               "seed",
-              "plant",
-              "root"
+              "nature"
             ],
             "prompt": "naturaleza"
           },
@@ -2815,10 +3897,10 @@
             "answer": "tree",
             "concept": "c:naturaleza-y-clima.arbol",
             "options": [
-              "mountain",
-              "tree",
-              "nature",
-              "branch"
+              "plant",
+              "root",
+              "grass",
+              "tree"
             ],
             "prompt": "árbol"
           },
@@ -2826,9 +3908,9 @@
             "answer": "plant",
             "concept": "c:naturaleza-y-clima.planta",
             "options": [
-              "grass / lawn",
-              "tree",
-              "seed",
+              "flower",
+              "branch",
+              "forest",
               "plant"
             ],
             "prompt": "planta"
@@ -2837,9 +3919,9 @@
             "answer": "flower",
             "concept": "c:naturaleza-y-clima.flor",
             "options": [
-              "branch",
+              "leaf",
               "trunk / stem",
-              "forest / jungle",
+              "mountain",
               "flower"
             ],
             "prompt": "flor"
@@ -2848,10 +3930,10 @@
             "answer": "leaf",
             "concept": "c:naturaleza-y-clima.hoja",
             "options": [
-              "leaf",
-              "tree",
+              "root",
               "seed",
-              "grass / lawn"
+              "nature",
+              "leaf"
             ],
             "prompt": "hoja"
           },
@@ -2859,9 +3941,9 @@
             "answer": "root",
             "concept": "c:naturaleza-y-clima.raiz",
             "options": [
-              "trunk / stem",
-              "flower",
               "branch",
+              "grass",
+              "tree",
               "root"
             ],
             "prompt": "raíz"
@@ -2870,10 +3952,10 @@
             "answer": "branch",
             "concept": "c:naturaleza-y-clima.rama",
             "options": [
-              "leaf",
-              "branch",
-              "grass / lawn",
-              "plant"
+              "trunk / stem",
+              "forest",
+              "plant",
+              "branch"
             ],
             "prompt": "rama"
           },
@@ -2881,12 +3963,56 @@
             "answer": "trunk / stem",
             "concept": "c:naturaleza-y-clima.tronco-tallo",
             "options": [
-              "trunk / stem",
-              "leaf",
               "seed",
-              "grass / lawn"
+              "mountain",
+              "flower",
+              "trunk / stem"
             ],
             "prompt": "tronco / tallo"
+          },
+          {
+            "answer": "seed",
+            "concept": "c:naturaleza-y-clima.semilla",
+            "options": [
+              "grass",
+              "nature",
+              "leaf",
+              "seed"
+            ],
+            "prompt": "semilla"
+          },
+          {
+            "answer": "grass",
+            "concept": "c:naturaleza-y-clima.hierba-cesped",
+            "options": [
+              "forest",
+              "tree",
+              "root",
+              "grass"
+            ],
+            "prompt": "hierba / césped"
+          },
+          {
+            "answer": "forest",
+            "concept": "c:naturaleza-y-clima.bosque-selva",
+            "options": [
+              "mountain",
+              "plant",
+              "branch",
+              "forest"
+            ],
+            "prompt": "bosque"
+          },
+          {
+            "answer": "mountain",
+            "concept": "c:naturaleza-y-clima.montana",
+            "options": [
+              "nature",
+              "flower",
+              "trunk / stem",
+              "mountain"
+            ],
+            "prompt": "montaña"
           }
         ],
         "title": {
@@ -2897,86 +4023,162 @@
       }
     ],
     "explanation": {
-      "en": "Nature, landscapes and weather to talk about the environment.",
-      "es": "Naturaleza, paisajes y clima para hablar del entorno."
+      "de": "Wörter für die Natur, Pflanzen und Landschaften.",
+      "en": "Words for nature, plants and landscapes.",
+      "es": "Palabras para hablar de la naturaleza, las plantas y los paisajes.",
+      "fr": "Vocabulaire de la nature, des plantes et des paysages.",
+      "gl": "Vocabulario para falar da natureza, das plantas e das paisaxes.",
+      "hi": "प्रकृति, पौधों और प्राकृतिक दृश्यों के बारे में शब्दावली।",
+      "it": "Parole per parlare della natura, delle piante e dei paesaggi.",
+      "ja": "自然、植物、風景について話すための語彙です。",
+      "pt": "Palavras para falar da natureza, das plantas e das paisagens.",
+      "sw": "Maneno ya kuzungumzia asili, mimea na mandhari.",
+      "ur": "فطرت، پودوں اور قدرتی مناظر کے بارے میں الفاظ۔",
+      "zh": "用于谈论自然、植物和风景的词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u19-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Elemente der Natur und Pflanzenteile benennen",
+        "Über Wälder und Landschaften sprechen"
+      ],
       "en": [
-        "Name natural elements",
-        "Talk about weather and seasons"
+        "Name elements of nature and parts of plants",
+        "Talk about forests and landscapes"
       ],
       "es": [
-        "Nombrar elementos naturales",
-        "Hablar del tiempo y las estaciones"
+        "Nombrar elementos de la naturaleza y partes de las plantas",
+        "Hablar de bosques y paisajes"
+      ],
+      "fr": [
+        "Nommer des éléments naturels et les parties des plantes",
+        "Parler des forêts et des paysages"
+      ],
+      "gl": [
+        "Nomear elementos da natureza e partes das plantas",
+        "Falar de bosques e paisaxes"
+      ],
+      "hi": [
+        "प्रकृति के तत्वों और पौधों के भागों के नाम बताना",
+        "जंगलों और प्राकृतिक दृश्यों के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare gli elementi naturali e le parti delle piante",
+        "Parlare di foreste e paesaggi"
+      ],
+      "ja": [
+        "自然の要素や植物の部分の名前を言う",
+        "森や風景について話す"
+      ],
+      "pt": [
+        "Nomear elementos da natureza e partes das plantas",
+        "Falar sobre florestas e paisagens"
+      ],
+      "sw": [
+        "Kutaja vitu vya asili na sehemu za mimea",
+        "Kuzungumzia misitu na mandhari"
+      ],
+      "ur": [
+        "قدرتی عناصر اور پودوں کے حصوں کے نام بتانا",
+        "جنگلات اور قدرتی مناظر کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出自然元素和植物各部分的名称",
+        "谈论森林和自然风景"
       ]
     },
     "tables": [
       {
         "columns": [
           "es",
+          "en",
           "en"
         ],
         "rows": [
           [
             "naturaleza",
+            "nature",
             "nature"
           ],
           [
             "árbol",
+            "tree",
             "tree"
           ],
           [
             "planta",
+            "plant",
             "plant"
           ],
           [
             "flor",
+            "flower",
             "flower"
           ],
           [
             "hoja",
+            "leaf",
             "leaf"
           ],
           [
             "raíz",
+            "root",
             "root"
           ],
           [
             "rama",
+            "branch",
             "branch"
           ],
           [
             "tronco / tallo",
+            "trunk / stem",
             "trunk / stem"
           ],
           [
             "semilla",
+            "seed",
             "seed"
           ],
           [
             "hierba / césped",
-            "grass / lawn"
+            "grass",
+            "grass"
           ],
           [
-            "bosque / selva",
-            "forest / jungle"
+            "bosque",
+            "forest",
+            "forest"
           ],
           [
             "montaña",
+            "mountain",
             "mountain"
           ]
         ],
-        "title": "es · en",
+        "title": "es · en · en",
         "type": "vocabulary"
       }
     ],
     "title": {
-      "en": "Nature and weather",
-      "es": "La naturaleza y el clima"
+      "de": "Natur und Landschaften",
+      "en": "Nature and landscapes",
+      "es": "Naturaleza y paisajes",
+      "fr": "Nature et paysages",
+      "gl": "Natureza e paisaxes",
+      "hi": "प्रकृति और परिदृश्य",
+      "it": "Natura e paesaggi",
+      "ja": "自然と風景",
+      "pt": "Natureza e paisagens",
+      "sw": "Asili na mandhari",
+      "ur": "فطرت اور مناظر",
+      "zh": "自然与风景"
     },
     "unit": 19
   },
@@ -3022,7 +4224,7 @@
       },
       {
         "concept": "c:numeros.cuatro",
-        "en": "4",
+        "en": "four",
         "es": "cuatro",
         "speaker": "A"
       },
@@ -3034,7 +4236,7 @@
       },
       {
         "concept": "c:numeros.seis",
-        "en": "6",
+        "en": "six",
         "es": "seis",
         "speaker": "A"
       },
@@ -3046,25 +4248,25 @@
       },
       {
         "concept": "c:numeros.ocho",
-        "en": "8",
+        "en": "eight",
         "es": "ocho",
         "speaker": "A"
       },
       {
         "concept": "c:numeros.nueve",
-        "en": "9",
+        "en": "nine",
         "es": "nueve",
         "speaker": "B"
       },
       {
         "concept": "c:numeros.diez",
-        "en": "10",
+        "en": "ten",
         "es": "diez",
         "speaker": "A"
       },
       {
         "concept": "c:numeros.once",
-        "en": "11",
+        "en": "eleven",
         "es": "once",
         "speaker": "B"
       }
@@ -3076,7 +4278,7 @@
             "answer": "zero",
             "concept": "c:numeros.cero",
             "options": [
-              "9",
+              "nine",
               "zero",
               "seven",
               "one"
@@ -3089,7 +4291,7 @@
             "options": [
               "five",
               "two",
-              "10",
+              "ten",
               "one"
             ],
             "prompt": "uno"
@@ -3098,8 +4300,8 @@
             "answer": "two",
             "concept": "c:numeros.dos",
             "options": [
-              "6",
-              "9",
+              "six",
+              "nine",
               "five",
               "two"
             ],
@@ -3109,21 +4311,21 @@
             "answer": "three",
             "concept": "c:numeros.tres",
             "options": [
-              "10",
-              "6",
+              "ten",
+              "six",
               "two",
               "three"
             ],
             "prompt": "tres"
           },
           {
-            "answer": "4",
+            "answer": "four",
             "concept": "c:numeros.cuatro",
             "options": [
-              "4",
+              "four",
               "five",
-              "10",
-              "8"
+              "ten",
+              "eight"
             ],
             "prompt": "cuatro"
           },
@@ -3131,7 +4333,7 @@
             "answer": "five",
             "concept": "c:numeros.cinco",
             "options": [
-              "4",
+              "four",
               "zero",
               "seven",
               "five"
@@ -3139,12 +4341,12 @@
             "prompt": "cinco"
           },
           {
-            "answer": "6",
+            "answer": "six",
             "concept": "c:numeros.seis",
             "options": [
               "two",
-              "11",
-              "6",
+              "eleven",
+              "six",
               "zero"
             ],
             "prompt": "seis"
@@ -3153,12 +4355,56 @@
             "answer": "seven",
             "concept": "c:numeros.siete",
             "options": [
-              "8",
+              "eight",
               "seven",
               "five",
-              "4"
+              "four"
             ],
             "prompt": "siete"
+          },
+          {
+            "answer": "eight",
+            "concept": "c:numeros.ocho",
+            "options": [
+              "eight",
+              "five",
+              "ten",
+              "two"
+            ],
+            "prompt": "ocho"
+          },
+          {
+            "answer": "nine",
+            "concept": "c:numeros.nueve",
+            "options": [
+              "nine",
+              "six",
+              "eleven",
+              "three"
+            ],
+            "prompt": "nueve"
+          },
+          {
+            "answer": "ten",
+            "concept": "c:numeros.diez",
+            "options": [
+              "ten",
+              "seven",
+              "eight",
+              "four"
+            ],
+            "prompt": "diez"
+          },
+          {
+            "answer": "eleven",
+            "concept": "c:numeros.once",
+            "options": [
+              "eleven",
+              "zero",
+              "nine",
+              "five"
+            ],
+            "prompt": "once"
           }
         ],
         "title": {
@@ -3169,22 +4415,39 @@
       }
     ],
     "explanation": {
-      "en": "Everyday numbers: used to count, give your age and talk about prices.",
-      "es": "Los números del día a día: sirven para contar, decir la edad y hablar de precios."
+      "de": "Zahlen aus dem Alltag: Man verwendet sie zum Zählen, um das eigene Alter anzugeben und über Preise zu sprechen.",
+      "en": "Everyday numbers used to count, say your age and talk about prices.",
+      "es": "Los números del día a día sirven para contar, decir la edad y hablar de precios.",
+      "fr": "Les nombres du quotidien servent à compter, à donner son âge et à parler des prix.",
+      "gl": "Os números do día a día úsanse para contar, dicir a idade e falar de prezos.",
+      "hi": "रोज़मर्रा की संख्याएँ गिनने, अपनी उम्र बताने और कीमतों के बारे में बात करने के काम आती हैं।",
+      "it": "I numeri di tutti i giorni servono per contare, dire la propria età e parlare dei prezzi.",
+      "ja": "日常で使う数字を学びます。数を数えたり、年齢を伝えたり、値段について話したりするときに使います。",
+      "pt": "Os números do dia a dia são usados para contar, dizer a idade e falar sobre preços.",
+      "sw": "Nambari za kila siku hutumika kuhesabu, kutaja umri wako na kuzungumzia bei.",
+      "ur": "روزمرہ کے اعداد گنتی کرنے، اپنی عمر بتانے اور قیمتوں کے بارے میں بات کرنے کے لیے استعمال ہوتے ہیں۔",
+      "zh": "日常数字用于计数、表达年龄以及谈论价格。"
     },
     "generator": "build_lessons",
     "id": "en-u2-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
-      "en": [
-        "Count from zero to ten",
-        "Recognise basic numbers"
-      ],
-      "es": [
-        "Contar del cero al diez",
-        "Reconocer los números básicos"
-      ]
+      "de": "Von null bis elf zählen",
+      "en": "Count from zero to eleven",
+      "es": "Contar del cero al once",
+      "fr": "Compter de zéro à onze",
+      "gl": "Contar do cero ao once",
+      "hi": "शून्य से ग्यारह तक गिनना",
+      "it": "Contare da zero a undici",
+      "ja": "0から11まで数える",
+      "pt": "Contar de zero a onze",
+      "sw": "Kuhesabu kutoka sifuri hadi kumi na moja",
+      "ur": "صفر سے گیارہ تک گنتی کرنا",
+      "zh": "从零数到十一"
     },
     "tables": [
       {
@@ -3211,7 +4474,7 @@
           ],
           [
             "cuatro",
-            "4"
+            "four"
           ],
           [
             "cinco",
@@ -3219,7 +4482,7 @@
           ],
           [
             "seis",
-            "6"
+            "six"
           ],
           [
             "siete",
@@ -3227,19 +4490,19 @@
           ],
           [
             "ocho",
-            "8"
+            "eight"
           ],
           [
             "nueve",
-            "9"
+            "nine"
           ],
           [
             "diez",
-            "10"
+            "ten"
           ],
           [
             "once",
-            "11"
+            "eleven"
           ]
         ],
         "title": "es · en",
@@ -3247,8 +4510,18 @@
       }
     ],
     "title": {
+      "de": "Zahlen",
       "en": "Numbers",
-      "es": "Los números"
+      "es": "Los números",
+      "fr": "Les nombres",
+      "gl": "Os números",
+      "hi": "संख्याएँ",
+      "it": "I numeri",
+      "ja": "数字",
+      "pt": "Os números",
+      "sw": "Nambari",
+      "ur": "اعداد",
+      "zh": "数字"
     },
     "unit": 2
   },
@@ -3276,7 +4549,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.odio",
-        "en": "I hate it.",
+        "en": "hatred",
         "es": "odio",
         "speaker": "B"
       },
@@ -3312,7 +4585,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
-        "en": "value / courage",
+        "en": "courage",
         "es": "valor / coraje",
         "speaker": "B"
       },
@@ -3336,7 +4609,7 @@
       },
       {
         "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
-        "en": "anger / angry",
+        "en": "anger",
         "es": "ira / enfado",
         "speaker": "B"
       }
@@ -3348,21 +4621,21 @@
             "answer": "love",
             "concept": "c:vocabulario-extra-y-frases-utiles.amor",
             "options": [
-              "justice",
-              "love",
+              "hatred",
               "truth",
-              "disappointment"
+              "fear",
+              "love"
             ],
             "prompt": "amor"
           },
           {
-            "answer": "I hate it.",
+            "answer": "hatred",
             "concept": "c:vocabulario-extra-y-frases-utiles.odio",
             "options": [
               "honesty",
+              "justice",
               "hope",
-              "I hate it.",
-              "injustice"
+              "hatred"
             ],
             "prompt": "odio"
           },
@@ -3370,10 +4643,10 @@
             "answer": "honesty",
             "concept": "c:vocabulario-extra-y-frases-utiles.honestidad",
             "options": [
-              "truth",
-              "honesty",
-              "anger / angry",
-              "lie"
+              "lie",
+              "injustice",
+              "disappointment",
+              "honesty"
             ],
             "prompt": "honestidad"
           },
@@ -3382,8 +4655,8 @@
             "concept": "c:vocabulario-extra-y-frases-utiles.mentira",
             "options": [
               "truth",
-              "honesty",
-              "love",
+              "courage",
+              "anger",
               "lie"
             ],
             "prompt": "mentira"
@@ -3392,10 +4665,10 @@
             "answer": "truth",
             "concept": "c:vocabulario-extra-y-frases-utiles.verdad",
             "options": [
-              "truth",
               "justice",
-              "honesty",
-              "anger / angry"
+              "fear",
+              "love",
+              "truth"
             ],
             "prompt": "verdad"
           },
@@ -3403,10 +4676,10 @@
             "answer": "justice",
             "concept": "c:vocabulario-extra-y-frases-utiles.justicia",
             "options": [
-              "anger / angry",
               "injustice",
-              "justice",
-              "disappointment"
+              "hope",
+              "hatred",
+              "justice"
             ],
             "prompt": "justicia"
           },
@@ -3414,23 +4687,67 @@
             "answer": "injustice",
             "concept": "c:vocabulario-extra-y-frases-utiles.injusticia",
             "options": [
-              "truth",
+              "courage",
+              "disappointment",
               "honesty",
-              "injustice",
-              "disappointment"
+              "injustice"
             ],
             "prompt": "injusticia"
           },
           {
-            "answer": "value / courage",
+            "answer": "courage",
             "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
             "options": [
-              "value / courage",
-              "injustice",
-              "hope",
-              "justice"
+              "fear",
+              "anger",
+              "lie",
+              "courage"
             ],
             "prompt": "valor / coraje"
+          },
+          {
+            "answer": "fear",
+            "concept": "c:vocabulario-extra-y-frases-utiles.miedo",
+            "options": [
+              "hope",
+              "love",
+              "truth",
+              "fear"
+            ],
+            "prompt": "miedo"
+          },
+          {
+            "answer": "hope",
+            "concept": "c:vocabulario-extra-y-frases-utiles.esperanza",
+            "options": [
+              "disappointment",
+              "hatred",
+              "justice",
+              "hope"
+            ],
+            "prompt": "esperanza"
+          },
+          {
+            "answer": "disappointment",
+            "concept": "c:vocabulario-extra-y-frases-utiles.decepcion",
+            "options": [
+              "anger",
+              "honesty",
+              "injustice",
+              "disappointment"
+            ],
+            "prompt": "decepción"
+          },
+          {
+            "answer": "anger",
+            "concept": "c:vocabulario-extra-y-frases-utiles.ira-enfado",
+            "options": [
+              "love",
+              "lie",
+              "courage",
+              "anger"
+            ],
+            "prompt": "ira / enfado"
           }
         ],
         "title": {
@@ -3441,86 +4758,162 @@
       }
     ],
     "explanation": {
-      "en": "Support words and phrases that appear in many conversations.",
-      "es": "Palabras y frases de apoyo que aparecen en muchas conversaciones."
+      "de": "Wichtige Wörter für Gefühle, Werte und den Alltag.",
+      "en": "Useful words for emotions, values and everyday life.",
+      "es": "Palabras útiles sobre emociones, valores y situaciones cotidianas.",
+      "fr": "Des mots utiles sur les émotions, les valeurs et la vie quotidienne.",
+      "gl": "Palabras útiles sobre emocións, valores e situacións cotiás.",
+      "hi": "भावनाओं, मूल्यों और रोज़मर्रा की ज़िंदगी से जुड़े उपयोगी शब्द।",
+      "it": "Parole utili per parlare di emozioni, valori e vita quotidiana.",
+      "ja": "感情、価値観、日常生活について話すための便利な語彙です。",
+      "pt": "Palavras úteis sobre emoções, valores e situações do quotidiano.",
+      "sw": "Maneno muhimu kuhusu hisia, maadili na maisha ya kila siku.",
+      "ur": "جذبات، اقدار اور روزمرہ زندگی سے متعلق مفید الفاظ۔",
+      "zh": "关于情感、价值观和日常生活的实用词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u20-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "B1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Wörter für Gefühle und Werte lernen",
+        "Diese Wörter in Alltagssituationen verwenden"
+      ],
       "en": [
-        "Expand vocabulary",
-        "Use common everyday phrases"
+        "Learn words for emotions and values",
+        "Use these words in everyday situations"
       ],
       "es": [
-        "Ampliar vocabulario",
-        "Usar frases comunes del día a día"
+        "Aprender palabras relacionadas con emociones y valores",
+        "Usar estas palabras en situaciones cotidianas"
+      ],
+      "fr": [
+        "Apprendre des mots liés aux émotions et aux valeurs",
+        "Employer ces mots dans des situations quotidiennes"
+      ],
+      "gl": [
+        "Aprender palabras relacionadas coas emocións e os valores",
+        "Usar estas palabras en situacións cotiás"
+      ],
+      "hi": [
+        "भावनाओं और मूल्यों से जुड़े शब्द सीखना",
+        "इन शब्दों का रोज़मर्रा की स्थितियों में उपयोग करना"
+      ],
+      "it": [
+        "Imparare parole legate alle emozioni e ai valori",
+        "Usare queste parole nelle situazioni quotidiane"
+      ],
+      "ja": [
+        "感情や価値観に関する語彙を学ぶ",
+        "日常の場面でこれらの言葉を使う"
+      ],
+      "pt": [
+        "Aprender palavras relacionadas com emoções e valores",
+        "Usar estas palavras em situações do quotidiano"
+      ],
+      "sw": [
+        "Kujifunza maneno kuhusu hisia na maadili",
+        "Kutumia maneno haya katika hali za kila siku"
+      ],
+      "ur": [
+        "جذبات اور اقدار سے متعلق الفاظ سیکھنا",
+        "ان الفاظ کو روزمرہ حالات میں استعمال کرنا"
+      ],
+      "zh": [
+        "学习与情感和价值观有关的词语",
+        "在日常情境中使用这些词语"
       ]
     },
     "tables": [
       {
         "columns": [
           "es",
+          "en",
           "en"
         ],
         "rows": [
           [
             "amor",
+            "love",
             "love"
           ],
           [
             "odio",
-            "I hate it."
+            "hatred",
+            "hatred"
           ],
           [
             "honestidad",
+            "honesty",
             "honesty"
           ],
           [
             "mentira",
+            "lie",
             "lie"
           ],
           [
             "verdad",
+            "truth",
             "truth"
           ],
           [
             "justicia",
+            "justice",
             "justice"
           ],
           [
             "injusticia",
+            "injustice",
             "injustice"
           ],
           [
             "valor / coraje",
-            "value / courage"
+            "courage",
+            "courage"
           ],
           [
             "miedo",
+            "fear",
             "fear"
           ],
           [
             "esperanza",
+            "hope",
             "hope"
           ],
           [
             "decepción",
+            "disappointment",
             "disappointment"
           ],
           [
             "ira / enfado",
-            "anger / angry"
+            "anger",
+            "anger"
           ]
         ],
-        "title": "es · en",
+        "title": "es · en · en",
         "type": "vocabulary"
       }
     ],
     "title": {
+      "de": "Zusatzwortschatz und nützliche Ausdrücke",
       "en": "Extra vocabulary and useful phrases",
-      "es": "Vocabulario extra y frases útiles"
+      "es": "Vocabulario extra y frases útiles",
+      "fr": "Vocabulaire complémentaire et expressions utiles",
+      "gl": "Vocabulario adicional e expresións útiles",
+      "hi": "अतिरिक्त शब्दावली और उपयोगी वाक्यांश",
+      "it": "Vocabolario aggiuntivo ed espressioni utili",
+      "ja": "追加語彙と便利な表現",
+      "pt": "Vocabulário adicional e expressões úteis",
+      "sw": "Msamiati wa ziada na misemo muhimu",
+      "ur": "اضافی الفاظ اور مفید جملے",
+      "zh": "补充词汇与实用表达"
     },
     "unit": 20
   },
@@ -3703,6 +5096,50 @@
               "yellow"
             ],
             "prompt": "rosa"
+          },
+          {
+            "answer": "purple / violet",
+            "concept": "c:colores.morado-violeta",
+            "options": [
+              "purple / violet",
+              "blue",
+              "red",
+              "green"
+            ],
+            "prompt": "morado / violeta"
+          },
+          {
+            "answer": "brown",
+            "concept": "c:colores.marron",
+            "options": [
+              "brown",
+              "black",
+              "white",
+              "orange"
+            ],
+            "prompt": "marrón"
+          },
+          {
+            "answer": "grey",
+            "concept": "c:colores.gris",
+            "options": [
+              "grey",
+              "yellow",
+              "pink",
+              "black"
+            ],
+            "prompt": "gris"
+          },
+          {
+            "answer": "gold",
+            "concept": "c:colores.dorado",
+            "options": [
+              "gold",
+              "green",
+              "purple / violet",
+              "white"
+            ],
+            "prompt": "dorado"
           }
         ],
         "title": {
@@ -3713,14 +5150,31 @@
       }
     ],
     "explanation": {
+      "de": "Farben werden verwendet, um Gegenstände, Kleidung und Orte zu beschreiben.",
       "en": "Colours are used to describe objects, clothes and places.",
-      "es": "Los colores sirven para describir objetos, ropa y lugares."
+      "es": "Los colores sirven para describir objetos, ropa y lugares.",
+      "fr": "Les couleurs servent à décrire les objets, les vêtements et les lieux.",
+      "gl": "As cores utilízanse para describir obxectos, roupa e lugares.",
+      "hi": "रंगों का उपयोग वस्तुओं, कपड़ों और स्थानों का वर्णन करने के लिए किया जाता है।",
+      "it": "I colori si usano per descrivere oggetti, vestiti e luoghi.",
+      "ja": "色は物、服、場所を説明するときに使います。",
+      "pt": "As cores são usadas para descrever objetos, roupas e lugares.",
+      "sw": "Rangi hutumiwa kuelezea vitu, nguo na maeneo.",
+      "ur": "رنگوں کا استعمال اشیا، لباس اور جگہوں کو بیان کرنے کے لیے کیا جاتا ہے۔",
+      "zh": "颜色用于描述物品、衣服和地点。"
     },
     "generator": "build_lessons",
     "id": "en-u3-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Grundfarben benennen",
+        "Gegenstände anhand ihrer Farbe beschreiben"
+      ],
       "en": [
         "Name basic colours",
         "Describe objects by colour"
@@ -3728,6 +5182,42 @@
       "es": [
         "Nombrar los colores básicos",
         "Describir objetos por su color"
+      ],
+      "fr": [
+        "Nommer les couleurs de base",
+        "Décrire les objets par leur couleur"
+      ],
+      "gl": [
+        "Nomear as cores básicas",
+        "Describir obxectos pola súa cor"
+      ],
+      "hi": [
+        "मूल रंगों के नाम बताना",
+        "वस्तुओं का रंग बताकर उनका वर्णन करना"
+      ],
+      "it": [
+        "Nominare i colori di base",
+        "Descrivere gli oggetti in base al colore"
+      ],
+      "ja": [
+        "基本的な色の名前を言う",
+        "色を使って物を説明する"
+      ],
+      "pt": [
+        "Nomear as cores básicas",
+        "Descrever objetos pela cor"
+      ],
+      "sw": [
+        "Kutaja rangi za msingi",
+        "Kuelezea vitu kwa kutumia rangi"
+      ],
+      "ur": [
+        "بنیادی رنگوں کے نام بتانا",
+        "اشیا کو ان کے رنگ کے مطابق بیان کرنا"
+      ],
+      "zh": [
+        "说出基本颜色",
+        "用颜色描述物品"
       ]
     },
     "tables": [
@@ -3791,8 +5281,18 @@
       }
     ],
     "title": {
+      "de": "Farben",
       "en": "Colours",
-      "es": "Los colores"
+      "es": "Los colores",
+      "fr": "Les couleurs",
+      "gl": "As cores",
+      "hi": "रंग",
+      "it": "I colori",
+      "ja": "色",
+      "pt": "As cores",
+      "sw": "Rangi",
+      "ur": "رنگ",
+      "zh": "颜色"
     },
     "unit": 3
   },
@@ -3814,19 +5314,19 @@
     "dialogue": [
       {
         "concept": "c:familia-y-personas.familia",
-        "en": "Family",
+        "en": "family",
         "es": "familia",
         "speaker": "A"
       },
       {
         "concept": "c:familia-y-personas.madre",
-        "en": "Mother",
+        "en": "mother",
         "es": "madre",
         "speaker": "B"
       },
       {
         "concept": "c:familia-y-personas.padre",
-        "en": "Father",
+        "en": "father",
         "es": "padre",
         "speaker": "A"
       },
@@ -3838,7 +5338,7 @@
       },
       {
         "concept": "c:familia-y-personas.hijo",
-        "en": "child",
+        "en": "son",
         "es": "hijo",
         "speaker": "A"
       },
@@ -3868,7 +5368,7 @@
       },
       {
         "concept": "c:familia-y-personas.hermanos",
-        "en": "brothers",
+        "en": "siblings",
         "es": "hermanos",
         "speaker": "B"
       },
@@ -3880,7 +5380,7 @@
       },
       {
         "concept": "c:familia-y-personas.abuela-paterna",
-        "en": "Father's grandmother",
+        "en": "paternal grandmother",
         "es": "abuela paterna",
         "speaker": "B"
       }
@@ -3889,35 +5389,35 @@
       {
         "items": [
           {
-            "answer": "Family",
+            "answer": "family",
             "concept": "c:familia-y-personas.familia",
             "options": [
-              "brothers",
-              "brother",
-              "Father's grandmother",
-              "Family"
+              "family",
+              "mother",
+              "father",
+              "child"
             ],
             "prompt": "familia"
           },
           {
-            "answer": "Mother",
+            "answer": "mother",
             "concept": "c:familia-y-personas.madre",
             "options": [
-              "Father's grandmother",
+              "mother",
+              "father",
               "daughter",
-              "Family",
-              "Mother"
+              "sister"
             ],
             "prompt": "madre"
           },
           {
-            "answer": "Father",
+            "answer": "father",
             "concept": "c:familia-y-personas.padre",
             "options": [
-              "Father's grandmother",
-              "brothers",
-              "Father",
-              "parents"
+              "father",
+              "mother",
+              "brother",
+              "paternal grandfather"
             ],
             "prompt": "padre"
           },
@@ -3925,21 +5425,21 @@
             "answer": "parents",
             "concept": "c:familia-y-personas.padres",
             "options": [
-              "brother",
               "parents",
-              "Family",
-              "child"
+              "family",
+              "siblings",
+              "mother"
             ],
             "prompt": "padres"
           },
           {
-            "answer": "child",
+            "answer": "son",
             "concept": "c:familia-y-personas.hijo",
             "options": [
+              "son",
               "daughter",
-              "paternal grandfather",
-              "Mother",
-              "child"
+              "child",
+              "brother"
             ],
             "prompt": "hijo"
           },
@@ -3947,10 +5447,10 @@
             "answer": "daughter",
             "concept": "c:familia-y-personas.hija",
             "options": [
-              "child",
               "daughter",
-              "Mother",
-              "parents"
+              "son",
+              "sister",
+              "child"
             ],
             "prompt": "hija"
           },
@@ -3959,9 +5459,9 @@
             "concept": "c:familia-y-personas.nino-a",
             "options": [
               "child",
-              "brothers",
-              "paternal grandfather",
-              "parents"
+              "son",
+              "daughter",
+              "mother"
             ],
             "prompt": "niño/a"
           },
@@ -3969,12 +5469,56 @@
             "answer": "brother",
             "concept": "c:familia-y-personas.hermano",
             "options": [
-              "Mother",
               "brother",
-              "child",
-              "brothers"
+              "sister",
+              "father",
+              "siblings"
             ],
             "prompt": "hermano"
+          },
+          {
+            "answer": "sister",
+            "concept": "c:familia-y-personas.hermana",
+            "options": [
+              "sister",
+              "brother",
+              "mother",
+              "daughter"
+            ],
+            "prompt": "hermana"
+          },
+          {
+            "answer": "siblings",
+            "concept": "c:familia-y-personas.hermanos",
+            "options": [
+              "siblings",
+              "brother",
+              "sister",
+              "parents"
+            ],
+            "prompt": "hermanos"
+          },
+          {
+            "answer": "paternal grandfather",
+            "concept": "c:familia-y-personas.abuelo-paterno",
+            "options": [
+              "paternal grandfather",
+              "father",
+              "paternal grandmother",
+              "mother"
+            ],
+            "prompt": "abuelo paterno"
+          },
+          {
+            "answer": "paternal grandmother",
+            "concept": "c:familia-y-personas.abuela-paterna",
+            "options": [
+              "paternal grandmother",
+              "mother",
+              "paternal grandfather",
+              "daughter"
+            ],
+            "prompt": "abuela paterna"
           }
         ],
         "title": {
@@ -3985,14 +5529,31 @@
       }
     ],
     "explanation": {
+      "de": "Wörter, um über die Familie und die Menschen im eigenen Umfeld zu sprechen.",
       "en": "Words to refer to family and the people around you.",
-      "es": "Palabras para referirse a la familia y a las personas cercanas."
+      "es": "Palabras para referirse a la familia y a las personas cercanas.",
+      "fr": "Des mots pour parler de la famille et des personnes de son entourage.",
+      "gl": "Palabras para referirse á familia e ás persoas da contorna.",
+      "hi": "परिवार और अपने आसपास के लोगों के लिए इस्तेमाल होने वाले शब्द।",
+      "it": "Parole per riferirsi alla famiglia e alle persone che ci circondano.",
+      "ja": "家族や身近な人々を指すときに使う言葉です。",
+      "pt": "Palavras para se referir à família e às pessoas próximas.",
+      "sw": "Maneno ya kurejelea familia na watu walio karibu nawe.",
+      "ur": "خاندان اور اپنے اردگرد کے لوگوں کے لیے استعمال ہونے والے الفاظ۔",
+      "zh": "用来指称家庭成员和身边人们的词语。"
     },
     "generator": "build_lessons",
     "id": "en-u4-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Familienmitglieder benennen",
+        "Über Menschen sprechen"
+      ],
       "en": [
         "Name family members",
         "Talk about people"
@@ -4000,6 +5561,42 @@
       "es": [
         "Nombrar a los miembros de la familia",
         "Hablar de personas"
+      ],
+      "fr": [
+        "Nommer les membres de la famille",
+        "Parler des personnes"
+      ],
+      "gl": [
+        "Nomear os membros da familia",
+        "Falar das persoas"
+      ],
+      "hi": [
+        "परिवार के सदस्यों के नाम बताना",
+        "लोगों के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare i membri della famiglia",
+        "Parlare delle persone"
+      ],
+      "ja": [
+        "家族の人を言う",
+        "人について話す"
+      ],
+      "pt": [
+        "Nomear os membros da família",
+        "Falar sobre pessoas"
+      ],
+      "sw": [
+        "Kutaja wanafamilia",
+        "Kuzungumzia watu"
+      ],
+      "ur": [
+        "خاندان کے افراد کے نام بتانا",
+        "لوگوں کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出家庭成员的称呼",
+        "谈论人物"
       ]
     },
     "tables": [
@@ -4011,15 +5608,15 @@
         "rows": [
           [
             "familia",
-            "Family"
+            "family"
           ],
           [
             "madre",
-            "Mother"
+            "mother"
           ],
           [
             "padre",
-            "Father"
+            "father"
           ],
           [
             "padres",
@@ -4027,7 +5624,7 @@
           ],
           [
             "hijo",
-            "child"
+            "son"
           ],
           [
             "hija",
@@ -4047,7 +5644,7 @@
           ],
           [
             "hermanos",
-            "brothers"
+            "siblings"
           ],
           [
             "abuelo paterno",
@@ -4055,7 +5652,7 @@
           ],
           [
             "abuela paterna",
-            "Father's grandmother"
+            "paternal grandmother"
           ]
         ],
         "title": "es · en",
@@ -4063,8 +5660,18 @@
       }
     ],
     "title": {
+      "de": "Familie und Menschen",
       "en": "Family and people",
-      "es": "La familia y las personas"
+      "es": "La familia y las personas",
+      "fr": "La famille et les personnes",
+      "gl": "A familia e as persoas",
+      "hi": "परिवार और लोग",
+      "it": "La famiglia e le persone",
+      "ja": "家族と人々",
+      "pt": "A família e as pessoas",
+      "sw": "Familia na watu",
+      "ur": "خاندان اور لوگ",
+      "zh": "家庭与人物"
     },
     "unit": 4
   },
@@ -4098,19 +5705,19 @@
       },
       {
         "concept": "c:cuerpo-humano.cabello-pelo",
-        "en": "hair / hair-",
+        "en": "hair",
         "es": "cabello / pelo",
         "speaker": "A"
       },
       {
         "concept": "c:cuerpo-humano.cara-rostro",
-        "en": "face / side",
+        "en": "face",
         "es": "cara / rostro",
         "speaker": "B"
       },
       {
         "concept": "c:cuerpo-humano.frente",
-        "en": "front",
+        "en": "forehead",
         "es": "frente",
         "speaker": "A"
       },
@@ -4128,19 +5735,19 @@
       },
       {
         "concept": "c:cuerpo-humano.ceja",
-        "en": "Beef",
+        "en": "eyebrow",
         "es": "ceja",
         "speaker": "B"
       },
       {
         "concept": "c:cuerpo-humano.parpado-pestana",
-        "en": "eyelid / tab",
+        "en": "eyelid / eyelash",
         "es": "párpado / pestaña",
         "speaker": "A"
       },
       {
         "concept": "c:cuerpo-humano.oreja-oido",
-        "en": "ear / ears",
+        "en": "ear",
         "es": "oreja / oído",
         "speaker": "B"
       },
@@ -4164,10 +5771,10 @@
             "answer": "body",
             "concept": "c:cuerpo-humano.cuerpo",
             "options": [
-              "eyes",
               "body",
-              "front",
-              "eyelid / tab"
+              "head",
+              "forehead",
+              "eyebrow"
             ],
             "prompt": "cuerpo"
           },
@@ -4175,43 +5782,43 @@
             "answer": "head",
             "concept": "c:cuerpo-humano.cabeza",
             "options": [
-              "eye",
               "head",
-              "mouth",
-              "eyes"
+              "hair",
+              "eye",
+              "eyelid / eyelash"
             ],
             "prompt": "cabeza"
           },
           {
-            "answer": "hair / hair-",
+            "answer": "hair",
             "concept": "c:cuerpo-humano.cabello-pelo",
             "options": [
-              "nose",
-              "Beef",
-              "hair / hair-",
-              "front"
+              "hair",
+              "face",
+              "eyes",
+              "ear"
             ],
             "prompt": "cabello / pelo"
           },
           {
-            "answer": "face / side",
+            "answer": "face",
             "concept": "c:cuerpo-humano.cara-rostro",
             "options": [
-              "body",
-              "face / side",
-              "hair / hair-",
-              "eyes"
+              "face",
+              "forehead",
+              "eyebrow",
+              "nose"
             ],
             "prompt": "cara / rostro"
           },
           {
-            "answer": "front",
+            "answer": "forehead",
             "concept": "c:cuerpo-humano.frente",
             "options": [
-              "hair / hair-",
-              "front",
+              "forehead",
               "eye",
-              "eyes"
+              "eyelid / eyelash",
+              "mouth"
             ],
             "prompt": "frente"
           },
@@ -4219,10 +5826,10 @@
             "answer": "eye",
             "concept": "c:cuerpo-humano.ojo",
             "options": [
-              "front",
               "eye",
-              "eyelid / tab",
-              "head"
+              "eyes",
+              "ear",
+              "body"
             ],
             "prompt": "ojo"
           },
@@ -4231,22 +5838,66 @@
             "concept": "c:cuerpo-humano.ojos",
             "options": [
               "eyes",
-              "ear / ears",
-              "head",
-              "nose"
+              "eyebrow",
+              "nose",
+              "head"
             ],
             "prompt": "ojos"
           },
           {
-            "answer": "Beef",
+            "answer": "eyebrow",
             "concept": "c:cuerpo-humano.ceja",
             "options": [
-              "Beef",
-              "front",
-              "head",
-              "eyelid / tab"
+              "eyebrow",
+              "eyelid / eyelash",
+              "mouth",
+              "hair"
             ],
             "prompt": "ceja"
+          },
+          {
+            "answer": "eyelid / eyelash",
+            "concept": "c:cuerpo-humano.parpado-pestana",
+            "options": [
+              "eyelid / eyelash",
+              "ear",
+              "body",
+              "face"
+            ],
+            "prompt": "párpado / pestaña"
+          },
+          {
+            "answer": "ear",
+            "concept": "c:cuerpo-humano.oreja-oido",
+            "options": [
+              "ear",
+              "nose",
+              "head",
+              "forehead"
+            ],
+            "prompt": "oreja / oído"
+          },
+          {
+            "answer": "nose",
+            "concept": "c:cuerpo-humano.nariz",
+            "options": [
+              "nose",
+              "mouth",
+              "hair",
+              "eye"
+            ],
+            "prompt": "nariz"
+          },
+          {
+            "answer": "mouth",
+            "concept": "c:cuerpo-humano.boca",
+            "options": [
+              "mouth",
+              "body",
+              "face",
+              "eyes"
+            ],
+            "prompt": "boca"
           }
         ],
         "title": {
@@ -4257,21 +5908,74 @@
       }
     ],
     "explanation": {
-      "en": "Parts of the body, useful to talk about health and care.",
-      "es": "Las partes del cuerpo, útiles para hablar de salud y cuidados."
+      "de": "Lerne die Namen wichtiger Körperteile und verwende sie in einfachen Gesprächen über Gesundheit und Pflege.",
+      "en": "Learn the names of important body parts and use them in simple conversations about health and personal care.",
+      "es": "Aprende los nombres de las principales partes del cuerpo y utilízalos en conversaciones sencillas sobre salud y cuidado personal.",
+      "fr": "Apprends le nom des principales parties du corps et utilise-les dans des conversations simples sur la santé et les soins personnels.",
+      "gl": "Aprende os nomes das principais partes do corpo e utilízaos en conversas sinxelas sobre a saúde e o coidado persoal.",
+      "hi": "शरीर के प्रमुख अंगों के नाम सीखें और स्वास्थ्य तथा व्यक्तिगत देखभाल के बारे में सरल बातचीत में उनका उपयोग करें।",
+      "it": "Impara i nomi delle principali parti del corpo e usali in semplici conversazioni sulla salute e sulla cura personale.",
+      "ja": "体の主な部位の名前を学び、健康や身の回りのケアについて簡単な会話で使います。",
+      "pt": "Aprenda os nomes das principais partes do corpo e use-os em conversas simples sobre saúde e cuidados pessoais.",
+      "sw": "Jifunze majina ya sehemu kuu za mwili na uyatumie katika mazungumzo rahisi kuhusu afya na kujitunza.",
+      "ur": "جسم کے اہم حصوں کے نام سیکھیں اور صحت اور ذاتی نگہداشت کے بارے میں سادہ گفتگو میں ان کا استعمال کریں۔",
+      "zh": "学习身体主要部位的名称，并在有关健康和个人护理的简单对话中使用这些词语。"
     },
     "generator": "build_lessons",
     "id": "en-u5-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Teile des Körpers benennen",
+        "Über Gesundheit und Pflege sprechen"
+      ],
       "en": [
         "Name parts of the body",
-        "Talk about health"
+        "Talk about health and personal care"
       ],
       "es": [
         "Nombrar las partes del cuerpo",
-        "Hablar de la salud"
+        "Hablar sobre la salud y el cuidado personal"
+      ],
+      "fr": [
+        "Nommer les parties du corps",
+        "Parler de la santé et des soins personnels"
+      ],
+      "gl": [
+        "Nomear as partes do corpo",
+        "Falar sobre a saúde e o coidado persoal"
+      ],
+      "hi": [
+        "शरीर के अंगों के नाम बताना",
+        "स्वास्थ्य और व्यक्तिगत देखभाल के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare le parti del corpo",
+        "Parlare di salute e cura personale"
+      ],
+      "ja": [
+        "体の各部位の名前を言う",
+        "健康や身の回りのケアについて話す"
+      ],
+      "pt": [
+        "Nomear as partes do corpo",
+        "Falar sobre saúde e cuidados pessoais"
+      ],
+      "sw": [
+        "Kutaja sehemu za mwili",
+        "Kuzungumza kuhusu afya na kujitunza"
+      ],
+      "ur": [
+        "جسم کے حصوں کے نام بتانا",
+        "صحت اور ذاتی نگہداشت کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出身体各部位的名称",
+        "谈论健康与个人护理"
       ]
     },
     "tables": [
@@ -4291,15 +5995,15 @@
           ],
           [
             "cabello / pelo",
-            "hair / hair-"
+            "hair"
           ],
           [
             "cara / rostro",
-            "face / side"
+            "face"
           ],
           [
             "frente",
-            "front"
+            "forehead"
           ],
           [
             "ojo",
@@ -4311,15 +6015,15 @@
           ],
           [
             "ceja",
-            "Beef"
+            "eyebrow"
           ],
           [
             "párpado / pestaña",
-            "eyelid / tab"
+            "eyelid / eyelash"
           ],
           [
             "oreja / oído",
-            "ear / ears"
+            "ear"
           ],
           [
             "nariz",
@@ -4335,8 +6039,18 @@
       }
     ],
     "title": {
+      "de": "Der menschliche Körper",
       "en": "The human body",
-      "es": "El cuerpo humano"
+      "es": "El cuerpo humano",
+      "fr": "Le corps humain",
+      "gl": "O corpo humano",
+      "hi": "मानव शरीर",
+      "it": "Il corpo umano",
+      "ja": "人体",
+      "pt": "O corpo humano",
+      "sw": "Mwili wa binadamu",
+      "ur": "انسانی جسم",
+      "zh": "人体"
     },
     "unit": 5
   },
@@ -4358,14 +6072,14 @@
     "dialogue": [
       {
         "concept": "c:comida-y-bebida.comida-comer",
-        "en": "food / eat",
+        "en": "food / to eat",
         "es": "comida / comer",
         "speaker": "A"
       },
       {
         "concept": "c:comida-y-bebida.comida-formal",
         "en": "food (formal)",
-        "es": "comida (formal)",
+        "es": "alimento(s)",
         "speaker": "B"
       },
       {
@@ -4412,14 +6126,14 @@
       },
       {
         "concept": "c:comida-y-bebida.zumo-jugo",
-        "en": "juice / juices",
+        "en": "juice",
         "es": "zumo / jugo",
         "speaker": "B"
       },
       {
         "concept": "c:comida-y-bebida.lassi-yogur-batido",
-        "en": "lassi (yoghurt beaten)",
-        "es": "lassi (yogur batido)",
+        "en": "lassi (yogurt drink)",
+        "es": "lassi (bebida de yogur)",
         "speaker": "A"
       },
       {
@@ -4433,13 +6147,13 @@
       {
         "items": [
           {
-            "answer": "food / eat",
+            "answer": "food / to eat",
             "concept": "c:comida-y-bebida.comida-comer",
             "options": [
-              "juice / juices",
-              "food / eat",
-              "alcohol / wine",
-              "coffee"
+              "food / to eat",
+              "food (formal)",
+              "dinner",
+              "tea"
             ],
             "prompt": "comida / comer"
           },
@@ -4447,10 +6161,10 @@
             "answer": "food (formal)",
             "concept": "c:comida-y-bebida.comida-formal",
             "options": [
-              "coffee",
-              "food / eat",
               "food (formal)",
-              "alcohol / wine"
+              "breakfast",
+              "water",
+              "coffee"
             ],
             "prompt": "comida (formal)"
           },
@@ -4458,10 +6172,10 @@
             "answer": "breakfast",
             "concept": "c:comida-y-bebida.desayuno",
             "options": [
-              "food (formal)",
               "breakfast",
-              "coffee",
-              "food / eat"
+              "lunch",
+              "milk",
+              "juice"
             ],
             "prompt": "desayuno"
           },
@@ -4469,10 +6183,10 @@
             "answer": "lunch",
             "concept": "c:comida-y-bebida.almuerzo",
             "options": [
-              "water",
               "lunch",
-              "food (formal)",
-              "food / eat"
+              "dinner",
+              "tea",
+              "lassi (yogurt drink)"
             ],
             "prompt": "almuerzo"
           },
@@ -4480,10 +6194,10 @@
             "answer": "dinner",
             "concept": "c:comida-y-bebida.cena",
             "options": [
-              "tea",
+              "dinner",
               "water",
-              "breakfast",
-              "dinner"
+              "coffee",
+              "alcohol / wine"
             ],
             "prompt": "cena"
           },
@@ -4492,9 +6206,9 @@
             "concept": "c:comida-y-bebida.agua",
             "options": [
               "water",
-              "coffee",
               "milk",
-              "breakfast"
+              "juice",
+              "food / to eat"
             ],
             "prompt": "agua"
           },
@@ -4502,10 +6216,10 @@
             "answer": "milk",
             "concept": "c:comida-y-bebida.leche",
             "options": [
-              "dinner",
-              "lassi (yoghurt beaten)",
               "milk",
-              "alcohol / wine"
+              "tea",
+              "lassi (yogurt drink)",
+              "food (formal)"
             ],
             "prompt": "leche"
           },
@@ -4513,12 +6227,56 @@
             "answer": "tea",
             "concept": "c:comida-y-bebida.te",
             "options": [
-              "dinner",
-              "coffee",
               "tea",
-              "lunch"
+              "coffee",
+              "alcohol / wine",
+              "breakfast"
             ],
             "prompt": "té"
+          },
+          {
+            "answer": "coffee",
+            "concept": "c:comida-y-bebida.cafe",
+            "options": [
+              "coffee",
+              "juice",
+              "food / to eat",
+              "lunch"
+            ],
+            "prompt": "café"
+          },
+          {
+            "answer": "juice",
+            "concept": "c:comida-y-bebida.zumo-jugo",
+            "options": [
+              "juice",
+              "lassi (yogurt drink)",
+              "food (formal)",
+              "dinner"
+            ],
+            "prompt": "zumo / jugo"
+          },
+          {
+            "answer": "lassi (yogurt drink)",
+            "concept": "c:comida-y-bebida.lassi-yogur-batido",
+            "options": [
+              "lassi (yogurt drink)",
+              "alcohol / wine",
+              "breakfast",
+              "water"
+            ],
+            "prompt": "lassi (yogur batido)"
+          },
+          {
+            "answer": "alcohol / wine",
+            "concept": "c:comida-y-bebida.alcohol-vino",
+            "options": [
+              "alcohol / wine",
+              "food / to eat",
+              "lunch",
+              "milk"
+            ],
+            "prompt": "alcohol / vino"
           }
         ],
         "title": {
@@ -4529,21 +6287,74 @@
       }
     ],
     "explanation": {
-      "en": "Basic foods and drinks, very useful when shopping or eating out.",
-      "es": "Alimentos y bebidas básicos, muy útiles al comprar o comer fuera de casa."
+      "de": "Lerne wichtige Wörter für Lebensmittel, Getränke und Mahlzeiten und verwende sie in einfachen Alltagssituationen.",
+      "en": "Learn useful words for food, drinks and meals, and use them in simple everyday situations.",
+      "es": "Aprende palabras útiles sobre alimentos, bebidas y comidas, y utilízalas en situaciones cotidianas sencillas.",
+      "fr": "Apprends le vocabulaire des aliments, des boissons et des repas pour l'utiliser dans des situations simples du quotidien.",
+      "gl": "Aprende vocabulario útil sobre alimentos, bebidas e comidas e utilízao en situacións cotiás sinxelas.",
+      "hi": "खाद्य पदार्थों, पेय और भोजन से जुड़े उपयोगी शब्द सीखें और उन्हें रोज़मर्रा की सरल परिस्थितियों में इस्तेमाल करें।",
+      "it": "Impara parole utili su cibi, bevande e pasti e usale in semplici situazioni quotidiane.",
+      "ja": "食べ物、飲み物、食事に関する基本的な語彙を学び、日常の簡単な場面で使います。",
+      "pt": "Aprenda palavras úteis sobre alimentos, bebidas e refeições e use-as em situações simples do dia a dia.",
+      "sw": "Jifunze maneno muhimu kuhusu vyakula, vinywaji na milo, kisha uyatumie katika hali rahisi za kila siku.",
+      "ur": "کھانوں، مشروبات اور کھانے کے اوقات سے متعلق مفید الفاظ سیکھیں اور انہیں روزمرہ کی سادہ صورتِ حال میں استعمال کریں۔",
+      "zh": "学习食物、饮料和餐食的常用词汇，并在简单的日常情境中使用。"
     },
     "generator": "build_lessons",
     "id": "en-u6-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Lebensmittel und Getränke benennen",
+        "Über Mahlzeiten und einfache Vorlieben sprechen"
+      ],
       "en": [
-        "Name food and drinks",
-        "Order in a restaurant"
+        "Name common foods and drinks",
+        "Talk about meals and simple preferences"
       ],
       "es": [
-        "Nombrar alimentos y bebidas",
-        "Pedir en un restaurante"
+        "Nombrar alimentos y bebidas habituales",
+        "Hablar de comidas y preferencias sencillas"
+      ],
+      "fr": [
+        "Nommer des aliments et boissons courants",
+        "Parler des repas et de préférences simples"
+      ],
+      "gl": [
+        "Nomear alimentos e bebidas habituais",
+        "Falar das comidas e de preferencias sinxelas"
+      ],
+      "hi": [
+        "सामान्य खाद्य पदार्थों और पेय के नाम बताना",
+        "भोजन और सरल पसंद के बारे में बात करना"
+      ],
+      "it": [
+        "Nominare cibi e bevande comuni",
+        "Parlare dei pasti e di semplici preferenze"
+      ],
+      "ja": [
+        "身近な食べ物や飲み物の名前を言う",
+        "食事や簡単な好みについて話す"
+      ],
+      "pt": [
+        "Nomear alimentos e bebidas comuns",
+        "Falar sobre refeições e preferências simples"
+      ],
+      "sw": [
+        "Kutaja vyakula na vinywaji vya kawaida",
+        "Kuzungumza kuhusu milo na mapendeleo rahisi"
+      ],
+      "ur": [
+        "عام کھانوں اور مشروبات کے نام بتانا",
+        "کھانوں اور سادہ پسند کے بارے میں بات کرنا"
+      ],
+      "zh": [
+        "说出常见食物和饮料的名称",
+        "谈论餐食和简单的喜好"
       ]
     },
     "tables": [
@@ -4555,10 +6366,10 @@
         "rows": [
           [
             "comida / comer",
-            "food / eat"
+            "food / to eat"
           ],
           [
-            "comida (formal)",
+            "alimento(s)",
             "food (formal)"
           ],
           [
@@ -4591,11 +6402,11 @@
           ],
           [
             "zumo / jugo",
-            "juice / juices"
+            "juice"
           ],
           [
-            "lassi (yogur batido)",
-            "lassi (yoghurt beaten)"
+            "lassi (bebida de yogur)",
+            "lassi (yogurt drink)"
           ],
           [
             "alcohol / vino",
@@ -4607,8 +6418,18 @@
       }
     ],
     "title": {
+      "de": "Essen und Trinken",
       "en": "Food and drink",
-      "es": "La comida y la bebida"
+      "es": "La comida y la bebida",
+      "fr": "Nourriture et boissons",
+      "gl": "Comida e bebida",
+      "hi": "भोजन और पेय",
+      "it": "Cibo e bevande",
+      "ja": "食べ物と飲み物",
+      "pt": "Comida e bebida",
+      "sw": "Chakula na vinywaji",
+      "ur": "کھانا اور مشروبات",
+      "zh": "食物和饮料"
     },
     "unit": 6
   },
@@ -4630,7 +6451,7 @@
     "dialogue": [
       {
         "concept": "c:casa-y-hogar.casa-hogar",
-        "en": "Home / home",
+        "en": "home / household",
         "es": "casa / hogar",
         "speaker": "A"
       },
@@ -4648,7 +6469,7 @@
       },
       {
         "concept": "c:casa-y-hogar.habitacion-cuarto",
-        "en": "room / bedroom",
+        "en": "room",
         "es": "habitación / cuarto",
         "speaker": "B"
       },
@@ -4666,8 +6487,8 @@
       },
       {
         "concept": "c:casa-y-hogar.cocina-habitacion",
-        "en": "kitchen (room)",
-        "es": "cocina (habitación)",
+        "en": "kitchen",
+        "es": "cocina",
         "speaker": "A"
       },
       {
@@ -4705,13 +6526,13 @@
       {
         "items": [
           {
-            "answer": "Home / home",
+            "answer": "home / household",
             "concept": "c:casa-y-hogar.casa-hogar",
             "options": [
-              "roof / rooftop",
-              "living room",
-              "apartment",
-              "Home / home"
+              "home / household",
+              "room",
+              "kitchen",
+              "balcony"
             ],
             "prompt": "casa / hogar"
           },
@@ -4719,10 +6540,10 @@
             "answer": "building / house",
             "concept": "c:casa-y-hogar.edificio-casa",
             "options": [
-              "toilet / sink",
               "building / house",
-              "room / bedroom",
-              "balcony"
+              "living room",
+              "bathroom",
+              "roof / rooftop"
             ],
             "prompt": "edificio / casa"
           },
@@ -4730,21 +6551,21 @@
             "answer": "apartment",
             "concept": "c:casa-y-hogar.apartamento",
             "options": [
-              "bedroom",
               "apartment",
-              "roof / rooftop",
-              "Home / home"
+              "bedroom",
+              "toilet / sink",
+              "wall"
             ],
             "prompt": "apartamento"
           },
           {
-            "answer": "room / bedroom",
+            "answer": "room",
             "concept": "c:casa-y-hogar.habitacion-cuarto",
             "options": [
-              "room / bedroom",
-              "wall",
-              "living room",
-              "bathroom"
+              "room",
+              "kitchen",
+              "balcony",
+              "home / household"
             ],
             "prompt": "habitación / cuarto"
           },
@@ -4752,10 +6573,10 @@
             "answer": "living room",
             "concept": "c:casa-y-hogar.sala-de-estar",
             "options": [
-              "toilet / sink",
-              "bedroom",
-              "wall",
-              "living room"
+              "living room",
+              "bathroom",
+              "roof / rooftop",
+              "building / house"
             ],
             "prompt": "sala de estar"
           },
@@ -4764,58 +6585,165 @@
             "concept": "c:casa-y-hogar.dormitorio",
             "options": [
               "bedroom",
-              "apartment",
-              "bathroom",
-              "wall"
+              "toilet / sink",
+              "wall",
+              "apartment"
             ],
             "prompt": "dormitorio"
           },
           {
-            "answer": "kitchen (room)",
+            "answer": "kitchen",
             "concept": "c:casa-y-hogar.cocina-habitacion",
             "options": [
-              "roof / rooftop",
-              "kitchen (room)",
+              "kitchen",
               "balcony",
-              "room / bedroom"
+              "home / household",
+              "room"
             ],
-            "prompt": "cocina (habitación)"
+            "prompt": "cocina"
           },
           {
             "answer": "bathroom",
             "concept": "c:casa-y-hogar.bano",
             "options": [
               "bathroom",
-              "wall",
-              "living room",
-              "roof / rooftop"
+              "roof / rooftop",
+              "building / house",
+              "living room"
             ],
             "prompt": "baño"
+          },
+          {
+            "answer": "toilet / sink",
+            "concept": "c:casa-y-hogar.inodoro-lavabo",
+            "options": [
+              "toilet / sink",
+              "wall",
+              "apartment",
+              "bedroom"
+            ],
+            "prompt": "inodoro / lavabo"
+          },
+          {
+            "answer": "balcony",
+            "concept": "c:casa-y-hogar.balcon",
+            "options": [
+              "balcony",
+              "home / household",
+              "room",
+              "kitchen"
+            ],
+            "prompt": "balcón"
+          },
+          {
+            "answer": "roof / rooftop",
+            "concept": "c:casa-y-hogar.techo-azotea",
+            "options": [
+              "roof / rooftop",
+              "building / house",
+              "living room",
+              "bathroom"
+            ],
+            "prompt": "techo / azotea"
+          },
+          {
+            "answer": "wall",
+            "concept": "c:casa-y-hogar.pared",
+            "options": [
+              "wall",
+              "apartment",
+              "bedroom",
+              "toilet / sink"
+            ],
+            "prompt": "pared"
           }
         ],
         "title": {
+          "de": "Wähle das richtige Wort",
           "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "es": "Elige la palabra correcta",
+          "fr": "Choisis le mot correct",
+          "gl": "Escolle a palabra correcta",
+          "hi": "सही शब्द चुनें",
+          "it": "Scegli la parola corretta",
+          "ja": "正しい言葉を選びましょう",
+          "pt": "Escolha a palavra correta",
+          "sw": "Chagua neno sahihi",
+          "ur": "درست لفظ منتخب کریں",
+          "zh": "选择正确的词语"
         },
         "type": "choice"
       }
     ],
     "explanation": {
-      "en": "House vocabulary: rooms, furniture and everyday objects.",
-      "es": "Vocabulario de la casa: habitaciones, muebles y objetos cotidianos."
+      "de": "Gebäudeteile und Räume im Haus beschreiben.",
+      "en": "Learn vocabulary for a home, its rooms and basic building features.",
+      "es": "Aprende vocabulario de la vivienda, sus habitaciones y algunos elementos básicos del edificio.",
+      "fr": "Apprends le vocabulaire du logement, de ses pièces et de quelques éléments du bâtiment.",
+      "gl": "Aprende vocabulario da vivenda, das súas habitacións e dalgúns elementos básicos do edificio.",
+      "hi": "घर, उसके कमरों और इमारत के कुछ बुनियादी हिस्सों से जुड़े शब्द सीखें।",
+      "it": "Impara il vocabolario della casa, delle sue stanze e di alcuni elementi fondamentali dell'edificio.",
+      "ja": "家や部屋、建物の基本的な部分を表す語彙を学びます。",
+      "pt": "Aprenda vocabulário sobre a casa, as suas divisões e alguns elementos básicos do edifício.",
+      "sw": "Jifunze msamiati wa nyumba, vyumba vyake na sehemu za msingi za jengo.",
+      "ur": "گھر، اس کے کمروں اور عمارت کے بنیادی حصوں سے متعلق الفاظ سیکھیں۔",
+      "zh": "学习住宅、房间以及建筑基本部分的相关词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u7-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Teile und Räume eines Hauses benennen",
+        "Zwischen Räumen und Gebäudeteilen unterscheiden"
+      ],
       "en": [
-        "Name parts of the house",
-        "Describe household objects"
+        "Name common parts and rooms of a home",
+        "Distinguish rooms from basic building features"
       ],
       "es": [
-        "Nombrar partes de la casa",
-        "Describir objetos del hogar"
+        "Nombrar las partes y habitaciones habituales de una vivienda",
+        "Distinguir las habitaciones de los elementos estructurales básicos"
+      ],
+      "fr": [
+        "Nommer les parties et les pièces courantes d’un logement",
+        "Distinguer les pièces des éléments structurels de base"
+      ],
+      "gl": [
+        "Nomear as partes e as habitacións habituais dunha vivenda",
+        "Distinguir as habitacións dos elementos estruturais básicos"
+      ],
+      "hi": [
+        "घर के सामान्य हिस्सों और कमरों के नाम बताना",
+        "कमरों और इमारत के बुनियादी हिस्सों में अंतर करना"
+      ],
+      "it": [
+        "Nominare le parti e le stanze più comuni di un'abitazione",
+        "Distinguere le stanze dagli elementi strutturali di base"
+      ],
+      "ja": [
+        "家の一般的な部分や部屋の名前を言う",
+        "部屋と建物の基本的な部分を区別する"
+      ],
+      "pt": [
+        "Nomear as partes e as divisões mais comuns de uma habitação",
+        "Distinguir as divisões dos elementos estruturais básicos"
+      ],
+      "sw": [
+        "Kutaja sehemu na vyumba vya kawaida vya nyumba",
+        "Kutofautisha vyumba na sehemu za msingi za jengo"
+      ],
+      "ur": [
+        "گھر کے عام حصوں اور کمروں کے نام بتانا",
+        "کمروں اور عمارت کے بنیادی حصوں میں فرق کرنا"
+      ],
+      "zh": [
+        "说出住宅常见部分和房间的名称",
+        "区分房间与建筑的基本部分"
       ]
     },
     "tables": [
@@ -4827,7 +6755,7 @@
         "rows": [
           [
             "casa / hogar",
-            "Home / home"
+            "home / household"
           ],
           [
             "edificio / casa",
@@ -4839,7 +6767,7 @@
           ],
           [
             "habitación / cuarto",
-            "room / bedroom"
+            "room"
           ],
           [
             "sala de estar",
@@ -4850,8 +6778,8 @@
             "bedroom"
           ],
           [
-            "cocina (habitación)",
-            "kitchen (room)"
+            "cocina",
+            "kitchen"
           ],
           [
             "baño",
@@ -4879,8 +6807,18 @@
       }
     ],
     "title": {
-      "en": "Home and household",
-      "es": "La casa y el hogar"
+      "de": "Haus und Räume",
+      "en": "Home and rooms",
+      "es": "La casa y sus habitaciones",
+      "fr": "La maison et ses pièces",
+      "gl": "A casa e as súas habitacións",
+      "hi": "घर और उसके कमरे",
+      "it": "La casa e le sue stanze",
+      "ja": "家と部屋",
+      "pt": "A casa e as suas divisões",
+      "sw": "Nyumba na vyumba vyake",
+      "ur": "گھر اور اس کے کمرے",
+      "zh": "住宅与房间"
     },
     "unit": 7
   },
@@ -4902,7 +6840,7 @@
     "dialogue": [
       {
         "concept": "c:tiempo-y-calendario.tiempo-hora",
-        "en": "time / hour",
+        "en": "time",
         "es": "tiempo / hora",
         "speaker": "A"
       },
@@ -4920,20 +6858,20 @@
       },
       {
         "concept": "c:tiempo-y-calendario.segundo-tiempo",
-        "en": "second (time)",
-        "es": "segundo (tiempo)",
+        "en": "second (unit of time)",
+        "es": "segundo (unidad de tiempo)",
         "speaker": "B"
       },
       {
         "concept": "c:tiempo-y-calendario.hora-duracion",
-        "en": "time (duration)",
+        "en": "hour (duration)",
         "es": "hora (duración)",
         "speaker": "A"
       },
       {
         "concept": "c:tiempo-y-calendario.manana-temprano",
         "en": "morning",
-        "es": "mañana (temprano)",
+        "es": "mañana (por la mañana)",
         "speaker": "B"
       },
       {
@@ -4944,8 +6882,8 @@
       },
       {
         "concept": "c:tiempo-y-calendario.tarde-atardecer",
-        "en": "late / evening",
-        "es": "tarde / atardecer",
+        "en": "evening",
+        "es": "atardecer / noche",
         "speaker": "B"
       },
       {
@@ -4968,7 +6906,7 @@
       },
       {
         "concept": "c:tiempo-y-calendario.hoy",
-        "en": "Today",
+        "en": "today",
         "es": "hoy",
         "speaker": "B"
       }
@@ -4977,13 +6915,13 @@
       {
         "items": [
           {
-            "answer": "time / hour",
+            "answer": "time",
             "concept": "c:tiempo-y-calendario.tiempo-hora",
             "options": [
-              "morning",
-              "Today",
-              "time / hour",
-              "minute"
+              "time",
+              "second (unit of time)",
+              "noon / afternoon",
+              "midnight"
             ],
             "prompt": "tiempo / hora"
           },
@@ -4992,9 +6930,9 @@
             "concept": "c:tiempo-y-calendario.reloj-hora",
             "options": [
               "clock / time",
-              "noon / afternoon",
-              "night",
-              "midnight"
+              "hour (duration)",
+              "evening",
+              "day"
             ],
             "prompt": "reloj / hora"
           },
@@ -5002,32 +6940,32 @@
             "answer": "minute",
             "concept": "c:tiempo-y-calendario.minuto",
             "options": [
-              "noon / afternoon",
-              "second (time)",
               "minute",
-              "day"
+              "morning",
+              "night",
+              "today"
             ],
             "prompt": "minuto"
           },
           {
-            "answer": "second (time)",
+            "answer": "second (unit of time)",
             "concept": "c:tiempo-y-calendario.segundo-tiempo",
             "options": [
-              "second (time)",
-              "night",
+              "second (unit of time)",
+              "noon / afternoon",
               "midnight",
-              "day"
+              "time"
             ],
-            "prompt": "segundo (tiempo)"
+            "prompt": "segundo (unidad de tiempo)"
           },
           {
-            "answer": "time (duration)",
+            "answer": "hour (duration)",
             "concept": "c:tiempo-y-calendario.hora-duracion",
             "options": [
-              "second (time)",
-              "clock / time",
-              "time (duration)",
-              "minute"
+              "hour (duration)",
+              "evening",
+              "day",
+              "clock / time"
             ],
             "prompt": "hora (duración)"
           },
@@ -5036,58 +6974,165 @@
             "concept": "c:tiempo-y-calendario.manana-temprano",
             "options": [
               "morning",
-              "day",
-              "time / hour",
-              "noon / afternoon"
+              "night",
+              "today",
+              "minute"
             ],
-            "prompt": "mañana (temprano)"
+            "prompt": "mañana (por la mañana)"
           },
           {
             "answer": "noon / afternoon",
             "concept": "c:tiempo-y-calendario.mediodia-tarde",
             "options": [
-              "time / hour",
-              "minute",
               "noon / afternoon",
-              "Today"
+              "midnight",
+              "time",
+              "second (unit of time)"
             ],
             "prompt": "mediodía / tarde"
           },
           {
-            "answer": "late / evening",
+            "answer": "evening",
             "concept": "c:tiempo-y-calendario.tarde-atardecer",
             "options": [
+              "evening",
+              "day",
               "clock / time",
-              "noon / afternoon",
-              "late / evening",
-              "minute"
+              "hour (duration)"
             ],
-            "prompt": "tarde / atardecer"
+            "prompt": "atardecer / noche"
+          },
+          {
+            "answer": "night",
+            "concept": "c:tiempo-y-calendario.noche",
+            "options": [
+              "night",
+              "today",
+              "minute",
+              "morning"
+            ],
+            "prompt": "noche"
+          },
+          {
+            "answer": "midnight",
+            "concept": "c:tiempo-y-calendario.medianoche",
+            "options": [
+              "midnight",
+              "time",
+              "second (unit of time)",
+              "noon / afternoon"
+            ],
+            "prompt": "medianoche"
+          },
+          {
+            "answer": "day",
+            "concept": "c:tiempo-y-calendario.dia",
+            "options": [
+              "day",
+              "clock / time",
+              "hour (duration)",
+              "evening"
+            ],
+            "prompt": "día"
+          },
+          {
+            "answer": "today",
+            "concept": "c:tiempo-y-calendario.hoy",
+            "options": [
+              "today",
+              "minute",
+              "morning",
+              "night"
+            ],
+            "prompt": "hoy"
           }
         ],
         "title": {
-          "en": "Choose the correct word",
-          "es": "Elige la palabra correcta"
+          "de": "Wähle die richtige Übersetzung",
+          "en": "Choose the correct translation",
+          "es": "Elige la traducción correcta",
+          "fr": "Choisis la bonne traduction",
+          "gl": "Escolle a tradución correcta",
+          "hi": "सही अनुवाद चुनें",
+          "it": "Scegli la traduzione corretta",
+          "ja": "正しい訳を選びましょう",
+          "pt": "Escolha a tradução correta",
+          "sw": "Chagua tafsiri sahihi",
+          "ur": "درست ترجمہ منتخب کریں",
+          "zh": "选择正确的译文"
         },
         "type": "choice"
       }
     ],
     "explanation": {
-      "en": "Words to place actions in time: days, months and seasons.",
-      "es": "Palabras para situar acciones en el tiempo: días, meses y estaciones."
+      "de": "Lerne Wörter für Zeit, Uhr, Zeiteinheiten und Tageszeiten.",
+      "en": "Learn vocabulary for time, clocks, units of time and parts of the day.",
+      "es": "Aprende vocabulario para hablar del tiempo, el reloj, las unidades de duración y los distintos momentos del día.",
+      "fr": "Apprends le vocabulaire de l’heure, de l’horloge, des unités de temps et des moments de la journée.",
+      "gl": "Aprende vocabulario para falar do tempo, do reloxo, das unidades de duración e dos distintos momentos do día.",
+      "hi": "समय, घड़ी, समय की इकाइयों और दिन के अलग-अलग पहरों से जुड़े शब्द सीखें।",
+      "it": "Impara il vocabolario per parlare del tempo, dell’orologio, delle unità di durata e dei diversi momenti della giornata.",
+      "ja": "時間、時計、時間の単位、一日のさまざまな時間帯を表す語彙を学びます。",
+      "pt": "Aprenda vocabulário para falar do tempo, do relógio, das unidades de duração e dos diferentes momentos do dia.",
+      "sw": "Jifunze msamiati wa wakati, saa, vipimo vya muda na sehemu mbalimbali za siku.",
+      "ur": "وقت، گھڑی، وقت کی اکائیوں اور دن کے مختلف اوقات سے متعلق الفاظ سیکھیں۔",
+      "zh": "学习时间、时钟、时间单位以及一天中不同时段的相关词汇。"
     },
     "generator": "build_lessons",
     "id": "en-u8-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Über Zeitangaben und Tageszeiten sprechen",
+        "Zeiteinheiten unterscheiden und Tageszeiten benennen"
+      ],
       "en": [
-        "Say days, months and seasons",
-        "Talk about dates"
+        "Talk about time and different times of day",
+        "Distinguish units of time and identify parts of the day"
       ],
       "es": [
-        "Decir días, meses y estaciones",
-        "Hablar de fechas"
+        "Hablar de la hora, las unidades de tiempo y los momentos del día",
+        "Distinguir las unidades de tiempo e identificar los momentos del día"
+      ],
+      "fr": [
+        "Parler de l’heure, des unités de temps et des moments de la journée",
+        "Distinguer les unités de temps et nommer les moments de la journée"
+      ],
+      "gl": [
+        "Falar da hora, das unidades de tempo e dos momentos do día",
+        "Distinguir as unidades de tempo e identificar os momentos do día"
+      ],
+      "hi": [
+        "समय, समय की इकाइयों और दिन के अलग-अलग पहरों के बारे में बात करना",
+        "समय की इकाइयों में अंतर करना और दिन के अलग-अलग पहरों की पहचान करना"
+      ],
+      "it": [
+        "Parlare dell’ora, delle unità di tempo e dei momenti della giornata",
+        "Distinguere le unità di tempo e riconoscere i momenti della giornata"
+      ],
+      "ja": [
+        "時刻、時間の単位、一日の時間帯について話す",
+        "時間の単位を区別し、一日の時間帯を見分ける"
+      ],
+      "pt": [
+        "Falar sobre as horas, as unidades de tempo e os momentos do dia",
+        "Distinguir as unidades de tempo e identificar os momentos do dia"
+      ],
+      "sw": [
+        "Kuzungumzia wakati, vipimo vya muda na nyakati za siku",
+        "Kutofautisha vipimo vya muda na kutambua nyakati za siku"
+      ],
+      "ur": [
+        "وقت، وقت کی اکائیوں اور دن کے مختلف اوقات کے بارے میں بات کرنا",
+        "وقت کی اکائیوں میں فرق کرنا اور دن کے مختلف اوقات کی شناخت کرنا"
+      ],
+      "zh": [
+        "谈论时间、时间单位和一天中的不同时段",
+        "区分时间单位并辨认一天中的不同时段"
       ]
     },
     "tables": [
@@ -5099,7 +7144,7 @@
         "rows": [
           [
             "tiempo / hora",
-            "time / hour"
+            "time"
           ],
           [
             "reloj / hora",
@@ -5110,15 +7155,15 @@
             "minute"
           ],
           [
-            "segundo (tiempo)",
-            "second (time)"
+            "segundo (unidad de tiempo)",
+            "second (unit of time)"
           ],
           [
             "hora (duración)",
-            "time (duration)"
+            "hour (duration)"
           ],
           [
-            "mañana (temprano)",
+            "mañana (por la mañana)",
             "morning"
           ],
           [
@@ -5126,8 +7171,8 @@
             "noon / afternoon"
           ],
           [
-            "tarde / atardecer",
-            "late / evening"
+            "atardecer / noche",
+            "evening"
           ],
           [
             "noche",
@@ -5143,7 +7188,7 @@
           ],
           [
             "hoy",
-            "Today"
+            "today"
           ]
         ],
         "title": "es · en",
@@ -5151,8 +7196,18 @@
       }
     ],
     "title": {
-      "en": "Time and calendar",
-      "es": "El tiempo y el calendario"
+      "de": "Zeit und Tageszeiten",
+      "en": "Time and times of day",
+      "es": "La hora y los momentos del día",
+      "fr": "L’heure et les moments de la journée",
+      "gl": "A hora e os momentos do día",
+      "hi": "समय और दिन के अलग-अलग पहर",
+      "it": "L’ora e i momenti della giornata",
+      "ja": "時間と一日の時間帯",
+      "pt": "A hora e os momentos do dia",
+      "sw": "Wakati na nyakati za siku",
+      "ur": "وقت اور دن کے مختلف اوقات",
+      "zh": "时间与一天中的时段"
     },
     "unit": 8
   },
@@ -5216,7 +7271,7 @@
       },
       {
         "concept": "c:animales.burro-asno",
-        "en": "donkey / ass",
+        "en": "donkey",
         "es": "burro / asno",
         "speaker": "B"
       },
@@ -5240,7 +7295,7 @@
       },
       {
         "concept": "c:animales.gallina",
-        "en": "chicken",
+        "en": "hen",
         "es": "gallina",
         "speaker": "B"
       }
@@ -5252,10 +7307,10 @@
             "answer": "animal",
             "concept": "c:animales.animal",
             "options": [
-              "horse",
               "animal",
-              "cat",
-              "pig"
+              "cow",
+              "horse",
+              "sheep"
             ],
             "prompt": "animal"
           },
@@ -5263,10 +7318,10 @@
             "answer": "dog",
             "concept": "c:animales.perro",
             "options": [
-              "chicken",
               "dog",
-              "pig",
-              "animal"
+              "ox / bull",
+              "donkey",
+              "pig"
             ],
             "prompt": "perro"
           },
@@ -5275,9 +7330,9 @@
             "concept": "c:animales.gato",
             "options": [
               "cat",
-              "pig",
-              "horse",
-              "animal"
+              "buffalo",
+              "goat",
+              "hen"
             ],
             "prompt": "gato"
           },
@@ -5286,9 +7341,9 @@
             "concept": "c:animales.vaca",
             "options": [
               "cow",
-              "ox / bull",
-              "cat",
-              "pig"
+              "horse",
+              "sheep",
+              "animal"
             ],
             "prompt": "vaca"
           },
@@ -5296,9 +7351,9 @@
             "answer": "ox / bull",
             "concept": "c:animales.buey-toro",
             "options": [
-              "buffalo",
-              "donkey / ass",
               "ox / bull",
+              "donkey",
+              "pig",
               "dog"
             ],
             "prompt": "buey / toro"
@@ -5309,8 +7364,8 @@
             "options": [
               "buffalo",
               "goat",
-              "chicken",
-              "animal"
+              "hen",
+              "cat"
             ],
             "prompt": "búfalo"
           },
@@ -5318,23 +7373,67 @@
             "answer": "horse",
             "concept": "c:animales.caballo",
             "options": [
-              "ox / bull",
-              "chicken",
+              "horse",
+              "sheep",
               "animal",
-              "horse"
+              "cow"
             ],
             "prompt": "caballo"
           },
           {
-            "answer": "donkey / ass",
+            "answer": "donkey",
             "concept": "c:animales.burro-asno",
             "options": [
-              "sheep",
+              "donkey",
+              "pig",
               "dog",
-              "cow",
-              "donkey / ass"
+              "ox / bull"
             ],
             "prompt": "burro / asno"
+          },
+          {
+            "answer": "goat",
+            "concept": "c:animales.cabra",
+            "options": [
+              "goat",
+              "hen",
+              "cat",
+              "buffalo"
+            ],
+            "prompt": "cabra"
+          },
+          {
+            "answer": "sheep",
+            "concept": "c:animales.oveja",
+            "options": [
+              "sheep",
+              "animal",
+              "cow",
+              "horse"
+            ],
+            "prompt": "oveja"
+          },
+          {
+            "answer": "pig",
+            "concept": "c:animales.cerdo",
+            "options": [
+              "pig",
+              "dog",
+              "ox / bull",
+              "donkey"
+            ],
+            "prompt": "cerdo"
+          },
+          {
+            "answer": "hen",
+            "concept": "c:animales.gallina",
+            "options": [
+              "hen",
+              "cat",
+              "buffalo",
+              "goat"
+            ],
+            "prompt": "gallina"
           }
         ],
         "title": {
@@ -5345,21 +7444,74 @@
       }
     ],
     "explanation": {
-      "en": "Common animals, both domestic and wild.",
-      "es": "Animales frecuentes, tanto domésticos como salvajes."
+      "de": "Lerne die Namen häufiger Tiere, darunter Haustiere und Nutztiere.",
+      "en": "Learn the names of common animals, including pets and farm animals.",
+      "es": "Aprende los nombres de animales comunes, incluidos los domésticos y los de granja.",
+      "fr": "Apprends le nom des animaux courants, notamment les animaux domestiques et ceux de la ferme.",
+      "gl": "Aprende os nomes de animais comúns, incluídos os domésticos e os da granxa.",
+      "hi": "पालतू और खेतों में पाए जाने वाले जानवरों सहित आम जानवरों के नाम सीखें।",
+      "it": "Impara i nomi degli animali più comuni, compresi quelli domestici e da fattoria.",
+      "ja": "ペットや家畜を含む、身近な動物の名前を学びます。",
+      "pt": "Aprenda os nomes de animais comuns, incluindo animais domésticos e de quinta.",
+      "sw": "Jifunze majina ya wanyama wa kawaida, wakiwemo wanyama wa kufugwa na wa shambani.",
+      "ur": "پالتو اور کھیتوں میں پائے جانے والے جانوروں سمیت عام جانوروں کے نام سیکھیں۔",
+      "zh": "学习常见动物的名称，包括宠物和农场动物。"
     },
     "generator": "build_lessons",
     "id": "en-u9-l1",
     "lang": "en",
     "lesson": 1,
+    "level": "A1",
+    "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+    "level_review": "needs_review",
     "objectives": {
+      "de": [
+        "Häufige Tiere benennen",
+        "Haustiere und Nutztiere unterscheiden"
+      ],
       "en": [
         "Name common animals",
-        "Describe animals"
+        "Distinguish common domestic and farm animals"
       ],
       "es": [
         "Nombrar animales comunes",
-        "Describir animales"
+        "Distinguir animales domésticos y de granja"
+      ],
+      "fr": [
+        "Nommer des animaux courants",
+        "Distinguer les animaux domestiques et les animaux de la ferme"
+      ],
+      "gl": [
+        "Nomear animais comúns",
+        "Distinguir animais domésticos e animais da granxa"
+      ],
+      "hi": [
+        "आम जानवरों के नाम बताना",
+        "पालतू और खेतों में पाए जाने वाले जानवरों में अंतर करना"
+      ],
+      "it": [
+        "Nominare gli animali più comuni",
+        "Distinguere gli animali domestici e quelli da fattoria"
+      ],
+      "ja": [
+        "身近な動物の名前を言う",
+        "ペットや家畜などの動物を区別する"
+      ],
+      "pt": [
+        "Nomear animais comuns",
+        "Distinguir animais domésticos e animais de quinta"
+      ],
+      "sw": [
+        "Kutaja majina ya wanyama wa kawaida",
+        "Kutofautisha wanyama wa kufugwa na wa shambani"
+      ],
+      "ur": [
+        "عام جانوروں کے نام بتانا",
+        "پالتو اور کھیتوں میں پائے جانے والے جانوروں میں فرق کرنا"
+      ],
+      "zh": [
+        "说出常见动物的名称",
+        "区分常见的家养动物和农场动物"
       ]
     },
     "tables": [
@@ -5399,7 +7551,7 @@
           ],
           [
             "burro / asno",
-            "donkey / ass"
+            "donkey"
           ],
           [
             "cabra",
@@ -5415,7 +7567,7 @@
           ],
           [
             "gallina",
-            "chicken"
+            "hen"
           ]
         ],
         "title": "es · en",
@@ -5423,8 +7575,18 @@
       }
     ],
     "title": {
+      "de": "Tiere",
       "en": "Animals",
-      "es": "Los animales"
+      "es": "Los animales",
+      "fr": "Les animaux",
+      "gl": "Os animais",
+      "hi": "जानवर",
+      "it": "Gli animali",
+      "ja": "動物",
+      "pt": "Os animais",
+      "sw": "Wanyama",
+      "ur": "جانور",
+      "zh": "动物"
     },
     "unit": 9
   }

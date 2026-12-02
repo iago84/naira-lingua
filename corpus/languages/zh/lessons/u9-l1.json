@@ -18,245 +18,317 @@
       "concept": "c:animales.animal",
       "en": "animal",
       "es": "animal",
+      "zh": "动物",
       "speaker": "A",
-      "translit": "dòng wù",
-      "zh": "动物"
+      "translit": "dòngwù"
     },
     {
       "concept": "c:animales.perro",
       "en": "dog",
       "es": "perro",
+      "zh": "狗",
       "speaker": "B",
-      "translit": "gǒu lèi",
-      "zh": "狗类"
+      "translit": "gǒu"
     },
     {
       "concept": "c:animales.gato",
       "en": "cat",
       "es": "gato",
+      "zh": "猫",
       "speaker": "A",
-      "translit": "māo",
-      "zh": "猫"
+      "translit": "māo"
     },
     {
       "concept": "c:animales.vaca",
       "en": "cow",
       "es": "vaca",
+      "zh": "牛",
       "speaker": "B",
-      "translit": "huáng niú",
-      "zh": "黄牛"
+      "translit": "niú"
     },
     {
       "concept": "c:animales.buey-toro",
       "en": "ox / bull",
       "es": "buey / toro",
+      "zh": "阉牛 / 公牛",
       "speaker": "A",
-      "translit": "niú / niú ( gōng niú )",
-      "zh": "牛/牛(公牛)"
+      "translit": "yānniú / gōngniú"
     },
     {
       "concept": "c:animales.bufalo",
       "en": "buffalo",
       "es": "búfalo",
+      "zh": "水牛",
       "speaker": "B",
-      "translit": "shuǐ niú duì",
-      "zh": "水牛队"
+      "translit": "shuǐniú"
     },
     {
       "concept": "c:animales.caballo",
       "en": "horse",
       "es": "caballo",
+      "zh": "马",
       "speaker": "A",
-      "translit": "mǎ",
-      "zh": "马"
+      "translit": "mǎ"
     },
     {
       "concept": "c:animales.burro-asno",
-      "en": "donkey / ass",
+      "en": "donkey",
       "es": "burro / asno",
+      "zh": "驴",
       "speaker": "B",
-      "translit": "lǘ zi / lǘ zi",
-      "zh": "驴子/驴子"
+      "translit": "lǘ"
     },
     {
       "concept": "c:animales.cabra",
       "en": "goat",
       "es": "cabra",
+      "zh": "山羊",
       "speaker": "A",
-      "translit": "shān yáng ( shān yáng )",
-      "zh": "山羊(山羊)"
+      "translit": "shānyáng"
     },
     {
       "concept": "c:animales.oveja",
       "en": "sheep",
       "es": "oveja",
+      "zh": "绵羊",
       "speaker": "B",
-      "translit": "yáng tóu",
-      "zh": "羊头"
+      "translit": "miányáng"
     },
     {
       "concept": "c:animales.cerdo",
       "en": "pig",
       "es": "cerdo",
+      "zh": "猪",
       "speaker": "A",
-      "translit": "zhū",
-      "zh": "猪"
+      "translit": "zhū"
     },
     {
       "concept": "c:animales.gallina",
-      "en": "chicken",
+      "en": "hen",
       "es": "gallina",
+      "zh": "母鸡",
       "speaker": "B",
-      "translit": "jī ròu",
-      "zh": "鸡肉"
+      "translit": "mǔjī"
     }
   ],
   "exercises": [
     {
       "items": [
         {
-          "answer": "动物",
-          "answerTranslit": "dòng wù",
           "concept": "c:animales.animal",
-          "optionTranslit": {
-            "动物": "dòng wù",
-            "猪": "zhū",
-            "猫": "māo",
-            "马": "mǎ"
-          },
+          "prompt": "animal",
+          "answer": "动物",
+          "answerTranslit": "dòngwù",
           "options": [
-            "马",
             "动物",
-            "猫",
+            "牛",
+            "马",
+            "绵羊"
+          ],
+          "optionTranslit": {
+            "动物": "dòngwù",
+            "牛": "niú",
+            "马": "mǎ",
+            "绵羊": "miányáng"
+          }
+        },
+        {
+          "concept": "c:animales.perro",
+          "prompt": "perro",
+          "answer": "狗",
+          "answerTranslit": "gǒu",
+          "options": [
+            "狗",
+            "阉牛 / 公牛",
+            "驴",
             "猪"
           ],
-          "prompt": "animal"
-        },
-        {
-          "answer": "狗类",
-          "answerTranslit": "gǒu lèi",
-          "concept": "c:animales.perro",
           "optionTranslit": {
-            "动物": "dòng wù",
-            "狗类": "gǒu lèi",
-            "猪": "zhū",
-            "鸡肉": "jī ròu"
-          },
-          "options": [
-            "鸡肉",
-            "狗类",
-            "猪",
-            "动物"
-          ],
-          "prompt": "perro"
+            "狗": "gǒu",
+            "阉牛 / 公牛": "yānniú / gōngniú",
+            "驴": "lǘ",
+            "猪": "zhū"
+          }
         },
         {
+          "concept": "c:animales.gato",
+          "prompt": "gato",
           "answer": "猫",
           "answerTranslit": "māo",
-          "concept": "c:animales.gato",
-          "optionTranslit": {
-            "动物": "dòng wù",
-            "猪": "zhū",
-            "猫": "māo",
-            "马": "mǎ"
-          },
           "options": [
             "猫",
-            "猪",
-            "马",
-            "动物"
+            "水牛",
+            "山羊",
+            "母鸡"
           ],
-          "prompt": "gato"
+          "optionTranslit": {
+            "猫": "māo",
+            "水牛": "shuǐniú",
+            "山羊": "shānyáng",
+            "母鸡": "mǔjī"
+          }
         },
         {
-          "answer": "黄牛",
-          "answerTranslit": "huáng niú",
           "concept": "c:animales.vaca",
-          "optionTranslit": {
-            "牛/牛(公牛)": "niú / niú ( gōng niú )",
-            "猪": "zhū",
-            "猫": "māo",
-            "黄牛": "huáng niú"
-          },
+          "prompt": "vaca",
+          "answer": "牛",
+          "answerTranslit": "niú",
           "options": [
-            "黄牛",
-            "牛/牛(公牛)",
-            "猫",
-            "猪"
-          ],
-          "prompt": "vaca"
-        },
-        {
-          "answer": "牛/牛(公牛)",
-          "answerTranslit": "niú / niú ( gōng niú )",
-          "concept": "c:animales.buey-toro",
-          "optionTranslit": {
-            "水牛队": "shuǐ niú duì",
-            "牛/牛(公牛)": "niú / niú ( gōng niú )",
-            "狗类": "gǒu lèi",
-            "驴子/驴子": "lǘ zi / lǘ zi"
-          },
-          "options": [
-            "水牛队",
-            "驴子/驴子",
-            "牛/牛(公牛)",
-            "狗类"
-          ],
-          "prompt": "buey / toro"
-        },
-        {
-          "answer": "水牛队",
-          "answerTranslit": "shuǐ niú duì",
-          "concept": "c:animales.bufalo",
-          "optionTranslit": {
-            "动物": "dòng wù",
-            "山羊(山羊)": "shān yáng ( shān yáng )",
-            "水牛队": "shuǐ niú duì",
-            "鸡肉": "jī ròu"
-          },
-          "options": [
-            "水牛队",
-            "山羊(山羊)",
-            "鸡肉",
+            "牛",
+            "马",
+            "绵羊",
             "动物"
           ],
-          "prompt": "búfalo"
+          "optionTranslit": {
+            "牛": "niú",
+            "马": "mǎ",
+            "绵羊": "miányáng",
+            "动物": "dòngwù"
+          }
         },
         {
+          "concept": "c:animales.buey-toro",
+          "prompt": "buey / toro",
+          "answer": "阉牛 / 公牛",
+          "answerTranslit": "yānniú / gōngniú",
+          "options": [
+            "阉牛 / 公牛",
+            "驴",
+            "猪",
+            "狗"
+          ],
+          "optionTranslit": {
+            "阉牛 / 公牛": "yānniú / gōngniú",
+            "驴": "lǘ",
+            "猪": "zhū",
+            "狗": "gǒu"
+          }
+        },
+        {
+          "concept": "c:animales.bufalo",
+          "prompt": "búfalo",
+          "answer": "水牛",
+          "answerTranslit": "shuǐniú",
+          "options": [
+            "水牛",
+            "山羊",
+            "母鸡",
+            "猫"
+          ],
+          "optionTranslit": {
+            "水牛": "shuǐniú",
+            "山羊": "shānyáng",
+            "母鸡": "mǔjī",
+            "猫": "māo"
+          }
+        },
+        {
+          "concept": "c:animales.caballo",
+          "prompt": "caballo",
           "answer": "马",
           "answerTranslit": "mǎ",
-          "concept": "c:animales.caballo",
-          "optionTranslit": {
-            "动物": "dòng wù",
-            "牛/牛(公牛)": "niú / niú ( gōng niú )",
-            "马": "mǎ",
-            "鸡肉": "jī ròu"
-          },
           "options": [
-            "牛/牛(公牛)",
-            "鸡肉",
+            "马",
+            "绵羊",
             "动物",
-            "马"
+            "牛"
           ],
-          "prompt": "caballo"
+          "optionTranslit": {
+            "马": "mǎ",
+            "绵羊": "miányáng",
+            "动物": "dòngwù",
+            "牛": "niú"
+          }
         },
         {
-          "answer": "驴子/驴子",
-          "answerTranslit": "lǘ zi / lǘ zi",
           "concept": "c:animales.burro-asno",
-          "optionTranslit": {
-            "狗类": "gǒu lèi",
-            "羊头": "yáng tóu",
-            "驴子/驴子": "lǘ zi / lǘ zi",
-            "黄牛": "huáng niú"
-          },
+          "prompt": "burro / asno",
+          "answer": "驴",
+          "answerTranslit": "lǘ",
           "options": [
-            "羊头",
-            "狗类",
-            "黄牛",
-            "驴子/驴子"
+            "驴",
+            "猪",
+            "狗",
+            "阉牛 / 公牛"
           ],
-          "prompt": "burro / asno"
+          "optionTranslit": {
+            "驴": "lǘ",
+            "猪": "zhū",
+            "狗": "gǒu",
+            "阉牛 / 公牛": "yānniú / gōngniú"
+          }
+        },
+        {
+          "concept": "c:animales.cabra",
+          "prompt": "cabra",
+          "answer": "山羊",
+          "answerTranslit": "shānyáng",
+          "options": [
+            "山羊",
+            "母鸡",
+            "猫",
+            "水牛"
+          ],
+          "optionTranslit": {
+            "山羊": "shānyáng",
+            "母鸡": "mǔjī",
+            "猫": "māo",
+            "水牛": "shuǐniú"
+          }
+        },
+        {
+          "concept": "c:animales.oveja",
+          "prompt": "oveja",
+          "answer": "绵羊",
+          "answerTranslit": "miányáng",
+          "options": [
+            "绵羊",
+            "动物",
+            "牛",
+            "马"
+          ],
+          "optionTranslit": {
+            "绵羊": "miányáng",
+            "动物": "dòngwù",
+            "牛": "niú",
+            "马": "mǎ"
+          }
+        },
+        {
+          "concept": "c:animales.cerdo",
+          "prompt": "cerdo",
+          "answer": "猪",
+          "answerTranslit": "zhū",
+          "options": [
+            "猪",
+            "狗",
+            "阉牛 / 公牛",
+            "驴"
+          ],
+          "optionTranslit": {
+            "猪": "zhū",
+            "狗": "gǒu",
+            "阉牛 / 公牛": "yānniú / gōngniú",
+            "驴": "lǘ"
+          }
+        },
+        {
+          "concept": "c:animales.gallina",
+          "prompt": "gallina",
+          "answer": "母鸡",
+          "answerTranslit": "mǔjī",
+          "options": [
+            "母鸡",
+            "猫",
+            "水牛",
+            "山羊"
+          ],
+          "optionTranslit": {
+            "母鸡": "mǔjī",
+            "猫": "māo",
+            "水牛": "shuǐniú",
+            "山羊": "shānyáng"
+          }
         }
       ],
       "title": {
@@ -267,23 +339,90 @@
     }
   ],
   "explanation": {
-    "en": "Common animals, both domestic and wild.",
-    "es": "Animales frecuentes, tanto domésticos como salvajes."
+    "de": "Lerne die Namen häufiger Tiere, darunter Haustiere und Nutztiere.",
+    "en": "Learn the names of common animals, including pets and farm animals.",
+    "es": "Aprende los nombres de animales comunes, incluidos los domésticos y los de granja.",
+    "fr": "Apprends le nom des animaux courants, notamment les animaux domestiques et ceux de la ferme.",
+    "gl": "Aprende os nomes de animais comúns, incluídos os domésticos e os da granxa.",
+    "hi": "पालतू और खेतों में पाए जाने वाले जानवरों सहित आम जानवरों के नाम सीखें।",
+    "it": "Impara i nomi degli animali più comuni, compresi quelli domestici e da fattoria.",
+    "ja": "ペットや家畜を含む、身近な動物の名前を学びます。",
+    "pt": "Aprenda os nomes de animais comuns, incluindo animais domésticos e de quinta.",
+    "sw": "Jifunze majina ya wanyama wa kawaida, wakiwemo wanyama wa kufugwa na wa shambani.",
+    "ur": "پالتو اور کھیتوں میں پائے جانے والے جانوروں سمیت عام جانوروں کے نام سیکھیں۔",
+    "zh": "学习常见动物的名称，包括宠物和农场动物。"
+  },
+  "title": {
+    "de": "Tiere",
+    "en": "Animals",
+    "es": "Los animales",
+    "fr": "Les animaux",
+    "gl": "Os animais",
+    "hi": "जानवर",
+    "it": "Gli animali",
+    "ja": "動物",
+    "pt": "Os animais",
+    "sw": "Wanyama",
+    "ur": "جانور",
+    "zh": "动物"
+  },
+  "objectives": {
+    "de": [
+      "Häufige Tiere benennen",
+      "Haustiere und Nutztiere unterscheiden"
+    ],
+    "en": [
+      "Name common animals",
+      "Distinguish common domestic and farm animals"
+    ],
+    "es": [
+      "Nombrar animales comunes",
+      "Distinguir animales domésticos y de granja"
+    ],
+    "fr": [
+      "Nommer des animaux courants",
+      "Distinguer les animaux domestiques et les animaux de la ferme"
+    ],
+    "gl": [
+      "Nomear animais comúns",
+      "Distinguir animais domésticos e animais da granxa"
+    ],
+    "hi": [
+      "आम जानवरों के नाम बताना",
+      "पालतू और खेतों में पाए जाने वाले जानवरों में अंतर करना"
+    ],
+    "it": [
+      "Nominare gli animali più comuni",
+      "Distinguere gli animali domestici e quelli da fattoria"
+    ],
+    "ja": [
+      "身近な動物の名前を言う",
+      "ペットや家畜などの動物を区別する"
+    ],
+    "pt": [
+      "Nomear animais comuns",
+      "Distinguir animais domésticos e animais de quinta"
+    ],
+    "sw": [
+      "Kutaja majina ya wanyama wa kawaida",
+      "Kutofautisha wanyama wa kufugwa na wa shambani"
+    ],
+    "ur": [
+      "عام جانوروں کے نام بتانا",
+      "پالتو اور کھیتوں میں پائے جانے والے جانوروں میں فرق کرنا"
+    ],
+    "zh": [
+      "说出常见动物的名称",
+      "区分常见的家养动物和农场动物"
+    ]
   },
   "generator": "build_lessons",
   "id": "zh-u9-l1",
   "lang": "zh",
   "lesson": 1,
-  "objectives": {
-    "en": [
-      "Name common animals",
-      "Describe animals"
-    ],
-    "es": [
-      "Nombrar animales comunes",
-      "Describir animales"
-    ]
-  },
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "tables": [
     {
       "columns": [
@@ -300,7 +439,7 @@
         [
           "perro",
           "dog",
-          "狗类"
+          "狗"
         ],
         [
           "gato",
@@ -310,17 +449,17 @@
         [
           "vaca",
           "cow",
-          "黄牛"
+          "牛"
         ],
         [
           "buey / toro",
           "ox / bull",
-          "牛/牛(公牛)"
+          "阉牛 / 公牛"
         ],
         [
           "búfalo",
           "buffalo",
-          "水牛队"
+          "水牛"
         ],
         [
           "caballo",
@@ -329,18 +468,18 @@
         ],
         [
           "burro / asno",
-          "donkey / ass",
-          "驴子/驴子"
+          "donkey",
+          "驴"
         ],
         [
           "cabra",
           "goat",
-          "山羊(山羊)"
+          "山羊"
         ],
         [
           "oveja",
           "sheep",
-          "羊头"
+          "绵羊"
         ],
         [
           "cerdo",
@@ -349,17 +488,13 @@
         ],
         [
           "gallina",
-          "chicken",
-          "鸡肉"
+          "hen",
+          "母鸡"
         ]
       ],
       "title": "es · en · zh",
       "type": "vocabulary"
     }
   ],
-  "title": {
-    "en": "Animals",
-    "es": "Los animales"
-  },
   "unit": 9
 }

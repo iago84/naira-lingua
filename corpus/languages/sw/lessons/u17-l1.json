@@ -31,9 +31,9 @@
     {
       "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
       "en": "class / classroom",
-      "es": "clase / aula / grado",
+      "es": "clase / aula",
       "speaker": "A",
-      "sw": "darasa"
+      "sw": "darasa / chumba cha darasa"
     },
     {
       "concept": "c:educacion-y-aprendizaje.leccion",
@@ -47,14 +47,14 @@
       "en": "curriculum / course",
       "es": "plan de estudios / curso",
       "speaker": "A",
-      "sw": "plan"
+      "sw": "mtaala / kozi"
     },
     {
       "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
       "en": "subject / topic",
-      "es": "materia / tema / asunto",
+      "es": "asignatura / tema",
       "speaker": "B",
-      "sw": "mada"
+      "sw": "somo la shule / mada"
     },
     {
       "concept": "c:educacion-y-aprendizaje.matematicas",
@@ -93,7 +93,7 @@
     },
     {
       "concept": "c:educacion-y-aprendizaje.idioma-lengua",
-      "en": "language / tongue",
+      "en": "language",
       "es": "idioma / lengua",
       "speaker": "B",
       "sw": "lugha"
@@ -106,10 +106,10 @@
           "answer": "elimu",
           "concept": "c:educacion-y-aprendizaje.educacion",
           "options": [
-            "mada",
-            "plan",
-            "lugha",
-            "elimu"
+            "elimu",
+            "somo",
+            "hisabati",
+            "jiografia"
           ],
           "prompt": "educación"
         },
@@ -117,65 +117,65 @@
           "answer": "shule",
           "concept": "c:educacion-y-aprendizaje.escuela",
           "options": [
-            "mada",
-            "jiografia",
-            "hisabati",
-            "shule"
+            "shule",
+            "mtaala / kozi",
+            "sayansi",
+            "fasihi"
           ],
           "prompt": "escuela"
         },
         {
-          "answer": "darasa",
+          "answer": "darasa / chumba cha darasa",
           "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
           "options": [
-            "mada",
-            "jiografia",
+            "darasa / chumba cha darasa",
+            "somo la shule / mada",
             "historia",
-            "darasa"
+            "lugha"
           ],
-          "prompt": "clase / aula / grado"
+          "prompt": "clase / aula"
         },
         {
           "answer": "somo",
           "concept": "c:educacion-y-aprendizaje.leccion",
           "options": [
-            "historia",
-            "lugha",
-            "mada",
-            "somo"
+            "somo",
+            "hisabati",
+            "jiografia",
+            "elimu"
           ],
           "prompt": "lección"
         },
         {
-          "answer": "plan",
+          "answer": "mtaala / kozi",
           "concept": "c:educacion-y-aprendizaje.plan-de-estudios-curso",
           "options": [
-            "shule",
-            "jiografia",
-            "hisabati",
-            "plan"
+            "mtaala / kozi",
+            "sayansi",
+            "fasihi",
+            "shule"
           ],
           "prompt": "plan de estudios / curso"
         },
         {
-          "answer": "mada",
+          "answer": "somo la shule / mada",
           "concept": "c:educacion-y-aprendizaje.materia-tema-asunto",
           "options": [
-            "mada",
-            "shule",
-            "jiografia",
-            "fasihi"
+            "somo la shule / mada",
+            "historia",
+            "lugha",
+            "darasa / chumba cha darasa"
           ],
-          "prompt": "materia / tema / asunto"
+          "prompt": "asignatura / tema"
         },
         {
           "answer": "hisabati",
           "concept": "c:educacion-y-aprendizaje.matematicas",
           "options": [
-            "lugha",
-            "jiografia",
             "hisabati",
-            "shule"
+            "jiografia",
+            "elimu",
+            "somo"
           ],
           "prompt": "matemáticas"
         },
@@ -183,12 +183,56 @@
           "answer": "sayansi",
           "concept": "c:educacion-y-aprendizaje.ciencia",
           "options": [
-            "elimu",
-            "hisabati",
-            "lugha",
-            "sayansi"
+            "sayansi",
+            "fasihi",
+            "shule",
+            "mtaala / kozi"
           ],
           "prompt": "ciencia"
+        },
+        {
+          "answer": "historia",
+          "concept": "c:educacion-y-aprendizaje.historia",
+          "options": [
+            "historia",
+            "lugha",
+            "darasa / chumba cha darasa",
+            "somo la shule / mada"
+          ],
+          "prompt": "historia"
+        },
+        {
+          "answer": "jiografia",
+          "concept": "c:educacion-y-aprendizaje.geografia",
+          "options": [
+            "jiografia",
+            "elimu",
+            "somo",
+            "hisabati"
+          ],
+          "prompt": "geografía"
+        },
+        {
+          "answer": "fasihi",
+          "concept": "c:educacion-y-aprendizaje.literatura",
+          "options": [
+            "fasihi",
+            "shule",
+            "mtaala / kozi",
+            "sayansi"
+          ],
+          "prompt": "literatura"
+        },
+        {
+          "answer": "lugha",
+          "concept": "c:educacion-y-aprendizaje.idioma-lengua",
+          "options": [
+            "lugha",
+            "darasa / chumba cha darasa",
+            "somo la shule / mada",
+            "historia"
+          ],
+          "prompt": "idioma / lengua"
         }
       ],
       "title": {
@@ -199,21 +243,74 @@
     }
   ],
   "explanation": {
-    "en": "Words from school and learning.",
-    "es": "Palabras de la escuela y del aprendizaje."
+    "en": "Words for school, lessons, subjects and learning.",
+    "es": "Palabras relacionadas con la escuela, las clases y el aprendizaje.",
+    "sw": "Maneno kuhusu shule, masomo, madarasa na kujifunza.",
+    "de": "Wörter rund um Schule, Unterricht und Lernen.",
+    "fr": "Vocabulaire de l’école, des cours, des matières et de l’apprentissage.",
+    "gl": "Palabras relacionadas coa escola, as clases e a aprendizaxe.",
+    "hi": "स्कूल, पाठ, विषयों और सीखने से जुड़े शब्द।",
+    "it": "Parole legate alla scuola, alle lezioni, alle materie e all’apprendimento.",
+    "ja": "学校、授業、科目、学習に関する語彙。",
+    "pt": "Palavras relacionadas com a escola, as aulas, as disciplinas e a aprendizagem.",
+    "ur": "اسکول، اسباق، مضامین اور سیکھنے سے متعلق الفاظ۔",
+    "zh": "学习学校、课程、学科和学习活动相关词汇。"
   },
   "generator": "build_lessons",
   "id": "sw-u17-l1",
   "lang": "sw",
   "lesson": 1,
+  "level": "A1",
+  "level_basis": "estimación editorial por temática; pendiente de validación curricular",
+  "level_review": "needs_review",
   "objectives": {
     "en": [
-      "Talk about studies",
-      "Name school and its objects"
+      "Talk about education and studies",
+      "Name school subjects and places"
     ],
     "es": [
-      "Hablar de estudios",
-      "Nombrar la escuela y sus objetos"
+      "Hablar de educación y estudios",
+      "Nombrar asignaturas y espacios escolares"
+    ],
+    "sw": [
+      "Kuzungumza kuhusu elimu na masomo",
+      "Kutaja masomo na maeneo ya shule"
+    ],
+    "de": [
+      "Über das Lernen und die Ausbildung sprechen",
+      "Schule und Unterrichtsfächer benennen"
+    ],
+    "fr": [
+      "Parler d’éducation et d’études",
+      "Nommer les matières et les lieux de l’école"
+    ],
+    "gl": [
+      "Falar de educación e estudos",
+      "Nomear materias e espazos escolares"
+    ],
+    "hi": [
+      "शिक्षा और पढ़ाई के बारे में बात करना",
+      "स्कूल के विषयों और स्थानों के नाम बताना"
+    ],
+    "it": [
+      "Parlare di istruzione e studi",
+      "Nominare le materie e gli ambienti scolastici"
+    ],
+    "ja": [
+      "教育や勉強について話す",
+      "学校の科目や場所の名前を言う"
+    ],
+    "pt": [
+      "Falar sobre educação e estudos",
+      "Nomear disciplinas e espaços escolares"
+    ],
+    "ur": [
+      "تعلیم اور پڑھائی کے بارے میں بات کرنا",
+      "اسکول کے مضامین اور جگہوں کے نام بتانا"
+    ],
+    "zh": [
+      "谈论教育和学习",
+      "说出学校科目和场所的名称"
     ]
   },
   "tables": [
@@ -235,9 +332,9 @@
           "shule"
         ],
         [
-          "clase / aula / grado",
+          "clase / aula",
           "class / classroom",
-          "darasa"
+          "darasa / chumba cha darasa"
         ],
         [
           "lección",
@@ -247,12 +344,12 @@
         [
           "plan de estudios / curso",
           "curriculum / course",
-          "plan"
+          "mtaala / kozi"
         ],
         [
-          "materia / tema / asunto",
+          "asignatura / tema",
           "subject / topic",
-          "mada"
+          "somo la shule / mada"
         ],
         [
           "matemáticas",
@@ -281,7 +378,7 @@
         ],
         [
           "idioma / lengua",
-          "language / tongue",
+          "language",
           "lugha"
         ]
       ],
@@ -291,7 +388,17 @@
   ],
   "title": {
     "en": "Education and learning",
-    "es": "La educación y el aprendizaje"
+    "es": "La educación y el aprendizaje",
+    "sw": "Elimu na kujifunza",
+    "de": "Bildung und Lernen",
+    "fr": "L’éducation et l’apprentissage",
+    "gl": "A educación e a aprendizaxe",
+    "hi": "शिक्षा और सीखना",
+    "it": "Istruzione e apprendimento",
+    "ja": "教育と学習",
+    "pt": "Educação e aprendizagem",
+    "ur": "تعلیم اور سیکھنا",
+    "zh": "教育与学习"
   },
   "unit": 17
 }

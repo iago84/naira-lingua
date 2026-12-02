@@ -1,11 +1,11 @@
 """Quality gate: validate corpus and lessons, report quality, then compile."""
 from __future__ import annotations
 import sys
-from . import validate, validate_lessons, validate_alphabets, quality, translit_audit, build
+from . import validate, validate_lessons, validate_alphabets, quality, translit_audit, build, language_registry
 
 def run(repo_dir):
     corpus=f"{repo_dir}/corpus"
-    code=(validate.run(corpus)|validate_lessons.run(corpus)|validate_alphabets.run(corpus))
+    code=(language_registry.run(repo_dir)|validate.run(corpus)|validate_lessons.run(corpus)|validate_alphabets.run(corpus))
     quality.run(corpus)
     translit_audit.run(corpus)
     if code==0:build.run(repo_dir)
