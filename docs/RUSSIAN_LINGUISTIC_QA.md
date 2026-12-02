@@ -79,3 +79,33 @@ a noun. It does not change terms, add accents, or claim linguistic correctness.
   Russian headword.
 - All changes retain `needs_review` until competent independent review.
 - The language pack remains `draft` until all release criteria are met.
+
+
+## First dictionary cross-reference (2026-12-02)
+
+The first static cross-reference uses the public OpenRussian CSV backup at
+`Badestrand/russian-dictionary`, pinned to commit
+`50e210c4803237779cb562bc1abcea529066031c`. The upstream README explicitly
+says the CSV backups are outdated; the current OpenRussian database is exposed
+through TogetherDB and the full dump is refreshed nightly. Therefore this
+snapshot is candidate data, not a final authority. Every imported record stays
+`needs_review` and carries source/license metadata.
+
+The cross-reference is exact-headword matching with Cyrillic `ё` preserved.
+POS-compatible exact matches receive candidate morphology. Exact matches with a
+POS mismatch may contribute stress only; duplicate same-POS candidates remain
+unresolved. Multiword expressions and unmatched headwords are not guessed.
+Stress apostrophes in the source are converted to Unicode combining acute
+(U+0301). Monosyllables and `ё` are represented as implicit stress, not as
+fabricated acute marks.
+
+Run the read-only report with:
+
+```bash
+python -m tools.russian_linguistic_audit --output reports/ru-linguistic-audit.json
+```
+
+The first import summary and exact unresolved concepts are in
+`reports/ru-dictionary-crosscheck.json`. Candidate paradigms are stored in
+`corpus/languages/ru/morphology.jsonl` and are also embedded in the matching
+term records so the static build can ship them without a runtime service.
