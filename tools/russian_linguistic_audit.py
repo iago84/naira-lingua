@@ -40,7 +40,17 @@ def audit_terms(rows: list[dict]) -> dict:
         missing = []
 
         if isinstance(stress_marked, str) and stress_marked.strip():
-            if "\u0301" not in unicodedata.normalize("NFD", stress_marked):
+            stress_type = row.get("stress_type")
+            normalized = unicodedata.normalize("NFD", stress_marked)
+            has_acute = "\u0301" in normalized
+            implicit_valid = (
+                stress_type == "monosyllabic" and len([
+                    char for char in term.lower() if char in "аеёиоуыэюя"
+                ]) == 1
+            ) or (
+                stress_type == "ё_implicit" and ("ё" in term.lower())
+            )
+            if not has_acute and not implicit_valid:
                 missing.append("stress_mark_missing_accent")
             elif _without_stress(stress_marked) != _without_stress(term):
                 missing.append("stress_marked_mismatch")
