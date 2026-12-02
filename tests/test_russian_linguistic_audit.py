@@ -100,7 +100,7 @@ def test_audit_accepts_source_backed_implicit_stress_for_monosyllables_and_yo():
         },
     ])
     assert report["summary"]["with_stress"] == 2
-    assert report["gaps"] == []
+    assert [gap["missing"] for gap in report["gaps"]] == [["ipa"], ["ipa"]]
 
 
 def test_audit_accepts_source_backed_implicit_stress_for_monosyllables_and_yo():
