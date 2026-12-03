@@ -8,7 +8,7 @@
 
 **Tech Stack:** HTML + CSS + JavaScript (ES Modules nativos, `fetch`, `localStorage`, Service Worker). Tests de JS con `node:test` (sin dependencias). Python 3.10+ para `tools/` (pytest existente). Hosting: GitHub Pages.
 
-**Repo:** `F:\TRABAJO\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua` (rama `main`).
+**Repo:** `F:\TRABAJO\10-ECOSISTEMA\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua` (rama `main`).
 
 > **Nota de entorno (Windows / Node 24):** ejecuta los tests de JS con `node --test` (sin argumentos descubre `**/*.test.js`) o `node --test js/tests/*.test.js`. El literal `node --test js/tests` falla en esta versión de Node.
 
@@ -1893,8 +1893,8 @@ if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
 
 Run:
 ```powershell
-python "F:\TRABAJO\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua\tools\build.py" "F:\TRABAJO\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"
-cd "F:\TRABAJO\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"
+python "F:\TRABAJO\10-ECOSISTEMA\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua\tools\build.py" "F:\TRABAJO\10-ECOSISTEMA\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"
+cd "F:\TRABAJO\10-ECOSISTEMA\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"
 python -m http.server 8080
 ```
 Abre `http://localhost:8080/` y comprueba: portada, selector, flashcards (volteo + botones), quiz, lecciones, diccionario y progreso; cambia el idioma de UI a EN.
@@ -2052,7 +2052,7 @@ def test_build_emits_lessons_per_language(tmp_path):
 
 - [ ] **Step 2: Ejecutar el test y ver que falla**
 
-Run: `$env:PYTHONPATH="F:\TRABAJO\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"; python -m pytest tests/test_build_lessons.py -q`
+Run: `$env:PYTHONPATH="F:\TRABAJO\10-ECOSISTEMA\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"; python -m pytest tests/test_build_lessons.py -q`
 Expected: FAIL (`data/lessons.fr.json` no existe / `manifest["lessons"]` ausente).
 
 - [ ] **Step 3: Modificar `tools/build.py`** para emitir lecciones
@@ -2098,19 +2098,19 @@ if __name__ == "__main__":
 
 - [ ] **Step 4: Ejecutar el test y ver que pasa**
 
-Run: `$env:PYTHONPATH="F:\TRABAJO\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"; python -m pytest tests/test_build_lessons.py -q`
+Run: `$env:PYTHONPATH="F:\TRABAJO\10-ECOSISTEMA\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"; python -m pytest tests/test_build_lessons.py -q`
 Expected: PASS.
 
 - [ ] **Step 5: Regenerar `data/` y dejar de ignorarlo**
 
 ```bash
-cd "F:\TRABAJO\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"
+cd "F:\TRABAJO\10-ECOSISTEMA\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"
 python tools\build.py .
 ```
 
 En `.gitignore`, elimina la línea `data/` (pasa a versionarse). Añade al fichero de tests la comprobación de que `check_all.py` sigue en verde:
 
-Run: `$env:PYTHONPATH="F:\TRABAJO\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"; python -m pytest tests -q; python tools\check_all.py .`
+Run: `$env:PYTHONPATH="F:\TRABAJO\10-ECOSISTEMA\TO WORK ON QUICK\TRABAJO EXTRA\naira-lingua"; python -m pytest tests -q; python tools\check_all.py .`
 Expected: PASS + `check_all` OK.
 
 - [ ] **Step 6: Commit**
