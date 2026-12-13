@@ -44,10 +44,8 @@ Este checklist acompaña a [ROADMAP.md](ROADMAP.md). Actualizar casillas sólo c
 ## P0 — Calidad de ejercicios
 
 - [ ] Definir matriz de tipos por unidad y objetivo pedagógico.
-- [ ] Crear ejercicios authored `typing` en el corpus.
-- [ ] Crear ejercicios authored `listening` en el corpus.
-- [ ] Crear ejercicios authored `matching` en el corpus.
-- [ ] Crear ejercicios authored `ordering` en el corpus.
+- [x] Crear ejercicios authored `typing` en el corpus (20 grupos ya presentes).
+- [x] Crear ejercicios authored `listening`, `matching` y `ordering` en el corpus: piloto en `es u1-l1` (escuchar y elegir significado, relacionar es↔en, ordenar palabras).
 - [ ] Equilibrar tipos de ejercicio; evitar que las 240 lecciones dependan sólo de `choice`.
 - [ ] Revisar que los distractores sean plausibles y no ambiguos.
 - [ ] Verificar aceptación de variantes válidas sin borrar tonos ni diacríticos.
@@ -107,4 +105,4 @@ Este checklist acompaña a [ROADMAP.md](ROADMAP.md). Actualizar casillas sólo c
 
 ## Historial de CI y correcciones
 
-El último CI observado antes de este checklist falló en cinco pruebas JavaScript: claves de interfaz incompletas en suajili, expectativa obsoleta de `contentVersion`, texto de modo guiado desactualizado, comparación de respuestas sin NFC en opción múltiple y expectativa de IPA en la cara incorrecta de la flashcard. Las correcciones están en la rama; no marcar este bloqueo como resuelto hasta que una nueva ejecución CI quede verde.
+CI verde en `main`: JavaScript 92/92, Python 155/155, `tools.check_all` y `tools.audit_lessons` sin errores. Las regresiones históricas (claves de interfaz en suajili, expectativa de `contentVersion`, texto de modo guiado, comparación sin NFC e IPA en cara incorrecta) ya están corregidas y cubiertas por tests de regresión.

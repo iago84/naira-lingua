@@ -114,17 +114,26 @@ export function mountStudy(root, { pairs, store, src, tgt, t, translit = true })
     });
     root.querySelectorAll("[data-grade]").forEach((button) => {
       button.addEventListener("click", () => {
-        const langs = activeLanguages();
-        last = store.reviewCard(langs.src, langs.tgt, list[idx].concept, Number(button.dataset.grade), Date.now(), list[idx].contentVersion || null);
-        idx += 1;
-        flipped = false;
-        if (idx >= list.length) {
-          root.innerHTML = page(t("study.title"), `<p class="term">${esc(t("study.done"))}</p><p class="muted">Tarjetas revisadas: ${list.length}</p><a class="btn primary" href="${toHash("study")}">${esc(t("study.restart"))}</a>`);
-          return;
+        handleGrade(button.dataset.grade);
+      });
+      button.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          handleGrade(button.dataset.grade);
         }
-        draw();
       });
     });
+  };
+  function handleGrade(grade) {
+    const langs = activeLanguages();
+    last = store.reviewCard(langs.src, langs.tgt, list[idx].concept, Number(grade), Date.now(), list[idx].contentVersion || null);
+    idx += 1;
+    flipped = false;
+    if (idx >= list.length) {
+      root.innerHTML = page(t("study.title"), `<p class="term">${esc(t("study.done"))}</p><p class="muted">Tarjetas revisadas: ${list.length}</p><a class="btn primary" href="${toHash("study")}">${esc(t("study.restart"))}</a>`);
+      return;
+    }
+    draw();
   };
   draw();
 }

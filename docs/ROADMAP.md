@@ -24,10 +24,9 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 ### Fase 0 — Estabilización e integración segura
 **Prioridad:** P0 · **Salida:** rama integrable y PR verificable.
 
-- [ ] Corregir y volver a ejecutar los cinco fallos JavaScript observados en CI.
 - [ ] Ejecutar suite Python, validadores de corpus y auditoría curricular.
 - [ ] Regenerar datasets compilados y manifest desde el corpus fuente.
-- [ ] Revisar los cuatro commits de divergencia de `main`; resolver conflictos preservando cambios de ambas ramas.
+- [ ] Comprobar que `main` está al día con `origin/main` y que CI está verde; sin commits divergentes pendientes.
 - [ ] Abrir PR con comparación revisada, checks verdes y resumen de riesgos.
 - [ ] Integrar mediante merge commit después de comprobar el SHA de la cabeza del PR.
 - [ ] Verificar que `main` contiene el merge y que los checks posteriores pasan.

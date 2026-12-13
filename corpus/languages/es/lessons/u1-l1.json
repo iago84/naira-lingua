@@ -210,6 +210,80 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "items": [
+        {
+          "answer": "Hello.",
+          "audioLang": "es",
+          "audioText": "hola",
+          "concept": "c:saludos-y-expresiones.hola",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Hello.",
+            "Good morning.",
+            "Bye.",
+            "Thank you."
+          ],
+          "prompt": "hola"
+        },
+        {
+          "answer": "Thank you.",
+          "audioLang": "es",
+          "audioText": "gracias",
+          "concept": "c:saludos-y-expresiones.gracias",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Good night.",
+            "Thank you.",
+            "See you later.",
+            "Please."
+          ],
+          "prompt": "gracias"
+        }
+      ],
+      "title": {
+        "en": "Listen and choose the meaning",
+        "es": "Escucha y elige el significado"
+      },
+      "type": "listening"
+    },
+    {
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "pairs": [
+            { "left": "hola", "right": "Hello." },
+            { "left": "gracias", "right": "Thank you." },
+            { "left": "adiós", "right": "Bye." }
+          ]
+        }
+      ],
+      "title": {
+        "en": "Match the expressions",
+        "es": "Relaciona las expresiones"
+      },
+      "type": "matching"
+    },
+    {
+      "items": [
+        {
+          "answer": [
+            "buenos",
+            "días"
+          ],
+          "concept": "c:saludos-y-expresiones.buenos-dias",
+          "tokens": [
+            "días",
+            "buenos"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Order the words",
+        "es": "Ordena las palabras"
+      },
+      "type": "ordering"
     }
   ],
   "explanation": {

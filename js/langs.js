@@ -11,6 +11,7 @@ export const LANGS = {
   it: { name: "Italiano", flag: "🇮🇹", rtl: false },
   ja: { name: "日本語", flag: "🇯🇵", rtl: false },
   pt: { name: "Português", flag: "🇵🇹", rtl: false },
+  ru: { name: "Русский", flag: "🇷🇺", rtl: false },
   sw: { name: "Kiswahili", flag: "🇰🇪", rtl: false },
   ur: { name: "اردو", flag: "🇵🇰", rtl: true },
   zh: { name: "中文", flag: "🇨🇳", rtl: false },

@@ -54,7 +54,7 @@ export function renderQuiz({ t, q, i, total, chosen, translit = true, src, tgt }
     ? `<span class="audio-btn" role="button" tabindex="0" data-speak="${esc(value)}" data-lang="${esc(lang)}" aria-label="Escuchar ${esc(value)}">🔊</span>`
     : "";
   const options = q.options.map((option) => {
-    const cls = "btn option" + (chosen && option === q.answer ? " correct" : "");
+    const cls = "btn option" + (chosen ? (option === q.answer ? " correct" : " wrong") : "");
     const optionReading = on ? translitFor(option, q.optionTranslit?.[option]) : "";
     const stress = q.optionStress?.[option]
       ? `<span class="opt-translit muted">Acento: ${esc(q.optionStress[option])}</span>`

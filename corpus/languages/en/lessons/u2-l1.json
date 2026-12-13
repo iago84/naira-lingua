@@ -228,6 +228,82 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "items": [
+        {
+          "answer": "zero",
+          "audioLang": "en",
+          "audioText": "zero",
+          "concept": "c:numeros.cero",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "zero",
+            "one",
+            "two",
+            "ten"
+          ],
+          "prompt": "zero"
+        },
+        {
+          "answer": "five",
+          "audioLang": "en",
+          "audioText": "five",
+          "concept": "c:numeros.cinco",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "three",
+            "five",
+            "eight",
+            "zero"
+          ],
+          "prompt": "five"
+        }
+      ],
+      "title": {
+        "en": "Listen and choose the meaning",
+        "es": "Escucha y elige el significado"
+      },
+      "type": "listening"
+    },
+    {
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "pairs": [
+            { "left": "zero", "right": "cero" },
+            { "left": "one", "right": "uno" },
+            { "left": "two", "right": "dos" }
+          ]
+        }
+      ],
+      "title": {
+        "en": "Match the expressions",
+        "es": "Relaciona las expresiones"
+      },
+      "type": "matching"
+    },
+    {
+      "items": [
+        {
+          "answer": [
+            "one",
+            "two",
+            "three"
+          ],
+          "concept": "c:numeros.dos",
+          "tokens": [
+            "three",
+            "one",
+            "two"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Order the words",
+        "es": "Ordena las palabras"
+      },
+      "type": "ordering"
     }
   ],
   "explanation": {

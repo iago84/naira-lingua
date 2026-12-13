@@ -25,8 +25,8 @@ test("langLabel combina bandera y nombre", () => {
   assert.equal(langLabel("fr"), "🇫🇷 Français");
 });
 
-test("el corpus de idiomas cubre 12 lenguas", () => {
-  assert.equal(Object.keys(LANGS).length, 12);
+test("el corpus de idiomas cubre 13 lenguas", () => {
+  assert.equal(Object.keys(LANGS).length, 13);
 });
 
 

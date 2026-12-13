@@ -26,7 +26,7 @@ def test_current_repository_registry_is_valid():
     errors, total, active = language_registry.audit_registry(ROOT)
     assert errors == []
     assert total == 19
-    assert active == 12
+    assert active == 13
     assert language_registry.check_generated_registry(ROOT) == []
     assert language_registry.run(ROOT, check_generated=True) == 0
 
@@ -286,12 +286,12 @@ def test_alphabet_reading_column_requirement_comes_from_descriptor_policy():
     assert validate_alphabet(alphabet, "xx", pack) == []
 
 
-def test_trial_russian_pack_is_registered_but_not_selectable_yet():
+def test_russian_pack_is_registered_and_selectable():
     from tools import common
 
     descriptors = language_registry.load_descriptors(ROOT)
     russian = next(item for item in descriptors if item["code"] == "ru")
-    assert russian["status"] == "draft"
+    assert russian["status"] == "active"
     assert russian["script"] == "cyrillic"
     assert russian["transliteration"] == {
         "mode": "provider", "provider": "cyrillic-table"
@@ -299,7 +299,7 @@ def test_trial_russian_pack_is_registered_but_not_selectable_yet():
     generated_data = json.loads((ROOT / "data/languages.json").read_text(encoding="utf-8"))
     assert any(item["code"] == "ru" for item in generated_data["languages"])
     js_registry = language_registry.render_js_registry(descriptors)
-    assert "ru:" not in js_registry
+    assert "ru: { name:" in js_registry
 
     terms = common.read_jsonl(ROOT / "corpus/languages/ru/terms.jsonl")
     assert len(terms) == 240

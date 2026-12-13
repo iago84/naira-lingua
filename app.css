@@ -1,12 +1,13 @@
 :root{
   --bg:#faf6ee; --panel:#fffdf8; --ink:#2e2a22; --muted:#8a7a55;
   --line:#e6ddc8; --accent:#b06a2c; --accent-ink:#fff;
-  --radius:10px; --maxw:880px;
+  --radius:10px; --maxw:880px; --surface-2:rgba(127,127,127,.06);
 }
 @media (prefers-color-scheme: dark){
   :root{
     --bg:#14130f; --panel:#1c1a15; --ink:#efe9dc; --muted:#a99b78;
     --line:#312d24; --accent:#e0a45c; --accent-ink:#14130f;
+    --surface-2:rgba(200,200,200,.12);
   }
 }
 *{box-sizing:border-box}

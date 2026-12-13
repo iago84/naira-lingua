@@ -4,6 +4,8 @@ import sys
 from . import validate, validate_lessons, validate_alphabets, quality, translit_audit, build, language_registry
 
 def run(repo_dir):
+    if sys.platform=="win32" and hasattr(sys.stdout,"reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8",errors="replace")
     corpus=f"{repo_dir}/corpus"
     code=(language_registry.run(repo_dir)|validate.run(corpus)|validate_lessons.run(corpus)|validate_alphabets.run(corpus))
     quality.run(corpus)
