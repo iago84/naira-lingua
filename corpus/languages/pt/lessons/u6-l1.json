@@ -240,6 +240,96 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "comida / comer",
+          "answer": "food / to eat",
+          "audioLang": "pt",
+          "audioText": "comida / comer",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food / to eat",
+            "food (formal)",
+            "breakfast",
+            "lunch"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "alimento(s)",
+          "answer": "food (formal)",
+          "audioLang": "pt",
+          "audioText": "alimento(s)",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food (formal)",
+            "food / to eat",
+            "breakfast",
+            "lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "pairs": [
+            {
+              "left": "pequeno-almoço",
+              "right": "desayuno"
+            },
+            {
+              "left": "almoço",
+              "right": "almuerzo"
+            },
+            {
+              "left": "jantar",
+              "right": "cena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "tokens": [
+            "comida",
+            "/",
+            "comer"
+          ],
+          "answer": [
+            "comida",
+            "/",
+            "comer"
+          ],
+          "order": [
+            "comida",
+            "/",
+            "comer"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

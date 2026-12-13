@@ -250,6 +250,96 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "prompt": "casa / abitazione",
+          "answer": "home / household",
+          "audioLang": "it",
+          "audioText": "casa / abitazione",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "home / household",
+            "building / house",
+            "apartment",
+            "room"
+          ]
+        },
+        {
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "prompt": "edificio / casa",
+          "answer": "building / house",
+          "audioLang": "it",
+          "audioText": "edificio / casa",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "building / house",
+            "home / household",
+            "apartment",
+            "room"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "pairs": [
+            {
+              "left": "casa / abitazione",
+              "right": "casa / hogar"
+            },
+            {
+              "left": "appartamento",
+              "right": "apartamento"
+            },
+            {
+              "left": "stanza",
+              "right": "habitación / cuarto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "tokens": [
+            "casa",
+            "/",
+            "abitazione"
+          ],
+          "answer": [
+            "casa",
+            "/",
+            "abitazione"
+          ],
+          "order": [
+            "casa",
+            "/",
+            "abitazione"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

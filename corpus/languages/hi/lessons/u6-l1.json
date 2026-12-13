@@ -336,6 +336,96 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "भोजन / खाना",
+          "answer": "food / to eat",
+          "audioLang": "hi",
+          "audioText": "भोजन / खाना",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food / to eat",
+            "food (formal)",
+            "breakfast",
+            "lunch"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "खाद्य पदार्थ",
+          "answer": "food (formal)",
+          "audioLang": "hi",
+          "audioText": "खाद्य पदार्थ",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food (formal)",
+            "food / to eat",
+            "breakfast",
+            "lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "pairs": [
+            {
+              "left": "भोजन / खाना",
+              "right": "comida / comer"
+            },
+            {
+              "left": "खाद्य पदार्थ",
+              "right": "alimento(s)"
+            },
+            {
+              "left": "नाश्ता",
+              "right": "desayuno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "tokens": [
+            "भोजन",
+            "/",
+            "खाना"
+          ],
+          "answer": [
+            "भोजन",
+            "/",
+            "खाना"
+          ],
+          "order": [
+            "भोजन",
+            "/",
+            "खाना"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

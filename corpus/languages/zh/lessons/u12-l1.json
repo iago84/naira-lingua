@@ -337,6 +337,93 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "工作",
+          "answer": "work",
+          "audioLang": "zh",
+          "audioText": "工作",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "work",
+            "employment / work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        },
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "prompt": "就业 / 工作",
+          "answer": "employment / work",
+          "audioLang": "zh",
+          "audioText": "就业 / 工作",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "employment / work",
+            "work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "pairs": [
+            {
+              "left": "工作",
+              "right": "trabajo / labor"
+            },
+            {
+              "left": "就业 / 工作",
+              "right": "empleo / trabajo"
+            },
+            {
+              "left": "职业 / 行业",
+              "right": "profesión / oficio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "tokens": [
+            "工",
+            "作"
+          ],
+          "answer": [
+            "工",
+            "作"
+          ],
+          "order": [
+            "工",
+            "作"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

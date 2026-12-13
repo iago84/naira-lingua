@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "prompt": "تعلیم",
+          "answer": "education",
+          "audioLang": "ur",
+          "audioText": "تعلیم",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "education",
+            "school",
+            "class / classroom",
+            "lesson"
+          ]
+        },
+        {
+          "concept": "c:educacion-y-aprendizaje.escuela",
+          "prompt": "اسکول",
+          "answer": "school",
+          "audioLang": "ur",
+          "audioText": "اسکول",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "school",
+            "education",
+            "class / classroom",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "pairs": [
+            {
+              "left": "تعلیم",
+              "right": "educación"
+            },
+            {
+              "left": "اسکول",
+              "right": "escuela"
+            },
+            {
+              "left": "جماعت / کمرۂ جماعت",
+              "right": "clase / aula"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

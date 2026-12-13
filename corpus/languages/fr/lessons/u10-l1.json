@@ -250,6 +250,69 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "prompt": "ville",
+          "answer": "city",
+          "audioLang": "fr",
+          "audioText": "ville",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "city",
+            "village / town",
+            "country",
+            "state / province"
+          ]
+        },
+        {
+          "concept": "c:ciudad-y-lugares.pueblo-aldea",
+          "prompt": "village / bourg",
+          "answer": "village / town",
+          "audioLang": "fr",
+          "audioText": "village / bourg",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "village / town",
+            "city",
+            "country",
+            "state / province"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "pairs": [
+            {
+              "left": "ville",
+              "right": "ciudad"
+            },
+            {
+              "left": "village / bourg",
+              "right": "pueblo / aldea"
+            },
+            {
+              "left": "pays",
+              "right": "país"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -241,6 +241,99 @@
         "it": "Scegli la parola corretta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "prompt": "essere / stare / esserci",
+          "answer": "be",
+          "audioLang": "it",
+          "audioText": "essere / stare / esserci",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "be",
+            "do",
+            "go",
+            "come"
+          ]
+        },
+        {
+          "concept": "c:verbos-comunes.hacer",
+          "prompt": "fare",
+          "answer": "do",
+          "audioLang": "it",
+          "audioText": "fare",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "do",
+            "be",
+            "go",
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "pairs": [
+            {
+              "left": "essere / stare / esserci",
+              "right": "ser / estar / haber"
+            },
+            {
+              "left": "fare",
+              "right": "hacer"
+            },
+            {
+              "left": "andare",
+              "right": "ir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "tokens": [
+            "essere",
+            "/",
+            "stare",
+            "esserci"
+          ],
+          "answer": [
+            "essere",
+            "/",
+            "stare",
+            "esserci"
+          ],
+          "order": [
+            "essere",
+            "/",
+            "stare",
+            "esserci"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -309,6 +309,102 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "prompt": "こんにちは",
+          "answer": "Hello.",
+          "audioLang": "ja",
+          "audioText": "こんにちは",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Hello.",
+            "Good morning.",
+            "Good afternoon.",
+            "Good night."
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenos-dias",
+          "prompt": "おはようございます",
+          "answer": "Good morning.",
+          "audioLang": "ja",
+          "audioText": "おはようございます",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Good morning.",
+            "Hello.",
+            "Good afternoon.",
+            "Good night."
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "pairs": [
+            {
+              "left": "こんにちは",
+              "right": "hola"
+            },
+            {
+              "left": "おはようございます",
+              "right": "buenos días"
+            },
+            {
+              "left": "こんばんは",
+              "right": "buenas noches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "tokens": [
+            "こ",
+            "ん",
+            "に",
+            "ち",
+            "は"
+          ],
+          "answer": [
+            "こ",
+            "ん",
+            "に",
+            "ち",
+            "は"
+          ],
+          "order": [
+            "こ",
+            "ん",
+            "に",
+            "ち",
+            "は"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

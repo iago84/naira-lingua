@@ -337,6 +337,99 @@
         "ja": "正しい言葉を選んでください"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "prompt": "である / いる / ある",
+          "answer": "be",
+          "audioLang": "ja",
+          "audioText": "である / いる / ある",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "be",
+            "do",
+            "go",
+            "come"
+          ]
+        },
+        {
+          "concept": "c:verbos-comunes.hacer",
+          "prompt": "する",
+          "answer": "do",
+          "audioLang": "ja",
+          "audioText": "する",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "do",
+            "be",
+            "go",
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "pairs": [
+            {
+              "left": "である / いる / ある",
+              "right": "ser / estar / haber"
+            },
+            {
+              "left": "する",
+              "right": "hacer"
+            },
+            {
+              "left": "行く",
+              "right": "ir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "tokens": [
+            "で",
+            "あ",
+            "る",
+            "い"
+          ],
+          "answer": [
+            "で",
+            "あ",
+            "る",
+            "い"
+          ],
+          "order": [
+            "で",
+            "あ",
+            "る",
+            "い"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -210,6 +210,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "prompt": "Hello.",
+          "answer": "Hello.",
+          "audioLang": "en",
+          "audioText": "Hello.",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "Hello.",
+            "Good morning.",
+            "Good afternoon.",
+            "Good night."
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenos-dias",
+          "prompt": "Good morning.",
+          "answer": "Good morning.",
+          "audioLang": "en",
+          "audioText": "Good morning.",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "Good morning.",
+            "Hello.",
+            "Good afternoon.",
+            "Good night."
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "pairs": [
+            {
+              "left": "Hello.",
+              "right": "hola"
+            },
+            {
+              "left": "Good morning.",
+              "right": "buenos días"
+            },
+            {
+              "left": "Good afternoon.",
+              "right": "buenas tardes"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

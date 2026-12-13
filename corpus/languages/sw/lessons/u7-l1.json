@@ -250,6 +250,96 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "prompt": "nyumba / makazi",
+          "answer": "home / household",
+          "audioLang": "sw",
+          "audioText": "nyumba / makazi",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "home / household",
+            "building / house",
+            "apartment",
+            "room"
+          ]
+        },
+        {
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "prompt": "jengo / nyumba",
+          "answer": "building / house",
+          "audioLang": "sw",
+          "audioText": "jengo / nyumba",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "building / house",
+            "home / household",
+            "apartment",
+            "room"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "pairs": [
+            {
+              "left": "nyumba / makazi",
+              "right": "casa / hogar"
+            },
+            {
+              "left": "jengo / nyumba",
+              "right": "edificio / casa"
+            },
+            {
+              "left": "fleti / nyumba ya ghorofa",
+              "right": "apartamento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "tokens": [
+            "nyumba",
+            "/",
+            "makazi"
+          ],
+          "answer": [
+            "nyumba",
+            "/",
+            "makazi"
+          ],
+          "order": [
+            "nyumba",
+            "/",
+            "makazi"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

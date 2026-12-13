@@ -336,6 +336,93 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "prompt": "红色",
+          "answer": "red",
+          "audioLang": "zh",
+          "audioText": "红色",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "red",
+            "blue",
+            "green",
+            "yellow"
+          ]
+        },
+        {
+          "concept": "c:colores.azul",
+          "prompt": "蓝色",
+          "answer": "blue",
+          "audioLang": "zh",
+          "audioText": "蓝色",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "blue",
+            "red",
+            "green",
+            "yellow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "pairs": [
+            {
+              "left": "红色",
+              "right": "rojo"
+            },
+            {
+              "left": "蓝色",
+              "right": "azul"
+            },
+            {
+              "left": "绿色",
+              "right": "verde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "tokens": [
+            "红",
+            "色"
+          ],
+          "answer": [
+            "红",
+            "色"
+          ],
+          "order": [
+            "红",
+            "色"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

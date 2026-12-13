@@ -337,6 +337,93 @@
         "ja": "正しい言葉を選んでください"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "prompt": "良い",
+          "answer": "good",
+          "audioLang": "ja",
+          "audioText": "良い",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "good",
+            "bad",
+            "large",
+            "small"
+          ]
+        },
+        {
+          "concept": "c:adjetivos.malo",
+          "prompt": "悪い",
+          "answer": "bad",
+          "audioLang": "ja",
+          "audioText": "悪い",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "bad",
+            "good",
+            "large",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "pairs": [
+            {
+              "left": "良い",
+              "right": "bueno"
+            },
+            {
+              "left": "悪い",
+              "right": "malo"
+            },
+            {
+              "left": "大きい",
+              "right": "grande"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "tokens": [
+            "良",
+            "い"
+          ],
+          "answer": [
+            "良",
+            "い"
+          ],
+          "order": [
+            "良",
+            "い"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -240,6 +240,96 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "cibo / mangiare",
+          "answer": "food / to eat",
+          "audioLang": "it",
+          "audioText": "cibo / mangiare",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food / to eat",
+            "food (formal)",
+            "breakfast",
+            "lunch"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "alimento",
+          "answer": "food (formal)",
+          "audioLang": "it",
+          "audioText": "alimento",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food (formal)",
+            "food / to eat",
+            "breakfast",
+            "lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "pairs": [
+            {
+              "left": "cibo / mangiare",
+              "right": "comida / comer"
+            },
+            {
+              "left": "alimento",
+              "right": "alimento(s)"
+            },
+            {
+              "left": "colazione",
+              "right": "desayuno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "tokens": [
+            "cibo",
+            "/",
+            "mangiare"
+          ],
+          "answer": [
+            "cibo",
+            "/",
+            "mangiare"
+          ],
+          "order": [
+            "cibo",
+            "/",
+            "mangiare"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

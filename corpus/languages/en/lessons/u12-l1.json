@@ -228,6 +228,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "work",
+          "answer": "work",
+          "audioLang": "en",
+          "audioText": "work",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "work",
+            "employment / work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        },
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "prompt": "employment / work",
+          "answer": "employment / work",
+          "audioLang": "en",
+          "audioText": "employment / work",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "employment / work",
+            "work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "pairs": [
+            {
+              "left": "work",
+              "right": "trabajo / labor"
+            },
+            {
+              "left": "employment / work",
+              "right": "empleo / trabajo"
+            },
+            {
+              "left": "profession / trade",
+              "right": "profesión / oficio"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

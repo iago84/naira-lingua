@@ -241,6 +241,69 @@
         "pt": "Escolha a palavra correta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:ropa-y-accesorios.ropa",
+          "prompt": "roupa",
+          "answer": "clothing",
+          "audioLang": "pt",
+          "audioText": "roupa",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "clothing",
+            "shirt",
+            "T-shirt",
+            "trousers"
+          ]
+        },
+        {
+          "concept": "c:ropa-y-accesorios.camisa",
+          "prompt": "camisa",
+          "answer": "shirt",
+          "audioLang": "pt",
+          "audioText": "camisa",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shirt",
+            "clothing",
+            "T-shirt",
+            "trousers"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:ropa-y-accesorios.ropa",
+          "pairs": [
+            {
+              "left": "roupa",
+              "right": "ropa"
+            },
+            {
+              "left": "calças",
+              "right": "pantalón"
+            },
+            {
+              "left": "jeans",
+              "right": "vaqueros / jeans"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

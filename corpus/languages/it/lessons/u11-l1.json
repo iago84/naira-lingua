@@ -241,6 +241,69 @@
         "it": "Scegli la parola corretta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:ropa-y-accesorios.ropa",
+          "prompt": "abbigliamento",
+          "answer": "clothing",
+          "audioLang": "it",
+          "audioText": "abbigliamento",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "clothing",
+            "shirt",
+            "T-shirt",
+            "trousers"
+          ]
+        },
+        {
+          "concept": "c:ropa-y-accesorios.camisa",
+          "prompt": "camicia",
+          "answer": "shirt",
+          "audioLang": "it",
+          "audioText": "camicia",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shirt",
+            "clothing",
+            "T-shirt",
+            "trousers"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:ropa-y-accesorios.ropa",
+          "pairs": [
+            {
+              "left": "abbigliamento",
+              "right": "ropa"
+            },
+            {
+              "left": "camicia",
+              "right": "camisa"
+            },
+            {
+              "left": "maglietta",
+              "right": "camiseta"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

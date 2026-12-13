@@ -241,6 +241,105 @@
         "de": "Wähle das richtige Wort"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "prompt": "sein / sich befinden / es gibt",
+          "answer": "be",
+          "audioLang": "de",
+          "audioText": "sein / sich befinden / es gibt",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "be",
+            "do",
+            "go",
+            "come"
+          ]
+        },
+        {
+          "concept": "c:verbos-comunes.hacer",
+          "prompt": "machen",
+          "answer": "do",
+          "audioLang": "de",
+          "audioText": "machen",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "do",
+            "be",
+            "go",
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "pairs": [
+            {
+              "left": "sein / sich befinden / es gibt",
+              "right": "ser / estar / haber"
+            },
+            {
+              "left": "machen",
+              "right": "hacer"
+            },
+            {
+              "left": "gehen",
+              "right": "ir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "tokens": [
+            "sein",
+            "/",
+            "sich",
+            "befinden",
+            "es",
+            "gibt"
+          ],
+          "answer": [
+            "sein",
+            "/",
+            "sich",
+            "befinden",
+            "es",
+            "gibt"
+          ],
+          "order": [
+            "sein",
+            "/",
+            "sich",
+            "befinden",
+            "es",
+            "gibt"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

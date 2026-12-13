@@ -240,6 +240,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "prompt": "mnyama",
+          "answer": "animal",
+          "audioLang": "sw",
+          "audioText": "mnyama",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "animal",
+            "dog",
+            "cat",
+            "cow"
+          ]
+        },
+        {
+          "concept": "c:animales.perro",
+          "prompt": "mbwa",
+          "answer": "dog",
+          "audioLang": "sw",
+          "audioText": "mbwa",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "dog",
+            "animal",
+            "cat",
+            "cow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "pairs": [
+            {
+              "left": "mnyama",
+              "right": "animal"
+            },
+            {
+              "left": "mbwa",
+              "right": "perro"
+            },
+            {
+              "left": "paka",
+              "right": "gato"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

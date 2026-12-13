@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "prompt": "शिक्षा",
+          "answer": "education",
+          "audioLang": "hi",
+          "audioText": "शिक्षा",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "education",
+            "school",
+            "class / classroom",
+            "lesson"
+          ]
+        },
+        {
+          "concept": "c:educacion-y-aprendizaje.escuela",
+          "prompt": "स्कूल",
+          "answer": "school",
+          "audioLang": "hi",
+          "audioText": "स्कूल",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "school",
+            "education",
+            "class / classroom",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "pairs": [
+            {
+              "left": "शिक्षा",
+              "right": "educación"
+            },
+            {
+              "left": "स्कूल",
+              "right": "escuela"
+            },
+            {
+              "left": "कक्षा / कक्षा-कक्ष",
+              "right": "clase / aula"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

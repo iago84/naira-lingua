@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "prompt": "جانور",
+          "answer": "animal",
+          "audioLang": "ur",
+          "audioText": "جانور",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "animal",
+            "dog",
+            "cat",
+            "cow"
+          ]
+        },
+        {
+          "concept": "c:animales.perro",
+          "prompt": "کتا",
+          "answer": "dog",
+          "audioLang": "ur",
+          "audioText": "کتا",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "dog",
+            "animal",
+            "cat",
+            "cow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "pairs": [
+            {
+              "left": "جانور",
+              "right": "animal"
+            },
+            {
+              "left": "کتا",
+              "right": "perro"
+            },
+            {
+              "left": "بلی",
+              "right": "gato"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "prompt": "जानवर",
+          "answer": "animal",
+          "audioLang": "hi",
+          "audioText": "जानवर",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "animal",
+            "dog",
+            "cat",
+            "cow"
+          ]
+        },
+        {
+          "concept": "c:animales.perro",
+          "prompt": "कुत्ता",
+          "answer": "dog",
+          "audioLang": "hi",
+          "audioText": "कुत्ता",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "dog",
+            "animal",
+            "cat",
+            "cow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "pairs": [
+            {
+              "left": "जानवर",
+              "right": "animal"
+            },
+            {
+              "left": "कुत्ता",
+              "right": "perro"
+            },
+            {
+              "left": "बिल्ली",
+              "right": "gato"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

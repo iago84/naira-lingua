@@ -228,6 +228,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "prompt": "familia",
+          "answer": "Family",
+          "audioLang": "es",
+          "audioText": "familia",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Family",
+            "Mother",
+            "Father",
+            "parents"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "madre",
+          "answer": "Mother",
+          "audioLang": "es",
+          "audioText": "madre",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Mother",
+            "Family",
+            "Father",
+            "parents"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "pairs": [
+            {
+              "left": "familia",
+              "right": "Family"
+            },
+            {
+              "left": "madre",
+              "right": "Mother"
+            },
+            {
+              "left": "padre",
+              "right": "Father"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

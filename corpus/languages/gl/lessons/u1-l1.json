@@ -221,6 +221,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "prompt": "Ola",
+          "answer": "Hello.",
+          "audioLang": "gl",
+          "audioText": "Ola",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Hello.",
+            "Good morning.",
+            "Good afternoon.",
+            "Good night."
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenos-dias",
+          "prompt": "Buenos días.",
+          "answer": "Good morning.",
+          "audioLang": "gl",
+          "audioText": "Buenos días.",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Good morning.",
+            "Hello.",
+            "Good afternoon.",
+            "Good night."
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "pairs": [
+            {
+              "left": "Ola",
+              "right": "hola"
+            },
+            {
+              "left": "Buenos días.",
+              "right": "buenos días"
+            },
+            {
+              "left": "Boa tarde.",
+              "right": "buenas tardes"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

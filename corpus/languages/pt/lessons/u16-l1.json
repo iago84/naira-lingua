@@ -240,6 +240,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "prompt": "viagem",
+          "answer": "travel",
+          "audioLang": "pt",
+          "audioText": "viagem",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "travel",
+            "journey",
+            "tourism",
+            "car"
+          ]
+        },
+        {
+          "concept": "c:transporte-y-viajes.viaje-trayecto",
+          "prompt": "trajeto",
+          "answer": "journey",
+          "audioLang": "pt",
+          "audioText": "trajeto",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "journey",
+            "travel",
+            "tourism",
+            "car"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "pairs": [
+            {
+              "left": "viagem",
+              "right": "viaje"
+            },
+            {
+              "left": "trajeto",
+              "right": "trayecto"
+            },
+            {
+              "left": "carro",
+              "right": "coche"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

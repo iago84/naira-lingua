@@ -310,6 +310,102 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Hello.",
+            "audioLang": "ja",
+            "audioText": "こんにちは",
+            "concept": "c:saludos-y-expresiones.hola",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Hello.",
+              "Good morning.",
+              "Good afternoon.",
+              "Good night."
+            ],
+            "prompt": "こんにちは"
+          },
+          {
+            "answer": "Good morning.",
+            "audioLang": "ja",
+            "audioText": "おはようございます",
+            "concept": "c:saludos-y-expresiones.buenos-dias",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Good morning.",
+              "Hello.",
+              "Good afternoon.",
+              "Good night."
+            ],
+            "prompt": "おはようございます"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:saludos-y-expresiones.hola",
+            "pairs": [
+              {
+                "left": "こんにちは",
+                "right": "hola"
+              },
+              {
+                "left": "おはようございます",
+                "right": "buenos días"
+              },
+              {
+                "left": "こんばんは",
+                "right": "buenas noches"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "こ",
+              "ん",
+              "に",
+              "ち",
+              "は"
+            ],
+            "concept": "c:saludos-y-expresiones.hola",
+            "order": [
+              "こ",
+              "ん",
+              "に",
+              "ち",
+              "は"
+            ],
+            "tokens": [
+              "こ",
+              "ん",
+              "に",
+              "ち",
+              "は"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -815,6 +911,93 @@
           "zh": "选择正确的词语"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "city",
+            "audioLang": "ja",
+            "audioText": "都市",
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "city",
+              "village / town",
+              "country",
+              "state / province"
+            ],
+            "prompt": "都市"
+          },
+          {
+            "answer": "village / town",
+            "audioLang": "ja",
+            "audioText": "村 / 町",
+            "concept": "c:ciudad-y-lugares.pueblo-aldea",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "village / town",
+              "city",
+              "country",
+              "state / province"
+            ],
+            "prompt": "村 / 町"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "pairs": [
+              {
+                "left": "都市",
+                "right": "ciudad"
+              },
+              {
+                "left": "村 / 町",
+                "right": "pueblo / aldea"
+              },
+              {
+                "left": "国",
+                "right": "país"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "都",
+              "市"
+            ],
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "order": [
+              "都",
+              "市"
+            ],
+            "tokens": [
+              "都",
+              "市"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -1316,6 +1499,93 @@
           "ja": "正しい言葉を選んでください"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "clothing",
+            "audioLang": "ja",
+            "audioText": "衣服",
+            "concept": "c:ropa-y-accesorios.ropa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clothing",
+              "shirt",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "衣服"
+          },
+          {
+            "answer": "shirt",
+            "audioLang": "ja",
+            "audioText": "シャツ",
+            "concept": "c:ropa-y-accesorios.camisa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shirt",
+              "clothing",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "シャツ"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ropa-y-accesorios.ropa",
+            "pairs": [
+              {
+                "left": "衣服",
+                "right": "ropa"
+              },
+              {
+                "left": "シャツ",
+                "right": "camisa"
+              },
+              {
+                "left": "Tシャツ",
+                "right": "camiseta"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "衣",
+              "服"
+            ],
+            "concept": "c:ropa-y-accesorios.ropa",
+            "order": [
+              "衣",
+              "服"
+            ],
+            "tokens": [
+              "衣",
+              "服"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -1817,6 +2087,93 @@
           "ja": "正しい言葉を選んでください"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "work",
+            "audioLang": "ja",
+            "audioText": "仕事",
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "work",
+              "employment / work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "仕事"
+          },
+          {
+            "answer": "employment / work",
+            "audioLang": "ja",
+            "audioText": "雇用 / 仕事",
+            "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "employment / work",
+              "work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "雇用 / 仕事"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "pairs": [
+              {
+                "left": "仕事",
+                "right": "trabajo / labor"
+              },
+              {
+                "left": "雇用 / 仕事",
+                "right": "empleo / trabajo"
+              },
+              {
+                "left": "職業 / 専門職",
+                "right": "profesión / oficio"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "仕",
+              "事"
+            ],
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "order": [
+              "仕",
+              "事"
+            ],
+            "tokens": [
+              "仕",
+              "事"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -2318,6 +2675,99 @@
           "ja": "正しい言葉を選んでください"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "be",
+            "audioLang": "ja",
+            "audioText": "である / いる / ある",
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "be",
+              "do",
+              "go",
+              "come"
+            ],
+            "prompt": "である / いる / ある"
+          },
+          {
+            "answer": "do",
+            "audioLang": "ja",
+            "audioText": "する",
+            "concept": "c:verbos-comunes.hacer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "do",
+              "be",
+              "go",
+              "come"
+            ],
+            "prompt": "する"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "pairs": [
+              {
+                "left": "である / いる / ある",
+                "right": "ser / estar / haber"
+              },
+              {
+                "left": "する",
+                "right": "hacer"
+              },
+              {
+                "left": "行く",
+                "right": "ir"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "で",
+              "あ",
+              "る",
+              "い"
+            ],
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "order": [
+              "で",
+              "あ",
+              "る",
+              "い"
+            ],
+            "tokens": [
+              "で",
+              "あ",
+              "る",
+              "い"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -2819,6 +3269,93 @@
           "ja": "正しい言葉を選んでください"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "good",
+            "audioLang": "ja",
+            "audioText": "良い",
+            "concept": "c:adjetivos.bueno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "good",
+              "bad",
+              "large",
+              "small"
+            ],
+            "prompt": "良い"
+          },
+          {
+            "answer": "bad",
+            "audioLang": "ja",
+            "audioText": "悪い",
+            "concept": "c:adjetivos.malo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "bad",
+              "good",
+              "large",
+              "small"
+            ],
+            "prompt": "悪い"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:adjetivos.bueno",
+            "pairs": [
+              {
+                "left": "良い",
+                "right": "bueno"
+              },
+              {
+                "left": "悪い",
+                "right": "malo"
+              },
+              {
+                "left": "大きい",
+                "right": "grande"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "良",
+              "い"
+            ],
+            "concept": "c:adjetivos.bueno",
+            "order": [
+              "良",
+              "い"
+            ],
+            "tokens": [
+              "良",
+              "い"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -3320,6 +3857,96 @@
           "ja": "正しい言葉を選んでください"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "shopping",
+            "audioLang": "ja",
+            "audioText": "買い物",
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shopping",
+              "shop",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "買い物"
+          },
+          {
+            "answer": "shop",
+            "audioLang": "ja",
+            "audioText": "店",
+            "concept": "c:viajes-compras-y-servicios.tienda",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shop",
+              "shopping",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "店"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "pairs": [
+              {
+                "left": "買い物",
+                "right": "compras / ir de compras"
+              },
+              {
+                "left": "店",
+                "right": "tienda"
+              },
+              {
+                "left": "市場",
+                "right": "mercado"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "買",
+              "い",
+              "物"
+            ],
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "order": [
+              "買",
+              "い",
+              "物"
+            ],
+            "tokens": [
+              "買",
+              "い",
+              "物"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -3820,6 +4447,93 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "travel",
+            "audioLang": "ja",
+            "audioText": "旅行",
+            "concept": "c:transporte-y-viajes.viaje",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "travel",
+              "journey",
+              "tourism",
+              "car"
+            ],
+            "prompt": "旅行"
+          },
+          {
+            "answer": "journey",
+            "audioLang": "ja",
+            "audioText": "道のり",
+            "concept": "c:transporte-y-viajes.viaje-trayecto",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "journey",
+              "travel",
+              "tourism",
+              "car"
+            ],
+            "prompt": "道のり"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:transporte-y-viajes.viaje",
+            "pairs": [
+              {
+                "left": "旅行",
+                "right": "viaje"
+              },
+              {
+                "left": "道のり",
+                "right": "trayecto"
+              },
+              {
+                "left": "観光",
+                "right": "turismo"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "旅",
+              "行"
+            ],
+            "concept": "c:transporte-y-viajes.viaje",
+            "order": [
+              "旅",
+              "行"
+            ],
+            "tokens": [
+              "旅",
+              "行"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -4320,6 +5034,93 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "education",
+            "audioLang": "ja",
+            "audioText": "教育",
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "education",
+              "school",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "教育"
+          },
+          {
+            "answer": "school",
+            "audioLang": "ja",
+            "audioText": "学校",
+            "concept": "c:educacion-y-aprendizaje.escuela",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "school",
+              "education",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "学校"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "pairs": [
+              {
+                "left": "教育",
+                "right": "educación"
+              },
+              {
+                "left": "学校",
+                "right": "escuela"
+              },
+              {
+                "left": "クラス / 教室",
+                "right": "clase / aula"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "教",
+              "育"
+            ],
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "order": [
+              "教",
+              "育"
+            ],
+            "tokens": [
+              "教",
+              "育"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -4820,6 +5621,105 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "technology",
+            "audioLang": "ja",
+            "audioText": "テクノロジー",
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "technology",
+              "computer",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "テクノロジー"
+          },
+          {
+            "answer": "computer",
+            "audioLang": "ja",
+            "audioText": "コンピューター",
+            "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "computer",
+              "technology",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "コンピューター"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "pairs": [
+              {
+                "left": "テクノロジー",
+                "right": "tecnología"
+              },
+              {
+                "left": "コンピューター",
+                "right": "computadora / ordenador"
+              },
+              {
+                "left": "ノートパソコン",
+                "right": "portátil"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "テ",
+              "ク",
+              "ノ",
+              "ロ",
+              "ジ",
+              "ー"
+            ],
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "order": [
+              "テ",
+              "ク",
+              "ノ",
+              "ロ",
+              "ジ",
+              "ー"
+            ],
+            "tokens": [
+              "テ",
+              "ク",
+              "ノ",
+              "ロ",
+              "ジ",
+              "ー"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -5320,6 +6220,93 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "nature",
+            "audioLang": "ja",
+            "audioText": "自然",
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "nature",
+              "tree",
+              "plant",
+              "flower"
+            ],
+            "prompt": "自然"
+          },
+          {
+            "answer": "tree",
+            "audioLang": "ja",
+            "audioText": "木",
+            "concept": "c:naturaleza-y-clima.arbol",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "tree",
+              "nature",
+              "plant",
+              "flower"
+            ],
+            "prompt": "木"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "pairs": [
+              {
+                "left": "自然",
+                "right": "naturaleza"
+              },
+              {
+                "left": "木",
+                "right": "árbol"
+              },
+              {
+                "left": "植物",
+                "right": "planta"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "自",
+              "然"
+            ],
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "order": [
+              "自",
+              "然"
+            ],
+            "tokens": [
+              "自",
+              "然"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -5820,6 +6807,93 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "zero",
+            "audioLang": "ja",
+            "audioText": "ゼロ",
+            "concept": "c:numeros.cero",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "zero",
+              "one",
+              "two",
+              "three"
+            ],
+            "prompt": "ゼロ"
+          },
+          {
+            "answer": "one",
+            "audioLang": "ja",
+            "audioText": "一",
+            "concept": "c:numeros.uno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "one",
+              "zero",
+              "two",
+              "three"
+            ],
+            "prompt": "一"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:numeros.cero",
+            "pairs": [
+              {
+                "left": "ゼロ",
+                "right": "cero"
+              },
+              {
+                "left": "一",
+                "right": "uno"
+              },
+              {
+                "left": "二",
+                "right": "dos"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "ゼ",
+              "ロ"
+            ],
+            "concept": "c:numeros.cero",
+            "order": [
+              "ゼ",
+              "ロ"
+            ],
+            "tokens": [
+              "ゼ",
+              "ロ"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -6784,6 +7858,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "red",
+            "audioLang": "ja",
+            "audioText": "赤",
+            "concept": "c:colores.rojo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "red",
+              "blue",
+              "green",
+              "yellow"
+            ],
+            "prompt": "赤"
+          },
+          {
+            "answer": "blue",
+            "audioLang": "ja",
+            "audioText": "青",
+            "concept": "c:colores.azul",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "blue",
+              "red",
+              "green",
+              "yellow"
+            ],
+            "prompt": "青"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:colores.rojo",
+            "pairs": [
+              {
+                "left": "赤",
+                "right": "rojo"
+              },
+              {
+                "left": "青",
+                "right": "azul"
+              },
+              {
+                "left": "緑",
+                "right": "verde"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -7284,6 +8421,93 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Family",
+            "audioLang": "ja",
+            "audioText": "家族",
+            "concept": "c:familia-y-personas.familia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Family",
+              "Mother",
+              "Father",
+              "parents"
+            ],
+            "prompt": "家族"
+          },
+          {
+            "answer": "Mother",
+            "audioLang": "ja",
+            "audioText": "お母さん",
+            "concept": "c:familia-y-personas.madre",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Mother",
+              "Family",
+              "Father",
+              "parents"
+            ],
+            "prompt": "お母さん"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:familia-y-personas.familia",
+            "pairs": [
+              {
+                "left": "家族",
+                "right": "familia"
+              },
+              {
+                "left": "お母さん",
+                "right": "madre"
+              },
+              {
+                "left": "お父さん",
+                "right": "padre"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "家",
+              "族"
+            ],
+            "concept": "c:familia-y-personas.familia",
+            "order": [
+              "家",
+              "族"
+            ],
+            "tokens": [
+              "家",
+              "族"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -7784,6 +9008,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "body",
+            "audioLang": "ja",
+            "audioText": "体",
+            "concept": "c:cuerpo-humano.cuerpo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "body",
+              "head",
+              "hair",
+              "face"
+            ],
+            "prompt": "体"
+          },
+          {
+            "answer": "head",
+            "audioLang": "ja",
+            "audioText": "頭",
+            "concept": "c:cuerpo-humano.cabeza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "head",
+              "body",
+              "hair",
+              "face"
+            ],
+            "prompt": "頭"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:cuerpo-humano.cuerpo",
+            "pairs": [
+              {
+                "left": "体",
+                "right": "cuerpo"
+              },
+              {
+                "left": "頭",
+                "right": "cabeza"
+              },
+              {
+                "left": "髪",
+                "right": "cabello / pelo"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -8284,6 +9571,99 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "food / to eat",
+            "audioLang": "ja",
+            "audioText": "食べ物 / 食べる",
+            "concept": "c:comida-y-bebida.comida-comer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food / to eat",
+              "food (formal)",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "食べ物 / 食べる"
+          },
+          {
+            "answer": "food (formal)",
+            "audioLang": "ja",
+            "audioText": "食品",
+            "concept": "c:comida-y-bebida.comida-formal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food (formal)",
+              "food / to eat",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "食品"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:comida-y-bebida.comida-comer",
+            "pairs": [
+              {
+                "left": "食べ物 / 食べる",
+                "right": "comida / comer"
+              },
+              {
+                "left": "食品",
+                "right": "alimento(s)"
+              },
+              {
+                "left": "朝食",
+                "right": "desayuno"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "食",
+              "べ",
+              "物",
+              "る"
+            ],
+            "concept": "c:comida-y-bebida.comida-comer",
+            "order": [
+              "食",
+              "べ",
+              "物",
+              "る"
+            ],
+            "tokens": [
+              "食",
+              "べ",
+              "物",
+              "る"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -8794,6 +10174,93 @@
           "zh": "选择正确的词语"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "home / household",
+            "audioLang": "ja",
+            "audioText": "家 / 家庭",
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "home / household",
+              "building / house",
+              "apartment",
+              "room"
+            ],
+            "prompt": "家 / 家庭"
+          },
+          {
+            "answer": "building / house",
+            "audioLang": "ja",
+            "audioText": "建物 / 住宅",
+            "concept": "c:casa-y-hogar.edificio-casa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "building / house",
+              "home / household",
+              "apartment",
+              "room"
+            ],
+            "prompt": "建物 / 住宅"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "pairs": [
+              {
+                "left": "家 / 家庭",
+                "right": "casa / hogar"
+              },
+              {
+                "left": "建物 / 住宅",
+                "right": "edificio / casa"
+              },
+              {
+                "left": "アパート / マンション",
+                "right": "apartamento"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "家",
+              "庭"
+            ],
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "order": [
+              "家",
+              "庭"
+            ],
+            "tokens": [
+              "家",
+              "庭"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -9304,6 +10771,93 @@
           "zh": "选择正确的译文"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "time",
+            "audioLang": "ja",
+            "audioText": "時間",
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "time",
+              "clock / time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "時間"
+          },
+          {
+            "answer": "clock / time",
+            "audioLang": "ja",
+            "audioText": "時計 / 時刻",
+            "concept": "c:tiempo-y-calendario.reloj-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clock / time",
+              "time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "時計 / 時刻"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "pairs": [
+              {
+                "left": "時間",
+                "right": "tiempo / hora"
+              },
+              {
+                "left": "時計 / 時刻",
+                "right": "reloj / hora"
+              },
+              {
+                "left": "分",
+                "right": "minuto"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "時",
+              "間"
+            ],
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "order": [
+              "時",
+              "間"
+            ],
+            "tokens": [
+              "時",
+              "間"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -9804,6 +11358,93 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "animal",
+            "audioLang": "ja",
+            "audioText": "動物",
+            "concept": "c:animales.animal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "animal",
+              "dog",
+              "cat",
+              "cow"
+            ],
+            "prompt": "動物"
+          },
+          {
+            "answer": "dog",
+            "audioLang": "ja",
+            "audioText": "犬",
+            "concept": "c:animales.perro",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "dog",
+              "animal",
+              "cat",
+              "cow"
+            ],
+            "prompt": "犬"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:animales.animal",
+            "pairs": [
+              {
+                "left": "動物",
+                "right": "animal"
+              },
+              {
+                "left": "犬",
+                "right": "perro"
+              },
+              {
+                "left": "猫",
+                "right": "gato"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "動",
+              "物"
+            ],
+            "concept": "c:animales.animal",
+            "order": [
+              "動",
+              "物"
+            ],
+            "tokens": [
+              "動",
+              "物"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {

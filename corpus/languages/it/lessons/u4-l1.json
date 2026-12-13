@@ -240,6 +240,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "prompt": "famiglia",
+          "answer": "Family",
+          "audioLang": "it",
+          "audioText": "famiglia",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Family",
+            "Mother",
+            "Father",
+            "parents"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "madre",
+          "answer": "Mother",
+          "audioLang": "it",
+          "audioText": "madre",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Mother",
+            "Family",
+            "Father",
+            "parents"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "pairs": [
+            {
+              "left": "famiglia",
+              "right": "familia"
+            },
+            {
+              "left": "genitori",
+              "right": "padres"
+            },
+            {
+              "left": "figlio",
+              "right": "hijo"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

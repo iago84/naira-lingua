@@ -336,6 +336,93 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "prompt": "家族",
+          "answer": "Family",
+          "audioLang": "ja",
+          "audioText": "家族",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Family",
+            "Mother",
+            "Father",
+            "parents"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "お母さん",
+          "answer": "Mother",
+          "audioLang": "ja",
+          "audioText": "お母さん",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Mother",
+            "Family",
+            "Father",
+            "parents"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "pairs": [
+            {
+              "left": "家族",
+              "right": "familia"
+            },
+            {
+              "left": "お母さん",
+              "right": "madre"
+            },
+            {
+              "left": "お父さん",
+              "right": "padre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "tokens": [
+            "家",
+            "族"
+          ],
+          "answer": [
+            "家",
+            "族"
+          ],
+          "order": [
+            "家",
+            "族"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -337,6 +337,69 @@
         "hi": "सही शब्द चुनें"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "काम",
+          "answer": "work",
+          "audioLang": "hi",
+          "audioText": "काम",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "work",
+            "employment / work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        },
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "prompt": "रोज़गार",
+          "answer": "employment / work",
+          "audioLang": "hi",
+          "audioText": "रोज़गार",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "employment / work",
+            "work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "pairs": [
+            {
+              "left": "काम",
+              "right": "trabajo / labor"
+            },
+            {
+              "left": "रोज़गार",
+              "right": "empleo / trabajo"
+            },
+            {
+              "left": "पेशा / व्यवसाय",
+              "right": "profesión / oficio"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

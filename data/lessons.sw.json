@@ -222,6 +222,96 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Hello.",
+            "audioLang": "sw",
+            "audioText": "Habari / Hujambo",
+            "concept": "c:saludos-y-expresiones.hola",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Hello.",
+              "Good morning.",
+              "Good afternoon.",
+              "Good night."
+            ],
+            "prompt": "Habari / Hujambo"
+          },
+          {
+            "answer": "Good morning.",
+            "audioLang": "sw",
+            "audioText": "Habari za asubuhi",
+            "concept": "c:saludos-y-expresiones.buenos-dias",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Good morning.",
+              "Hello.",
+              "Good afternoon.",
+              "Good night."
+            ],
+            "prompt": "Habari za asubuhi"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:saludos-y-expresiones.hola",
+            "pairs": [
+              {
+                "left": "Habari / Hujambo",
+                "right": "hola"
+              },
+              {
+                "left": "Habari za asubuhi",
+                "right": "buenos días"
+              },
+              {
+                "left": "Habari za mchana",
+                "right": "buenas tardes"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "Habari",
+              "/",
+              "Hujambo"
+            ],
+            "concept": "c:saludos-y-expresiones.hola",
+            "order": [
+              "Habari",
+              "/",
+              "Hujambo"
+            ],
+            "tokens": [
+              "Habari",
+              "/",
+              "Hujambo"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -631,6 +721,69 @@
           "zh": "选择正确的词语"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "city",
+            "audioLang": "sw",
+            "audioText": "jiji",
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "city",
+              "village / town",
+              "country",
+              "state / province"
+            ],
+            "prompt": "jiji"
+          },
+          {
+            "answer": "village / town",
+            "audioLang": "sw",
+            "audioText": "kijiji",
+            "concept": "c:ciudad-y-lugares.pueblo-aldea",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "village / town",
+              "city",
+              "country",
+              "state / province"
+            ],
+            "prompt": "kijiji"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "pairs": [
+              {
+                "left": "jiji",
+                "right": "ciudad"
+              },
+              {
+                "left": "kijiji",
+                "right": "pueblo / aldea"
+              },
+              {
+                "left": "nchi",
+                "right": "país"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -1036,6 +1189,69 @@
           "sw": "Chagua neno sahihi"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "clothing",
+            "audioLang": "sw",
+            "audioText": "nguo",
+            "concept": "c:ropa-y-accesorios.ropa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clothing",
+              "shirt",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "nguo"
+          },
+          {
+            "answer": "shirt",
+            "audioLang": "sw",
+            "audioText": "shati",
+            "concept": "c:ropa-y-accesorios.camisa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shirt",
+              "clothing",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "shati"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ropa-y-accesorios.ropa",
+            "pairs": [
+              {
+                "left": "nguo",
+                "right": "ropa"
+              },
+              {
+                "left": "shati",
+                "right": "camisa"
+              },
+              {
+                "left": "fulana",
+                "right": "camiseta"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -1441,6 +1657,69 @@
           "sw": "Chagua neno sahihi"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "work",
+            "audioLang": "sw",
+            "audioText": "kazi",
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "work",
+              "employment / work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "kazi"
+          },
+          {
+            "answer": "employment / work",
+            "audioLang": "sw",
+            "audioText": "ajira",
+            "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "employment / work",
+              "work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "ajira"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "pairs": [
+              {
+                "left": "kazi",
+                "right": "trabajo / labor"
+              },
+              {
+                "left": "ajira",
+                "right": "empleo / trabajo"
+              },
+              {
+                "left": "taaluma / ufundi",
+                "right": "profesión / oficio"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -1846,6 +2125,69 @@
           "sw": "Chagua neno sahihi"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "be",
+            "audioLang": "sw",
+            "audioText": "kuwa",
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "be",
+              "do",
+              "go",
+              "come"
+            ],
+            "prompt": "kuwa"
+          },
+          {
+            "answer": "do",
+            "audioLang": "sw",
+            "audioText": "kufanya",
+            "concept": "c:verbos-comunes.hacer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "do",
+              "be",
+              "go",
+              "come"
+            ],
+            "prompt": "kufanya"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "pairs": [
+              {
+                "left": "kuwa",
+                "right": "ser / estar / haber"
+              },
+              {
+                "left": "kufanya",
+                "right": "hacer"
+              },
+              {
+                "left": "kwenda",
+                "right": "ir"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -2251,6 +2593,69 @@
           "sw": "Chagua neno sahihi"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "good",
+            "audioLang": "sw",
+            "audioText": "nzuri",
+            "concept": "c:adjetivos.bueno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "good",
+              "bad",
+              "large",
+              "small"
+            ],
+            "prompt": "nzuri"
+          },
+          {
+            "answer": "bad",
+            "audioLang": "sw",
+            "audioText": "mbaya",
+            "concept": "c:adjetivos.malo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "bad",
+              "good",
+              "large",
+              "small"
+            ],
+            "prompt": "mbaya"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:adjetivos.bueno",
+            "pairs": [
+              {
+                "left": "nzuri",
+                "right": "bueno"
+              },
+              {
+                "left": "mbaya",
+                "right": "malo"
+              },
+              {
+                "left": "kubwa",
+                "right": "grande"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -2656,6 +3061,99 @@
           "sw": "Chagua neno sahihi"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "shopping",
+            "audioLang": "sw",
+            "audioText": "ununuzi / kwenda kununua",
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shopping",
+              "shop",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "ununuzi / kwenda kununua"
+          },
+          {
+            "answer": "shop",
+            "audioLang": "sw",
+            "audioText": "duka",
+            "concept": "c:viajes-compras-y-servicios.tienda",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shop",
+              "shopping",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "duka"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "pairs": [
+              {
+                "left": "ununuzi / kwenda kununua",
+                "right": "compras / ir de compras"
+              },
+              {
+                "left": "duka",
+                "right": "tienda"
+              },
+              {
+                "left": "soko",
+                "right": "mercado"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "ununuzi",
+              "/",
+              "kwenda",
+              "kununua"
+            ],
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "order": [
+              "ununuzi",
+              "/",
+              "kwenda",
+              "kununua"
+            ],
+            "tokens": [
+              "ununuzi",
+              "/",
+              "kwenda",
+              "kununua"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -3060,6 +3558,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "travel",
+            "audioLang": "sw",
+            "audioText": "safari",
+            "concept": "c:transporte-y-viajes.viaje",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "travel",
+              "journey",
+              "tourism",
+              "car"
+            ],
+            "prompt": "safari"
+          },
+          {
+            "answer": "journey",
+            "audioLang": "sw",
+            "audioText": "njia / safari",
+            "concept": "c:transporte-y-viajes.viaje-trayecto",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "journey",
+              "travel",
+              "tourism",
+              "car"
+            ],
+            "prompt": "njia / safari"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:transporte-y-viajes.viaje",
+            "pairs": [
+              {
+                "left": "safari",
+                "right": "viaje"
+              },
+              {
+                "left": "njia / safari",
+                "right": "trayecto"
+              },
+              {
+                "left": "utalii",
+                "right": "turismo"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -3464,6 +4025,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "education",
+            "audioLang": "sw",
+            "audioText": "elimu",
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "education",
+              "school",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "elimu"
+          },
+          {
+            "answer": "school",
+            "audioLang": "sw",
+            "audioText": "shule",
+            "concept": "c:educacion-y-aprendizaje.escuela",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "school",
+              "education",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "shule"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "pairs": [
+              {
+                "left": "elimu",
+                "right": "educación"
+              },
+              {
+                "left": "shule",
+                "right": "escuela"
+              },
+              {
+                "left": "darasa / chumba cha darasa",
+                "right": "clase / aula"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -3868,6 +4492,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "technology",
+            "audioLang": "sw",
+            "audioText": "teknolojia",
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "technology",
+              "computer",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "teknolojia"
+          },
+          {
+            "answer": "computer",
+            "audioLang": "sw",
+            "audioText": "kompyuta",
+            "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "computer",
+              "technology",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "kompyuta"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "pairs": [
+              {
+                "left": "teknolojia",
+                "right": "tecnología"
+              },
+              {
+                "left": "kompyuta",
+                "right": "computadora / ordenador"
+              },
+              {
+                "left": "kompyuta mpakato",
+                "right": "portátil"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -4272,6 +4959,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "nature",
+            "audioLang": "sw",
+            "audioText": "asili",
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "nature",
+              "tree",
+              "plant",
+              "flower"
+            ],
+            "prompt": "asili"
+          },
+          {
+            "answer": "tree",
+            "audioLang": "sw",
+            "audioText": "mti",
+            "concept": "c:naturaleza-y-clima.arbol",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "tree",
+              "nature",
+              "plant",
+              "flower"
+            ],
+            "prompt": "mti"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "pairs": [
+              {
+                "left": "asili",
+                "right": "naturaleza"
+              },
+              {
+                "left": "mti",
+                "right": "árbol"
+              },
+              {
+                "left": "mmea",
+                "right": "planta"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -4676,6 +5426,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "zero",
+            "audioLang": "sw",
+            "audioText": "sifuri",
+            "concept": "c:numeros.cero",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "zero",
+              "one",
+              "two",
+              "three"
+            ],
+            "prompt": "sifuri"
+          },
+          {
+            "answer": "one",
+            "audioLang": "sw",
+            "audioText": "moja",
+            "concept": "c:numeros.uno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "one",
+              "zero",
+              "two",
+              "three"
+            ],
+            "prompt": "moja"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:numeros.cero",
+            "pairs": [
+              {
+                "left": "sifuri",
+                "right": "cero"
+              },
+              {
+                "left": "moja",
+                "right": "uno"
+              },
+              {
+                "left": "mbili",
+                "right": "dos"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -5044,6 +5857,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "love",
+            "audioLang": "sw",
+            "audioText": "upendo",
+            "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "love",
+              "hatred",
+              "honesty",
+              "lie"
+            ],
+            "prompt": "upendo"
+          },
+          {
+            "answer": "hatred",
+            "audioLang": "sw",
+            "audioText": "chuki",
+            "concept": "c:vocabulario-extra-y-frases-utiles.odio",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "hatred",
+              "love",
+              "honesty",
+              "lie"
+            ],
+            "prompt": "chuki"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+            "pairs": [
+              {
+                "left": "upendo",
+                "right": "amor"
+              },
+              {
+                "left": "chuki",
+                "right": "odio"
+              },
+              {
+                "left": "uaminifu",
+                "right": "honestidad"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -5448,6 +6324,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "red",
+            "audioLang": "sw",
+            "audioText": "nyekundu",
+            "concept": "c:colores.rojo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "red",
+              "blue",
+              "green",
+              "yellow"
+            ],
+            "prompt": "nyekundu"
+          },
+          {
+            "answer": "blue",
+            "audioLang": "sw",
+            "audioText": "bluu / samawati",
+            "concept": "c:colores.azul",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "blue",
+              "red",
+              "green",
+              "yellow"
+            ],
+            "prompt": "bluu / samawati"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:colores.rojo",
+            "pairs": [
+              {
+                "left": "nyekundu",
+                "right": "rojo"
+              },
+              {
+                "left": "bluu / samawati",
+                "right": "azul"
+              },
+              {
+                "left": "kijani",
+                "right": "verde"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -5852,6 +6791,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Family",
+            "audioLang": "sw",
+            "audioText": "familia",
+            "concept": "c:familia-y-personas.familia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Family",
+              "Mother",
+              "Father",
+              "parents"
+            ],
+            "prompt": "familia"
+          },
+          {
+            "answer": "Mother",
+            "audioLang": "sw",
+            "audioText": "mama",
+            "concept": "c:familia-y-personas.madre",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Mother",
+              "Family",
+              "Father",
+              "parents"
+            ],
+            "prompt": "mama"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:familia-y-personas.familia",
+            "pairs": [
+              {
+                "left": "mama",
+                "right": "madre"
+              },
+              {
+                "left": "baba",
+                "right": "padre"
+              },
+              {
+                "left": "wazazi",
+                "right": "padres"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -6256,6 +7258,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "body",
+            "audioLang": "sw",
+            "audioText": "mwili",
+            "concept": "c:cuerpo-humano.cuerpo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "body",
+              "head",
+              "hair",
+              "face"
+            ],
+            "prompt": "mwili"
+          },
+          {
+            "answer": "head",
+            "audioLang": "sw",
+            "audioText": "kichwa",
+            "concept": "c:cuerpo-humano.cabeza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "head",
+              "body",
+              "hair",
+              "face"
+            ],
+            "prompt": "kichwa"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:cuerpo-humano.cuerpo",
+            "pairs": [
+              {
+                "left": "mwili",
+                "right": "cuerpo"
+              },
+              {
+                "left": "kichwa",
+                "right": "cabeza"
+              },
+              {
+                "left": "nywele",
+                "right": "cabello / pelo"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -6660,6 +7725,96 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "food / to eat",
+            "audioLang": "sw",
+            "audioText": "chakula / kula",
+            "concept": "c:comida-y-bebida.comida-comer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food / to eat",
+              "food (formal)",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "chakula / kula"
+          },
+          {
+            "answer": "food (formal)",
+            "audioLang": "sw",
+            "audioText": "chakula (rasmi)",
+            "concept": "c:comida-y-bebida.comida-formal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food (formal)",
+              "food / to eat",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "chakula (rasmi)"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:comida-y-bebida.comida-comer",
+            "pairs": [
+              {
+                "left": "chakula / kula",
+                "right": "comida / comer"
+              },
+              {
+                "left": "chakula (rasmi)",
+                "right": "alimento(s)"
+              },
+              {
+                "left": "kifungua kinywa",
+                "right": "desayuno"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "chakula",
+              "/",
+              "kula"
+            ],
+            "concept": "c:comida-y-bebida.comida-comer",
+            "order": [
+              "chakula",
+              "/",
+              "kula"
+            ],
+            "tokens": [
+              "chakula",
+              "/",
+              "kula"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -7074,6 +8229,96 @@
           "zh": "选择正确的词语"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "home / household",
+            "audioLang": "sw",
+            "audioText": "nyumba / makazi",
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "home / household",
+              "building / house",
+              "apartment",
+              "room"
+            ],
+            "prompt": "nyumba / makazi"
+          },
+          {
+            "answer": "building / house",
+            "audioLang": "sw",
+            "audioText": "jengo / nyumba",
+            "concept": "c:casa-y-hogar.edificio-casa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "building / house",
+              "home / household",
+              "apartment",
+              "room"
+            ],
+            "prompt": "jengo / nyumba"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "pairs": [
+              {
+                "left": "nyumba / makazi",
+                "right": "casa / hogar"
+              },
+              {
+                "left": "jengo / nyumba",
+                "right": "edificio / casa"
+              },
+              {
+                "left": "fleti / nyumba ya ghorofa",
+                "right": "apartamento"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "nyumba",
+              "/",
+              "makazi"
+            ],
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "order": [
+              "nyumba",
+              "/",
+              "makazi"
+            ],
+            "tokens": [
+              "nyumba",
+              "/",
+              "makazi"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -7488,6 +8733,69 @@
           "zh": "选择正确的译文"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "time",
+            "audioLang": "sw",
+            "audioText": "wakati",
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "time",
+              "clock / time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "wakati"
+          },
+          {
+            "answer": "clock / time",
+            "audioLang": "sw",
+            "audioText": "saa / saa ya mkononi",
+            "concept": "c:tiempo-y-calendario.reloj-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clock / time",
+              "time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "saa / saa ya mkononi"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "pairs": [
+              {
+                "left": "wakati",
+                "right": "tiempo / hora"
+              },
+              {
+                "left": "saa / saa ya mkononi",
+                "right": "reloj / hora"
+              },
+              {
+                "left": "dakika",
+                "right": "minuto"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -7892,6 +9200,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "animal",
+            "audioLang": "sw",
+            "audioText": "mnyama",
+            "concept": "c:animales.animal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "animal",
+              "dog",
+              "cat",
+              "cow"
+            ],
+            "prompt": "mnyama"
+          },
+          {
+            "answer": "dog",
+            "audioLang": "sw",
+            "audioText": "mbwa",
+            "concept": "c:animales.perro",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "dog",
+              "animal",
+              "cat",
+              "cow"
+            ],
+            "prompt": "mbwa"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:animales.animal",
+            "pairs": [
+              {
+                "left": "mnyama",
+                "right": "animal"
+              },
+              {
+                "left": "mbwa",
+                "right": "perro"
+              },
+              {
+                "left": "paka",
+                "right": "gato"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {

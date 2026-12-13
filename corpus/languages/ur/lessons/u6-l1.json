@@ -336,6 +336,93 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "کھانا / کھانا",
+          "answer": "food / to eat",
+          "audioLang": "ur",
+          "audioText": "کھانا / کھانا",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food / to eat",
+            "food (formal)",
+            "breakfast",
+            "lunch"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "غذا",
+          "answer": "food (formal)",
+          "audioLang": "ur",
+          "audioText": "غذا",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food (formal)",
+            "food / to eat",
+            "breakfast",
+            "lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "pairs": [
+            {
+              "left": "کھانا / کھانا",
+              "right": "comida / comer"
+            },
+            {
+              "left": "غذا",
+              "right": "alimento(s)"
+            },
+            {
+              "left": "ناشتہ",
+              "right": "desayuno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "tokens": [
+            "کھانا",
+            "/"
+          ],
+          "answer": [
+            "کھانا",
+            "/"
+          ],
+          "order": [
+            "کھانا",
+            "/"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

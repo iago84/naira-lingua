@@ -337,6 +337,69 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "prompt": "好",
+          "answer": "good",
+          "audioLang": "zh",
+          "audioText": "好",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "good",
+            "bad",
+            "large",
+            "small"
+          ]
+        },
+        {
+          "concept": "c:adjetivos.malo",
+          "prompt": "坏",
+          "answer": "bad",
+          "audioLang": "zh",
+          "audioText": "坏",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "bad",
+            "good",
+            "large",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "pairs": [
+            {
+              "left": "好",
+              "right": "bueno"
+            },
+            {
+              "left": "坏",
+              "right": "malo"
+            },
+            {
+              "left": "大",
+              "right": "grande"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -336,6 +336,93 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "prompt": "教育",
+          "answer": "education",
+          "audioLang": "zh",
+          "audioText": "教育",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "education",
+            "school",
+            "class / classroom",
+            "lesson"
+          ]
+        },
+        {
+          "concept": "c:educacion-y-aprendizaje.escuela",
+          "prompt": "学校",
+          "answer": "school",
+          "audioLang": "zh",
+          "audioText": "学校",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "school",
+            "education",
+            "class / classroom",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "pairs": [
+            {
+              "left": "教育",
+              "right": "educación"
+            },
+            {
+              "left": "学校",
+              "right": "escuela"
+            },
+            {
+              "left": "班级 / 教室",
+              "right": "clase / aula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "tokens": [
+            "教",
+            "育"
+          ],
+          "answer": [
+            "教",
+            "育"
+          ],
+          "order": [
+            "教",
+            "育"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

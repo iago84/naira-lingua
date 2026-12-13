@@ -240,6 +240,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "prompt": "animale",
+          "answer": "animal",
+          "audioLang": "it",
+          "audioText": "animale",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "animal",
+            "dog",
+            "cat",
+            "cow"
+          ]
+        },
+        {
+          "concept": "c:animales.perro",
+          "prompt": "cane",
+          "answer": "dog",
+          "audioLang": "it",
+          "audioText": "cane",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "dog",
+            "animal",
+            "cat",
+            "cow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "pairs": [
+            {
+              "left": "animale",
+              "right": "animal"
+            },
+            {
+              "left": "cane",
+              "right": "perro"
+            },
+            {
+              "left": "gatto",
+              "right": "gato"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

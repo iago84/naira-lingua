@@ -337,6 +337,69 @@
         "ur": "درست لفظ منتخب کریں"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "کام",
+          "answer": "work",
+          "audioLang": "ur",
+          "audioText": "کام",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "work",
+            "employment / work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        },
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "prompt": "ملازمت",
+          "answer": "employment / work",
+          "audioLang": "ur",
+          "audioText": "ملازمت",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "employment / work",
+            "work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "pairs": [
+            {
+              "left": "کام",
+              "right": "trabajo / labor"
+            },
+            {
+              "left": "ملازمت",
+              "right": "empleo / trabajo"
+            },
+            {
+              "left": "پیشہ / ہنر",
+              "right": "profesión / oficio"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

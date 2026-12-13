@@ -336,6 +336,96 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "prompt": "لال / سرخ",
+          "answer": "red",
+          "audioLang": "ur",
+          "audioText": "لال / سرخ",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "red",
+            "blue",
+            "green",
+            "yellow"
+          ]
+        },
+        {
+          "concept": "c:colores.azul",
+          "prompt": "نیلا",
+          "answer": "blue",
+          "audioLang": "ur",
+          "audioText": "نیلا",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "blue",
+            "red",
+            "green",
+            "yellow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "pairs": [
+            {
+              "left": "لال / سرخ",
+              "right": "rojo"
+            },
+            {
+              "left": "نیلا",
+              "right": "azul"
+            },
+            {
+              "left": "ہرا / سبز",
+              "right": "verde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "tokens": [
+            "لال",
+            "/",
+            "سرخ"
+          ],
+          "answer": [
+            "لال",
+            "/",
+            "سرخ"
+          ],
+          "order": [
+            "لال",
+            "/",
+            "سرخ"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -240,6 +240,96 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "nourriture / manger",
+          "answer": "food / to eat",
+          "audioLang": "fr",
+          "audioText": "nourriture / manger",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food / to eat",
+            "food (formal)",
+            "breakfast",
+            "lunch"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "denrée alimentaire",
+          "answer": "food (formal)",
+          "audioLang": "fr",
+          "audioText": "denrée alimentaire",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food (formal)",
+            "food / to eat",
+            "breakfast",
+            "lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "pairs": [
+            {
+              "left": "nourriture / manger",
+              "right": "comida / comer"
+            },
+            {
+              "left": "denrée alimentaire",
+              "right": "alimento(s)"
+            },
+            {
+              "left": "petit-déjeuner",
+              "right": "desayuno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "tokens": [
+            "nourriture",
+            "/",
+            "manger"
+          ],
+          "answer": [
+            "nourriture",
+            "/",
+            "manger"
+          ],
+          "order": [
+            "nourriture",
+            "/",
+            "manger"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

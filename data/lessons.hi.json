@@ -310,6 +310,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Hello.",
+            "audioLang": "hi",
+            "audioText": "नमस्ते",
+            "concept": "c:saludos-y-expresiones.hola",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Hello.",
+              "Good morning.",
+              "Good afternoon.",
+              "Good night."
+            ],
+            "prompt": "नमस्ते"
+          },
+          {
+            "answer": "Good morning.",
+            "audioLang": "hi",
+            "audioText": "शुभ प्रभात",
+            "concept": "c:saludos-y-expresiones.buenos-dias",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Good morning.",
+              "Hello.",
+              "Good afternoon.",
+              "Good night."
+            ],
+            "prompt": "शुभ प्रभात"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:saludos-y-expresiones.hola",
+            "pairs": [
+              {
+                "left": "नमस्ते",
+                "right": "hola"
+              },
+              {
+                "left": "शुभ प्रभात",
+                "right": "buenos días"
+              },
+              {
+                "left": "शुभ दोपहर",
+                "right": "buenas tardes"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -815,6 +878,69 @@
           "zh": "选择正确的词语"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "city",
+            "audioLang": "hi",
+            "audioText": "शहर",
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "city",
+              "village / town",
+              "country",
+              "state / province"
+            ],
+            "prompt": "शहर"
+          },
+          {
+            "answer": "village / town",
+            "audioLang": "hi",
+            "audioText": "गाँव",
+            "concept": "c:ciudad-y-lugares.pueblo-aldea",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "village / town",
+              "city",
+              "country",
+              "state / province"
+            ],
+            "prompt": "गाँव"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "pairs": [
+              {
+                "left": "शहर",
+                "right": "ciudad"
+              },
+              {
+                "left": "गाँव",
+                "right": "pueblo / aldea"
+              },
+              {
+                "left": "देश",
+                "right": "país"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -1316,6 +1442,69 @@
           "hi": "सही शब्द चुनें"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "clothing",
+            "audioLang": "hi",
+            "audioText": "कपड़े",
+            "concept": "c:ropa-y-accesorios.ropa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clothing",
+              "shirt",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "कपड़े"
+          },
+          {
+            "answer": "shirt",
+            "audioLang": "hi",
+            "audioText": "शर्ट",
+            "concept": "c:ropa-y-accesorios.camisa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shirt",
+              "clothing",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "शर्ट"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ropa-y-accesorios.ropa",
+            "pairs": [
+              {
+                "left": "कपड़े",
+                "right": "ropa"
+              },
+              {
+                "left": "शर्ट",
+                "right": "camisa"
+              },
+              {
+                "left": "टी-शर्ट",
+                "right": "camiseta"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -1817,6 +2006,69 @@
           "hi": "सही शब्द चुनें"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "work",
+            "audioLang": "hi",
+            "audioText": "काम",
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "work",
+              "employment / work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "काम"
+          },
+          {
+            "answer": "employment / work",
+            "audioLang": "hi",
+            "audioText": "रोज़गार",
+            "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "employment / work",
+              "work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "रोज़गार"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "pairs": [
+              {
+                "left": "काम",
+                "right": "trabajo / labor"
+              },
+              {
+                "left": "रोज़गार",
+                "right": "empleo / trabajo"
+              },
+              {
+                "left": "पेशा / व्यवसाय",
+                "right": "profesión / oficio"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -2318,6 +2570,69 @@
           "hi": "सही शब्द चुनें"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "be",
+            "audioLang": "hi",
+            "audioText": "होना",
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "be",
+              "do",
+              "go",
+              "come"
+            ],
+            "prompt": "होना"
+          },
+          {
+            "answer": "do",
+            "audioLang": "hi",
+            "audioText": "करना",
+            "concept": "c:verbos-comunes.hacer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "do",
+              "be",
+              "go",
+              "come"
+            ],
+            "prompt": "करना"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "pairs": [
+              {
+                "left": "होना",
+                "right": "ser / estar / haber"
+              },
+              {
+                "left": "करना",
+                "right": "hacer"
+              },
+              {
+                "left": "जाना",
+                "right": "ir"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -2819,6 +3134,69 @@
           "hi": "सही शब्द चुनें"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "good",
+            "audioLang": "hi",
+            "audioText": "अच्छा",
+            "concept": "c:adjetivos.bueno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "good",
+              "bad",
+              "large",
+              "small"
+            ],
+            "prompt": "अच्छा"
+          },
+          {
+            "answer": "bad",
+            "audioLang": "hi",
+            "audioText": "बुरा",
+            "concept": "c:adjetivos.malo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "bad",
+              "good",
+              "large",
+              "small"
+            ],
+            "prompt": "बुरा"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:adjetivos.bueno",
+            "pairs": [
+              {
+                "left": "अच्छा",
+                "right": "bueno"
+              },
+              {
+                "left": "बुरा",
+                "right": "malo"
+              },
+              {
+                "left": "बड़ा",
+                "right": "grande"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -3320,6 +3698,69 @@
           "hi": "सही शब्द चुनें"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "shopping",
+            "audioLang": "hi",
+            "audioText": "खरीदारी",
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shopping",
+              "shop",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "खरीदारी"
+          },
+          {
+            "answer": "shop",
+            "audioLang": "hi",
+            "audioText": "दुकान",
+            "concept": "c:viajes-compras-y-servicios.tienda",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shop",
+              "shopping",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "दुकान"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "pairs": [
+              {
+                "left": "खरीदारी",
+                "right": "compras / ir de compras"
+              },
+              {
+                "left": "दुकान",
+                "right": "tienda"
+              },
+              {
+                "left": "बाज़ार",
+                "right": "mercado"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -3820,6 +4261,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "travel",
+            "audioLang": "hi",
+            "audioText": "यात्रा",
+            "concept": "c:transporte-y-viajes.viaje",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "travel",
+              "journey",
+              "tourism",
+              "car"
+            ],
+            "prompt": "यात्रा"
+          },
+          {
+            "answer": "journey",
+            "audioLang": "hi",
+            "audioText": "सफ़र",
+            "concept": "c:transporte-y-viajes.viaje-trayecto",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "journey",
+              "travel",
+              "tourism",
+              "car"
+            ],
+            "prompt": "सफ़र"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:transporte-y-viajes.viaje",
+            "pairs": [
+              {
+                "left": "यात्रा",
+                "right": "viaje"
+              },
+              {
+                "left": "सफ़र",
+                "right": "trayecto"
+              },
+              {
+                "left": "पर्यटन",
+                "right": "turismo"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -4320,6 +4824,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "education",
+            "audioLang": "hi",
+            "audioText": "शिक्षा",
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "education",
+              "school",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "शिक्षा"
+          },
+          {
+            "answer": "school",
+            "audioLang": "hi",
+            "audioText": "स्कूल",
+            "concept": "c:educacion-y-aprendizaje.escuela",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "school",
+              "education",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "स्कूल"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "pairs": [
+              {
+                "left": "शिक्षा",
+                "right": "educación"
+              },
+              {
+                "left": "स्कूल",
+                "right": "escuela"
+              },
+              {
+                "left": "कक्षा / कक्षा-कक्ष",
+                "right": "clase / aula"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -4820,6 +5387,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "technology",
+            "audioLang": "hi",
+            "audioText": "प्रौद्योगिकी",
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "technology",
+              "computer",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "प्रौद्योगिकी"
+          },
+          {
+            "answer": "computer",
+            "audioLang": "hi",
+            "audioText": "कंप्यूटर",
+            "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "computer",
+              "technology",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "कंप्यूटर"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "pairs": [
+              {
+                "left": "प्रौद्योगिकी",
+                "right": "tecnología"
+              },
+              {
+                "left": "कंप्यूटर",
+                "right": "computadora / ordenador"
+              },
+              {
+                "left": "लैपटॉप",
+                "right": "portátil"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -5320,6 +5950,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "nature",
+            "audioLang": "hi",
+            "audioText": "प्रकृति",
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "nature",
+              "tree",
+              "plant",
+              "flower"
+            ],
+            "prompt": "प्रकृति"
+          },
+          {
+            "answer": "tree",
+            "audioLang": "hi",
+            "audioText": "पेड़",
+            "concept": "c:naturaleza-y-clima.arbol",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "tree",
+              "nature",
+              "plant",
+              "flower"
+            ],
+            "prompt": "पेड़"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "pairs": [
+              {
+                "left": "प्रकृति",
+                "right": "naturaleza"
+              },
+              {
+                "left": "पेड़",
+                "right": "árbol"
+              },
+              {
+                "left": "पौधा",
+                "right": "planta"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -5820,6 +6513,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "zero",
+            "audioLang": "hi",
+            "audioText": "शून्य",
+            "concept": "c:numeros.cero",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "zero",
+              "one",
+              "two",
+              "three"
+            ],
+            "prompt": "शून्य"
+          },
+          {
+            "answer": "one",
+            "audioLang": "hi",
+            "audioText": "एक",
+            "concept": "c:numeros.uno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "one",
+              "zero",
+              "two",
+              "three"
+            ],
+            "prompt": "एक"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:numeros.cero",
+            "pairs": [
+              {
+                "left": "शून्य",
+                "right": "cero"
+              },
+              {
+                "left": "एक",
+                "right": "uno"
+              },
+              {
+                "left": "दो",
+                "right": "dos"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -6284,6 +7040,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "love",
+            "audioLang": "hi",
+            "audioText": "प्रेम",
+            "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "love",
+              "hatred",
+              "honesty",
+              "lie"
+            ],
+            "prompt": "प्रेम"
+          },
+          {
+            "answer": "hatred",
+            "audioLang": "hi",
+            "audioText": "घृणा",
+            "concept": "c:vocabulario-extra-y-frases-utiles.odio",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "hatred",
+              "love",
+              "honesty",
+              "lie"
+            ],
+            "prompt": "घृणा"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+            "pairs": [
+              {
+                "left": "प्रेम",
+                "right": "amor"
+              },
+              {
+                "left": "घृणा",
+                "right": "odio"
+              },
+              {
+                "left": "ईमानदारी",
+                "right": "honestidad"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -6784,6 +7603,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "red",
+            "audioLang": "hi",
+            "audioText": "लाल",
+            "concept": "c:colores.rojo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "red",
+              "blue",
+              "green",
+              "yellow"
+            ],
+            "prompt": "लाल"
+          },
+          {
+            "answer": "blue",
+            "audioLang": "hi",
+            "audioText": "नीला",
+            "concept": "c:colores.azul",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "blue",
+              "red",
+              "green",
+              "yellow"
+            ],
+            "prompt": "नीला"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:colores.rojo",
+            "pairs": [
+              {
+                "left": "लाल",
+                "right": "rojo"
+              },
+              {
+                "left": "नीला",
+                "right": "azul"
+              },
+              {
+                "left": "हरा",
+                "right": "verde"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -7284,6 +8166,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Family",
+            "audioLang": "hi",
+            "audioText": "परिवार",
+            "concept": "c:familia-y-personas.familia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Family",
+              "Mother",
+              "Father",
+              "parents"
+            ],
+            "prompt": "परिवार"
+          },
+          {
+            "answer": "Mother",
+            "audioLang": "hi",
+            "audioText": "माँ",
+            "concept": "c:familia-y-personas.madre",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Mother",
+              "Family",
+              "Father",
+              "parents"
+            ],
+            "prompt": "माँ"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:familia-y-personas.familia",
+            "pairs": [
+              {
+                "left": "परिवार",
+                "right": "familia"
+              },
+              {
+                "left": "माँ",
+                "right": "madre"
+              },
+              {
+                "left": "पिता",
+                "right": "padre"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -7784,6 +8729,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "body",
+            "audioLang": "hi",
+            "audioText": "शरीर",
+            "concept": "c:cuerpo-humano.cuerpo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "body",
+              "head",
+              "hair",
+              "face"
+            ],
+            "prompt": "शरीर"
+          },
+          {
+            "answer": "head",
+            "audioLang": "hi",
+            "audioText": "सिर",
+            "concept": "c:cuerpo-humano.cabeza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "head",
+              "body",
+              "hair",
+              "face"
+            ],
+            "prompt": "सिर"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:cuerpo-humano.cuerpo",
+            "pairs": [
+              {
+                "left": "शरीर",
+                "right": "cuerpo"
+              },
+              {
+                "left": "सिर",
+                "right": "cabeza"
+              },
+              {
+                "left": "बाल",
+                "right": "cabello / pelo"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -8284,6 +9292,96 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "food / to eat",
+            "audioLang": "hi",
+            "audioText": "भोजन / खाना",
+            "concept": "c:comida-y-bebida.comida-comer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food / to eat",
+              "food (formal)",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "भोजन / खाना"
+          },
+          {
+            "answer": "food (formal)",
+            "audioLang": "hi",
+            "audioText": "खाद्य पदार्थ",
+            "concept": "c:comida-y-bebida.comida-formal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food (formal)",
+              "food / to eat",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "खाद्य पदार्थ"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:comida-y-bebida.comida-comer",
+            "pairs": [
+              {
+                "left": "भोजन / खाना",
+                "right": "comida / comer"
+              },
+              {
+                "left": "खाद्य पदार्थ",
+                "right": "alimento(s)"
+              },
+              {
+                "left": "नाश्ता",
+                "right": "desayuno"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "भोजन",
+              "/",
+              "खाना"
+            ],
+            "concept": "c:comida-y-bebida.comida-comer",
+            "order": [
+              "भोजन",
+              "/",
+              "खाना"
+            ],
+            "tokens": [
+              "भोजन",
+              "/",
+              "खाना"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -8794,6 +9892,96 @@
           "zh": "选择正确的词语"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "home / household",
+            "audioLang": "hi",
+            "audioText": "घर / आवास",
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "home / household",
+              "building / house",
+              "apartment",
+              "room"
+            ],
+            "prompt": "घर / आवास"
+          },
+          {
+            "answer": "building / house",
+            "audioLang": "hi",
+            "audioText": "इमारत / मकान",
+            "concept": "c:casa-y-hogar.edificio-casa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "building / house",
+              "home / household",
+              "apartment",
+              "room"
+            ],
+            "prompt": "इमारत / मकान"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "pairs": [
+              {
+                "left": "घर / आवास",
+                "right": "casa / hogar"
+              },
+              {
+                "left": "इमारत / मकान",
+                "right": "edificio / casa"
+              },
+              {
+                "left": "अपार्टमेंट / फ्लैट",
+                "right": "apartamento"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "घर",
+              "/",
+              "आवास"
+            ],
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "order": [
+              "घर",
+              "/",
+              "आवास"
+            ],
+            "tokens": [
+              "घर",
+              "/",
+              "आवास"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -9304,6 +10492,69 @@
           "zh": "选择正确的译文"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "time",
+            "audioLang": "hi",
+            "audioText": "समय",
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "time",
+              "clock / time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "समय"
+          },
+          {
+            "answer": "clock / time",
+            "audioLang": "hi",
+            "audioText": "घड़ी",
+            "concept": "c:tiempo-y-calendario.reloj-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clock / time",
+              "time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "घड़ी"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "pairs": [
+              {
+                "left": "समय",
+                "right": "tiempo / hora"
+              },
+              {
+                "left": "घड़ी",
+                "right": "reloj / hora"
+              },
+              {
+                "left": "मिनट",
+                "right": "minuto"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -9804,6 +11055,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "animal",
+            "audioLang": "hi",
+            "audioText": "जानवर",
+            "concept": "c:animales.animal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "animal",
+              "dog",
+              "cat",
+              "cow"
+            ],
+            "prompt": "जानवर"
+          },
+          {
+            "answer": "dog",
+            "audioLang": "hi",
+            "audioText": "कुत्ता",
+            "concept": "c:animales.perro",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "dog",
+              "animal",
+              "cat",
+              "cow"
+            ],
+            "prompt": "कुत्ता"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:animales.animal",
+            "pairs": [
+              {
+                "left": "जानवर",
+                "right": "animal"
+              },
+              {
+                "left": "कुत्ता",
+                "right": "perro"
+              },
+              {
+                "left": "बिल्ली",
+                "right": "gato"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {

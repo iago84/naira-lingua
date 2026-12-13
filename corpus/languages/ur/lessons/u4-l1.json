@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "prompt": "خاندان",
+          "answer": "Family",
+          "audioLang": "ur",
+          "audioText": "خاندان",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Family",
+            "Mother",
+            "Father",
+            "parents"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "ماں / والدہ",
+          "answer": "Mother",
+          "audioLang": "ur",
+          "audioText": "ماں / والدہ",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Mother",
+            "Family",
+            "Father",
+            "parents"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "pairs": [
+            {
+              "left": "خاندان",
+              "right": "familia"
+            },
+            {
+              "left": "ماں / والدہ",
+              "right": "madre"
+            },
+            {
+              "left": "باپ / والد",
+              "right": "padre"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -346,6 +346,93 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "prompt": "城市",
+          "answer": "city",
+          "audioLang": "zh",
+          "audioText": "城市",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "city",
+            "village / town",
+            "country",
+            "state / province"
+          ]
+        },
+        {
+          "concept": "c:ciudad-y-lugares.pueblo-aldea",
+          "prompt": "村庄 / 城镇",
+          "answer": "village / town",
+          "audioLang": "zh",
+          "audioText": "村庄 / 城镇",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "village / town",
+            "city",
+            "country",
+            "state / province"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "pairs": [
+            {
+              "left": "城市",
+              "right": "ciudad"
+            },
+            {
+              "left": "村庄 / 城镇",
+              "right": "pueblo / aldea"
+            },
+            {
+              "left": "国家",
+              "right": "país"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "tokens": [
+            "城",
+            "市"
+          ],
+          "answer": [
+            "城",
+            "市"
+          ],
+          "order": [
+            "城",
+            "市"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

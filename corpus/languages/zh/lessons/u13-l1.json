@@ -337,6 +337,96 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "prompt": "是 / 在 / 有",
+          "answer": "be",
+          "audioLang": "zh",
+          "audioText": "是 / 在 / 有",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "be",
+            "do",
+            "go",
+            "come"
+          ]
+        },
+        {
+          "concept": "c:verbos-comunes.hacer",
+          "prompt": "做",
+          "answer": "do",
+          "audioLang": "zh",
+          "audioText": "做",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "do",
+            "be",
+            "go",
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "pairs": [
+            {
+              "left": "是 / 在 / 有",
+              "right": "ser / estar / haber"
+            },
+            {
+              "left": "做",
+              "right": "hacer"
+            },
+            {
+              "left": "去",
+              "right": "ir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "tokens": [
+            "是",
+            "在",
+            "有"
+          ],
+          "answer": [
+            "是",
+            "在",
+            "有"
+          ],
+          "order": [
+            "是",
+            "在",
+            "有"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

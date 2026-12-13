@@ -241,6 +241,69 @@
         "sw": "Chagua neno sahihi"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "prompt": "nzuri",
+          "answer": "good",
+          "audioLang": "sw",
+          "audioText": "nzuri",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "good",
+            "bad",
+            "large",
+            "small"
+          ]
+        },
+        {
+          "concept": "c:adjetivos.malo",
+          "prompt": "mbaya",
+          "answer": "bad",
+          "audioLang": "sw",
+          "audioText": "mbaya",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "bad",
+            "good",
+            "large",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "pairs": [
+            {
+              "left": "nzuri",
+              "right": "bueno"
+            },
+            {
+              "left": "mbaya",
+              "right": "malo"
+            },
+            {
+              "left": "kubwa",
+              "right": "grande"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

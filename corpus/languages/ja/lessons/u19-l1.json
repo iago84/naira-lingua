@@ -336,6 +336,93 @@
           }
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.naturaleza",
+          "prompt": "自然",
+          "answer": "nature",
+          "audioLang": "ja",
+          "audioText": "自然",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "nature",
+            "tree",
+            "plant",
+            "flower"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.arbol",
+          "prompt": "木",
+          "answer": "tree",
+          "audioLang": "ja",
+          "audioText": "木",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "tree",
+            "nature",
+            "plant",
+            "flower"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.naturaleza",
+          "pairs": [
+            {
+              "left": "自然",
+              "right": "naturaleza"
+            },
+            {
+              "left": "木",
+              "right": "árbol"
+            },
+            {
+              "left": "植物",
+              "right": "planta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.naturaleza",
+          "tokens": [
+            "自",
+            "然"
+          ],
+          "answer": [
+            "自",
+            "然"
+          ],
+          "order": [
+            "自",
+            "然"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

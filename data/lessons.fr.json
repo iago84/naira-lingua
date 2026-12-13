@@ -222,6 +222,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Hello.",
+            "audioLang": "fr",
+            "audioText": "bonjour",
+            "concept": "c:saludos-y-expresiones.hola",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Hello.",
+              "Good morning.",
+              "Good afternoon.",
+              "Good night."
+            ],
+            "prompt": "bonjour"
+          },
+          {
+            "answer": "Good morning.",
+            "audioLang": "fr",
+            "audioText": "Bonjour.",
+            "concept": "c:saludos-y-expresiones.buenos-dias",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Good morning.",
+              "Hello.",
+              "Good afternoon.",
+              "Good night."
+            ],
+            "prompt": "Bonjour."
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:saludos-y-expresiones.hola",
+            "pairs": [
+              {
+                "left": "bonjour",
+                "right": "hola"
+              },
+              {
+                "left": "Bonjour.",
+                "right": "buenos días"
+              },
+              {
+                "left": "Bonne nuit.",
+                "right": "buenas noches"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -631,6 +694,69 @@
           "zh": "选择正确的词语"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "city",
+            "audioLang": "fr",
+            "audioText": "ville",
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "city",
+              "village / town",
+              "country",
+              "state / province"
+            ],
+            "prompt": "ville"
+          },
+          {
+            "answer": "village / town",
+            "audioLang": "fr",
+            "audioText": "village / bourg",
+            "concept": "c:ciudad-y-lugares.pueblo-aldea",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "village / town",
+              "city",
+              "country",
+              "state / province"
+            ],
+            "prompt": "village / bourg"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "pairs": [
+              {
+                "left": "ville",
+                "right": "ciudad"
+              },
+              {
+                "left": "village / bourg",
+                "right": "pueblo / aldea"
+              },
+              {
+                "left": "pays",
+                "right": "país"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -1036,6 +1162,69 @@
           "fr": "Choisis le mot correct"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "clothing",
+            "audioLang": "fr",
+            "audioText": "vêtements",
+            "concept": "c:ropa-y-accesorios.ropa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clothing",
+              "shirt",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "vêtements"
+          },
+          {
+            "answer": "shirt",
+            "audioLang": "fr",
+            "audioText": "chemise",
+            "concept": "c:ropa-y-accesorios.camisa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shirt",
+              "clothing",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "chemise"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ropa-y-accesorios.ropa",
+            "pairs": [
+              {
+                "left": "vêtements",
+                "right": "ropa"
+              },
+              {
+                "left": "chemise",
+                "right": "camisa"
+              },
+              {
+                "left": "T-shirt",
+                "right": "camiseta"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -1441,6 +1630,69 @@
           "fr": "Choisis le mot correct"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "work",
+            "audioLang": "fr",
+            "audioText": "travail",
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "work",
+              "employment / work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "travail"
+          },
+          {
+            "answer": "employment / work",
+            "audioLang": "fr",
+            "audioText": "emploi / travail",
+            "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "employment / work",
+              "work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "emploi / travail"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "pairs": [
+              {
+                "left": "travail",
+                "right": "trabajo / labor"
+              },
+              {
+                "left": "emploi / travail",
+                "right": "empleo / trabajo"
+              },
+              {
+                "left": "profession / métier",
+                "right": "profesión / oficio"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -1846,6 +2098,69 @@
           "fr": "Choisis le mot correct"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "be",
+            "audioLang": "fr",
+            "audioText": "être",
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "be",
+              "do",
+              "go",
+              "come"
+            ],
+            "prompt": "être"
+          },
+          {
+            "answer": "do",
+            "audioLang": "fr",
+            "audioText": "faire",
+            "concept": "c:verbos-comunes.hacer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "do",
+              "be",
+              "go",
+              "come"
+            ],
+            "prompt": "faire"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "pairs": [
+              {
+                "left": "être",
+                "right": "ser / estar / haber"
+              },
+              {
+                "left": "faire",
+                "right": "hacer"
+              },
+              {
+                "left": "aller",
+                "right": "ir"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -2251,6 +2566,69 @@
           "fr": "Choisis le mot correct"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "good",
+            "audioLang": "fr",
+            "audioText": "bon",
+            "concept": "c:adjetivos.bueno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "good",
+              "bad",
+              "large",
+              "small"
+            ],
+            "prompt": "bon"
+          },
+          {
+            "answer": "bad",
+            "audioLang": "fr",
+            "audioText": "mauvais",
+            "concept": "c:adjetivos.malo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "bad",
+              "good",
+              "large",
+              "small"
+            ],
+            "prompt": "mauvais"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:adjetivos.bueno",
+            "pairs": [
+              {
+                "left": "bon",
+                "right": "bueno"
+              },
+              {
+                "left": "mauvais",
+                "right": "malo"
+              },
+              {
+                "left": "grand",
+                "right": "grande"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -2656,6 +3034,96 @@
           "fr": "Choisis le mot correct"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "shopping",
+            "audioLang": "fr",
+            "audioText": "achats / shopping",
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shopping",
+              "shop",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "achats / shopping"
+          },
+          {
+            "answer": "shop",
+            "audioLang": "fr",
+            "audioText": "magasin",
+            "concept": "c:viajes-compras-y-servicios.tienda",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shop",
+              "shopping",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "magasin"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "pairs": [
+              {
+                "left": "achats / shopping",
+                "right": "compras / ir de compras"
+              },
+              {
+                "left": "magasin",
+                "right": "tienda"
+              },
+              {
+                "left": "marché",
+                "right": "mercado"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "achats",
+              "/",
+              "shopping"
+            ],
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "order": [
+              "achats",
+              "/",
+              "shopping"
+            ],
+            "tokens": [
+              "achats",
+              "/",
+              "shopping"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -3060,6 +3528,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "travel",
+            "audioLang": "fr",
+            "audioText": "voyage",
+            "concept": "c:transporte-y-viajes.viaje",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "travel",
+              "journey",
+              "tourism",
+              "car"
+            ],
+            "prompt": "voyage"
+          },
+          {
+            "answer": "journey",
+            "audioLang": "fr",
+            "audioText": "trajet",
+            "concept": "c:transporte-y-viajes.viaje-trayecto",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "journey",
+              "travel",
+              "tourism",
+              "car"
+            ],
+            "prompt": "trajet"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:transporte-y-viajes.viaje",
+            "pairs": [
+              {
+                "left": "voyage",
+                "right": "viaje"
+              },
+              {
+                "left": "trajet",
+                "right": "trayecto"
+              },
+              {
+                "left": "tourisme",
+                "right": "turismo"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -3464,6 +3995,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "education",
+            "audioLang": "fr",
+            "audioText": "éducation",
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "education",
+              "school",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "éducation"
+          },
+          {
+            "answer": "school",
+            "audioLang": "fr",
+            "audioText": "école",
+            "concept": "c:educacion-y-aprendizaje.escuela",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "school",
+              "education",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "école"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "pairs": [
+              {
+                "left": "éducation",
+                "right": "educación"
+              },
+              {
+                "left": "école",
+                "right": "escuela"
+              },
+              {
+                "left": "classe / salle de classe",
+                "right": "clase / aula"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -3868,6 +4462,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "technology",
+            "audioLang": "fr",
+            "audioText": "technologie",
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "technology",
+              "computer",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "technologie"
+          },
+          {
+            "answer": "computer",
+            "audioLang": "fr",
+            "audioText": "ordinateur",
+            "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "computer",
+              "technology",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "ordinateur"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "pairs": [
+              {
+                "left": "technologie",
+                "right": "tecnología"
+              },
+              {
+                "left": "ordinateur",
+                "right": "computadora / ordenador"
+              },
+              {
+                "left": "ordinateur portable",
+                "right": "portátil"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -4272,6 +4929,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "nature",
+            "audioLang": "fr",
+            "audioText": "nature",
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "nature",
+              "tree",
+              "plant",
+              "flower"
+            ],
+            "prompt": "nature"
+          },
+          {
+            "answer": "tree",
+            "audioLang": "fr",
+            "audioText": "arbre",
+            "concept": "c:naturaleza-y-clima.arbol",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "tree",
+              "nature",
+              "plant",
+              "flower"
+            ],
+            "prompt": "arbre"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "pairs": [
+              {
+                "left": "nature",
+                "right": "naturaleza"
+              },
+              {
+                "left": "arbre",
+                "right": "árbol"
+              },
+              {
+                "left": "plante",
+                "right": "planta"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -4676,6 +5396,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "zero",
+            "audioLang": "fr",
+            "audioText": "zéro",
+            "concept": "c:numeros.cero",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "zero",
+              "one",
+              "two",
+              "three"
+            ],
+            "prompt": "zéro"
+          },
+          {
+            "answer": "one",
+            "audioLang": "fr",
+            "audioText": "un",
+            "concept": "c:numeros.uno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "one",
+              "zero",
+              "two",
+              "three"
+            ],
+            "prompt": "un"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:numeros.cero",
+            "pairs": [
+              {
+                "left": "zéro",
+                "right": "cero"
+              },
+              {
+                "left": "un",
+                "right": "uno"
+              },
+              {
+                "left": "deux",
+                "right": "dos"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -5044,6 +5827,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "love",
+            "audioLang": "fr",
+            "audioText": "amour",
+            "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "love",
+              "hatred",
+              "honesty",
+              "lie"
+            ],
+            "prompt": "amour"
+          },
+          {
+            "answer": "hatred",
+            "audioLang": "fr",
+            "audioText": "haine",
+            "concept": "c:vocabulario-extra-y-frases-utiles.odio",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "hatred",
+              "love",
+              "honesty",
+              "lie"
+            ],
+            "prompt": "haine"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+            "pairs": [
+              {
+                "left": "amour",
+                "right": "amor"
+              },
+              {
+                "left": "haine",
+                "right": "odio"
+              },
+              {
+                "left": "honnêteté",
+                "right": "honestidad"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -5448,6 +6294,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "red",
+            "audioLang": "fr",
+            "audioText": "rouge",
+            "concept": "c:colores.rojo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "red",
+              "blue",
+              "green",
+              "yellow"
+            ],
+            "prompt": "rouge"
+          },
+          {
+            "answer": "blue",
+            "audioLang": "fr",
+            "audioText": "bleu",
+            "concept": "c:colores.azul",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "blue",
+              "red",
+              "green",
+              "yellow"
+            ],
+            "prompt": "bleu"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:colores.rojo",
+            "pairs": [
+              {
+                "left": "rouge",
+                "right": "rojo"
+              },
+              {
+                "left": "bleu",
+                "right": "azul"
+              },
+              {
+                "left": "vert",
+                "right": "verde"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -5852,6 +6761,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Family",
+            "audioLang": "fr",
+            "audioText": "famille",
+            "concept": "c:familia-y-personas.familia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Family",
+              "Mother",
+              "Father",
+              "parents"
+            ],
+            "prompt": "famille"
+          },
+          {
+            "answer": "Mother",
+            "audioLang": "fr",
+            "audioText": "mère",
+            "concept": "c:familia-y-personas.madre",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Mother",
+              "Family",
+              "Father",
+              "parents"
+            ],
+            "prompt": "mère"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:familia-y-personas.familia",
+            "pairs": [
+              {
+                "left": "famille",
+                "right": "familia"
+              },
+              {
+                "left": "mère",
+                "right": "madre"
+              },
+              {
+                "left": "père",
+                "right": "padre"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -6256,6 +7228,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "body",
+            "audioLang": "fr",
+            "audioText": "corps",
+            "concept": "c:cuerpo-humano.cuerpo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "body",
+              "head",
+              "hair",
+              "face"
+            ],
+            "prompt": "corps"
+          },
+          {
+            "answer": "head",
+            "audioLang": "fr",
+            "audioText": "tête",
+            "concept": "c:cuerpo-humano.cabeza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "head",
+              "body",
+              "hair",
+              "face"
+            ],
+            "prompt": "tête"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:cuerpo-humano.cuerpo",
+            "pairs": [
+              {
+                "left": "corps",
+                "right": "cuerpo"
+              },
+              {
+                "left": "tête",
+                "right": "cabeza"
+              },
+              {
+                "left": "cheveux",
+                "right": "cabello / pelo"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -6660,6 +7695,96 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "food / to eat",
+            "audioLang": "fr",
+            "audioText": "nourriture / manger",
+            "concept": "c:comida-y-bebida.comida-comer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food / to eat",
+              "food (formal)",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "nourriture / manger"
+          },
+          {
+            "answer": "food (formal)",
+            "audioLang": "fr",
+            "audioText": "denrée alimentaire",
+            "concept": "c:comida-y-bebida.comida-formal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food (formal)",
+              "food / to eat",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "denrée alimentaire"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:comida-y-bebida.comida-comer",
+            "pairs": [
+              {
+                "left": "nourriture / manger",
+                "right": "comida / comer"
+              },
+              {
+                "left": "denrée alimentaire",
+                "right": "alimento(s)"
+              },
+              {
+                "left": "petit-déjeuner",
+                "right": "desayuno"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "nourriture",
+              "/",
+              "manger"
+            ],
+            "concept": "c:comida-y-bebida.comida-comer",
+            "order": [
+              "nourriture",
+              "/",
+              "manger"
+            ],
+            "tokens": [
+              "nourriture",
+              "/",
+              "manger"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -7074,6 +8199,96 @@
           "zh": "选择正确的词语"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "home / household",
+            "audioLang": "fr",
+            "audioText": "maison / foyer",
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "home / household",
+              "building / house",
+              "apartment",
+              "room"
+            ],
+            "prompt": "maison / foyer"
+          },
+          {
+            "answer": "building / house",
+            "audioLang": "fr",
+            "audioText": "bâtiment / maison",
+            "concept": "c:casa-y-hogar.edificio-casa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "building / house",
+              "home / household",
+              "apartment",
+              "room"
+            ],
+            "prompt": "bâtiment / maison"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "pairs": [
+              {
+                "left": "maison / foyer",
+                "right": "casa / hogar"
+              },
+              {
+                "left": "bâtiment / maison",
+                "right": "edificio / casa"
+              },
+              {
+                "left": "appartement",
+                "right": "apartamento"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "maison",
+              "/",
+              "foyer"
+            ],
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "order": [
+              "maison",
+              "/",
+              "foyer"
+            ],
+            "tokens": [
+              "maison",
+              "/",
+              "foyer"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -7488,6 +8703,69 @@
           "zh": "选择正确的译文"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "time",
+            "audioLang": "fr",
+            "audioText": "temps",
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "time",
+              "clock / time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "temps"
+          },
+          {
+            "answer": "clock / time",
+            "audioLang": "fr",
+            "audioText": "horloge / heure",
+            "concept": "c:tiempo-y-calendario.reloj-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clock / time",
+              "time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "horloge / heure"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "pairs": [
+              {
+                "left": "temps",
+                "right": "tiempo / hora"
+              },
+              {
+                "left": "horloge / heure",
+                "right": "reloj / hora"
+              },
+              {
+                "left": "minute",
+                "right": "minuto"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -7892,6 +9170,69 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "animal",
+            "audioLang": "fr",
+            "audioText": "animal",
+            "concept": "c:animales.animal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "animal",
+              "dog",
+              "cat",
+              "cow"
+            ],
+            "prompt": "animal"
+          },
+          {
+            "answer": "dog",
+            "audioLang": "fr",
+            "audioText": "chien",
+            "concept": "c:animales.perro",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "dog",
+              "animal",
+              "cat",
+              "cow"
+            ],
+            "prompt": "chien"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:animales.animal",
+            "pairs": [
+              {
+                "left": "chien",
+                "right": "perro"
+              },
+              {
+                "left": "chat",
+                "right": "gato"
+              },
+              {
+                "left": "vache",
+                "right": "vaca"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {

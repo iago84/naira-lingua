@@ -24,9 +24,9 @@ Idiomas: 13
 ## Tipos de ejercicios
 
 - choice: 260 grupos
-- listening: 3 grupos
-- matching: 3 grupos
-- ordering: 3 grupos
+- listening: 238 grupos
+- matching: 238 grupos
+- ordering: 73 grupos
 - typing: 20 grupos
 
 ## Estado de revisión de niveles

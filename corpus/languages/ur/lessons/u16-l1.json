@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "prompt": "سفر",
+          "answer": "travel",
+          "audioLang": "ur",
+          "audioText": "سفر",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "travel",
+            "journey",
+            "tourism",
+            "car"
+          ]
+        },
+        {
+          "concept": "c:transporte-y-viajes.viaje-trayecto",
+          "prompt": "سفر / راستہ",
+          "answer": "journey",
+          "audioLang": "ur",
+          "audioText": "سفر / راستہ",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "journey",
+            "travel",
+            "tourism",
+            "car"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "pairs": [
+            {
+              "left": "سفر",
+              "right": "viaje"
+            },
+            {
+              "left": "سفر / راستہ",
+              "right": "trayecto"
+            },
+            {
+              "left": "سیاحت",
+              "right": "turismo"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

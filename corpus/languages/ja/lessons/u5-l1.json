@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "体",
+          "answer": "body",
+          "audioLang": "ja",
+          "audioText": "体",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "body",
+            "head",
+            "hair",
+            "face"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "頭",
+          "answer": "head",
+          "audioLang": "ja",
+          "audioText": "頭",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "head",
+            "body",
+            "hair",
+            "face"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "pairs": [
+            {
+              "left": "体",
+              "right": "cuerpo"
+            },
+            {
+              "left": "頭",
+              "right": "cabeza"
+            },
+            {
+              "left": "髪",
+              "right": "cabello / pelo"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

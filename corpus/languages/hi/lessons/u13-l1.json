@@ -337,6 +337,69 @@
         "hi": "सही शब्द चुनें"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "prompt": "होना",
+          "answer": "be",
+          "audioLang": "hi",
+          "audioText": "होना",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "be",
+            "do",
+            "go",
+            "come"
+          ]
+        },
+        {
+          "concept": "c:verbos-comunes.hacer",
+          "prompt": "करना",
+          "answer": "do",
+          "audioLang": "hi",
+          "audioText": "करना",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "do",
+            "be",
+            "go",
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "pairs": [
+            {
+              "left": "होना",
+              "right": "ser / estar / haber"
+            },
+            {
+              "left": "करना",
+              "right": "hacer"
+            },
+            {
+              "left": "जाना",
+              "right": "ir"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

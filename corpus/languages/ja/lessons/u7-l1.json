@@ -346,6 +346,93 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "prompt": "家 / 家庭",
+          "answer": "home / household",
+          "audioLang": "ja",
+          "audioText": "家 / 家庭",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "home / household",
+            "building / house",
+            "apartment",
+            "room"
+          ]
+        },
+        {
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "prompt": "建物 / 住宅",
+          "answer": "building / house",
+          "audioLang": "ja",
+          "audioText": "建物 / 住宅",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "building / house",
+            "home / household",
+            "apartment",
+            "room"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "pairs": [
+            {
+              "left": "家 / 家庭",
+              "right": "casa / hogar"
+            },
+            {
+              "left": "建物 / 住宅",
+              "right": "edificio / casa"
+            },
+            {
+              "left": "アパート / マンション",
+              "right": "apartamento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "tokens": [
+            "家",
+            "庭"
+          ],
+          "answer": [
+            "家",
+            "庭"
+          ],
+          "order": [
+            "家",
+            "庭"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

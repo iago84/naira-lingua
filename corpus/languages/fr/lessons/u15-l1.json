@@ -241,6 +241,96 @@
         "fr": "Choisis le mot correct"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "achats / shopping",
+          "answer": "shopping",
+          "audioLang": "fr",
+          "audioText": "achats / shopping",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "magasin",
+          "answer": "shop",
+          "audioLang": "fr",
+          "audioText": "magasin",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "achats / shopping",
+              "right": "compras / ir de compras"
+            },
+            {
+              "left": "magasin",
+              "right": "tienda"
+            },
+            {
+              "left": "marché",
+              "right": "mercado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "tokens": [
+            "achats",
+            "/",
+            "shopping"
+          ],
+          "answer": [
+            "achats",
+            "/",
+            "shopping"
+          ],
+          "order": [
+            "achats",
+            "/",
+            "shopping"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

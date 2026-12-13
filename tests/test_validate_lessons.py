@@ -39,6 +39,14 @@ def test_typing_requires_an_explicit_answer():
     assert any("answer o answers" in error for error in validate_lessons.validate_lesson(bad))
 
 
+def test_listening_requires_options_and_answer():
+    bad = dict(GOOD, exercises=[{"type": "listening", "items": [{
+        "prompt": "Listen", "options": ["a", "b"], "answer": "c"
+    }]}])
+    errors = validate_lessons.validate_lesson(bad)
+    assert any("respuesta ausente" in error for error in errors)
+
+
 def test_matching_requires_unambiguous_pairs():
     bad = dict(GOOD, exercises=[{"type": "matching", "items": [{
         "prompt": "Match", "pairs": [

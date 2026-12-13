@@ -337,6 +337,69 @@
         "ur": "درست لفظ منتخب کریں"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "prompt": "ہونا",
+          "answer": "be",
+          "audioLang": "ur",
+          "audioText": "ہونا",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "be",
+            "do",
+            "go",
+            "come"
+          ]
+        },
+        {
+          "concept": "c:verbos-comunes.hacer",
+          "prompt": "کرنا",
+          "answer": "do",
+          "audioLang": "ur",
+          "audioText": "کرنا",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "do",
+            "be",
+            "go",
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "pairs": [
+            {
+              "left": "ہونا",
+              "right": "ser / estar / haber"
+            },
+            {
+              "left": "کرنا",
+              "right": "hacer"
+            },
+            {
+              "left": "جانا",
+              "right": "ir"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

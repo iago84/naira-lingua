@@ -241,6 +241,96 @@
         "pt": "Escolha a palavra correta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "compras / fazer compras",
+          "answer": "shopping",
+          "audioLang": "pt",
+          "audioText": "compras / fazer compras",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "loja",
+          "answer": "shop",
+          "audioLang": "pt",
+          "audioText": "loja",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "compras / fazer compras",
+              "right": "compras / ir de compras"
+            },
+            {
+              "left": "loja",
+              "right": "tienda"
+            },
+            {
+              "left": "vendedor / comerciante",
+              "right": "vendedor / tendero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "tokens": [
+            "compras",
+            "/",
+            "fazer"
+          ],
+          "answer": [
+            "compras",
+            "/",
+            "fazer"
+          ],
+          "order": [
+            "compras",
+            "/",
+            "fazer"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -241,6 +241,69 @@
         "it": "Scegli la parola corretta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "prompt": "buono",
+          "answer": "good",
+          "audioLang": "it",
+          "audioText": "buono",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "good",
+            "bad",
+            "large",
+            "small"
+          ]
+        },
+        {
+          "concept": "c:adjetivos.malo",
+          "prompt": "cattivo",
+          "answer": "bad",
+          "audioLang": "it",
+          "audioText": "cattivo",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "bad",
+            "good",
+            "large",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "pairs": [
+            {
+              "left": "buono",
+              "right": "bueno"
+            },
+            {
+              "left": "cattivo",
+              "right": "malo"
+            },
+            {
+              "left": "piccolo",
+              "right": "pequeño"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

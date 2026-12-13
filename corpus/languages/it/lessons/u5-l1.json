@@ -240,6 +240,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "corpo",
+          "answer": "body",
+          "audioLang": "it",
+          "audioText": "corpo",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "body",
+            "head",
+            "hair",
+            "face"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "testa",
+          "answer": "head",
+          "audioLang": "it",
+          "audioText": "testa",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "head",
+            "body",
+            "hair",
+            "face"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "pairs": [
+            {
+              "left": "corpo",
+              "right": "cuerpo"
+            },
+            {
+              "left": "testa",
+              "right": "cabeza"
+            },
+            {
+              "left": "capelli",
+              "right": "cabello / pelo"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

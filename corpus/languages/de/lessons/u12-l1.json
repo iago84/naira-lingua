@@ -241,6 +241,69 @@
         "de": "Wähle das richtige Wort"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "Arbeit",
+          "answer": "work",
+          "audioLang": "de",
+          "audioText": "Arbeit",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "work",
+            "employment / work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        },
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "prompt": "Beschäftigung / Arbeit",
+          "answer": "employment / work",
+          "audioLang": "de",
+          "audioText": "Beschäftigung / Arbeit",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "employment / work",
+            "work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "pairs": [
+            {
+              "left": "Arbeit",
+              "right": "trabajo / labor"
+            },
+            {
+              "left": "Beschäftigung / Arbeit",
+              "right": "empleo / trabajo"
+            },
+            {
+              "left": "Beruf / Gewerbe",
+              "right": "profesión / oficio"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

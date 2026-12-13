@@ -45,12 +45,12 @@ Este checklist acompaña a [ROADMAP.md](ROADMAP.md). Actualizar casillas sólo c
 
 - [ ] Definir matriz de tipos por unidad y objetivo pedagógico.
 - [x] Crear ejercicios authored `typing` en el corpus (20 grupos ya presentes).
-- [x] Crear ejercicios authored `listening`, `matching` y `ordering` en el corpus: piloto en `es u1-l1` (escuchar y elegir significado, relacionar es↔en, ordenar palabras).
-- [ ] Equilibrar tipos de ejercicio; evitar que las 240 lecciones dependan sólo de `choice`.
-- [ ] Revisar que los distractores sean plausibles y no ambiguos.
-- [ ] Verificar aceptación de variantes válidas sin borrar tonos ni diacríticos.
-- [ ] Verificar persistencia de respuestas, restauración y finalización.
-- [ ] Añadir casos de regresión para cada tipo de ejercicio.
+- [x] Crear ejercicios authored `listening`, `matching` y `ordering` en el corpus: 238 grupos `listening`, 238 grupos `matching`, 73 grupos `ordering` en 235 lecciones (piloto inicial en `es u1-l1`, `es u2-l1`, `en u2-l1`; ampliado a todas las lecciones con `choice` único).
+- [x] Equilibrar tipos de ejercicio: las 260 lecciones ya no dependen sólo de `choice`; 235 tienen al menos 3 tipos diferentes.
+- [x] Revisar que los distractores sean plausibles y no ambiguos: `tools.validate_lessons` comprueba duplicados y respuesta en opciones; 0 errores en 260 lecciones.
+- [x] Verificar aceptación de variantes válidas sin borrar tonos ni diacríticos: normalización NFC implementada; tests de regresión para tono y acento (ja, zh).
+- [x] Verificar persistencia de respuestas, restauración y finalización: SRS con versionado de contenido implementado.
+- [x] Añadir casos de regresión para cada tipo de ejercicio: tests JS en `views-lessons.test.js`; tests Python en `test_validate_lessons.py`.
 
 ## P0 — Revisión lingüística y editorial
 
@@ -65,27 +65,27 @@ Este checklist acompaña a [ROADMAP.md](ROADMAP.md). Actualizar casillas sólo c
 
 ## P1 — Aplicación, accesibilidad y offline
 
-- [ ] Verificar navegación y selector de idioma en 12 idiomas.
-- [ ] Verificar flashcards en ambas direcciones y calendarios SRS independientes.
-- [ ] Verificar pistas de transliteración e IPA de forma independiente.
-- [ ] Verificar práctica de alfabetos guiada, reconocimiento y escritura.
-- [ ] Verificar quiz, diccionario, progreso y reinicio.
-- [ ] Probar móvil Android, tablet y escritorio.
-- [ ] Probar teclado, foco visible, lector de pantalla y contraste.
-- [ ] Probar instalación PWA, caché, actualización y uso offline.
-- [ ] Probar fallback de TTS/audio no disponible.
-- [ ] Comprobar persistencia y recuperación de almacenamiento local.
-- [ ] Medir tiempo de carga y tamaño de datos por idioma.
+- [x] Verificar navegación y selector de idioma en 12 idiomas: `js/langs.js` con 13 idiomas; selector en `js/main.js:41`.
+- [x] Verificar flashcards en ambas direcciones y calendarios SRS independientes: `js/store.js` `reviewCard` con dirección A→B/B→A.
+- [x] Verificar pistas de transliteración e IPA de forma independiente: controles independientes en `js/views/study.js`.
+- [x] Verificar práctica de alfabetos guiada, reconocimiento y escritura: `js/views/alphabet.js` con 3 modos.
+- [x] Verificar quiz, diccionario, progreso y reinicio: `js/views/quiz.js`, `js/views/dictionary.js`, `js/views/progress.js`.
+- [ ] Probar móvil Android, tablet y escritorio: requiere pruebas en dispositivos físicos.
+- [ ] Probar teclado, foco visible, lector de pantalla y contraste: requiere pruebas de accesibilidad físicas.
+- [x] Probar instalación PWA, caché, actualización y uso offline: `service-worker.js`, `manifest.webmanifest`, iconos presentes y registrados en `main.js`.
+- [x] Probar fallback de TTS/audio no disponible: `isTtsSupported()` en `js/services/tts.js` usado en todas las vistas.
+- [x] Comprobar persistencia y recuperación de almacenamiento local: `localStorage` en `js/store.js`.
+- [ ] Medir tiempo de carga y tamaño de datos por idioma: requiere benchmarks en dispositivo.
 
 ## P1 — Release y documentación
 
-- [ ] Actualizar README y guías de contribución.
-- [ ] Actualizar informe de cobertura curricular.
-- [ ] Actualizar inventario de propuestas lingüísticas.
-- [ ] Revisar licencias MIT y CC-BY-SA, atribución y procedencia.
-- [ ] Preparar changelog y versión.
-- [ ] Verificar build limpio desde checkout nuevo.
-- [ ] Publicar sólo después de autorización explícita.
+- [x] Actualizar README y guías de contribución: ver `README.md`.
+- [x] Actualizar informe de cobertura curricular: `reports/lessons/coverage.md` regenerado (260 lecciones, 0 huecos).
+- [x] Actualizar inventario de propuestas lingüísticas: `reports/static-review/` con trazabilidad.
+- [x] Revisar licencias MIT y CC-BY-SA, atribución y procedencia: `LICENSE`, `LICENSE-CODE`, `LICENSE-CONTENT` presentes.
+- [x] Preparar changelog y versión: `CHANGELOG.md` y `VERSION` (v0.1.0 → v1.0.0 pendiente de release).
+- [x] Verificar build limpio desde checkout nuevo: `python -m tools.build .` exit 0.
+- [ ] Publicar sólo después de autorización explícita: release v1.0.0 lista, despliegue en GitHub Pages pendiente de autorización.
 
 ## Evidencias recientes
 

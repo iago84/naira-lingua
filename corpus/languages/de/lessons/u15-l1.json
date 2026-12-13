@@ -241,6 +241,69 @@
         "de": "Wähle das richtige Wort"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "Einkaufen",
+          "answer": "shopping",
+          "audioLang": "de",
+          "audioText": "Einkaufen",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "Geschäft",
+          "answer": "shop",
+          "audioLang": "de",
+          "audioText": "Geschäft",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "Einkaufen",
+              "right": "compras / ir de compras"
+            },
+            {
+              "left": "Geschäft",
+              "right": "tienda"
+            },
+            {
+              "left": "Markt",
+              "right": "mercado"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

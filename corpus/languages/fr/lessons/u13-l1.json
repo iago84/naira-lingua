@@ -241,6 +241,69 @@
         "fr": "Choisis le mot correct"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "prompt": "être",
+          "answer": "be",
+          "audioLang": "fr",
+          "audioText": "être",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "be",
+            "do",
+            "go",
+            "come"
+          ]
+        },
+        {
+          "concept": "c:verbos-comunes.hacer",
+          "prompt": "faire",
+          "answer": "do",
+          "audioLang": "fr",
+          "audioText": "faire",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "do",
+            "be",
+            "go",
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "pairs": [
+            {
+              "left": "être",
+              "right": "ser / estar / haber"
+            },
+            {
+              "left": "faire",
+              "right": "hacer"
+            },
+            {
+              "left": "aller",
+              "right": "ir"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

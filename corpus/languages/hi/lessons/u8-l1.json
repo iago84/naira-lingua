@@ -346,6 +346,69 @@
         "zh": "选择正确的译文"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "prompt": "समय",
+          "answer": "time",
+          "audioLang": "hi",
+          "audioText": "समय",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "time",
+            "clock / time",
+            "minute",
+            "second (unit of time)"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.reloj-hora",
+          "prompt": "घड़ी",
+          "answer": "clock / time",
+          "audioLang": "hi",
+          "audioText": "घड़ी",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "clock / time",
+            "time",
+            "minute",
+            "second (unit of time)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "pairs": [
+            {
+              "left": "समय",
+              "right": "tiempo / hora"
+            },
+            {
+              "left": "घड़ी",
+              "right": "reloj / hora"
+            },
+            {
+              "left": "मिनट",
+              "right": "minuto"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

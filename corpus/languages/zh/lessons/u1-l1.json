@@ -309,6 +309,93 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "prompt": "你好",
+          "answer": "Hello.",
+          "audioLang": "zh",
+          "audioText": "你好",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Hello.",
+            "Good morning.",
+            "Good afternoon.",
+            "Good night."
+          ]
+        },
+        {
+          "concept": "c:saludos-y-expresiones.buenos-dias",
+          "prompt": "早上好",
+          "answer": "Good morning.",
+          "audioLang": "zh",
+          "audioText": "早上好",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Good morning.",
+            "Hello.",
+            "Good afternoon.",
+            "Good night."
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "pairs": [
+            {
+              "left": "你好",
+              "right": "hola"
+            },
+            {
+              "left": "早上好",
+              "right": "buenos días"
+            },
+            {
+              "left": "下午好",
+              "right": "buenas tardes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "tokens": [
+            "你",
+            "好"
+          ],
+          "answer": [
+            "你",
+            "好"
+          ],
+          "order": [
+            "你",
+            "好"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

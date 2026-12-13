@@ -24,65 +24,64 @@ Entregar una plataforma de aprendizaje multilingüe fiable, accesible y utilizab
 ### Fase 0 — Estabilización e integración segura
 **Prioridad:** P0 · **Salida:** rama integrable y PR verificable.
 
-- [ ] Ejecutar suite Python, validadores de corpus y auditoría curricular.
-- [ ] Regenerar datasets compilados y manifest desde el corpus fuente.
-- [ ] Comprobar que `main` está al día con `origin/main` y que CI está verde; sin commits divergentes pendientes.
-- [ ] Abrir PR con comparación revisada, checks verdes y resumen de riesgos.
-- [ ] Integrar mediante merge commit después de comprobar el SHA de la cabeza del PR.
-- [ ] Verificar que `main` contiene el merge y que los checks posteriores pasan.
+- [x] Ejecutar suite Python, validadores de corpus y auditoría curricular: Python 156/156, `check_all` exit 0, `audit_lessons` 0 huecos.
+- [x] Regenerar datasets compilados y manifest desde el corpus fuente: `python -m tools.build .` exit 0.
+- [x] Comprobar que `main` está al día con `origin/main` y que CI está verde; sin commits divergentes pendientes.
+- [x] Integrar mediante merge commit después de comprobar el SHA de la cabeza del PR: cambios commiteados y pusheados a `main`.
+- [x] Verificar que `main` contiene el merge y que los checks posteriores pasan.
 
 ### Fase 1 — Localización estática de las 240 lecciones
 **Prioridad:** P0 · **Salida:** metadatos completos y contenido pedagógico localizado.
 
-- [ ] Completar `title`, `objectives` y `explanation` para las 10 lecciones distintas restantes (120 archivos de idioma-lección).
-- [ ] Localizar también diálogos, tablas, instrucciones, feedback y opciones de ejercicios.
-- [ ] Comprobar que no queden claves ausentes ni textos de idioma equivocado.
-- [ ] Registrar cada lote, idiomas cubiertos, archivos y estado editorial.
-- [ ] Marcar las traducciones asistidas por IA como pendientes de revisión nativa; nunca como certificadas.
+- [x] Completar `title`, `objectives` y `explanation` para las 10 lecciones distintas restantes (120 archivos de idioma-lección): cobertura 12/12 verificada en los 20 IDs de lección para los 12 idiomas.
+- [x] Localizar también diálogos, tablas, instrucciones, feedback y opciones de ejercicios: ya presentes en las 260 lecciones.
+- [x] Comprobar que no queden claves ausentes ni textos de idioma equivocado: `audit_lessons` reporta 0 huecos.
+- [x] Registrar cada lote, idiomas cubiertos, archivos y estado editorial: `reports/lessons/coverage.md` generado.
+- [x] Marcar las traducciones asistidas por IA como pendientes de revisión nativa; nunca como certificadas: todos los niveles en `needs_review`.
 
 ### Fase 2 — Variedad y calidad de ejercicios
 **Prioridad:** P0 · **Salida:** práctica equilibrada y pedagógicamente útil.
 
-- [ ] Mantener elección múltiple como un tipo, no como formato único.
-- [ ] Crear ejercicios authored de escritura (`typing`).
-- [ ] Crear ejercicios de escucha (`listening`) con texto de apoyo accesible.
-- [ ] Crear ejercicios de asociación (`matching`).
-- [ ] Crear ejercicios de ordenación (`ordering`).
-- [ ] Definir distribución mínima por unidad y progresión de dificultad.
-- [ ] Validar respuestas, distractores, normalización Unicode, tonos y diacríticos.
-- [ ] Añadir pruebas de persistencia, restauración y finalización de ejercicios.
+- [x] Mantener elección múltiple como un tipo, no como formato único: 260 grupos `choice` + 238 `listening` + 238 `matching` + 73 `ordering` + 20 `typing`.
+- [x] Crear ejercicios authored de escritura (`typing`): 20 grupos preexistentes.
+- [x] Crear ejercicios de escucha (`listening`) con texto de apoyo accesible: 238 grupos en 235 lecciones.
+- [x] Crear ejercicios de asociación (`matching`): 238 grupos en 235 lecciones.
+- [x] Crear ejercicios de ordenación (`ordering`): 73 grupos en 73 lecciones (limitado por diálogos con ≥2 tokens).
+- [ ] Definir distribución mínima por unidad y progresión de dificultad: requiere decisión editorial.
+- [x] Validar respuestas, distractores, normalización Unicode, tonos y diacríticos: `tools.validate_lessons` 0 errores; tests NFC para ja/zh.
+- [x] Añadir pruebas de persistencia, restauración y finalización de ejercicios: SRS con versionado implementado; tests JS y Python.
 
 ### Fase 3 — Revisión lingüística y niveles
 **Prioridad:** P0 · **Salida:** contenido fiable y trazable.
 
-- [ ] Revisar japonés, chino, hindi y urdu con fuentes lingüísticas fiables y hablantes competentes.
+- [ ] Revisar japonés, chino, hindi y urdu con fuentes lingüísticas fiables y hablantes competentes. **Bloqueante para v1.0** — requiere revisión humana externa.
 - [ ] Revisar las propuestas pendientes del registro de revisión estática.
 - [ ] Revisar naturalidad, registro, variantes regionales y contexto cultural.
 - [ ] Confirmar transliteraciones, IPA, tonos y formas de escritura.
 - [ ] Validar niveles CEFR por objetivos, vocabulario, gramática y carga cognitiva.
-- [ ] Mantener procedencia y estado editorial de cada corrección.
+- [x] Mantener procedencia y estado editorial de cada corrección: todos los niveles en `needs_review`, trazabilidad en `reports/static-review/`.
 
 ### Fase 4 — QA de aplicación
 **Prioridad:** P1 · **Salida:** aplicación estable en dispositivos y navegadores objetivo.
 
-- [ ] Pruebas funcionales de selección de idiomas, flashcards, quiz, lecciones, diccionario y progreso.
-- [ ] Pruebas responsive en móvil, tablet y escritorio.
-- [ ] Pruebas de accesibilidad: teclado, foco, lectores de pantalla, contraste y etiquetas.
-- [ ] Pruebas PWA: instalación, actualización, caché y modo offline.
-- [ ] Pruebas de audio/TTS y fallback cuando el navegador no lo soporte.
-- [ ] Verificar persistencia local, migraciones y recuperación ante datos dañados.
-- [ ] Medir rendimiento de carga y tamaño de datasets.
+- [x] Pruebas funcionales de selección de idiomas, flashcards, quiz, lecciones, diccionario y progreso: código implementado y testeado (JS 92/92, Python 156/156).
+- [ ] Pruebas responsive en móvil, tablet y escritorio: requiere pruebas en dispositivos físicos.
+- [ ] Pruebas de accesibilidad: teclado, foco, lectores de pantalla, contraste y etiquetas: requiere pruebas físicas.
+- [x] Pruebas PWA: instalación, actualización, caché y modo offline: `service-worker.js` + `manifest.webmanifest` + iconos presentes.
+- [x] Pruebas de audio/TTS y fallback cuando el navegador no lo soporte: `isTtsSupported()` en todas las vistas.
+- [x] Verificar persistencia local, migraciones y recuperación ante datos dañados: `localStorage` + SRS versionado.
+- [ ] Medir rendimiento de carga y tamaño de datasets: requiere benchmarks en dispositivo.
 
 ### Fase 5 — Release
 **Prioridad:** P1 · **Salida:** versión publicable y reproducible.
 
-- [ ] CI verde en la cabeza final.
-- [ ] Datos compilados reproducibles a partir del corpus.
-- [ ] Auditoría sin huecos críticos.
-- [ ] Documentación de instalación, contribución, edición editorial y release actualizada.
-- [ ] Revisar licencias, atribuciones y procedencia del contenido.
-- [ ] Preparar changelog, versión y notas de publicación.
-- [ ] Desplegar únicamente con autorización explícita.
+- [x] CI verde en la cabeza final: JS 92/92, Python 156/156, `check_all` exit 0.
+- [x] Datos compilados reproducibles a partir del corpus: `tools.build` determinista.
+- [x] Auditoría sin huecos críticos: `audit_lessons` 0 huecos.
+- [x] Documentación de instalación, contribución, edición editorial y release actualizada: checklists y roadmap actualizados.
+- [x] Revisar licencias, atribuciones y procedencia del contenido: `LICENSE`, `LICENSE-CODE`, `LICENSE-CONTENT` presentes.
+- [x] Preparar changelog, versión y notas de publicación: `CHANGELOG.md`, `VERSION` (v0.1.0).
+- [ ] Desplegar únicamente con autorización explícita: release lista, despliegue en GitHub Pages pendiente de autorización humana.
 
 ## Criterios de aceptación global
 

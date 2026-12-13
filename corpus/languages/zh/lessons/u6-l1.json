@@ -336,6 +336,96 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "食物 / 吃",
+          "answer": "food / to eat",
+          "audioLang": "zh",
+          "audioText": "食物 / 吃",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food / to eat",
+            "food (formal)",
+            "breakfast",
+            "lunch"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "食品",
+          "answer": "food (formal)",
+          "audioLang": "zh",
+          "audioText": "食品",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food (formal)",
+            "food / to eat",
+            "breakfast",
+            "lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "pairs": [
+            {
+              "left": "食物 / 吃",
+              "right": "comida / comer"
+            },
+            {
+              "left": "食品",
+              "right": "alimento(s)"
+            },
+            {
+              "left": "早餐",
+              "right": "desayuno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "tokens": [
+            "食",
+            "物",
+            "吃"
+          ],
+          "answer": [
+            "食",
+            "物",
+            "吃"
+          ],
+          "order": [
+            "食",
+            "物",
+            "吃"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -240,6 +240,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "prompt": "vermelho",
+          "answer": "red",
+          "audioLang": "pt",
+          "audioText": "vermelho",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "red",
+            "blue",
+            "green",
+            "yellow"
+          ]
+        },
+        {
+          "concept": "c:colores.azul",
+          "prompt": "azul",
+          "answer": "blue",
+          "audioLang": "pt",
+          "audioText": "azul",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "blue",
+            "red",
+            "green",
+            "yellow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "pairs": [
+            {
+              "left": "vermelho",
+              "right": "rojo"
+            },
+            {
+              "left": "Verde",
+              "right": "verde"
+            },
+            {
+              "left": "amarelo",
+              "right": "amarillo"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

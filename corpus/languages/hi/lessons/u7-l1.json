@@ -346,6 +346,96 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "prompt": "घर / आवास",
+          "answer": "home / household",
+          "audioLang": "hi",
+          "audioText": "घर / आवास",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "home / household",
+            "building / house",
+            "apartment",
+            "room"
+          ]
+        },
+        {
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "prompt": "इमारत / मकान",
+          "answer": "building / house",
+          "audioLang": "hi",
+          "audioText": "इमारत / मकान",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "building / house",
+            "home / household",
+            "apartment",
+            "room"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "pairs": [
+            {
+              "left": "घर / आवास",
+              "right": "casa / hogar"
+            },
+            {
+              "left": "इमारत / मकान",
+              "right": "edificio / casa"
+            },
+            {
+              "left": "अपार्टमेंट / फ्लैट",
+              "right": "apartamento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "tokens": [
+            "घर",
+            "/",
+            "आवास"
+          ],
+          "answer": [
+            "घर",
+            "/",
+            "आवास"
+          ],
+          "order": [
+            "घर",
+            "/",
+            "आवास"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -336,6 +336,93 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "prompt": "ゼロ",
+          "answer": "zero",
+          "audioLang": "ja",
+          "audioText": "ゼロ",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "zero",
+            "one",
+            "two",
+            "three"
+          ]
+        },
+        {
+          "concept": "c:numeros.uno",
+          "prompt": "一",
+          "answer": "one",
+          "audioLang": "ja",
+          "audioText": "一",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "one",
+            "zero",
+            "two",
+            "three"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "pairs": [
+            {
+              "left": "ゼロ",
+              "right": "cero"
+            },
+            {
+              "left": "一",
+              "right": "uno"
+            },
+            {
+              "left": "二",
+              "right": "dos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "tokens": [
+            "ゼ",
+            "ロ"
+          ],
+          "answer": [
+            "ゼ",
+            "ロ"
+          ],
+          "order": [
+            "ゼ",
+            "ロ"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

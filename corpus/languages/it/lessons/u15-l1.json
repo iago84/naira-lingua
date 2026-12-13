@@ -241,6 +241,99 @@
         "it": "Scegli la parola corretta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "acquisti / fare shopping",
+          "answer": "shopping",
+          "audioLang": "it",
+          "audioText": "acquisti / fare shopping",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "negozio",
+          "answer": "shop",
+          "audioLang": "it",
+          "audioText": "negozio",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "acquisti / fare shopping",
+              "right": "compras / ir de compras"
+            },
+            {
+              "left": "negozio",
+              "right": "tienda"
+            },
+            {
+              "left": "mercato",
+              "right": "mercado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "tokens": [
+            "acquisti",
+            "/",
+            "fare",
+            "shopping"
+          ],
+          "answer": [
+            "acquisti",
+            "/",
+            "fare",
+            "shopping"
+          ],
+          "order": [
+            "acquisti",
+            "/",
+            "fare",
+            "shopping"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

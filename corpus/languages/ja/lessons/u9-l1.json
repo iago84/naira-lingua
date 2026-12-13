@@ -336,6 +336,93 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "prompt": "動物",
+          "answer": "animal",
+          "audioLang": "ja",
+          "audioText": "動物",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "animal",
+            "dog",
+            "cat",
+            "cow"
+          ]
+        },
+        {
+          "concept": "c:animales.perro",
+          "prompt": "犬",
+          "answer": "dog",
+          "audioLang": "ja",
+          "audioText": "犬",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "dog",
+            "animal",
+            "cat",
+            "cow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "pairs": [
+            {
+              "left": "動物",
+              "right": "animal"
+            },
+            {
+              "left": "犬",
+              "right": "perro"
+            },
+            {
+              "left": "猫",
+              "right": "gato"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "tokens": [
+            "動",
+            "物"
+          ],
+          "answer": [
+            "動",
+            "物"
+          ],
+          "order": [
+            "動",
+            "物"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -336,6 +336,93 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "prompt": "旅行",
+          "answer": "travel",
+          "audioLang": "zh",
+          "audioText": "旅行",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "travel",
+            "journey",
+            "tourism",
+            "car"
+          ]
+        },
+        {
+          "concept": "c:transporte-y-viajes.viaje-trayecto",
+          "prompt": "路程",
+          "answer": "journey",
+          "audioLang": "zh",
+          "audioText": "路程",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "journey",
+            "travel",
+            "tourism",
+            "car"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "pairs": [
+            {
+              "left": "旅行",
+              "right": "viaje"
+            },
+            {
+              "left": "路程",
+              "right": "trayecto"
+            },
+            {
+              "left": "旅游",
+              "right": "turismo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "tokens": [
+            "旅",
+            "行"
+          ],
+          "answer": [
+            "旅",
+            "行"
+          ],
+          "order": [
+            "旅",
+            "行"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

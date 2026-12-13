@@ -228,6 +228,99 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "food / to eat",
+          "answer": "food / to eat",
+          "audioLang": "en",
+          "audioText": "food / to eat",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "food / to eat",
+            "food (formal)",
+            "breakfast",
+            "lunch"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "food (formal)",
+          "answer": "food (formal)",
+          "audioLang": "en",
+          "audioText": "food (formal)",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "food (formal)",
+            "food / to eat",
+            "breakfast",
+            "lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "pairs": [
+            {
+              "left": "food / to eat",
+              "right": "comida / comer"
+            },
+            {
+              "left": "food (formal)",
+              "right": "alimento(s)"
+            },
+            {
+              "left": "breakfast",
+              "right": "desayuno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "tokens": [
+            "food",
+            "/",
+            "to",
+            "eat"
+          ],
+          "answer": [
+            "food",
+            "/",
+            "to",
+            "eat"
+          ],
+          "order": [
+            "food",
+            "/",
+            "to",
+            "eat"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

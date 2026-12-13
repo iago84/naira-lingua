@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "शरीर",
+          "answer": "body",
+          "audioLang": "hi",
+          "audioText": "शरीर",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "body",
+            "head",
+            "hair",
+            "face"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "सिर",
+          "answer": "head",
+          "audioLang": "hi",
+          "audioText": "सिर",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "head",
+            "body",
+            "hair",
+            "face"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "pairs": [
+            {
+              "left": "शरीर",
+              "right": "cuerpo"
+            },
+            {
+              "left": "सिर",
+              "right": "cabeza"
+            },
+            {
+              "left": "बाल",
+              "right": "cabello / pelo"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

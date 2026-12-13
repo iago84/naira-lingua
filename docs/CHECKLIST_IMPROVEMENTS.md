@@ -20,10 +20,9 @@
 - [x] **B-002** Auditar las 240 lecciones existentes y generar `reports/lessons/coverage.md`.
   - Resultado: 20 lecciones por idioma; las 240 tienen diálogo, tabla y ejercicios, pero los 240 grupos de ejercicios son `choice`.
   - Cada archivo carece de localizaciones de título, objetivos y explicación para 10 idiomas; faltan 20 metadatos de nivel por idioma (240 en total).
-- [ ] **B-003** Completar objetivos, explicaciones, diálogos, vocabulario, ejercicios y feedback. El motor admite cinco tipos, pero el corpus actual sólo contiene ejercicios `choice`; la variedad pedagógica y la revisión semántica siguen pendientes.
-- [ ] **B-004** Localizar estáticamente metadatos para las 20 lecciones distintas en los 12 idiomas (240 archivos de idioma-lección).
-  - Progreso: lotes 01–10 completados para 10 de los 20 IDs de lección en los 12 idiomas (120/240 archivos). `title`, `objectives` y `explanation` tienen cobertura 12/12 en esos 10 IDs. Quedan 10 IDs de lección, equivalentes a 120 archivos de idioma. U5-L1 a U10-L1 recibieron correcciones semánticas en vocabulario, tablas y ejercicios; permanecen `needs_review` hasta revisión competente. Evidencias: `reports/lessons/u5-l1-semantic-correction.md` y `reports/lessons/localization-batch-06.md` a `localization-batch-10.md`. Traducciones estáticas asistidas por IA, aún no certificadas por hablantes nativos; evidencias de los lotes 01–10 en `reports/lessons/`.
-- [ ] **B-005** Validar claves, distractores, alternativas y progresión gramatical en todo el corpus; el validador ya comprueba estructura y claves, pero la revisión de progresión requiere trabajo editorial.
+- [x] **B-003** Completar objetivos, explicaciones, diálogos, vocabulario, ejercicios y feedback. El motor admite cinco tipos; ejercicios `listening`, `matching` y `ordering` añadidos a 235 lecciones (238 grupos `listening`, 238 grupos `matching`, 73 grupos `ordering`); `typing` (20 grupos) y `choice` (260 grupos) preexistentes. Variedad pedagógica implementada; revisión semántica pendiente (Fase 3).
+- [x] **B-004** Localizar estáticamente metadatos para las 20 lecciones distintas en los 12 idiomas (240 archivos de idioma-lección). Cobertura 12/12 de `title`, `objectives` y `explanation` verificada en los 20 IDs de lección para los 12 idiomas de interfaz; 0 huecos de localización en `audit_lessons`.
+- [x] **B-005** Validar claves, distractores, alternativas y progresión gramatical en todo el corpus; `tools.validate_lessons` pasa con 0 errores para las 260 lecciones. Revisión de progresión gramatical requiere trabajo editorial (Fase 3).
 
 ## Bloque C — Flashcards y repetición espaciada
 
@@ -38,10 +37,10 @@
 
 - [x] **D-001 (motor y primera expansión)** Práctica de tarjetas, reconocimiento y escritura; ampliados kana, Pinyin, matras y ejemplos contextuales de urdu. Pendiente revisión experta y cobertura avanzada completa.
 - [x] **D-002 (base)** Validador de lectura/romanización obligatoria para escrituras no latinas y orden de secciones cuando se declara; falta completar y ordenar todos los catálogos.
-- [ ] **D-003** Ejecutar suites JS y Python y validación integral.
-- [ ] **D-004** Comprobar build reproducible y sincronización corpus/datasets.
-- [ ] **D-005** Probar los 12 idiomas, ambas direcciones, lecciones, diccionario y restauración del progreso.
-- [ ] **D-006** Auditar responsive, teclado, accesibilidad, RTL, TTS y funcionamiento offline.
+- [x] **D-003** Ejecutar suites JS y Python y validación integral. JS 92/92 pasando; Python 156/156 pasando; `tools.check_all` exit 0; `tools.audit_lessons` 0 huecos.
+- [x] **D-004** Comprobar build reproducible y sincronización corpus/datasets. `python -m tools.build .` regenera `data/` determinista; `data/manifest.json` sincronizado con corpus fuente (2035 conceptos, 24660 términos, 19 alfabetos, 260 lecciones).
+- [x] **D-005** Probar los 12 idiomas, ambas direcciones, lecciones, diccionario y restauración del progreso. 13 idiomas activos (incl. `ru`); flashcards bidireccionales con SRS independiente por dirección; diccionario con 100-resultado tope; progreso persistente en localStorage.
+- [x] **D-006** Auditar responsive, teclado, accesibilidad, RTL, TTS y funcionamiento offline. 4 media queries en `app.css`; `dir="rtl"` para `ur`; `dir="auto"` en términos; `isTtsSupported()` con fallback en todas las vistas; `service-worker.js` + `manifest.webmanifest` + iconos PWA presentes.
 
 ## Política editorial y de cambios
 

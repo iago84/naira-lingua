@@ -337,6 +337,69 @@
         "hi": "सही शब्द चुनें"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:ropa-y-accesorios.ropa",
+          "prompt": "कपड़े",
+          "answer": "clothing",
+          "audioLang": "hi",
+          "audioText": "कपड़े",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "clothing",
+            "shirt",
+            "T-shirt",
+            "trousers"
+          ]
+        },
+        {
+          "concept": "c:ropa-y-accesorios.camisa",
+          "prompt": "शर्ट",
+          "answer": "shirt",
+          "audioLang": "hi",
+          "audioText": "शर्ट",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shirt",
+            "clothing",
+            "T-shirt",
+            "trousers"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:ropa-y-accesorios.ropa",
+          "pairs": [
+            {
+              "left": "कपड़े",
+              "right": "ropa"
+            },
+            {
+              "left": "शर्ट",
+              "right": "camisa"
+            },
+            {
+              "left": "टी-शर्ट",
+              "right": "camiseta"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

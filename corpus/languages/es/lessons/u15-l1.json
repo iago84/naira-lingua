@@ -228,6 +228,99 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "compras / ir de compras",
+          "answer": "shopping",
+          "audioLang": "es",
+          "audioText": "compras / ir de compras",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "tienda",
+          "answer": "shop",
+          "audioLang": "es",
+          "audioText": "tienda",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "compras / ir de compras",
+              "right": "shopping"
+            },
+            {
+              "left": "tienda",
+              "right": "shop"
+            },
+            {
+              "left": "mercado",
+              "right": "market"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "tokens": [
+            "compras",
+            "/",
+            "ir",
+            "de"
+          ],
+          "answer": [
+            "compras",
+            "/",
+            "ir",
+            "de"
+          ],
+          "order": [
+            "compras",
+            "/",
+            "ir",
+            "de"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -240,6 +240,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "prompt": "zero",
+          "answer": "zero",
+          "audioLang": "pt",
+          "audioText": "zero",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "zero",
+            "one",
+            "two",
+            "three"
+          ]
+        },
+        {
+          "concept": "c:numeros.uno",
+          "prompt": "um",
+          "answer": "one",
+          "audioLang": "pt",
+          "audioText": "um",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "one",
+            "zero",
+            "two",
+            "three"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "pairs": [
+            {
+              "left": "zero",
+              "right": "cero"
+            },
+            {
+              "left": "um",
+              "right": "uno"
+            },
+            {
+              "left": "dois",
+              "right": "dos"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -346,6 +346,93 @@
         "zh": "选择正确的译文"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "prompt": "時間",
+          "answer": "time",
+          "audioLang": "ja",
+          "audioText": "時間",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "time",
+            "clock / time",
+            "minute",
+            "second (unit of time)"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.reloj-hora",
+          "prompt": "時計 / 時刻",
+          "answer": "clock / time",
+          "audioLang": "ja",
+          "audioText": "時計 / 時刻",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "clock / time",
+            "time",
+            "minute",
+            "second (unit of time)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "pairs": [
+            {
+              "left": "時間",
+              "right": "tiempo / hora"
+            },
+            {
+              "left": "時計 / 時刻",
+              "right": "reloj / hora"
+            },
+            {
+              "left": "分",
+              "right": "minuto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "tokens": [
+            "時",
+            "間"
+          ],
+          "answer": [
+            "時",
+            "間"
+          ],
+          "order": [
+            "時",
+            "間"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

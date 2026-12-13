@@ -337,6 +337,69 @@
         "hi": "सही शब्द चुनें"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "prompt": "अच्छा",
+          "answer": "good",
+          "audioLang": "hi",
+          "audioText": "अच्छा",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "good",
+            "bad",
+            "large",
+            "small"
+          ]
+        },
+        {
+          "concept": "c:adjetivos.malo",
+          "prompt": "बुरा",
+          "answer": "bad",
+          "audioLang": "hi",
+          "audioText": "बुरा",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "bad",
+            "good",
+            "large",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "pairs": [
+            {
+              "left": "अच्छा",
+              "right": "bueno"
+            },
+            {
+              "left": "बुरा",
+              "right": "malo"
+            },
+            {
+              "left": "बड़ा",
+              "right": "grande"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

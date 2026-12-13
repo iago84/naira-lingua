@@ -346,6 +346,96 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "prompt": "گھر / رہائش",
+          "answer": "home / household",
+          "audioLang": "ur",
+          "audioText": "گھر / رہائش",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "home / household",
+            "building / house",
+            "apartment",
+            "room"
+          ]
+        },
+        {
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "prompt": "عمارت / مکان",
+          "answer": "building / house",
+          "audioLang": "ur",
+          "audioText": "عمارت / مکان",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "building / house",
+            "home / household",
+            "apartment",
+            "room"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "pairs": [
+            {
+              "left": "گھر / رہائش",
+              "right": "casa / hogar"
+            },
+            {
+              "left": "عمارت / مکان",
+              "right": "edificio / casa"
+            },
+            {
+              "left": "اپارٹمنٹ / فلیٹ",
+              "right": "apartamento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "tokens": [
+            "گھر",
+            "/",
+            "رہائش"
+          ],
+          "answer": [
+            "گھر",
+            "/",
+            "رہائش"
+          ],
+          "order": [
+            "گھر",
+            "/",
+            "رہائش"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -346,6 +346,93 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "prompt": "都市",
+          "answer": "city",
+          "audioLang": "ja",
+          "audioText": "都市",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "city",
+            "village / town",
+            "country",
+            "state / province"
+          ]
+        },
+        {
+          "concept": "c:ciudad-y-lugares.pueblo-aldea",
+          "prompt": "村 / 町",
+          "answer": "village / town",
+          "audioLang": "ja",
+          "audioText": "村 / 町",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "village / town",
+            "city",
+            "country",
+            "state / province"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "pairs": [
+            {
+              "left": "都市",
+              "right": "ciudad"
+            },
+            {
+              "left": "村 / 町",
+              "right": "pueblo / aldea"
+            },
+            {
+              "left": "国",
+              "right": "país"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "tokens": [
+            "都",
+            "市"
+          ],
+          "answer": [
+            "都",
+            "市"
+          ],
+          "order": [
+            "都",
+            "市"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

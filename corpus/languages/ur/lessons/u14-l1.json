@@ -337,6 +337,69 @@
         "ur": "درست لفظ منتخب کریں"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "prompt": "اچھا",
+          "answer": "good",
+          "audioLang": "ur",
+          "audioText": "اچھا",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "good",
+            "bad",
+            "large",
+            "small"
+          ]
+        },
+        {
+          "concept": "c:adjetivos.malo",
+          "prompt": "برا",
+          "answer": "bad",
+          "audioLang": "ur",
+          "audioText": "برا",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "bad",
+            "good",
+            "large",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "pairs": [
+            {
+              "left": "اچھا",
+              "right": "bueno"
+            },
+            {
+              "left": "برا",
+              "right": "malo"
+            },
+            {
+              "left": "بڑا",
+              "right": "grande"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

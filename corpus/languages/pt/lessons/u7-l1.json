@@ -250,6 +250,96 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "prompt": "casa / lar",
+          "answer": "home / household",
+          "audioLang": "pt",
+          "audioText": "casa / lar",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "home / household",
+            "building / house",
+            "apartment",
+            "room"
+          ]
+        },
+        {
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "prompt": "edifício / casa",
+          "answer": "building / house",
+          "audioLang": "pt",
+          "audioText": "edifício / casa",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "building / house",
+            "home / household",
+            "apartment",
+            "room"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "pairs": [
+            {
+              "left": "casa / lar",
+              "right": "casa / hogar"
+            },
+            {
+              "left": "edifício / casa",
+              "right": "edificio / casa"
+            },
+            {
+              "left": "divisão / cômodo",
+              "right": "habitación / cuarto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "tokens": [
+            "casa",
+            "/",
+            "lar"
+          ],
+          "answer": [
+            "casa",
+            "/",
+            "lar"
+          ],
+          "order": [
+            "casa",
+            "/",
+            "lar"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

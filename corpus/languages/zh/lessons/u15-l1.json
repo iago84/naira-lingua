@@ -337,6 +337,93 @@
         "zh": "选择正确的词语"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "购物",
+          "answer": "shopping",
+          "audioLang": "zh",
+          "audioText": "购物",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "商店",
+          "answer": "shop",
+          "audioLang": "zh",
+          "audioText": "商店",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "购物",
+              "right": "compras / ir de compras"
+            },
+            {
+              "left": "商店",
+              "right": "tienda"
+            },
+            {
+              "left": "市场",
+              "right": "mercado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "tokens": [
+            "购",
+            "物"
+          ],
+          "answer": [
+            "购",
+            "物"
+          ],
+          "order": [
+            "购",
+            "物"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

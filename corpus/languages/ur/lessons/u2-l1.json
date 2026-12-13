@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "prompt": "صفر",
+          "answer": "zero",
+          "audioLang": "ur",
+          "audioText": "صفر",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "zero",
+            "one",
+            "two",
+            "three"
+          ]
+        },
+        {
+          "concept": "c:numeros.uno",
+          "prompt": "ایک",
+          "answer": "one",
+          "audioLang": "ur",
+          "audioText": "ایک",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "one",
+            "zero",
+            "two",
+            "three"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "pairs": [
+            {
+              "left": "صفر",
+              "right": "cero"
+            },
+            {
+              "left": "ایک",
+              "right": "uno"
+            },
+            {
+              "left": "دو",
+              "right": "dos"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

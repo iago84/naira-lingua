@@ -241,6 +241,99 @@
         "gl": "Escolle a palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "prompt": "ser / estar / haber",
+          "answer": "be",
+          "audioLang": "gl",
+          "audioText": "ser / estar / haber",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "be",
+            "do",
+            "go",
+            "come"
+          ]
+        },
+        {
+          "concept": "c:verbos-comunes.hacer",
+          "prompt": "facer",
+          "answer": "do",
+          "audioLang": "gl",
+          "audioText": "facer",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "do",
+            "be",
+            "go",
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "pairs": [
+            {
+              "left": "facer",
+              "right": "hacer"
+            },
+            {
+              "left": "vir",
+              "right": "venir"
+            },
+            {
+              "left": "oír / escoitar",
+              "right": "oír / escuchar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:verbos-comunes.ser-estar-haber",
+          "tokens": [
+            "ser",
+            "/",
+            "estar",
+            "haber"
+          ],
+          "answer": [
+            "ser",
+            "/",
+            "estar",
+            "haber"
+          ],
+          "order": [
+            "ser",
+            "/",
+            "estar",
+            "haber"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

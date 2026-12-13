@@ -336,6 +336,99 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "prompt": "食べ物 / 食べる",
+          "answer": "food / to eat",
+          "audioLang": "ja",
+          "audioText": "食べ物 / 食べる",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food / to eat",
+            "food (formal)",
+            "breakfast",
+            "lunch"
+          ]
+        },
+        {
+          "concept": "c:comida-y-bebida.comida-formal",
+          "prompt": "食品",
+          "answer": "food (formal)",
+          "audioLang": "ja",
+          "audioText": "食品",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "food (formal)",
+            "food / to eat",
+            "breakfast",
+            "lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "pairs": [
+            {
+              "left": "食べ物 / 食べる",
+              "right": "comida / comer"
+            },
+            {
+              "left": "食品",
+              "right": "alimento(s)"
+            },
+            {
+              "left": "朝食",
+              "right": "desayuno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:comida-y-bebida.comida-comer",
+          "tokens": [
+            "食",
+            "べ",
+            "物",
+            "る"
+          ],
+          "answer": [
+            "食",
+            "べ",
+            "物",
+            "る"
+          ],
+          "order": [
+            "食",
+            "べ",
+            "物",
+            "る"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

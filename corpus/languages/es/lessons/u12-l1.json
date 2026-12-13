@@ -228,6 +228,96 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "trabajo / labor",
+          "answer": "work",
+          "audioLang": "es",
+          "audioText": "trabajo / labor",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "work",
+            "employment / work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        },
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "prompt": "empleo / trabajo",
+          "answer": "employment / work",
+          "audioLang": "es",
+          "audioText": "empleo / trabajo",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "employment / work",
+            "work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "pairs": [
+            {
+              "left": "trabajo / labor",
+              "right": "work"
+            },
+            {
+              "left": "empleo / trabajo",
+              "right": "employment / work"
+            },
+            {
+              "left": "profesión / oficio",
+              "right": "profession / trade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "tokens": [
+            "trabajo",
+            "/",
+            "labor"
+          ],
+          "answer": [
+            "trabajo",
+            "/",
+            "labor"
+          ],
+          "order": [
+            "trabajo",
+            "/",
+            "labor"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

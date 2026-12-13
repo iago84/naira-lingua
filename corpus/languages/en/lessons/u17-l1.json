@@ -228,6 +228,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "prompt": "education",
+          "answer": "education",
+          "audioLang": "en",
+          "audioText": "education",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "education",
+            "school",
+            "class / classroom",
+            "lesson"
+          ]
+        },
+        {
+          "concept": "c:educacion-y-aprendizaje.escuela",
+          "prompt": "school",
+          "answer": "school",
+          "audioLang": "en",
+          "audioText": "school",
+          "instruction": "Listen and choose the meaning",
+          "options": [
+            "school",
+            "education",
+            "class / classroom",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "pairs": [
+            {
+              "left": "education",
+              "right": "educación"
+            },
+            {
+              "left": "school",
+              "right": "escuela"
+            },
+            {
+              "left": "class / classroom",
+              "right": "clase / aula"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

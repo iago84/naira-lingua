@@ -241,6 +241,102 @@
         "gl": "Escolle a palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "facer compras / ir de compras",
+          "answer": "shopping",
+          "audioLang": "gl",
+          "audioText": "facer compras / ir de compras",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "tenda",
+          "answer": "shop",
+          "audioLang": "gl",
+          "audioText": "tenda",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "tenda",
+              "right": "tienda"
+            },
+            {
+              "left": "vendedor / tendeiro",
+              "right": "vendedor / tendero"
+            },
+            {
+              "left": "prezo",
+              "right": "precio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "tokens": [
+            "facer",
+            "compras",
+            "/",
+            "ir",
+            "de"
+          ],
+          "answer": [
+            "facer",
+            "compras",
+            "/",
+            "ir",
+            "de"
+          ],
+          "order": [
+            "facer",
+            "compras",
+            "/",
+            "ir",
+            "de"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

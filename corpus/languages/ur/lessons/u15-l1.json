@@ -337,6 +337,69 @@
         "ur": "درست لفظ منتخب کریں"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "خریداری",
+          "answer": "shopping",
+          "audioLang": "ur",
+          "audioText": "خریداری",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "دکان",
+          "answer": "shop",
+          "audioLang": "ur",
+          "audioText": "دکان",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "خریداری",
+              "right": "compras / ir de compras"
+            },
+            {
+              "left": "دکان",
+              "right": "tienda"
+            },
+            {
+              "left": "بازار",
+              "right": "mercado"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

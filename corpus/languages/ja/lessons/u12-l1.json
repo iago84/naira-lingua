@@ -337,6 +337,93 @@
         "ja": "正しい言葉を選んでください"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "仕事",
+          "answer": "work",
+          "audioLang": "ja",
+          "audioText": "仕事",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "work",
+            "employment / work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        },
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "prompt": "雇用 / 仕事",
+          "answer": "employment / work",
+          "audioLang": "ja",
+          "audioText": "雇用 / 仕事",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "employment / work",
+            "work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "pairs": [
+            {
+              "left": "仕事",
+              "right": "trabajo / labor"
+            },
+            {
+              "left": "雇用 / 仕事",
+              "right": "empleo / trabajo"
+            },
+            {
+              "left": "職業 / 専門職",
+              "right": "profesión / oficio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "tokens": [
+            "仕",
+            "事"
+          ],
+          "answer": [
+            "仕",
+            "事"
+          ],
+          "order": [
+            "仕",
+            "事"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

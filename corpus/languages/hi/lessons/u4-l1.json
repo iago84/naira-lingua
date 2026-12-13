@@ -336,6 +336,69 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "prompt": "परिवार",
+          "answer": "Family",
+          "audioLang": "hi",
+          "audioText": "परिवार",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Family",
+            "Mother",
+            "Father",
+            "parents"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "माँ",
+          "answer": "Mother",
+          "audioLang": "hi",
+          "audioText": "माँ",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Mother",
+            "Family",
+            "Father",
+            "parents"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "pairs": [
+            {
+              "left": "परिवार",
+              "right": "familia"
+            },
+            {
+              "left": "माँ",
+              "right": "madre"
+            },
+            {
+              "left": "पिता",
+              "right": "padre"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

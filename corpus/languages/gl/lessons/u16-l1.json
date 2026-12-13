@@ -240,6 +240,65 @@
         "es": "Elige la palabra correcta"
       },
       "type": "choice"
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "prompt": "viaxe",
+          "answer": "travel",
+          "audioLang": "gl",
+          "audioText": "viaxe",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "travel",
+            "journey",
+            "tourism",
+            "car"
+          ]
+        },
+        {
+          "concept": "c:transporte-y-viajes.viaje-trayecto",
+          "prompt": "traxecto",
+          "answer": "journey",
+          "audioLang": "gl",
+          "audioText": "traxecto",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "journey",
+            "travel",
+            "tourism",
+            "car"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "pairs": [
+            {
+              "left": "viaxe",
+              "right": "viaje"
+            },
+            {
+              "left": "traxecto",
+              "right": "trayecto"
+            }
+          ]
+        }
+      ]
     }
   ],
   "explanation": {
