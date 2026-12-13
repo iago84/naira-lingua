@@ -29,7 +29,7 @@
 - [x] **C-001** Dirección A→B y B→A con orientación pura, selector explícito y pruebas de no mutación.
 - [x] **C-002** Ocultar respuesta, transliteración e IPA por defecto; la respuesta se revela explícitamente y transliteración/IPA se activan mediante pistas independientes.
 - [x] **C-003** Mantener escritura nativa como respuesta primaria, controles independientes para transliteración e IPA y TTS como acción de audio.
-- [ ] **C-004** Normalizar Unicode sin eliminar tonos, vocales largas ni diacríticos significativos.
+- [x] **C-004** Normalizar Unicode sin eliminar tonos, vocales largas ni diacríticos significativos. NFC implementado; tests de regresión para tono y acento (ja, zh) en `js/tests/views-lessons.test.js`.
 - [x] **C-005 (parcial)** Cuatro calificaciones y evolución SRS probadas; queda pendiente la normalización/aceptación explícita de variantes en respuesta libre de flashcards.
 - [x] **C-006 (parcial)** Las tarjetas guardan versión derivada de término, transliteración e IPA; una revisión con contenido cambiado reinicia el intervalo de esa tarjeta. La migración/versionado del progreso de lecciones sigue pendiente.
 
