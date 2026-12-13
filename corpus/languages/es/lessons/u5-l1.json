@@ -291,6 +291,52 @@
           ]
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "Traduce al inglés",
+          "answer": "body",
+          "answers": [
+            "body"
+          ],
+          "audioLang": "es",
+          "audioText": "cuerpo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cabello-pelo",
+          "tokens": [
+            "cabello",
+            "/",
+            "pelo"
+          ],
+          "answer": [
+            "cabello",
+            "/",
+            "pelo"
+          ],
+          "order": [
+            "cabello",
+            "/",
+            "pelo"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

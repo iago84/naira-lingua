@@ -403,6 +403,99 @@
           "answerTranslit": "nizkiy / korotkiy"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "prompt": "хороший",
+          "answer": "good",
+          "audioLang": "ru",
+          "audioText": "хороший",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "good",
+            "bad",
+            "large",
+            "small"
+          ]
+        },
+        {
+          "concept": "c:adjetivos.malo",
+          "prompt": "плохой",
+          "answer": "bad",
+          "audioLang": "ru",
+          "audioText": "плохой",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "bad",
+            "good",
+            "large",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:adjetivos.bueno",
+          "pairs": [
+            {
+              "left": "хороший",
+              "right": "good"
+            },
+            {
+              "left": "плохой",
+              "right": "bad"
+            },
+            {
+              "left": "большой",
+              "right": "large"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:adjetivos.largo-alto",
+          "tokens": [
+            "длинный",
+            "/",
+            "высокий"
+          ],
+          "answer": [
+            "длинный",
+            "/",
+            "высокий"
+          ],
+          "order": [
+            "длинный",
+            "/",
+            "высокий"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

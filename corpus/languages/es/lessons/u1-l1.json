@@ -253,9 +253,18 @@
         {
           "concept": "c:saludos-y-expresiones.hola",
           "pairs": [
-            { "left": "hola", "right": "Hello." },
-            { "left": "gracias", "right": "Thank you." },
-            { "left": "adiós", "right": "Bye." }
+            {
+              "left": "hola",
+              "right": "Hello."
+            },
+            {
+              "left": "gracias",
+              "right": "Thank you."
+            },
+            {
+              "left": "adiós",
+              "right": "Bye."
+            }
           ]
         }
       ],
@@ -284,6 +293,25 @@
         "es": "Ordena las palabras"
       },
       "type": "ordering"
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:saludos-y-expresiones.hola",
+          "prompt": "Traduce al inglés",
+          "answer": "Hello.",
+          "answers": [
+            "Hello."
+          ],
+          "audioLang": "es",
+          "audioText": "hola"
+        }
+      ]
     }
   ],
   "explanation": {

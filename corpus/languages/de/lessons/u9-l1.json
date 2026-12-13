@@ -237,14 +237,16 @@
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "de": "Elige la palabra correcta"
       },
       "type": "choice"
     },
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "de": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -281,7 +283,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "de": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -300,6 +303,54 @@
               "left": "Katze",
               "right": "gato"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "de": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "prompt": "Traduce al inglés",
+          "answer": "animal",
+          "answers": [
+            "animal"
+          ],
+          "audioLang": "de",
+          "audioText": "Tier"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "de": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:animales.buey-toro",
+          "tokens": [
+            "Ochse",
+            "/",
+            "Stier"
+          ],
+          "answer": [
+            "Ochse",
+            "/",
+            "Stier"
+          ],
+          "order": [
+            "Ochse",
+            "/",
+            "Stier"
           ]
         }
       ]

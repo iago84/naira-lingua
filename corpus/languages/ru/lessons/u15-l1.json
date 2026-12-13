@@ -403,6 +403,96 @@
           "answerTranslit": "prodavets"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "prompt": "покупки",
+          "answer": "shopping",
+          "audioLang": "ru",
+          "audioText": "покупки",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shopping",
+            "shop",
+            "market",
+            "supermarket"
+          ]
+        },
+        {
+          "concept": "c:viajes-compras-y-servicios.tienda",
+          "prompt": "магазин",
+          "answer": "shop",
+          "audioLang": "ru",
+          "audioText": "магазин",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "shop",
+            "shopping",
+            "market",
+            "supermarket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+          "pairs": [
+            {
+              "left": "покупки",
+              "right": "shopping"
+            },
+            {
+              "left": "магазин",
+              "right": "shop"
+            },
+            {
+              "left": "рынок",
+              "right": "market"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:viajes-compras-y-servicios.centro-comercial",
+          "tokens": [
+            "торговый",
+            "центр"
+          ],
+          "answer": [
+            "торговый",
+            "центр"
+          ],
+          "order": [
+            "торговый",
+            "центр"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

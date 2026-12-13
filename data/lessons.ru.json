@@ -240,6 +240,96 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "Hello.",
+            "audioLang": "ru",
+            "audioText": "Привет!",
+            "concept": "c:saludos-y-expresiones.hola",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Hello.",
+              "formal greetings",
+              "Good morning.",
+              "Good afternoon."
+            ],
+            "prompt": "Привет!"
+          },
+          {
+            "answer": "formal greetings",
+            "audioLang": "ru",
+            "audioText": "Здравствуйте!",
+            "concept": "c:saludos-y-expresiones.saludos-formales",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "formal greetings",
+              "Hello.",
+              "Good morning.",
+              "Good afternoon."
+            ],
+            "prompt": "Здравствуйте!"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:saludos-y-expresiones.hola",
+            "pairs": [
+              {
+                "left": "Привет!",
+                "right": "Hello."
+              },
+              {
+                "left": "Здравствуйте!",
+                "right": "formal greetings"
+              },
+              {
+                "left": "Доброе утро!",
+                "right": "Good morning."
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "Доброе",
+              "утро!"
+            ],
+            "concept": "c:saludos-y-expresiones.buenos-dias",
+            "order": [
+              "Доброе",
+              "утро!"
+            ],
+            "tokens": [
+              "Доброе",
+              "утро!"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -720,6 +810,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "city",
+            "audioLang": "ru",
+            "audioText": "город",
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "city",
+              "village / town",
+              "country",
+              "state / province"
+            ],
+            "prompt": "город"
+          },
+          {
+            "answer": "village / town",
+            "audioLang": "ru",
+            "audioText": "деревня / посёлок",
+            "concept": "c:ciudad-y-lugares.pueblo-aldea",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "village / town",
+              "city",
+              "country",
+              "state / province"
+            ],
+            "prompt": "деревня / посёлок"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ciudad-y-lugares.ciudad",
+            "pairs": [
+              {
+                "left": "город",
+                "right": "city"
+              },
+              {
+                "left": "деревня / посёлок",
+                "right": "village / town"
+              },
+              {
+                "left": "страна",
+                "right": "country"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "деревня",
+              "/",
+              "посёлок"
+            ],
+            "concept": "c:ciudad-y-lugares.pueblo-aldea",
+            "order": [
+              "деревня",
+              "/",
+              "посёлок"
+            ],
+            "tokens": [
+              "деревня",
+              "/",
+              "посёлок"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -1414,6 +1597,71 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "clothing",
+            "audioLang": "ru",
+            "audioText": "одежда",
+            "concept": "c:ropa-y-accesorios.ropa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clothing",
+              "shirt",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "одежда"
+          },
+          {
+            "answer": "shirt",
+            "audioLang": "ru",
+            "audioText": "рубашка",
+            "concept": "c:ropa-y-accesorios.camisa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shirt",
+              "clothing",
+              "T-shirt",
+              "trousers"
+            ],
+            "prompt": "рубашка"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:ropa-y-accesorios.ropa",
+            "pairs": [
+              {
+                "left": "одежда",
+                "right": "clothing"
+              },
+              {
+                "left": "рубашка",
+                "right": "shirt"
+              },
+              {
+                "left": "футболка",
+                "right": "T-shirt"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -2182,6 +2430,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "work",
+            "audioLang": "ru",
+            "audioText": "работа",
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "work",
+              "employment / work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "работа"
+          },
+          {
+            "answer": "employment / work",
+            "audioLang": "ru",
+            "audioText": "занятость / работа",
+            "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "employment / work",
+              "work",
+              "profession / trade",
+              "business / occupation"
+            ],
+            "prompt": "занятость / работа"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:trabajo-y-profesiones.trabajo-labor",
+            "pairs": [
+              {
+                "left": "работа",
+                "right": "work"
+              },
+              {
+                "left": "занятость / работа",
+                "right": "employment / work"
+              },
+              {
+                "left": "профессия / ремесло",
+                "right": "profession / trade"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "занятость",
+              "/",
+              "работа"
+            ],
+            "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+            "order": [
+              "занятость",
+              "/",
+              "работа"
+            ],
+            "tokens": [
+              "занятость",
+              "/",
+              "работа"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -2875,6 +3216,71 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "be",
+            "audioLang": "ru",
+            "audioText": "быть",
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "be",
+              "do",
+              "go",
+              "come"
+            ],
+            "prompt": "быть"
+          },
+          {
+            "answer": "do",
+            "audioLang": "ru",
+            "audioText": "делать",
+            "concept": "c:verbos-comunes.hacer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "do",
+              "be",
+              "go",
+              "come"
+            ],
+            "prompt": "делать"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:verbos-comunes.ser-estar-haber",
+            "pairs": [
+              {
+                "left": "быть",
+                "right": "be"
+              },
+              {
+                "left": "делать",
+                "right": "do"
+              },
+              {
+                "left": "идти",
+                "right": "go"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -3613,6 +4019,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "good",
+            "audioLang": "ru",
+            "audioText": "хороший",
+            "concept": "c:adjetivos.bueno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "good",
+              "bad",
+              "large",
+              "small"
+            ],
+            "prompt": "хороший"
+          },
+          {
+            "answer": "bad",
+            "audioLang": "ru",
+            "audioText": "плохой",
+            "concept": "c:adjetivos.malo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "bad",
+              "good",
+              "large",
+              "small"
+            ],
+            "prompt": "плохой"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:adjetivos.bueno",
+            "pairs": [
+              {
+                "left": "хороший",
+                "right": "good"
+              },
+              {
+                "left": "плохой",
+                "right": "bad"
+              },
+              {
+                "left": "большой",
+                "right": "large"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "длинный",
+              "/",
+              "высокий"
+            ],
+            "concept": "c:adjetivos.largo-alto",
+            "order": [
+              "длинный",
+              "/",
+              "высокий"
+            ],
+            "tokens": [
+              "длинный",
+              "/",
+              "высокий"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -4469,6 +4968,96 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "shopping",
+            "audioLang": "ru",
+            "audioText": "покупки",
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shopping",
+              "shop",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "покупки"
+          },
+          {
+            "answer": "shop",
+            "audioLang": "ru",
+            "audioText": "магазин",
+            "concept": "c:viajes-compras-y-servicios.tienda",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "shop",
+              "shopping",
+              "market",
+              "supermarket"
+            ],
+            "prompt": "магазин"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:viajes-compras-y-servicios.compras-ir-de-compras",
+            "pairs": [
+              {
+                "left": "покупки",
+                "right": "shopping"
+              },
+              {
+                "left": "магазин",
+                "right": "shop"
+              },
+              {
+                "left": "рынок",
+                "right": "market"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "торговый",
+              "центр"
+            ],
+            "concept": "c:viajes-compras-y-servicios.centro-comercial",
+            "order": [
+              "торговый",
+              "центр"
+            ],
+            "tokens": [
+              "торговый",
+              "центр"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -5188,6 +5777,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "travel",
+            "audioLang": "ru",
+            "audioText": "путешествие",
+            "concept": "c:transporte-y-viajes.viaje",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "travel",
+              "journey",
+              "tourism",
+              "car"
+            ],
+            "prompt": "путешествие"
+          },
+          {
+            "answer": "journey",
+            "audioLang": "ru",
+            "audioText": "поездка",
+            "concept": "c:transporte-y-viajes.viaje-trayecto",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "journey",
+              "travel",
+              "tourism",
+              "car"
+            ],
+            "prompt": "поездка"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:transporte-y-viajes.viaje",
+            "pairs": [
+              {
+                "left": "путешествие",
+                "right": "travel"
+              },
+              {
+                "left": "поездка",
+                "right": "journey"
+              },
+              {
+                "left": "туризм",
+                "right": "tourism"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "судно",
+              "/",
+              "самолёт"
+            ],
+            "concept": "c:transporte-y-viajes.barco-avion",
+            "order": [
+              "судно",
+              "/",
+              "самолёт"
+            ],
+            "tokens": [
+              "судно",
+              "/",
+              "самолёт"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -5934,6 +6616,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "education",
+            "audioLang": "ru",
+            "audioText": "образование",
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "education",
+              "school",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "образование"
+          },
+          {
+            "answer": "school",
+            "audioLang": "ru",
+            "audioText": "школа",
+            "concept": "c:educacion-y-aprendizaje.escuela",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "school",
+              "education",
+              "class / classroom",
+              "lesson"
+            ],
+            "prompt": "школа"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:educacion-y-aprendizaje.educacion",
+            "pairs": [
+              {
+                "left": "образование",
+                "right": "education"
+              },
+              {
+                "left": "школа",
+                "right": "school"
+              },
+              {
+                "left": "урок / класс",
+                "right": "class / classroom"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "урок",
+              "/",
+              "класс"
+            ],
+            "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
+            "order": [
+              "урок",
+              "/",
+              "класс"
+            ],
+            "tokens": [
+              "урок",
+              "/",
+              "класс"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -6652,6 +7427,96 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "technology",
+            "audioLang": "ru",
+            "audioText": "технология",
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "technology",
+              "computer",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "технология"
+          },
+          {
+            "answer": "computer",
+            "audioLang": "ru",
+            "audioText": "компьютер",
+            "concept": "c:tecnologia-y-comunicacion.computadora-ordenador",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "computer",
+              "technology",
+              "laptop",
+              "tablet"
+            ],
+            "prompt": "компьютер"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tecnologia-y-comunicacion.tecnologia",
+            "pairs": [
+              {
+                "left": "технология",
+                "right": "technology"
+              },
+              {
+                "left": "компьютер",
+                "right": "computer"
+              },
+              {
+                "left": "ноутбук",
+                "right": "laptop"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "мобильный",
+              "телефон"
+            ],
+            "concept": "c:tecnologia-y-comunicacion.telefono-movil-celular",
+            "order": [
+              "мобильный",
+              "телефон"
+            ],
+            "tokens": [
+              "мобильный",
+              "телефон"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -7398,6 +8263,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "nature",
+            "audioLang": "ru",
+            "audioText": "природа",
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "nature",
+              "tree",
+              "plant",
+              "flower"
+            ],
+            "prompt": "природа"
+          },
+          {
+            "answer": "tree",
+            "audioLang": "ru",
+            "audioText": "дерево",
+            "concept": "c:naturaleza-y-clima.arbol",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "tree",
+              "nature",
+              "plant",
+              "flower"
+            ],
+            "prompt": "дерево"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:naturaleza-y-clima.naturaleza",
+            "pairs": [
+              {
+                "left": "природа",
+                "right": "nature"
+              },
+              {
+                "left": "дерево",
+                "right": "tree"
+              },
+              {
+                "left": "растение",
+                "right": "plant"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "ствол",
+              "/",
+              "стебель"
+            ],
+            "concept": "c:naturaleza-y-clima.tronco-tallo",
+            "order": [
+              "ствол",
+              "/",
+              "стебель"
+            ],
+            "tokens": [
+              "ствол",
+              "/",
+              "стебель"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -8127,6 +9085,71 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "zero",
+            "audioLang": "ru",
+            "audioText": "ноль",
+            "concept": "c:numeros.cero",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "zero",
+              "one",
+              "two",
+              "three"
+            ],
+            "prompt": "ноль"
+          },
+          {
+            "answer": "one",
+            "audioLang": "ru",
+            "audioText": "один",
+            "concept": "c:numeros.uno",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "one",
+              "zero",
+              "two",
+              "three"
+            ],
+            "prompt": "один"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:numeros.cero",
+            "pairs": [
+              {
+                "left": "ноль",
+                "right": "zero"
+              },
+              {
+                "left": "один",
+                "right": "one"
+              },
+              {
+                "left": "два",
+                "right": "two"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -8603,6 +9626,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "love",
+            "audioLang": "ru",
+            "audioText": "любовь",
+            "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "love",
+              "hatred",
+              "honesty",
+              "lie"
+            ],
+            "prompt": "любовь"
+          },
+          {
+            "answer": "hatred",
+            "audioLang": "ru",
+            "audioText": "ненависть",
+            "concept": "c:vocabulario-extra-y-frases-utiles.odio",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "hatred",
+              "love",
+              "honesty",
+              "lie"
+            ],
+            "prompt": "ненависть"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+            "pairs": [
+              {
+                "left": "любовь",
+                "right": "love"
+              },
+              {
+                "left": "ненависть",
+                "right": "hatred"
+              },
+              {
+                "left": "честность",
+                "right": "honesty"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "смелость",
+              "/",
+              "мужество"
+            ],
+            "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
+            "order": [
+              "смелость",
+              "/",
+              "мужество"
+            ],
+            "tokens": [
+              "смелость",
+              "/",
+              "мужество"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -9375,6 +10491,71 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "red",
+            "audioLang": "ru",
+            "audioText": "красный",
+            "concept": "c:colores.rojo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "red",
+              "blue",
+              "green",
+              "yellow"
+            ],
+            "prompt": "красный"
+          },
+          {
+            "answer": "blue",
+            "audioLang": "ru",
+            "audioText": "синий",
+            "concept": "c:colores.azul",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "blue",
+              "red",
+              "green",
+              "yellow"
+            ],
+            "prompt": "синий"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:colores.rojo",
+            "pairs": [
+              {
+                "left": "красный",
+                "right": "red"
+              },
+              {
+                "left": "синий",
+                "right": "blue"
+              },
+              {
+                "left": "зелёный",
+                "right": "green"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
       }
     ],
     "explanation": {
@@ -10305,6 +11486,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "Family",
+            "audioLang": "ru",
+            "audioText": "семья",
+            "concept": "c:familia-y-personas.familia",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Family",
+              "Mother",
+              "Father",
+              "parents"
+            ],
+            "prompt": "семья"
+          },
+          {
+            "answer": "Mother",
+            "audioLang": "ru",
+            "audioText": "мать",
+            "concept": "c:familia-y-personas.madre",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Mother",
+              "Family",
+              "Father",
+              "parents"
+            ],
+            "prompt": "мать"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:familia-y-personas.familia",
+            "pairs": [
+              {
+                "left": "семья",
+                "right": "Family"
+              },
+              {
+                "left": "мать",
+                "right": "Mother"
+              },
+              {
+                "left": "отец",
+                "right": "Father"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "дедушка",
+              "по",
+              "отцу"
+            ],
+            "concept": "c:familia-y-personas.abuelo-paterno",
+            "order": [
+              "дедушка",
+              "по",
+              "отцу"
+            ],
+            "tokens": [
+              "дедушка",
+              "по",
+              "отцу"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -11023,6 +12297,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "body",
+            "audioLang": "ru",
+            "audioText": "тело",
+            "concept": "c:cuerpo-humano.cuerpo",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "body",
+              "head",
+              "hair",
+              "face"
+            ],
+            "prompt": "тело"
+          },
+          {
+            "answer": "head",
+            "audioLang": "ru",
+            "audioText": "голова",
+            "concept": "c:cuerpo-humano.cabeza",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "head",
+              "body",
+              "hair",
+              "face"
+            ],
+            "prompt": "голова"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:cuerpo-humano.cuerpo",
+            "pairs": [
+              {
+                "left": "тело",
+                "right": "body"
+              },
+              {
+                "left": "голова",
+                "right": "head"
+              },
+              {
+                "left": "волосы",
+                "right": "hair"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "веко",
+              "/",
+              "ресница"
+            ],
+            "concept": "c:cuerpo-humano.parpado-pestana",
+            "order": [
+              "веко",
+              "/",
+              "ресница"
+            ],
+            "tokens": [
+              "веко",
+              "/",
+              "ресница"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -11743,6 +13110,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "food / to eat",
+            "audioLang": "ru",
+            "audioText": "еда",
+            "concept": "c:comida-y-bebida.comida-comer",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food / to eat",
+              "food (formal)",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "еда"
+          },
+          {
+            "answer": "food (formal)",
+            "audioLang": "ru",
+            "audioText": "пища",
+            "concept": "c:comida-y-bebida.comida-formal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "food (formal)",
+              "food / to eat",
+              "breakfast",
+              "lunch"
+            ],
+            "prompt": "пища"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:comida-y-bebida.comida-comer",
+            "pairs": [
+              {
+                "left": "еда",
+                "right": "food / to eat"
+              },
+              {
+                "left": "пища",
+                "right": "food (formal)"
+              },
+              {
+                "left": "завтрак",
+                "right": "breakfast"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "алкоголь",
+              "/",
+              "вино"
+            ],
+            "concept": "c:comida-y-bebida.alcohol-vino",
+            "order": [
+              "алкоголь",
+              "/",
+              "вино"
+            ],
+            "tokens": [
+              "алкоголь",
+              "/",
+              "вино"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -12463,6 +13923,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "home / household",
+            "audioLang": "ru",
+            "audioText": "дом",
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "home / household",
+              "building / house",
+              "apartment",
+              "room"
+            ],
+            "prompt": "дом"
+          },
+          {
+            "answer": "building / house",
+            "audioLang": "ru",
+            "audioText": "здание / дом",
+            "concept": "c:casa-y-hogar.edificio-casa",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "building / house",
+              "home / household",
+              "apartment",
+              "room"
+            ],
+            "prompt": "здание / дом"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:casa-y-hogar.casa-hogar",
+            "pairs": [
+              {
+                "left": "дом",
+                "right": "home / household"
+              },
+              {
+                "left": "здание / дом",
+                "right": "building / house"
+              },
+              {
+                "left": "квартира",
+                "right": "apartment"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "здание",
+              "/",
+              "дом"
+            ],
+            "concept": "c:casa-y-hogar.edificio-casa",
+            "order": [
+              "здание",
+              "/",
+              "дом"
+            ],
+            "tokens": [
+              "здание",
+              "/",
+              "дом"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -13183,6 +14736,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "time",
+            "audioLang": "ru",
+            "audioText": "время",
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "time",
+              "clock / time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "время"
+          },
+          {
+            "answer": "clock / time",
+            "audioLang": "ru",
+            "audioText": "часы",
+            "concept": "c:tiempo-y-calendario.reloj-hora",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "clock / time",
+              "time",
+              "minute",
+              "second (unit of time)"
+            ],
+            "prompt": "часы"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:tiempo-y-calendario.tiempo-hora",
+            "pairs": [
+              {
+                "left": "время",
+                "right": "time"
+              },
+              {
+                "left": "часы",
+                "right": "clock / time"
+              },
+              {
+                "left": "минута",
+                "right": "minute"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "полдень",
+              "/",
+              "день"
+            ],
+            "concept": "c:tiempo-y-calendario.mediodia-tarde",
+            "order": [
+              "полдень",
+              "/",
+              "день"
+            ],
+            "tokens": [
+              "полдень",
+              "/",
+              "день"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -13931,6 +15577,99 @@
           "ru": "Напишите слово по-русски"
         },
         "type": "typing"
+      },
+      {
+        "items": [
+          {
+            "answer": "animal",
+            "audioLang": "ru",
+            "audioText": "животное",
+            "concept": "c:animales.animal",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "animal",
+              "dog",
+              "cat",
+              "cow"
+            ],
+            "prompt": "животное"
+          },
+          {
+            "answer": "dog",
+            "audioLang": "ru",
+            "audioText": "собака",
+            "concept": "c:animales.perro",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "dog",
+              "animal",
+              "cat",
+              "cow"
+            ],
+            "prompt": "собака"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado",
+          "ru": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:animales.animal",
+            "pairs": [
+              {
+                "left": "животное",
+                "right": "animal"
+              },
+              {
+                "left": "собака",
+                "right": "dog"
+              },
+              {
+                "left": "кошка",
+                "right": "cat"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones",
+          "ru": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "вол",
+              "/",
+              "бык"
+            ],
+            "concept": "c:animales.buey-toro",
+            "order": [
+              "вол",
+              "/",
+              "бык"
+            ],
+            "tokens": [
+              "вол",
+              "/",
+              "бык"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras",
+          "ru": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {

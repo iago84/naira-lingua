@@ -333,14 +333,16 @@
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ja": "Elige la palabra correcta"
       },
       "type": "choice"
     },
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "ja": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -377,7 +379,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "ja": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -396,6 +399,51 @@
               "left": "緑",
               "right": "verde"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "ja": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "prompt": "Traduce al inglés",
+          "answer": "red",
+          "answers": [
+            "red"
+          ],
+          "audioLang": "ja",
+          "audioText": "赤"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ja": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:colores.amarillo",
+          "tokens": [
+            "黄",
+            "色"
+          ],
+          "answer": [
+            "黄",
+            "色"
+          ],
+          "order": [
+            "黄",
+            "色"
           ]
         }
       ]

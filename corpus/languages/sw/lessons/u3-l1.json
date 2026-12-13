@@ -237,14 +237,16 @@
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "sw": "Elige la palabra correcta"
       },
       "type": "choice"
     },
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "sw": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -281,7 +283,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "sw": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -300,6 +303,54 @@
               "left": "kijani",
               "right": "verde"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "sw": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:colores.rojo",
+          "prompt": "Traduce al inglés",
+          "answer": "red",
+          "answers": [
+            "red"
+          ],
+          "audioLang": "sw",
+          "audioText": "nyekundu"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "sw": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:colores.azul",
+          "tokens": [
+            "bluu",
+            "/",
+            "samawati"
+          ],
+          "answer": [
+            "bluu",
+            "/",
+            "samawati"
+          ],
+          "order": [
+            "bluu",
+            "/",
+            "samawati"
           ]
         }
       ]

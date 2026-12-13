@@ -403,6 +403,99 @@
           "answerTranslit": "ofis"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "работа",
+          "answer": "work",
+          "audioLang": "ru",
+          "audioText": "работа",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "work",
+            "employment / work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        },
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "prompt": "занятость / работа",
+          "answer": "employment / work",
+          "audioLang": "ru",
+          "audioText": "занятость / работа",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "employment / work",
+            "work",
+            "profession / trade",
+            "business / occupation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "pairs": [
+            {
+              "left": "работа",
+              "right": "work"
+            },
+            {
+              "left": "занятость / работа",
+              "right": "employment / work"
+            },
+            {
+              "left": "профессия / ремесло",
+              "right": "profession / trade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "tokens": [
+            "занятость",
+            "/",
+            "работа"
+          ],
+          "answer": [
+            "занятость",
+            "/",
+            "работа"
+          ],
+          "order": [
+            "занятость",
+            "/",
+            "работа"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

@@ -116,7 +116,8 @@
       "type": "choice",
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "ur": "Elige la palabra correcta"
       },
       "items": [
         {
@@ -340,7 +341,8 @@
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "ur": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -377,7 +379,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "ur": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -396,6 +399,51 @@
               "left": "لیپ ٹاپ",
               "right": "portátil"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "ur": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:tecnologia-y-comunicacion.tecnologia",
+          "prompt": "Traduce al inglés",
+          "answer": "technology",
+          "answers": [
+            "technology"
+          ],
+          "audioLang": "ur",
+          "audioText": "ٹیکنالوجی"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ur": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:tecnologia-y-comunicacion.portatil-laptop",
+          "tokens": [
+            "لیپ",
+            "ٹاپ"
+          ],
+          "answer": [
+            "لیپ",
+            "ٹاپ"
+          ],
+          "order": [
+            "لیپ",
+            "ٹاپ"
           ]
         }
       ]

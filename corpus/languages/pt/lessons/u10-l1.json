@@ -254,7 +254,8 @@
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "pt": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -291,7 +292,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "pt": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -310,6 +312,54 @@
               "left": "estado / província",
               "right": "estado / provincia"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "pt": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "prompt": "Traduce al inglés",
+          "answer": "city",
+          "answers": [
+            "city"
+          ],
+          "audioLang": "pt",
+          "audioText": "cidade"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "pt": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.pueblo-aldea",
+          "tokens": [
+            "aldeia",
+            "/",
+            "vila"
+          ],
+          "answer": [
+            "aldeia",
+            "/",
+            "vila"
+          ],
+          "order": [
+            "aldeia",
+            "/",
+            "vila"
           ]
         }
       ]

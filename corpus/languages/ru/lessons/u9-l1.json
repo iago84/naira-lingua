@@ -403,6 +403,99 @@
           "answerTranslit": "buyvol"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "prompt": "животное",
+          "answer": "animal",
+          "audioLang": "ru",
+          "audioText": "животное",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "animal",
+            "dog",
+            "cat",
+            "cow"
+          ]
+        },
+        {
+          "concept": "c:animales.perro",
+          "prompt": "собака",
+          "answer": "dog",
+          "audioLang": "ru",
+          "audioText": "собака",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "dog",
+            "animal",
+            "cat",
+            "cow"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:animales.animal",
+          "pairs": [
+            {
+              "left": "животное",
+              "right": "animal"
+            },
+            {
+              "left": "собака",
+              "right": "dog"
+            },
+            {
+              "left": "кошка",
+              "right": "cat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:animales.buey-toro",
+          "tokens": [
+            "вол",
+            "/",
+            "бык"
+          ],
+          "answer": [
+            "вол",
+            "/",
+            "бык"
+          ],
+          "order": [
+            "вол",
+            "/",
+            "бык"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

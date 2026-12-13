@@ -237,14 +237,16 @@
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "de": "Elige la palabra correcta"
       },
       "type": "choice"
     },
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "de": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -281,7 +283,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "de": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -300,6 +303,54 @@
               "left": "Klasse / Klassenraum",
               "right": "clase / aula"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "de": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "prompt": "Traduce al inglés",
+          "answer": "education",
+          "answers": [
+            "education"
+          ],
+          "audioLang": "de",
+          "audioText": "Bildung"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "de": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
+          "tokens": [
+            "Klasse",
+            "/",
+            "Klassenraum"
+          ],
+          "answer": [
+            "Klasse",
+            "/",
+            "Klassenraum"
+          ],
+          "order": [
+            "Klasse",
+            "/",
+            "Klassenraum"
           ]
         }
       ]

@@ -403,6 +403,99 @@
           "answerTranslit": "doch"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "prompt": "семья",
+          "answer": "Family",
+          "audioLang": "ru",
+          "audioText": "семья",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Family",
+            "Mother",
+            "Father",
+            "parents"
+          ]
+        },
+        {
+          "concept": "c:familia-y-personas.madre",
+          "prompt": "мать",
+          "answer": "Mother",
+          "audioLang": "ru",
+          "audioText": "мать",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "Mother",
+            "Family",
+            "Father",
+            "parents"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.familia",
+          "pairs": [
+            {
+              "left": "семья",
+              "right": "Family"
+            },
+            {
+              "left": "мать",
+              "right": "Mother"
+            },
+            {
+              "left": "отец",
+              "right": "Father"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:familia-y-personas.abuelo-paterno",
+          "tokens": [
+            "дедушка",
+            "по",
+            "отцу"
+          ],
+          "answer": [
+            "дедушка",
+            "по",
+            "отцу"
+          ],
+          "order": [
+            "дедушка",
+            "по",
+            "отцу"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

@@ -17,6 +17,9 @@ export const STRINGS = {
     "common.error": "No se pudieron cargar los datos.",
     "common.all": "Todas",
     "common.showTranslit": "Mostrar transliteración",
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
     "home.lead": "Aprende cualquier idioma desde y hacia cualquier otro. Gratis, abierto y sin cuentas.",
     "home.start": "Empezar a estudiar",
     "pick.title": "Elige cómo estudiar",
@@ -162,7 +165,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "Not quite. Try again.",
     "alphabet.practice.placeholder": "Type the glyph here",
     "alphabet.practice.complete": "Practice completed",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   fr: {
     "nav.home": "Accueil",
     "nav.pick": "Étudier",
@@ -243,7 +250,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "Pas tout à fait. Réessayez.",
     "alphabet.practice.placeholder": "Écrivez le signe ici",
     "alphabet.practice.complete": "Pratique terminée",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   it: {
     "nav.home": "Home",
     "nav.pick": "Studia",
@@ -324,7 +335,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "Non è corretto. Riprova.",
     "alphabet.practice.placeholder": "Scrivi qui il segno",
     "alphabet.practice.complete": "Pratica completata",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   pt: {
     "nav.home": "Início",
     "nav.pick": "Estudar",
@@ -405,7 +420,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "Não está correto. Tenta novamente.",
     "alphabet.practice.placeholder": "Escreve o sinal aqui",
     "alphabet.practice.complete": "Prática concluída",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   de: {
     "nav.home": "Start",
     "nav.pick": "Lernen",
@@ -486,7 +505,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "Nicht ganz. Versuche es erneut.",
     "alphabet.practice.placeholder": "Zeichen hier eingeben",
     "alphabet.practice.complete": "Übung abgeschlossen",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   gl: {
     "nav.home": "Inicio",
     "nav.pick": "Estudar",
@@ -567,7 +590,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "Non coincide. Téntao de novo.",
     "alphabet.practice.placeholder": "Escribe o signo aquí",
     "alphabet.practice.complete": "Práctica completada",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   sw: {
     "nav.home": "Nyumbani",
     "nav.pick": "Soma",
@@ -648,7 +675,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "Si sahihi. Jaribu tena.",
     "alphabet.practice.placeholder": "Andika herufi hapa",
     "alphabet.practice.complete": "Mazoezi yamekamilika",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   hi: {
     "nav.home": "होम",
     "nav.pick": "अभ्यास",
@@ -729,7 +760,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "मेल नहीं खाता। फिर कोशिश करें।",
     "alphabet.practice.placeholder": "यहाँ अक्षर लिखें",
     "alphabet.practice.complete": "अभ्यास पूरा हुआ",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   ja: {
     "nav.home": "ホーム",
     "nav.pick": "学習",
@@ -810,7 +845,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "違います。もう一度試してください。",
     "alphabet.practice.placeholder": "ここに文字を入力",
     "alphabet.practice.complete": "練習完了",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   zh: {
     "nav.home": "首页",
     "nav.pick": "学习",
@@ -891,7 +930,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "不匹配，请再试一次。",
     "alphabet.practice.placeholder": "在此输入文字",
     "alphabet.practice.complete": "练习完成",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
   ur: {
     "nav.home": "ہوم",
     "nav.pick": "پڑھیں",
@@ -972,7 +1015,11 @@ export const STRINGS = {
     "alphabet.practice.wrong": "مطابقت نہیں۔ دوبارہ کوشش کریں۔",
     "alphabet.practice.placeholder": "یہاں حرف لکھیں",
     "alphabet.practice.complete": "مشق مکمل",
-  },
+  
+    "common.theme": "Tema",
+    "common.theme.light": "Claro",
+    "common.theme.dark": "Oscuro",
+},
 };
 
 export function normalizeLang(lang) {

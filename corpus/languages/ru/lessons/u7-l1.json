@@ -403,6 +403,99 @@
           "answerTranslit": "spalnya"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "prompt": "дом",
+          "answer": "home / household",
+          "audioLang": "ru",
+          "audioText": "дом",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "home / household",
+            "building / house",
+            "apartment",
+            "room"
+          ]
+        },
+        {
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "prompt": "здание / дом",
+          "answer": "building / house",
+          "audioLang": "ru",
+          "audioText": "здание / дом",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "building / house",
+            "home / household",
+            "apartment",
+            "room"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.casa-hogar",
+          "pairs": [
+            {
+              "left": "дом",
+              "right": "home / household"
+            },
+            {
+              "left": "здание / дом",
+              "right": "building / house"
+            },
+            {
+              "left": "квартира",
+              "right": "apartment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:casa-y-hogar.edificio-casa",
+          "tokens": [
+            "здание",
+            "/",
+            "дом"
+          ],
+          "answer": [
+            "здание",
+            "/",
+            "дом"
+          ],
+          "order": [
+            "здание",
+            "/",
+            "дом"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

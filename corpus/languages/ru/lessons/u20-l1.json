@@ -403,6 +403,99 @@
           "answerTranslit": "spravedlivost"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+          "prompt": "любовь",
+          "answer": "love",
+          "audioLang": "ru",
+          "audioText": "любовь",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "love",
+            "hatred",
+            "honesty",
+            "lie"
+          ]
+        },
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.odio",
+          "prompt": "ненависть",
+          "answer": "hatred",
+          "audioLang": "ru",
+          "audioText": "ненависть",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "hatred",
+            "love",
+            "honesty",
+            "lie"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.amor",
+          "pairs": [
+            {
+              "left": "любовь",
+              "right": "love"
+            },
+            {
+              "left": "ненависть",
+              "right": "hatred"
+            },
+            {
+              "left": "честность",
+              "right": "honesty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:vocabulario-extra-y-frases-utiles.valor-coraje",
+          "tokens": [
+            "смелость",
+            "/",
+            "мужество"
+          ],
+          "answer": [
+            "смелость",
+            "/",
+            "мужество"
+          ],
+          "order": [
+            "смелость",
+            "/",
+            "мужество"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

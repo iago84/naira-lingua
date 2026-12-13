@@ -403,6 +403,99 @@
           "answerTranslit": "zona / rayon"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "prompt": "город",
+          "answer": "city",
+          "audioLang": "ru",
+          "audioText": "город",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "city",
+            "village / town",
+            "country",
+            "state / province"
+          ]
+        },
+        {
+          "concept": "c:ciudad-y-lugares.pueblo-aldea",
+          "prompt": "деревня / посёлок",
+          "answer": "village / town",
+          "audioLang": "ru",
+          "audioText": "деревня / посёлок",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "village / town",
+            "city",
+            "country",
+            "state / province"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "pairs": [
+            {
+              "left": "город",
+              "right": "city"
+            },
+            {
+              "left": "деревня / посёлок",
+              "right": "village / town"
+            },
+            {
+              "left": "страна",
+              "right": "country"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.pueblo-aldea",
+          "tokens": [
+            "деревня",
+            "/",
+            "посёлок"
+          ],
+          "answer": [
+            "деревня",
+            "/",
+            "посёлок"
+          ],
+          "order": [
+            "деревня",
+            "/",
+            "посёлок"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

@@ -403,6 +403,99 @@
           "answerTranslit": "koren"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.naturaleza",
+          "prompt": "природа",
+          "answer": "nature",
+          "audioLang": "ru",
+          "audioText": "природа",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "nature",
+            "tree",
+            "plant",
+            "flower"
+          ]
+        },
+        {
+          "concept": "c:naturaleza-y-clima.arbol",
+          "prompt": "дерево",
+          "answer": "tree",
+          "audioLang": "ru",
+          "audioText": "дерево",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "tree",
+            "nature",
+            "plant",
+            "flower"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.naturaleza",
+          "pairs": [
+            {
+              "left": "природа",
+              "right": "nature"
+            },
+            {
+              "left": "дерево",
+              "right": "tree"
+            },
+            {
+              "left": "растение",
+              "right": "plant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:naturaleza-y-clima.tronco-tallo",
+          "tokens": [
+            "ствол",
+            "/",
+            "стебель"
+          ],
+          "answer": [
+            "ствол",
+            "/",
+            "стебель"
+          ],
+          "order": [
+            "ствол",
+            "/",
+            "стебель"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

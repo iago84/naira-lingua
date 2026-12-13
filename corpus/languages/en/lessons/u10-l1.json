@@ -301,6 +301,52 @@
           ]
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.ciudad",
+          "prompt": "Translate to English",
+          "answer": "city",
+          "answers": [
+            "city"
+          ],
+          "audioLang": "en",
+          "audioText": "city"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:ciudad-y-lugares.pueblo-aldea",
+          "tokens": [
+            "village",
+            "/",
+            "town"
+          ],
+          "answer": [
+            "village",
+            "/",
+            "town"
+          ],
+          "order": [
+            "village",
+            "/",
+            "town"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

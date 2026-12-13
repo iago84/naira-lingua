@@ -291,6 +291,52 @@
           ]
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "prompt": "Translate to English",
+          "answer": "travel",
+          "answers": [
+            "travel"
+          ],
+          "audioLang": "en",
+          "audioText": "travel"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "tokens": [
+            "boat",
+            "/",
+            "aircraft"
+          ],
+          "answer": [
+            "boat",
+            "/",
+            "aircraft"
+          ],
+          "order": [
+            "boat",
+            "/",
+            "aircraft"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -254,7 +254,8 @@
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "it": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -291,7 +292,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "it": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -310,6 +312,54 @@
               "left": "secondo",
               "right": "segundo (unidad de tiempo)"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "it": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "prompt": "Traduce al inglés",
+          "answer": "time",
+          "answers": [
+            "time"
+          ],
+          "audioLang": "it",
+          "audioText": "tempo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "it": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.reloj-hora",
+          "tokens": [
+            "orologio",
+            "/",
+            "ora"
+          ],
+          "answer": [
+            "orologio",
+            "/",
+            "ora"
+          ],
+          "order": [
+            "orologio",
+            "/",
+            "ora"
           ]
         }
       ]

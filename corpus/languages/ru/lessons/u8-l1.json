@@ -403,6 +403,99 @@
           "answerTranslit": "utro"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "prompt": "время",
+          "answer": "time",
+          "audioLang": "ru",
+          "audioText": "время",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "time",
+            "clock / time",
+            "minute",
+            "second (unit of time)"
+          ]
+        },
+        {
+          "concept": "c:tiempo-y-calendario.reloj-hora",
+          "prompt": "часы",
+          "answer": "clock / time",
+          "audioLang": "ru",
+          "audioText": "часы",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "clock / time",
+            "time",
+            "minute",
+            "second (unit of time)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.tiempo-hora",
+          "pairs": [
+            {
+              "left": "время",
+              "right": "time"
+            },
+            {
+              "left": "часы",
+              "right": "clock / time"
+            },
+            {
+              "left": "минута",
+              "right": "minute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:tiempo-y-calendario.mediodia-tarde",
+          "tokens": [
+            "полдень",
+            "/",
+            "день"
+          ],
+          "answer": [
+            "полдень",
+            "/",
+            "день"
+          ],
+          "order": [
+            "полдень",
+            "/",
+            "день"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

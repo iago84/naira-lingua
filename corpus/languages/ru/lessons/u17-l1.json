@@ -403,6 +403,99 @@
           "answerTranslit": "predmet / tema"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "prompt": "образование",
+          "answer": "education",
+          "audioLang": "ru",
+          "audioText": "образование",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "education",
+            "school",
+            "class / classroom",
+            "lesson"
+          ]
+        },
+        {
+          "concept": "c:educacion-y-aprendizaje.escuela",
+          "prompt": "школа",
+          "answer": "school",
+          "audioLang": "ru",
+          "audioText": "школа",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "school",
+            "education",
+            "class / classroom",
+            "lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.educacion",
+          "pairs": [
+            {
+              "left": "образование",
+              "right": "education"
+            },
+            {
+              "left": "школа",
+              "right": "school"
+            },
+            {
+              "left": "урок / класс",
+              "right": "class / classroom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:educacion-y-aprendizaje.clase-aula-grado",
+          "tokens": [
+            "урок",
+            "/",
+            "класс"
+          ],
+          "answer": [
+            "урок",
+            "/",
+            "класс"
+          ],
+          "order": [
+            "урок",
+            "/",
+            "класс"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [

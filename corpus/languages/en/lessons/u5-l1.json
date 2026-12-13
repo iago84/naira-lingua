@@ -291,6 +291,52 @@
           ]
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "Translate to English",
+          "answer": "body",
+          "answers": [
+            "body"
+          ],
+          "audioLang": "en",
+          "audioText": "body"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.parpado-pestana",
+          "tokens": [
+            "eyelid",
+            "/",
+            "eyelash"
+          ],
+          "answer": [
+            "eyelid",
+            "/",
+            "eyelash"
+          ],
+          "order": [
+            "eyelid",
+            "/",
+            "eyelash"
+          ]
+        }
+      ]
     }
   ],
   "explanation": {

@@ -245,7 +245,8 @@
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "de": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -282,7 +283,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "de": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -301,6 +303,54 @@
               "left": "Beruf / Gewerbe",
               "right": "profesión / oficio"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "de": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.trabajo-labor",
+          "prompt": "Traduce al inglés",
+          "answer": "work",
+          "answers": [
+            "work"
+          ],
+          "audioLang": "de",
+          "audioText": "Arbeit"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "de": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:trabajo-y-profesiones.empleo-trabajo",
+          "tokens": [
+            "Beschäftigung",
+            "/",
+            "Arbeit"
+          ],
+          "answer": [
+            "Beschäftigung",
+            "/",
+            "Arbeit"
+          ],
+          "order": [
+            "Beschäftigung",
+            "/",
+            "Arbeit"
           ]
         }
       ]

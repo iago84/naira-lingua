@@ -271,9 +271,18 @@
         {
           "concept": "c:numeros.cero",
           "pairs": [
-            { "left": "zero", "right": "cero" },
-            { "left": "one", "right": "uno" },
-            { "left": "two", "right": "dos" }
+            {
+              "left": "zero",
+              "right": "cero"
+            },
+            {
+              "left": "one",
+              "right": "uno"
+            },
+            {
+              "left": "two",
+              "right": "dos"
+            }
           ]
         }
       ],
@@ -304,6 +313,25 @@
         "es": "Ordena las palabras"
       },
       "type": "ordering"
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:numeros.cero",
+          "prompt": "Translate to English",
+          "answer": "zero",
+          "answers": [
+            "zero"
+          ],
+          "audioLang": "en",
+          "audioText": "zero"
+        }
+      ]
     }
   ],
   "explanation": {

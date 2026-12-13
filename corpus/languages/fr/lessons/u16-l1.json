@@ -237,14 +237,16 @@
       ],
       "title": {
         "en": "Choose the correct word",
-        "es": "Elige la palabra correcta"
+        "es": "Elige la palabra correcta",
+        "fr": "Elige la palabra correcta"
       },
       "type": "choice"
     },
     {
       "title": {
         "es": "Escucha y elige el significado",
-        "en": "Listen and choose the meaning"
+        "en": "Listen and choose the meaning",
+        "fr": "Escucha y elige el significado"
       },
       "type": "listening",
       "items": [
@@ -281,7 +283,8 @@
     {
       "title": {
         "es": "Relaciona las expresiones",
-        "en": "Match the expressions"
+        "en": "Match the expressions",
+        "fr": "Relaciona las expresiones"
       },
       "type": "matching",
       "items": [
@@ -300,6 +303,54 @@
               "left": "tourisme",
               "right": "turismo"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Escribe la traducción",
+        "en": "Write the translation",
+        "fr": "Escribe la traducción"
+      },
+      "type": "typing",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.viaje",
+          "prompt": "Traduce al inglés",
+          "answer": "travel",
+          "answers": [
+            "travel"
+          ],
+          "audioLang": "fr",
+          "audioText": "voyage"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "fr": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:transporte-y-viajes.barco-avion",
+          "tokens": [
+            "bateau",
+            "/",
+            "avion"
+          ],
+          "answer": [
+            "bateau",
+            "/",
+            "avion"
+          ],
+          "order": [
+            "bateau",
+            "/",
+            "avion"
           ]
         }
       ]

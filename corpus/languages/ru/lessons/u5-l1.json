@@ -403,6 +403,99 @@
           "answerTranslit": "glaz"
         }
       ]
+    },
+    {
+      "title": {
+        "es": "Escucha y elige el significado",
+        "en": "Listen and choose the meaning",
+        "ru": "Escucha y elige el significado"
+      },
+      "type": "listening",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "prompt": "тело",
+          "answer": "body",
+          "audioLang": "ru",
+          "audioText": "тело",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "body",
+            "head",
+            "hair",
+            "face"
+          ]
+        },
+        {
+          "concept": "c:cuerpo-humano.cabeza",
+          "prompt": "голова",
+          "answer": "head",
+          "audioLang": "ru",
+          "audioText": "голова",
+          "instruction": "Escucha y elige el significado",
+          "options": [
+            "head",
+            "body",
+            "hair",
+            "face"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Relaciona las expresiones",
+        "en": "Match the expressions",
+        "ru": "Relaciona las expresiones"
+      },
+      "type": "matching",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.cuerpo",
+          "pairs": [
+            {
+              "left": "тело",
+              "right": "body"
+            },
+            {
+              "left": "голова",
+              "right": "head"
+            },
+            {
+              "left": "волосы",
+              "right": "hair"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Ordena las palabras",
+        "en": "Order the words",
+        "ru": "Ordena las palabras"
+      },
+      "type": "ordering",
+      "items": [
+        {
+          "concept": "c:cuerpo-humano.parpado-pestana",
+          "tokens": [
+            "веко",
+            "/",
+            "ресница"
+          ],
+          "answer": [
+            "веко",
+            "/",
+            "ресница"
+          ],
+          "order": [
+            "веко",
+            "/",
+            "ресница"
+          ]
+        }
+      ]
     }
   ],
   "concepts": [
