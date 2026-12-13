@@ -211,6 +211,89 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "Hello.",
+            "audioLang": "es",
+            "audioText": "hola",
+            "concept": "c:saludos-y-expresiones.hola",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Hello.",
+              "Good morning.",
+              "Bye.",
+              "Thank you."
+            ],
+            "prompt": "hola"
+          },
+          {
+            "answer": "Thank you.",
+            "audioLang": "es",
+            "audioText": "gracias",
+            "concept": "c:saludos-y-expresiones.gracias",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "Good night.",
+              "Thank you.",
+              "See you later.",
+              "Please."
+            ],
+            "prompt": "gracias"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:saludos-y-expresiones.hola",
+            "pairs": [
+              {
+                "left": "hola",
+                "right": "Hello."
+              },
+              {
+                "left": "gracias",
+                "right": "Thank you."
+              },
+              {
+                "left": "adiós",
+                "right": "Bye."
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "buenos",
+              "días"
+            ],
+            "concept": "c:saludos-y-expresiones.buenos-dias",
+            "tokens": [
+              "días",
+              "buenos"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
@@ -4412,6 +4495,91 @@
           "es": "Elige la palabra correcta"
         },
         "type": "choice"
+      },
+      {
+        "items": [
+          {
+            "answer": "zero",
+            "audioLang": "es",
+            "audioText": "cero",
+            "concept": "c:numeros.cero",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "zero",
+              "one",
+              "two",
+              "ten"
+            ],
+            "prompt": "cero"
+          },
+          {
+            "answer": "five",
+            "audioLang": "es",
+            "audioText": "cinco",
+            "concept": "c:numeros.cinco",
+            "instruction": "Escucha y elige el significado",
+            "options": [
+              "three",
+              "five",
+              "eight",
+              "zero"
+            ],
+            "prompt": "cinco"
+          }
+        ],
+        "title": {
+          "en": "Listen and choose the meaning",
+          "es": "Escucha y elige el significado"
+        },
+        "type": "listening"
+      },
+      {
+        "items": [
+          {
+            "concept": "c:numeros.cero",
+            "pairs": [
+              {
+                "left": "cero",
+                "right": "zero"
+              },
+              {
+                "left": "uno",
+                "right": "one"
+              },
+              {
+                "left": "dos",
+                "right": "two"
+              }
+            ]
+          }
+        ],
+        "title": {
+          "en": "Match the expressions",
+          "es": "Relaciona las expresiones"
+        },
+        "type": "matching"
+      },
+      {
+        "items": [
+          {
+            "answer": [
+              "uno",
+              "dos",
+              "tres"
+            ],
+            "concept": "c:numeros.dos",
+            "tokens": [
+              "tres",
+              "uno",
+              "dos"
+            ]
+          }
+        ],
+        "title": {
+          "en": "Order the words",
+          "es": "Ordena las palabras"
+        },
+        "type": "ordering"
       }
     ],
     "explanation": {
