@@ -93,6 +93,7 @@ export function createStore(storage) {
     let raw;
     try {
       raw = storage.getItem(NS);
+      baselineRaw = raw;
       if (!raw) return clone(EMPTY);
       return normalizeState(JSON.parse(raw));
     } catch (error) {
@@ -114,10 +115,22 @@ export function createStore(storage) {
 
   function save(state) {
     if (corrupted) throw new StorageRecoveryError();
+    if (pendingWrite) throw new StorageQuotaError("Hay cambios pendientes de exportar. Exporta esos datos o descártalos antes de continuar.");
+    const currentRaw = storage.getItem(NS);
+    if (currentRaw !== baselineRaw) {
+      lastStorageError = new StorageConflictError();
+      throw lastStorageError;
+    }
+    const serialized = JSON.stringify(state);
     try {
-      storage.setItem(NS, JSON.stringify(state));
+      storage.setItem(NS, serialized);
+      baselineRaw = serialized;
     } catch (error) {
       lastStorageError = error;
+      if (error?.name === "QuotaExceededError" || error?.name === "NS_ERROR_DOM_QUOTA_REACHED" || error?.code === 22 || error?.code === 1014) {
+        pendingWrite = serialized;
+        throw new StorageQuotaError();
+      }
       throw error;
     }
   }
@@ -189,12 +202,17 @@ export function createStore(storage) {
 
   function exportData() {
     if (corrupted) throw new StorageRecoveryError("Recupera los datos dañados antes de exportar.");
-    return JSON.stringify({ schemaVersion: 1, exportedAt: new Date().toISOString(), state: readAll() }, null, 2);
+    const state = pendingWrite ? normalizeState(JSON.parse(pendingWrite)) : readAll();
+    return JSON.stringify({ schemaVersion: 1, exportedAt: new Date().toISOString(), state }, null, 2);
   }
+
+  function hasPendingWrite() { return pendingWrite !== null; }
+  function discardPendingWrite() { pendingWrite = null; }
 
   function importData(serialized) {
     const payload = typeof serialized === "string" ? JSON.parse(serialized) : serialized;
     const state = normalizeState(payload?.state ?? payload);
+    pendingWrite = null;
     save(state);
     corrupted = false;
     try { storage.removeItem(RECOVERY_KEY); } catch (error) { lastStorageError = error; }
