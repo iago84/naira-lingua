@@ -163,3 +163,29 @@ test("renderLesson shows source-backed stress and morphology hints when availabl
   assert.match(html, /Acento: молоко́/);
   assert.match(html, /Género: neutro/);
 });
+
+test("renderLessonList agrupa unidades y refleja el progreso persistido", () => {
+  const lessons = [
+    { ...LESSON, id: "fr-u1-l1", unit: 1, lesson: 1 },
+    { ...LESSON, id: "fr-u1-l2", unit: 1, lesson: 2, title: { es: "Despedidas" } },
+    { ...LESSON, id: "fr-u2-l1", unit: 2, lesson: 1, title: { es: "La ciudad" } },
+  ];
+  const store = { getLessonProgress: (_s, _t, id) => id === "fr-u1-l1" ? { answered: 2, completed: true } : { answered: 0, completed: false } };
+  const html = renderLessonList({ t: tt, lessons, uiLang: "es", store, srcLang: "es", targetLang: "fr" });
+  assert.match(html, /lesson-unit/);
+  assert.match(html, /lesson-editorial-card is-complete/);
+  assert.match(html, /Progreso de unidades/);
+  assert.match(html, /fr-u1-l2/);
+});
+
+test("renderLesson muestra portada editorial, progreso y navegación secuencial", () => {
+  const lesson = { ...LESSON, unit: 1, lesson: 2, level: "A1", exercises: [{ items: [{ prompt: "hola", answer: "bonjour", options: ["bonjour", "salut"] }] }] };
+  const lessons = [{ ...LESSON, id: "fr-u1-l1", lesson: 1 }, lesson, { ...LESSON, id: "fr-u1-l3", lesson: 3 }];
+  const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es", lessons, progress: { answered: 1, completed: false } });
+  assert.match(html, /lesson-cover/);
+  assert.match(html, /lesson-progress-panel/);
+  assert.match(html, /fr-u1-l1/);
+  assert.match(html, /fr-u1-l3/);
+  assert.match(html, /Anterior/);
+  assert.match(html, /Siguiente/);
+});
