@@ -3,6 +3,20 @@ const THEME_KEY = "naira-lingua-theme";
 const RECOVERY_KEY = NS + ":recovery";
 const EMPTY = { ui: { lang: null, translit: true }, lastPair: null, pairs: {} };
 
+export class StorageConflictError extends Error {
+  constructor(message = "Los datos cambiaron en otra pestaña. Recarga antes de volver a guardar.") {
+    super(message);
+    this.name = "StorageConflictError";
+  }
+}
+
+export class StorageQuotaError extends Error {
+  constructor(message = "No queda espacio suficiente para guardar el progreso. Exporta la copia pendiente y libera espacio.") {
+    super(message);
+    this.name = "StorageQuotaError";
+  }
+}
+
 export class StorageRecoveryError extends Error {
   constructor(message = "El almacenamiento contiene datos que requieren recuperación.") {
     super(message);
@@ -71,12 +85,15 @@ export function createStore(storage) {
   let corrupted = false;
   let storageMode = "persistent";
   let lastStorageError = null;
+  let baselineRaw = null;
+  let pendingWrite = null;
 
   function readAll() {
     if (corrupted) return clone(EMPTY);
     let raw;
     try {
       raw = storage.getItem(NS);
+      baselineRaw = raw;
       if (!raw) return clone(EMPTY);
       return normalizeState(JSON.parse(raw));
     } catch (error) {
@@ -98,10 +115,22 @@ export function createStore(storage) {
 
   function save(state) {
     if (corrupted) throw new StorageRecoveryError();
+    if (pendingWrite) throw new StorageQuotaError("Hay cambios pendientes de exportar. Exporta esos datos o descártalos antes de continuar.");
+    const currentRaw = storage.getItem(NS);
+    if (currentRaw !== baselineRaw) {
+      lastStorageError = new StorageConflictError();
+      throw lastStorageError;
+    }
+    const serialized = JSON.stringify(state);
     try {
-      storage.setItem(NS, JSON.stringify(state));
+      storage.setItem(NS, serialized);
+      baselineRaw = serialized;
     } catch (error) {
       lastStorageError = error;
+      if (error?.name === "QuotaExceededError" || error?.name === "NS_ERROR_DOM_QUOTA_REACHED" || error?.code === 22 || error?.code === 1014) {
+        pendingWrite = serialized;
+        throw new StorageQuotaError();
+      }
       throw error;
     }
   }
@@ -173,12 +202,17 @@ export function createStore(storage) {
 
   function exportData() {
     if (corrupted) throw new StorageRecoveryError("Recupera los datos dañados antes de exportar.");
-    return JSON.stringify({ schemaVersion: 1, exportedAt: new Date().toISOString(), state: readAll() }, null, 2);
+    const state = pendingWrite ? normalizeState(JSON.parse(pendingWrite)) : readAll();
+    return JSON.stringify({ schemaVersion: 1, exportedAt: new Date().toISOString(), state }, null, 2);
   }
+
+  function hasPendingWrite() { return pendingWrite !== null; }
+  function discardPendingWrite() { pendingWrite = null; }
 
   function importData(serialized) {
     const payload = typeof serialized === "string" ? JSON.parse(serialized) : serialized;
     const state = normalizeState(payload?.state ?? payload);
+    pendingWrite = null;
     save(state);
     corrupted = false;
     try { storage.removeItem(RECOVERY_KEY); } catch (error) { lastStorageError = error; }
@@ -212,6 +246,7 @@ export function createStore(storage) {
       characters: serialized.length,
       mode: storageMode,
       corrupted,
+      pendingWrite: pendingWrite !== null,
       recoveryAvailable: (() => { try { return storage.getItem(RECOVERY_KEY) != null; } catch (_) { return false; } })(),
       lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null
     };
@@ -232,7 +267,7 @@ export function createStore(storage) {
     recordQuiz(a, b, ok) { const state = readAll(), pair = ensure(state, a, b); if (ok) pair.correct++; else pair.wrong++; save(state); },
     getLessonProgress, recordLessonAnswer,
     resetPair(a, b) { const state = readAll(); delete state.pairs[pairKey(a, b)]; save(state); },
-    getTheme, setTheme, exportData, importData, recoverData, discardCorruptedData, getStorageMetrics,
-    getStorageStatus() { return { corrupted, mode: storageMode, lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null }; }
+    getTheme, setTheme, exportData, importData, recoverData, discardCorruptedData, getStorageMetrics, hasPendingWrite, discardPendingWrite,
+    getStorageStatus() { return { corrupted, pendingWrite: pendingWrite !== null, mode: storageMode, lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null }; }
   };
 }

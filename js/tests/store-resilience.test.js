@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { createStore, memoryStorage, StorageRecoveryError } from "../store.js";
+import { createStore, memoryStorage, StorageRecoveryError, StorageConflictError, StorageQuotaError } from "../store.js";
 
 function blockedStorage() {
   const storage = memoryStorage();
@@ -59,4 +59,49 @@ test("metrics expose size and status but not learning content", () => {
 test("blocked theme storage reads fail safely", () => {
   const store = createStore(blockedStorage());
   assert.equal(store.getTheme(), null);
+});
+
+
+test("detects a concurrent write between read and save", () => {
+  const storage = memoryStorage();
+  const originalGet = storage.getItem, originalSet = storage.setItem;
+  let reads = 0, inject = false;
+  storage.getItem = key => {
+    const value = originalGet(key);
+    if (inject && key === "naira-lingua:progress:v1" && ++reads === 2) {
+      originalSet(key, JSON.stringify({ pairs: { "es>fr": { known: ["bonjour"] } } }));
+      return originalGet(key);
+    }
+    return value;
+  };
+  const store = createStore(storage);
+  inject = true;
+  assert.throws(() => store.markKnown("es", "ja", "こんにちは"), StorageConflictError);
+  assert.deepEqual(createStore(storage).getPair("es", "fr").known, ["bonjour"]);
+  assert.equal(createStore(storage).getPair("es", "ja"), null);
+});
+
+test("preserves quota-failed changes for export and blocks further writes", () => {
+  const storage = memoryStorage();
+  const originalSet = storage.setItem;
+  let quota = false;
+  storage.setItem = (key, value) => {
+    if (quota && key === "naira-lingua:progress:v1") {
+      const error = new Error("quota");
+      error.name = "QuotaExceededError";
+      throw error;
+    }
+    return originalSet(key, value);
+  };
+  const store = createStore(storage);
+  quota = true;
+  assert.throws(() => store.markKnown("es", "fr", "hola"), StorageQuotaError);
+  assert.equal(store.getStorageMetrics().pendingWrite, true);
+  const exported = JSON.parse(store.exportData());
+  assert.deepEqual(exported.state.pairs["es>fr"].known, ["hola"]);
+  assert.throws(() => store.markKnown("es", "ja", "hello"), StorageQuotaError);
+  store.discardPendingWrite();
+  quota = false;
+  store.markKnown("es", "ja", "hello");
+  assert.deepEqual(createStore(storage).getPair("es", "ja").known, ["hello"]);
 });
