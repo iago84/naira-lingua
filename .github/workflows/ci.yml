@@ -26,7 +26,7 @@ jobs:
       - name: Lighthouse CI (performance and Core Web Vitals)
         run: |
           npm install --no-save --no-package-lock @lhci/cli@0.15.1
-          npx lhci autorun
+          npx lhci autorun --config=lighthouserc.cjs
       - name: Upload Lighthouse reports
         if: always()
         uses: actions/upload-artifact@v4
