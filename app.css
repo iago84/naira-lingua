@@ -603,3 +603,27 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
 .studio-note{padding:14px 16px;border-left:3px solid var(--accent);background:var(--surface-2);color:var(--muted);font-size:.92rem}
 .studio-back{display:inline-block;margin-bottom:18px}
 @media(max-width:640px){.studio-grid{grid-template-columns:1fr}.studio-hero{border-radius:16px}.studio-section{padding:20px}}
+
+
+/* Accessibility baseline: visible keyboard focus, skip navigation and motion preferences */
+.skip-link{
+  position:fixed;top:8px;left:8px;z-index:1000;
+  transform:translateY(-160%);padding:10px 14px;
+  border:2px solid var(--accent);border-radius:10px;
+  background:var(--panel);color:var(--ink);font-weight:700;
+  box-shadow:var(--shadow)
+}
+.skip-link:focus{transform:translateY(0);outline:3px solid var(--accent);outline-offset:3px}
+:where(a,button,input,select,textarea,summary,[tabindex]:not([tabindex="-1"])):focus-visible{
+  outline:3px solid var(--accent);outline-offset:3px
+}
+:where(button,input,select,textarea,summary){scroll-margin-block:12px}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  *,*::before,*::after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important
+  }
+}
