@@ -179,7 +179,7 @@ test("renderLessonList agrupa unidades y refleja el progreso persistido", () => 
 });
 
 test("renderLesson muestra portada editorial, progreso y navegación secuencial", () => {
-  const lesson = { ...LESSON, unit: 1, lesson: 2, level: "A1", exercises: [{ items: [{ prompt: "hola", answer: "bonjour", options: ["bonjour", "salut"] }] }] };
+  const lesson = { ...LESSON, id: "fr-u1-l2", unit: 1, lesson: 2, level: "A1", exercises: [{ items: [{ prompt: "hola", answer: "bonjour", options: ["bonjour", "salut"] }] }] };
   const lessons = [{ ...LESSON, id: "fr-u1-l1", lesson: 1 }, lesson, { ...LESSON, id: "fr-u1-l3", lesson: 3 }];
   const html = renderLesson({ t: tt, lesson, uiLang: "es", srcLang: "es", lessons, progress: { answered: 1, completed: false } });
   assert.match(html, /lesson-cover/);
