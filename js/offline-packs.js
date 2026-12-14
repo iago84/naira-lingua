@@ -49,8 +49,13 @@ export async function downloadLanguagePack(lang, {
 
 export async function getLanguagePackStatus(lang, { cacheStorage = globalThis.caches } = {}) {
   if (!cacheStorage?.open) return { supported: false, available: false, cached: 0, total: 2 };
-  const cache = await cacheStorage.open(cacheName(lang));
+  const name = cacheName(lang);
   const urls = languageUrls(lang).slice(3);
+  // A status check must be read-only: opening a missing cache creates it.
+  if (typeof cacheStorage.has === "function" && !(await cacheStorage.has(name))) {
+    return { supported: true, available: false, cached: 0, total: urls.length };
+  }
+  const cache = await cacheStorage.open(name);
   const cached = await Promise.all(urls.map(url => cache.match(url)));
   const count = cached.filter(Boolean).length;
   return { supported: true, available: count === urls.length, cached: count, total: urls.length };
