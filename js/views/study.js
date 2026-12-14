@@ -39,9 +39,9 @@ export function renderStudy({ t, pairs, i, flipped, translit = true, src, tgt, s
       <div class="session-meta"><span class="session-step">${String(i + 1).padStart(2, "0")} <span>/ ${String(pairs.length).padStart(2, "0")}</span></span><span class="session-caption">${esc(src)} → ${esc(tgt)}</span></div>
       <div class="session-progress" role="progressbar" aria-label="Progreso de tarjetas" aria-valuemin="0" aria-valuemax="${pairs.length}" aria-valuenow="${i + 1}"><span style="width:${((i + 1) / pairs.length) * 100}%"></span></div>
     </section>
-    <div class="card flashcard flashcard-editorial ${flipped ? "is-flipped" : ""}" id="card" tabindex="0" role="button" aria-pressed="${flipped ? "true" : "false"}" aria-label="${esc(flipped ? "Respuesta. " + card.tgt : "Pregunta. " + card.src + ". Mostrar respuesta")}">
-      <span class="flashcard-overline">${flipped ? "02 · RESPUESTA" : "01 · RECUERDA"}</span><div class="flashcard-face">${flipped ? back : front}</div>
-      <span class="flashcard-footnote">${flipped ? "Valora cuánto recordabas" : "Toca la tarjeta para revelar la respuesta"}</span>
+    <div class="card flashcard flashcard-editorial ${flipped ? "is-flipped" : ""}" id="card" tabindex="0" role="button" aria-pressed="${flipped ? "true" : "false"}" aria-label="${esc(t("study.title"))}">
+      <span class="flashcard-overline">${flipped ? "02" : "01"} · ${esc(t("study.title"))}</span><div class="flashcard-face">${flipped ? back : front}</div>
+      <span class="flashcard-footnote">${esc(flipped ? t("study.knew") : t("study.flip"))}</span>
     </div>
     <div class="study-hints" role="group" aria-label="Pistas de pronunciación">
       <button type="button" class="btn" data-study-hint="transliteration" aria-pressed="${showTransliteration}" ${translit === false ? "disabled" : ""}>${esc(t("study.showTranslit"))}</button>
@@ -136,7 +136,7 @@ export function mountStudy(root, { pairs, store, src, tgt, t, translit = true })
     idx += 1;
     flipped = false;
     if (idx >= list.length) {
-      root.innerHTML = page(t("study.title"), `<section class="learning-result"><span class="eyebrow">SESIÓN COMPLETADA</span><div class="result-score">${list.length}</div><h2>${esc(t("study.done"))}</h2><p class="muted">Tarjetas revisadas en esta sesión</p><a class="btn primary" href="${toHash("study")}">${esc(t("study.restart"))} ↗</a></section>`);
+      root.innerHTML = page(t("study.title"), `<section class="learning-result"><span class="eyebrow">${esc(t("study.done"))}</span><div class="result-score">${list.length}</div><h2>${esc(t("study.done"))}</h2><p class="muted">${list.length}</p><a class="btn primary" href="${toHash("study")}">${esc(t("study.restart"))} ↗</a></section>`);
       return;
     }
     draw();
