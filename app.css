@@ -484,3 +484,15 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
   .flashcard-editorial,.flashcard-face,.session-progress>span,.result-meter>span,.quiz-options .option{animation:none;transition:none}
   .quiz-options .option:hover:not(:disabled){transform:none}
 }
+
+
+/* Subtle card flip: perspective is intentionally restrained */
+.flashcard-editorial{perspective:1000px}
+.flashcard-editorial .flashcard-face{transform-origin:center;backface-visibility:hidden}
+.flashcard-editorial.is-flipped .flashcard-face{animation:card-flip-reveal .34s cubic-bezier(.2,.72,.25,1) both}
+@keyframes card-flip-reveal{
+  0%{opacity:.15;transform:rotateY(68deg) translateX(10px) scale(.98)}
+  65%{opacity:1;transform:rotateY(-7deg) translateX(-2px)}
+  100%{opacity:1;transform:rotateY(0) translateX(0) scale(1)}
+}
+@media(prefers-reduced-motion:reduce){.flashcard-editorial.is-flipped .flashcard-face{animation:none}}
