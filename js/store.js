@@ -1,13 +1,238 @@
-const NS="naira-lingua:progress:v1";
-const EMPTY={ui:{lang:null,translit:true},lastPair:null,pairs:{}};
-export function memoryStorage(){const map=new Map();return{getItem:k=>map.has(k)?map.get(k):null,setItem:(k,v)=>map.set(k,String(v)),removeItem:k=>map.delete(k)};}
-export function defaultStorage(){try{if(typeof localStorage!=="undefined"){localStorage.setItem(NS+":probe","1");localStorage.removeItem(NS+":probe");return localStorage;}}catch(_){}return memoryStorage();}
-export function createStore(storage){
- function readAll(){try{const raw=storage.getItem(NS);if(!raw)return structuredClone(EMPTY);const data=JSON.parse(raw),base=structuredClone(EMPTY),pairs={};for(const[key,value]of Object.entries(data.pairs||{}))pairs[key]={known:[],review:[],correct:0,wrong:0,schedules:{},lessons:{},...value,schedules:{...(value?.schedules||{})},lessons:{...(value?.lessons||{})}};return{...base,...data,ui:{...base.ui,...(data.ui||{})},pairs};}catch(_){return structuredClone(EMPTY);}}
- const save=s=>storage.setItem(NS,JSON.stringify(s)),pairKey=(a,b)=>a+">"+b;
- function ensure(s,a,b){const k=pairKey(a,b);if(!s.pairs[k])s.pairs[k]={known:[],review:[],correct:0,wrong:0,schedules:{},lessons:{}};s.pairs[k].schedules||={};s.pairs[k].lessons||={};return s.pairs[k];}
- function reviewCard(src,tgt,id,grade,now=Date.now(),contentVersion=null){const s=readAll(),p=ensure(s,src,tgt),previous=p.schedules[id]||{repetitions:0,interval:0,ease:2.5},changed=Boolean(contentVersion&&previous.contentVersion&&previous.contentVersion!==contentVersion),old=changed?{repetitions:0,interval:0,ease:2.5}:previous,q=Math.max(0,Math.min(5,Math.round(Number(grade))));let reps=old.repetitions||0,interval,ease=old.ease||2.5;if(q<3){reps=0;interval=1;}else{reps++;interval=reps===1?1:reps===2?6:Math.max(1,Math.round((old.interval||6)*ease));}ease=Math.max(1.3,ease+(0.1-(5-q)*(0.08+(5-q)*0.02)));p.schedules[id]={repetitions:reps,interval,ease:Number(ease.toFixed(2)),dueAt:now+interval*86400000,lastReviewedAt:now,lastGrade:q,contentVersion:contentVersion||previous.contentVersion||null};if(q>=3){p.review=p.review.filter(x=>x!==id);if(!p.known.includes(id))p.known.push(id);}else{p.known=p.known.filter(x=>x!==id);if(!p.review.includes(id))p.review.push(id);}save(s);return p.schedules[id];}
- function getLessonProgress(src,tgt,id){const p=readAll().pairs[pairKey(src,tgt)];return structuredClone(p?.lessons?.[id]||{answers:{},answered:0,correct:0,total:0,completed:false});}
- function recordLessonAnswer(src,tgt,lessonId,questionId,selected,isCorrect,total){const s=readAll(),p=ensure(s,src,tgt);const old=p.lessons[lessonId]||{answers:{},answered:0,correct:0,total:0,completed:false};if(old.answers[questionId])return old;old.answers[questionId]={selected:String(selected),correct:Boolean(isCorrect),answeredAt:Date.now()};old.answered=Object.keys(old.answers).length;old.correct=Object.values(old.answers).filter(a=>a.correct).length;old.total=Number(total)||old.total||0;old.completed=old.total>0&&old.answered>=old.total;old.updatedAt=Date.now();p.lessons[lessonId]=old;save(s);return structuredClone(old);}
- return{_storage:storage,getState:readAll,getPair(a,b){return readAll().pairs[pairKey(a,b)]??null;},setUiLang(lang){const s=readAll();s.ui.lang=lang;save(s);},setShowTranslit(on){const s=readAll();s.ui.translit=Boolean(on);save(s);},showTranslit(){return readAll().ui.translit!==false;},setLastPair(src,tgt){const s=readAll();s.lastPair={src,tgt};save(s);},reviewCard,dueCards(src,tgt,now=Date.now()){const p=readAll().pairs[pairKey(src,tgt)];return p?Object.values(p.schedules||{}).filter(x=>x.dueAt<=now).length:0;},markKnown(a,b,id){reviewCard(a,b,id,4);},markReview(a,b,id){reviewCard(a,b,id,1);},recordQuiz(a,b,ok){const s=readAll(),p=ensure(s,a,b);if(ok)p.correct++;else p.wrong++;save(s);},getLessonProgress,recordLessonAnswer,resetPair(a,b){const s=readAll();delete s.pairs[pairKey(a,b)];save(s);}};
+const NS = "naira-lingua:progress:v1";
+const THEME_KEY = "naira-lingua-theme";
+const RECOVERY_KEY = NS + ":recovery";
+const EMPTY = { ui: { lang: null, translit: true }, lastPair: null, pairs: {} };
+
+export class StorageRecoveryError extends Error {
+  constructor(message = "El almacenamiento contiene datos que requieren recuperación.") {
+    super(message);
+    this.name = "StorageRecoveryError";
+  }
+}
+
+export function memoryStorage() {
+  const map = new Map();
+  return {
+    getItem: key => map.has(key) ? map.get(key) : null,
+    setItem: (key, value) => map.set(key, String(value)),
+    removeItem: key => map.delete(key)
+  };
+}
+
+export function defaultStorage() {
+  try {
+    if (typeof localStorage !== "undefined") {
+      const probe = NS + ":probe";
+      localStorage.setItem(probe, "1");
+      localStorage.removeItem(probe);
+      return localStorage;
+    }
+  } catch (_) {}
+  return memoryStorage();
+}
+
+function clone(value) {
+  return typeof structuredClone === "function"
+    ? structuredClone(value)
+    : JSON.parse(JSON.stringify(value));
+}
+
+function normalizeState(data) {
+  if (!data || typeof data !== "object" || Array.isArray(data)) {
+    throw new TypeError("El archivo de progreso no contiene un objeto válido.");
+  }
+  if (data.pairs !== undefined && (!data.pairs || typeof data.pairs !== "object" || Array.isArray(data.pairs))) {
+    throw new TypeError("La estructura de pares lingüísticos no es válida.");
+  }
+  const pairs = {};
+  for (const [key, value] of Object.entries(data.pairs || {})) {
+    if (!value || typeof value !== "object" || Array.isArray(value)) {
+      throw new TypeError("Se encontró un par lingüístico no válido: " + key);
+    }
+    pairs[key] = {
+      known: Array.isArray(value.known) ? value.known : [],
+      review: Array.isArray(value.review) ? value.review : [],
+      correct: Number(value.correct) || 0,
+      wrong: Number(value.wrong) || 0,
+      ...value,
+      schedules: value.schedules && typeof value.schedules === "object" ? value.schedules : {},
+      lessons: value.lessons && typeof value.lessons === "object" ? value.lessons : {}
+    };
+  }
+  return {
+    ...clone(EMPTY),
+    ...data,
+    ui: { ...EMPTY.ui, ...(data.ui || {}) },
+    pairs
+  };
+}
+
+export function createStore(storage) {
+  let corrupted = false;
+  let storageMode = "persistent";
+  let lastStorageError = null;
+
+  function readAll() {
+    if (corrupted) return clone(EMPTY);
+    let raw;
+    try {
+      raw = storage.getItem(NS);
+      if (!raw) return clone(EMPTY);
+      return normalizeState(JSON.parse(raw));
+    } catch (error) {
+      if (error instanceof SyntaxError || error instanceof TypeError) {
+        corrupted = true;
+        try {
+          if (raw != null) storage.setItem(RECOVERY_KEY, raw);
+        } catch (backupError) {
+          lastStorageError = backupError;
+        }
+        lastStorageError = error;
+        return clone(EMPTY);
+      }
+      lastStorageError = error;
+      storageMode = "memory-or-unavailable";
+      return clone(EMPTY);
+    }
+  }
+
+  function save(state) {
+    if (corrupted) throw new StorageRecoveryError();
+    try {
+      storage.setItem(NS, JSON.stringify(state));
+    } catch (error) {
+      lastStorageError = error;
+      throw error;
+    }
+  }
+
+  const pairKey = (a, b) => a + ">" + b;
+  function ensure(state, a, b) {
+    const key = pairKey(a, b);
+    if (!state.pairs[key]) state.pairs[key] = { known: [], review: [], correct: 0, wrong: 0, schedules: {}, lessons: {} };
+    state.pairs[key].schedules ||= {};
+    state.pairs[key].lessons ||= {};
+    return state.pairs[key];
+  }
+
+  function reviewCard(src, tgt, id, grade, now = Date.now(), contentVersion = null) {
+    const state = readAll(), pair = ensure(state, src, tgt);
+    const previous = pair.schedules[id] || { repetitions: 0, interval: 0, ease: 2.5 };
+    const changed = Boolean(contentVersion && previous.contentVersion && previous.contentVersion !== contentVersion);
+    const old = changed ? { repetitions: 0, interval: 0, ease: 2.5 } : previous;
+    const quality = Math.max(0, Math.min(5, Math.round(Number(grade))));
+    let repetitions = old.repetitions || 0, interval, ease = old.ease || 2.5;
+    if (quality < 3) { repetitions = 0; interval = 1; }
+    else { repetitions++; interval = repetitions === 1 ? 1 : repetitions === 2 ? 6 : Math.max(1, Math.round((old.interval || 6) * ease)); }
+    ease = Math.max(1.3, ease + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)));
+    pair.schedules[id] = {
+      repetitions, interval, ease: Number(ease.toFixed(2)),
+      dueAt: now + interval * 86400000, lastReviewedAt: now,
+      lastGrade: quality, contentVersion: contentVersion || previous.contentVersion || null
+    };
+    if (quality >= 3) {
+      pair.review = pair.review.filter(item => item !== id);
+      if (!pair.known.includes(id)) pair.known.push(id);
+    } else {
+      pair.known = pair.known.filter(item => item !== id);
+      if (!pair.review.includes(id)) pair.review.push(id);
+    }
+    save(state);
+    return pair.schedules[id];
+  }
+
+  function getLessonProgress(src, tgt, id) {
+    const pair = readAll().pairs[pairKey(src, tgt)];
+    return clone(pair?.lessons?.[id] || { answers: {}, answered: 0, correct: 0, total: 0, completed: false });
+  }
+
+  function recordLessonAnswer(src, tgt, lessonId, questionId, selected, isCorrect, total) {
+    const state = readAll(), pair = ensure(state, src, tgt);
+    const old = pair.lessons[lessonId] || { answers: {}, answered: 0, correct: 0, total: 0, completed: false };
+    if (old.answers[questionId]) return old;
+    old.answers[questionId] = { selected: String(selected), correct: Boolean(isCorrect), answeredAt: Date.now() };
+    old.answered = Object.keys(old.answers).length;
+    old.correct = Object.values(old.answers).filter(answer => answer.correct).length;
+    old.total = Number(total) || old.total || 0;
+    old.completed = old.total > 0 && old.answered >= old.total;
+    old.updatedAt = Date.now();
+    pair.lessons[lessonId] = old;
+    save(state);
+    return clone(old);
+  }
+
+  function getTheme() {
+    try { return storage.getItem(THEME_KEY); }
+    catch (error) { lastStorageError = error; return null; }
+  }
+  function setTheme(theme) {
+    if (!["light", "dark"].includes(theme)) throw new TypeError("Tema no válido.");
+    try { storage.setItem(THEME_KEY, theme); }
+    catch (error) { lastStorageError = error; throw error; }
+  }
+
+  function exportData() {
+    if (corrupted) throw new StorageRecoveryError("Recupera los datos dañados antes de exportar.");
+    return JSON.stringify({ schemaVersion: 1, exportedAt: new Date().toISOString(), state: readAll() }, null, 2);
+  }
+
+  function importData(serialized) {
+    const payload = typeof serialized === "string" ? JSON.parse(serialized) : serialized;
+    const state = normalizeState(payload?.state ?? payload);
+    save(state);
+    corrupted = false;
+    try { storage.removeItem(RECOVERY_KEY); } catch (error) { lastStorageError = error; }
+    return clone(state);
+  }
+
+  function recoverData() {
+    const raw = storage.getItem(RECOVERY_KEY);
+    if (!raw) throw new StorageRecoveryError("No hay una copia de recuperación disponible.");
+    const state = normalizeState(JSON.parse(raw));
+    storage.setItem(NS, JSON.stringify(state));
+    storage.removeItem(RECOVERY_KEY);
+    corrupted = false;
+    lastStorageError = null;
+    return clone(state);
+  }
+
+  function discardCorruptedData() {
+    try { storage.removeItem(NS); storage.removeItem(RECOVERY_KEY); }
+    catch (error) { lastStorageError = error; throw error; }
+    corrupted = false;
+    lastStorageError = null;
+  }
+
+  function getStorageMetrics() {
+    let serialized = "";
+    try { serialized = storage.getItem(NS) || ""; }
+    catch (error) { lastStorageError = error; }
+    return {
+      bytes: typeof TextEncoder === "function" ? new TextEncoder().encode(serialized).length : serialized.length * 2,
+      characters: serialized.length,
+      mode: storageMode,
+      corrupted,
+      recoveryAvailable: (() => { try { return storage.getItem(RECOVERY_KEY) != null; } catch (_) { return false; } })(),
+      lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null
+    };
+  }
+
+  return {
+    _storage: storage,
+    getState: readAll,
+    getPair(a, b) { return readAll().pairs[pairKey(a, b)] ?? null; },
+    setUiLang(lang) { const state = readAll(); state.ui.lang = lang; save(state); },
+    setShowTranslit(on) { const state = readAll(); state.ui.translit = Boolean(on); save(state); },
+    showTranslit() { return readAll().ui.translit !== false; },
+    setLastPair(src, tgt) { const state = readAll(); state.lastPair = { src, tgt }; save(state); },
+    reviewCard,
+    dueCards(src, tgt, now = Date.now()) { const pair = readAll().pairs[pairKey(src, tgt)]; return pair ? Object.values(pair.schedules || {}).filter(item => item.dueAt <= now).length : 0; },
+    markKnown(a, b, id) { reviewCard(a, b, id, 4); },
+    markReview(a, b, id) { reviewCard(a, b, id, 1); },
+    recordQuiz(a, b, ok) { const state = readAll(), pair = ensure(state, a, b); if (ok) pair.correct++; else pair.wrong++; save(state); },
+    getLessonProgress, recordLessonAnswer,
+    resetPair(a, b) { const state = readAll(); delete state.pairs[pairKey(a, b)]; save(state); },
+    getTheme, setTheme, exportData, importData, recoverData, discardCorruptedData, getStorageMetrics,
+    getStorageStatus() { return { corrupted, mode: storageMode, lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null }; }
+  };
 }
