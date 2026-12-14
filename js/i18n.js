@@ -9,7 +9,7 @@ export const STRINGS = {
     "nav.lessons": "Lecciones",
     "nav.dictionary": "Diccionario",
     "nav.progress": "Progreso",
-    "nav.alphabet": "Alfabetos",
+    "nav.alphabet": "Alfabetos",\n    "nav.data": "Datos",
     "common.selectSource": "Idioma origen",
     "common.selectTarget": "Idioma destino",
     "common.swap": "Intercambiar idiomas",
