@@ -12,7 +12,7 @@ This increment builds on LING-102/103/104. It does not claim that localStorage p
 - A write compares the current serialized key with that baseline and raises `StorageConflictError` when they differ.
 - The check narrows the lost-update window but cannot close the race between the check and `setItem`.
 - A quota-failed write is held in a page-local pending buffer and must be exported or explicitly discarded.
-- There is no cross-tab notification or explicit refresh/reconcile API yet.
+- The store now exposes an opt-in storage-event subscription, stale-state diagnostics, explicit refresh, and listener disposal. BroadcastChannel is intentionally deferred; native storage events are the baseline.
 
 ## Proposed behavior
 
@@ -39,14 +39,21 @@ This increment builds on LING-102/103/104. It does not claim that localStorage p
 
 ## Planned API shape
 
-The implementation should settle exact names after checking current app lifecycle and tests, but should provide equivalents of:
+The initial store API now provides:
 
-- `subscribeExternalChanges(callback)` or an app-owned storage-event adapter.
-- `hasExternalChanges()` / diagnostic `externalChange`.
-- `refreshFromStorage()`, refusing to discard pending writes.
-- `dispose()` when the store owns browser listeners.
+- `subscribeExternalChanges(callback)` — opt-in subscription to relevant storage events; returns an unsubscribe function.
+- `hasExternalChanges()` and `getStorageStatus().externalChange` — stale-state status and metadata.
+- `refreshFromStorage()` — reloads and validates persisted progress, refusing while a pending quota write or corrupt state exists.
+- `dispose()` — removes listeners and callbacks.
 
 Callbacks must not receive the full learning dataset unless a concrete UI requirement justifies it. Prefer metadata-only notifications.
+
+## Implemented in LING-105.1 / LING-105.2
+
+- Added storage-event observation for the progress and recovery keys (and storage clear events).
+- Added stale-state write protection, explicit refresh, pending-write guard, subscription cleanup, and store disposal.
+- Added deterministic tests using two store instances and an injected event target.
+- BroadcastChannel and UI wiring remain for the next implementation block.
 
 ## Test plan
 
