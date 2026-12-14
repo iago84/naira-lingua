@@ -195,7 +195,40 @@ Para cada idioma, enviar:
 
 ---
 
-## 6. ¿A quién contactar?
+## 7. Resultados del estimador automático de niveles CEFR
+
+El agente `tools/cefr_estimator.py` analizó las 260 lecciones y generó un reporte en `reports/cefr_estimation.json`. A continuación, el resumen por idioma de diferencias entre el nivel actual y el nivel estimado:
+
+| Idioma | Estimado (A1/A2/B1/…) | Actual | Diferencias | Prioridad revisión |
+|--------|----------------------|--------|-------------|-------------------|
+| de | A1:8, A2:12 | A1:16, A2:3, B1:1 | 11/20 | Media |
+| en | A1:12, A2:8 | A1:16, A2:3, B1:1 | 7/20 | **Revisor disponible** |
+| es | A1:7, A2:13 | A1:16, A2:3, B1:1 | 10/20 | Media |
+| fr | A1:10, A2:10 | A1:16, A2:3, B1:1 | 9/20 | **Revisor disponible** |
+| gl | A1:9, A2:11 | A1:16, A2:3, B1:1 | 8/20 | Media |
+| hi | A1:13, A2:7 | A1:16, A2:3, B1:1 | 6/20 | **Revisor disponible** |
+| it | A1:3, A2:17 | A1:16, A2:3, B1:1 | 14/20 | Alta |
+| ja | A1:20 | A1:16, A2:3, B1:1 | 4/20 | **Bloqueante** |
+| pt | A1:7, A2:13 | A1:16, A2:3, B1:1 | 10/20 | Media |
+| ru | A1:2, A2:18 | A1:16, A2:3, B1:1 | 15/20 | Alta |
+| sw | A1:14, A2:6 | A1:16, A2:3, B1:1 | 7/20 | Media |
+| ur | A1:17, A2:3 | A1:16, A2:3, B1:1 | 2/20 | **Bloqueante** |
+| zh | A1:20 | A1:16, A2:3, B1:1 | 4/20 | **Bloqueante** |
+
+**Idiomas bloqueantes para v1.0 (sin revisor nativo disponible):** ja, zh, ur
+**Idiomas con revisor disponible:** en, fr, hi
+**Idiomas pendiente de asignar:** de, es, gl, it, pt, ru, sw
+
+El reporte completo con confianza y factores por lección está en: `reports/cefr_estimation.json`
+
+**Cómo usar este reporte:**
+1. El estimador da una confianza baja (0.50) porque cada lección tiene poco texto. **No es una verdad absoluta, es una pista para priorizar.**
+2. Los niveles "diferentes" son candidatos a revisión. El revisor humano confirma o corrige.
+3. Para cada lección marcada como diferente, el revisor lee el diálogo y las tablas en el idioma objetivo y decide si el nivel CEFR es correcto.
+
+---
+
+## 8. ¿A quién contactar?
 
 | Tipo | Ejemplos |
 |------|----------|
@@ -205,6 +238,7 @@ Para cada idioma, enviar:
 | Plataformas | ProZ.com, TranslatorsCafe, Upwork (buscar "native speaker review") |
 
 ---
+
 
 ## 7. Plantilla para Google Forms (alternativa al HTML)
 
