@@ -61,7 +61,6 @@ test("blocked theme storage reads fail safely", () => {
   assert.equal(store.getTheme(), null);
 });
 
-
 test("detects a concurrent write between read and save", () => {
   const storage = memoryStorage();
   const originalGet = storage.getItem, originalSet = storage.setItem;
@@ -106,7 +105,6 @@ test("preserves quota-failed changes for export and blocks further writes", () =
   assert.deepEqual(createStore(storage).getPair("es", "ja").known, ["hello"]);
 });
 
-
 test("imports a validated backup to recover a corrupt progress key", () => {
   const storage = memoryStorage();
   storage.setItem("naira-lingua:progress:v1", "{broken");
@@ -118,7 +116,6 @@ test("imports a validated backup to recover a corrupt progress key", () => {
   assert.deepEqual(store.getPair("es", "ja").known, ["こんにちは"]);
   assert.equal(storage.getItem("naira-lingua:progress:v1:recovery"), null);
 });
-
 
 function fakeEventTarget() {
   const handlers = new Map();
@@ -170,7 +167,7 @@ test("ignores unrelated storage events and refuses refresh while a quota write i
   assert.equal(store.hasExternalChanges(), false);
   quota = true;
   assert.throws(() => store.markKnown("es", "fr", "hola"), StorageQuotaError);
-  eventTarget.dispatch("storage", { key: "naira-lingua:progress:v1", newValue: "{\\"pairs\\":{}}" });
+  eventTarget.dispatch("storage", { key: "naira-lingua:progress:v1", newValue: JSON.stringify({ pairs: {} }) });
   assert.equal(store.hasExternalChanges(), true);
   assert.throws(() => store.refreshFromStorage(), StorageQuotaError);
   assert.equal(store.hasPendingWrite(), true);
