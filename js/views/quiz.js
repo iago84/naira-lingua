@@ -76,7 +76,7 @@ export function renderQuiz({ t, q, i, total, chosen, translit = true, src, tgt }
       <div class="session-progress" role="progressbar" aria-label="Progreso del cuestionario" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${i + 1}"><span style="width:${((i + 1) / total) * 100}%"></span></div>
     </section>
     <div class="card flashcard quiz-prompt-card">
-      <span class="flashcard-overline">IDENTIFICA · ${String(i + 1).padStart(2, "0")}</span><div class="term" dir="auto">${esc(q.prompt)} ${audio(q.prompt, src)}</div>
+      <span class="flashcard-overline">${esc(t("quiz.question"))} · ${String(i + 1).padStart(2, "0")}</span><div class="term" dir="auto">${esc(q.prompt)} ${audio(q.prompt, src)}</div>
       ${reading ? `<div class="sub translit">${esc(reading)} · ${esc(readingInfo(src).label)}</div>` : ""}
       ${q.promptStress ? `<div class="sub stress-hint">Acento: <strong>${esc(q.promptStress)}</strong></div>` : ""}
     </div>
@@ -125,7 +125,7 @@ export function mountQuiz(root, { pairs, store, src, tgt, t, translit = true, on
   function next() {
     if (index + 1 >= questions.length) {
       const percentage = Math.round((score / questions.length) * 100);
-      root.innerHTML = page(t("quiz.title"), `<section class="learning-result quiz-result"><span class="eyebrow">RESULTADO DE LA SESIÓN</span><div class="result-score">${score}<span> / ${questions.length}</span></div><h2>${esc(t("quiz.score"))}</h2><div class="result-meter" role="progressbar" aria-label="Porcentaje de aciertos" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percentage}"><span style="width:${percentage}%"></span></div><p class="result-percent">${percentage}% de aciertos</p><p class="muted">${score === questions.length ? "Excelente trabajo. Has acertado todas las preguntas." : score === 0 ? "Cada intento es una oportunidad para aprender. Vuelve a practicar." : "Buen trabajo. Revisa los conceptos que te han resultado más difíciles."}</p><a class="btn primary" href="${toHash("quiz")}">${esc(t("quiz.again"))} ↗</a></section>`);
+      root.innerHTML = page(t("quiz.title"), `<section class="learning-result quiz-result"><span class="eyebrow">${esc(t("quiz.score"))}</span><div class="result-score">${score}<span> / ${questions.length}</span></div><h2>${esc(t("quiz.score"))}</h2><div class="result-meter" role="progressbar" aria-label="Porcentaje de aciertos" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percentage}"><span style="width:${percentage}%"></span></div><p class="result-percent">${percentage}%</p><p class="muted">${esc(score === questions.length ? t("quiz.correct") : score === 0 ? t("quiz.wrong") : t("quiz.score"))}</p><a class="btn primary" href="${toHash("quiz")}">${esc(t("quiz.again"))} ↗</a></section>`);
       onDone?.({ score, total: questions.length });
       return;
     }
