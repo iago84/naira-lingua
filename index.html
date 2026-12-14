@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="app.css">
 </head>
 <body>
+  <a class="skip-link" href="#app">Saltar al contenido</a>
   <header class="topbar">
     <a class="brand" href="#/">naira<span>·</span>lingua</a>
     <button id="mobileMenuToggle" class="mobile-menu-toggle" type="button"
@@ -20,7 +21,7 @@
     <div class="topbar-menu" id="topbarMenu">
       <nav class="nav" id="nav" aria-label="Principal"></nav>
       <div class="topbar-tools">
-        <select id="uiLang" class="ui-lang" aria-label="Interface language"></select>
+        <select id="uiLang" class="ui-lang" aria-label="Idioma de la interfaz"></select>
         <button id="translitToggle" class="toggle-btn" type="button" aria-pressed="true">Aa</button>
         <button id="themeToggle" class="toggle-btn" type="button" aria-pressed="false">🌙</button>
         <details class="pronunciation-settings" id="pronunciationSettings">
@@ -36,7 +37,7 @@
       </div>
     </div>
   </header>
-  <main id="app" class="app" aria-live="polite"></main>
+  <main id="app" class="app" tabindex="-1"></main>
   <footer class="footer">
     <div id="donate-slot" hidden></div>
     <div id="ads-slot" hidden></div>
