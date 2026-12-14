@@ -25,7 +25,7 @@ test("shows an external-change warning and explicit refresh action", () => {
 test("blocks refresh while a local quota-failed write is pending and explains resolution", () => {
   const html = renderDataManagement({ ...base, pendingWrite:true, externalChange:{key:"naira-lingua:progress:v1",observedAt:1} });
   assert.match(html,/id="dataRefresh"[^>]*disabled/);
-  assert.match(html,/Descarga primero la copia JSON/);
+  assert.match(html,/Descarga una copia JSON y después descarta explícitamente esos cambios/);
   assert.match(html,/Descartar cambios pendientes/);
 });
 
