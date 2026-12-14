@@ -1,4 +1,8 @@
-export const OFFLINE_CACHE_NAME = "naira-lingua-v4";
+function cacheName(lang) {
+  const safe = String(lang || "").toLowerCase();
+  if (!/^[a-z]{2}$/.test(safe)) throw new TypeError("Código de idioma no válido.");
+  return `naira-lingua-pack-${safe}-v1`;
+}
 
 function languageUrls(lang) {
   const safe = String(lang || "").toLowerCase();
@@ -19,9 +23,11 @@ export async function downloadLanguagePack(lang, {
   if (!cacheStorage?.open || typeof fetchFn !== "function") {
     throw new Error("Este navegador no permite gestionar contenido sin conexión.");
   }
+  const name = cacheName(lang);
   const urls = languageUrls(lang);
-  const cache = await cacheStorage.open(OFFLINE_CACHE_NAME);
-  const downloaded = [];
+  const cache = await cacheStorage.open(name);
+  const previous = new Map();
+  for (const url of urls) previous.set(url, await cache.match(url));
   try {
     for (const url of urls) {
       const response = await fetchFn(url, { cache: "no-store" });
@@ -29,20 +35,21 @@ export async function downloadLanguagePack(lang, {
         throw new Error(`No se pudo descargar ${url} (HTTP ${response.status}).`);
       }
       await cache.put(url, response.clone());
-      downloaded.push(url);
     }
-    return { language: lang, files: downloaded.length };
+    return { language: lang, files: urls.length };
   } catch (error) {
-    // Roll back only entries created/updated by this attempt. Shared files
-    // are intentionally retained if they were already cached beforehand.
-    for (const url of downloaded) await cache.delete(url);
+    for (const url of urls) {
+      const old = previous.get(url);
+      if (old) await cache.put(url, old);
+      else await cache.delete(url);
+    }
     throw error;
   }
 }
 
 export async function getLanguagePackStatus(lang, { cacheStorage = globalThis.caches } = {}) {
   if (!cacheStorage?.open) return { supported: false, available: false, cached: 0, total: 2 };
-  const cache = await cacheStorage.open(OFFLINE_CACHE_NAME);
+  const cache = await cacheStorage.open(cacheName(lang));
   const urls = languageUrls(lang).slice(3);
   const cached = await Promise.all(urls.map(url => cache.match(url)));
   const count = cached.filter(Boolean).length;
@@ -50,9 +57,7 @@ export async function getLanguagePackStatus(lang, { cacheStorage = globalThis.ca
 }
 
 export async function removeLanguagePack(lang, { cacheStorage = globalThis.caches } = {}) {
-  if (!cacheStorage?.open) throw new Error("Este navegador no permite gestionar contenido sin conexión.");
-  const cache = await cacheStorage.open(OFFLINE_CACHE_NAME);
-  const urls = languageUrls(lang).slice(3);
-  await Promise.all(urls.map(url => cache.delete(url)));
-  return { language: lang, removed: urls.length };
+  if (!cacheStorage?.delete) throw new Error("Este navegador no permite gestionar contenido sin conexión.");
+  await cacheStorage.delete(cacheName(lang));
+  return { language: lang, removed: true };
 }
