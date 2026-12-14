@@ -212,9 +212,22 @@ export function createStore(storage) {
   function importData(serialized) {
     const payload = typeof serialized === "string" ? JSON.parse(serialized) : serialized;
     const state = normalizeState(payload?.state ?? payload);
+    const previousPending = pendingWrite;
+    const encoded = JSON.stringify(state);
     pendingWrite = null;
-    save(state);
-    corrupted = false;
+    try {
+      if (corrupted) {
+        storage.setItem(NS, encoded);
+        baselineRaw = encoded;
+        corrupted = false;
+      } else {
+        save(state);
+      }
+    } catch (error) {
+      pendingWrite = previousPending;
+      lastStorageError = error;
+      throw error;
+    }
     try { storage.removeItem(RECOVERY_KEY); } catch (error) { lastStorageError = error; }
     return clone(state);
   }

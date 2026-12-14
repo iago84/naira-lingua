@@ -1,4 +1,4 @@
-const CACHE = "naira-lingua-v3";
+const CACHE = "naira-lingua-v4";
 const SHELL = [
   "./",
   "./index.html",
@@ -24,7 +24,8 @@ const SHELL = [
   "./js/views/lessons.js",
   "./js/views/alphabet.js",
   "./js/views/dictionary.js",
-  "./js/views/progress.js"
+  "./js/views/progress.js",
+  "./js/views/data-management.js"
 ];
 
 self.addEventListener("install", event => {

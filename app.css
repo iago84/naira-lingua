@@ -651,3 +651,15 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
 .dictionary-language-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.5rem;margin-top:.75rem}
 .dictionary-language-option{display:flex;align-items:center;gap:.45rem;font-size:.88rem}
 .dictionary-language-option input{width:1rem;height:1rem;accent-color:var(--accent)}
+
+
+/* LING-104: data management */
+.data-management{margin:1rem 0;padding:clamp(16px,3vw,24px)}
+.data-management h2{margin-top:0;font-size:1.2rem}
+.data-metrics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:.45rem 1rem;margin:1rem 0}
+.data-metrics dt{color:var(--muted)}
+.data-metrics dd{margin:0;overflow-wrap:anywhere;font-weight:600}
+.data-actions{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+.data-actions label.btn{cursor:pointer}
+.data-management [role=status]{min-height:1.5em}
+@media(max-width:520px){.data-metrics{grid-template-columns:1fr;gap:.15rem}.data-metrics dd{margin-bottom:.55rem}}
