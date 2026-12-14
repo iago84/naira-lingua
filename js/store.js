@@ -3,6 +3,20 @@ const THEME_KEY = "naira-lingua-theme";
 const RECOVERY_KEY = NS + ":recovery";
 const EMPTY = { ui: { lang: null, translit: true }, lastPair: null, pairs: {} };
 
+export class StorageConflictError extends Error {
+  constructor(message = "Los datos cambiaron en otra pestaña. Recarga antes de volver a guardar.") {
+    super(message);
+    this.name = "StorageConflictError";
+  }
+}
+
+export class StorageQuotaError extends Error {
+  constructor(message = "No queda espacio suficiente para guardar el progreso. Exporta la copia pendiente y libera espacio.") {
+    super(message);
+    this.name = "StorageQuotaError";
+  }
+}
+
 export class StorageRecoveryError extends Error {
   constructor(message = "El almacenamiento contiene datos que requieren recuperación.") {
     super(message);
@@ -70,7 +84,7 @@ function normalizeState(data) {
 export function createStore(storage) {
   let corrupted = false;
   let storageMode = "persistent";
-  let lastStorageError = null;
+  let lastStorageError = null;\n  let baselineRaw = null;\n  let pendingWrite = null;
 
   function readAll() {
     if (corrupted) return clone(EMPTY);
@@ -232,7 +246,7 @@ export function createStore(storage) {
     recordQuiz(a, b, ok) { const state = readAll(), pair = ensure(state, a, b); if (ok) pair.correct++; else pair.wrong++; save(state); },
     getLessonProgress, recordLessonAnswer,
     resetPair(a, b) { const state = readAll(); delete state.pairs[pairKey(a, b)]; save(state); },
-    getTheme, setTheme, exportData, importData, recoverData, discardCorruptedData, getStorageMetrics,
-    getStorageStatus() { return { corrupted, mode: storageMode, lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null }; }
+    getTheme, setTheme, exportData, importData, recoverData, discardCorruptedData, getStorageMetrics, hasPendingWrite, discardPendingWrite,
+    getStorageStatus() { return { corrupted, pendingWrite: pendingWrite !== null, mode: storageMode, lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null }; }
   };
 }
