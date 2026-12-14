@@ -120,3 +120,16 @@ python -m tools.new_language . --code ru --name "Русский" \
 
 Tras revisar el plan, añade `--apply`. Antes de abrir PR, ejecuta
 `python -m tools.language_registry --check-generated .` y la suite de CI.
+
+
+## QA de navegador y accesibilidad
+
+La batería E2E usa Playwright y axe-core. Para ejecutarla localmente:
+
+```bash
+npm install --no-save --no-package-lock @playwright/test@1.56.1 @axe-core/playwright@4.10.2
+npx playwright install chromium
+npx playwright test
+```
+
+El workflow de GitHub Actions ejecuta estas pruebas en Chromium y publica el informe HTML, capturas y trazas como artefacto cuando corresponde. Consulta [la auditoría responsive y de accesibilidad](docs/ACCESSIBILITY_RESPONSIVE_AUDIT.md) para conocer cobertura, limitaciones y matriz de dispositivos.
