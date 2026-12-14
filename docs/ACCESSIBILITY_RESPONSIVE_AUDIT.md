@@ -68,3 +68,42 @@ La auditoría estática detecta deuda de accesibilidad de teclado y evidencia in
 ## Limitaciones
 
 Esta auditoría es estática y no sustituye pruebas de navegador ni evaluación WCAG por una persona experta. Los problemas pendientes están marcados como pendientes, no como aprobados.
+
+
+## Resultados de QA automatizado — 2026-12-14
+
+La primera ejecución de Playwright reveló problemas reales, no falsos positivos:
+
+- Selector del menú en la prueba: el nombre accesible cambia de «Abrir menú» a «Cerrar menú». Se corrigió el test para localizar el control por ID estable.
+- Contraste: axe detectó texto secundario con contraste insuficiente en el tema claro. Se oscureció el color `--muted` y se ajustó el acento del tema claro para mantener contraste suficiente con texto blanco.
+
+Tras las correcciones, el workflow completo terminó correctamente:
+
+- Playwright + axe: **success**.
+- Pruebas JavaScript existentes: **success**.
+- Pruebas Python existentes: **success**.
+- Registro de idiomas y validación del corpus: **success**.
+- Matriz responsive: 360, 390, 430, 768, 1024 y 1366 px.
+- Menú móvil, Escape, navegación de escritorio y enlace de salto: **success**.
+- axe-core en portada y página corporativa: sin infracciones de impacto crítico o grave.
+
+**Alcance:** el criterio automatizado bloquea infracciones críticas y graves. Las infracciones moderadas e información siguen necesitando revisión; el resultado no constituye una certificación WCAG.
+
+## Ejecución local
+
+Requisitos: Node.js 20+, Python 3.13+.
+
+```bash
+npm install --no-save --no-package-lock @playwright/test@1.56.1 @axe-core/playwright@4.10.2
+npx playwright install chromium
+npx playwright test
+```
+
+El informe HTML se genera en `playwright-report/`; capturas y trazas de fallos se guardan en `test-results/`.
+
+## Próximo bloque
+
+- Pruebas manuales con TalkBack, VoiceOver y NVDA.
+- Zoom al 200 % y comprobación de reflow.
+- Lighthouse y Core Web Vitals.
+- Primera visita offline y recuperación tras pérdida de conexión.
