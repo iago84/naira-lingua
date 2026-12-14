@@ -118,3 +118,73 @@ test("imports a validated backup to recover a corrupt progress key", () => {
   assert.deepEqual(store.getPair("es", "ja").known, ["こんにちは"]);
   assert.equal(storage.getItem("naira-lingua:progress:v1:recovery"), null);
 });
+
+
+function fakeEventTarget() {
+  const handlers = new Map();
+  return {
+    addEventListener(type, handler) {
+      if (!handlers.has(type)) handlers.set(type, new Set());
+      handlers.get(type).add(handler);
+    },
+    removeEventListener(type, handler) { handlers.get(type)?.delete(handler); },
+    dispatch(type, event) { for (const handler of handlers.get(type) || []) handler(event); },
+    count(type) { return handlers.get(type)?.size || 0; }
+  };
+}
+
+test("marks another store stale after a cross-tab storage event and refreshes explicitly", () => {
+  const storage = memoryStorage(), eventTarget = fakeEventTarget();
+  const tabA = createStore(storage), tabB = createStore(storage, { eventTarget });
+  tabA.getState(); tabB.getState();
+  const notifications = [];
+  const unsubscribe = tabB.subscribeExternalChanges(change => notifications.push(change));
+  tabA.markKnown("es", "fr", "bonjour");
+  eventTarget.dispatch("storage", { key: "naira-lingua:progress:v1", newValue: storage.getItem("naira-lingua:progress:v1") });
+  assert.equal(tabB.hasExternalChanges(), true);
+  assert.equal(notifications.length, 1);
+  assert.throws(() => tabB.markKnown("es", "ja", "hola"), StorageConflictError);
+  const refreshed = tabB.refreshFromStorage();
+  assert.deepEqual(refreshed.pairs["es>fr"].known, ["bonjour"]);
+  assert.equal(tabB.hasExternalChanges(), false);
+  tabB.markKnown("es", "ja", "hola");
+  assert.deepEqual(createStore(storage).getPair("es", "ja").known, ["hola"]);
+  unsubscribe();
+  assert.equal(eventTarget.count("storage"), 0);
+});
+
+test("ignores unrelated storage events and refuses refresh while a quota write is pending", () => {
+  const storage = memoryStorage(), eventTarget = fakeEventTarget();
+  const originalSet = storage.setItem;
+  let quota = false;
+  storage.setItem = (key, value) => {
+    if (quota && key === "naira-lingua:progress:v1") {
+      const error = new Error("quota"); error.name = "QuotaExceededError"; throw error;
+    }
+    originalSet(key, value);
+  };
+  const store = createStore(storage, { eventTarget });
+  store.getState();
+  const unsubscribe = store.subscribeExternalChanges(() => {});
+  eventTarget.dispatch("storage", { key: "unrelated:key", newValue: "x" });
+  assert.equal(store.hasExternalChanges(), false);
+  quota = true;
+  assert.throws(() => store.markKnown("es", "fr", "hola"), StorageQuotaError);
+  eventTarget.dispatch("storage", { key: "naira-lingua:progress:v1", newValue: "{\\"pairs\\":{}}" });
+  assert.equal(store.hasExternalChanges(), true);
+  assert.throws(() => store.refreshFromStorage(), StorageQuotaError);
+  assert.equal(store.hasPendingWrite(), true);
+  assert.doesNotThrow(() => store.exportData());
+  unsubscribe();
+});
+
+test("dispose removes the storage listener and prevents later notifications", () => {
+  const eventTarget = fakeEventTarget(), store = createStore(memoryStorage(), { eventTarget });
+  let calls = 0;
+  store.subscribeExternalChanges(() => calls++);
+  assert.equal(eventTarget.count("storage"), 1);
+  store.dispose();
+  assert.equal(eventTarget.count("storage"), 0);
+  eventTarget.dispatch("storage", { key: "naira-lingua:progress:v1", newValue: "{}" });
+  assert.equal(calls, 0);
+});
