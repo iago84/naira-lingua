@@ -17,6 +17,7 @@ export function renderPick({ t, langs, src, tgt, mode, domains, domain }) {
       <select id="domain">${domainOpts}</select>
     </label>`;
   return page(t("pick.title"),
+    `<div class="pick-intro"><span class="eyebrow">NAIRA · LANGUAGE LAB</span><p class="muted">${esc(t("home.lead"))}</p></div>` +
     pairSelector({ t, langs, src, tgt, extra }) +
-    `<div class="row"><button class="btn primary" id="pickGo">${esc(t("pick.go"))}</button></div>`);
+    `<div class="pick-actions"><button class="btn primary pick-continue" id="pickGo">${esc(t("pick.go"))}<span aria-hidden="true"> ↗</span></button></div>`);
 }

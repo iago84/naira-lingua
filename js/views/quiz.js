@@ -54,13 +54,13 @@ export function renderQuiz({ t, q, i, total, chosen, translit = true, src, tgt }
     ? `<span class="audio-btn" role="button" tabindex="0" data-speak="${esc(value)}" data-lang="${esc(lang)}" aria-label="Escuchar ${esc(value)}">🔊</span>`
     : "";
   const options = q.options.map((option) => {
-    const cls = "btn option" + (chosen ? (option === q.answer ? " correct" : " wrong") : "");
+    const cls = "btn option" + (chosen ? (option === q.answer ? " correct" : option === chosen ? " wrong" : " is-muted") : "");
     const optionReading = on ? translitFor(option, q.optionTranslit?.[option]) : "";
     const stress = q.optionStress?.[option]
       ? `<span class="opt-translit muted">Acento: ${esc(q.optionStress[option])}</span>`
       : "";
-    return `<button class="${cls}" data-opt="${esc(option)}" dir="auto" ${chosen ? "disabled" : ""}>
-      <span>${esc(option)}</span>${audio(option, tgt)}
+    return `<button class="${cls}" data-opt="${esc(option)}" dir="auto" aria-pressed="${chosen === option ? "true" : "false"}" ${chosen ? "disabled" : ""}>
+      <span class="option-letter" aria-hidden="true">${String.fromCharCode(65 + q.options.indexOf(option))}</span><span class="option-content">${esc(option)}</span>${audio(option, tgt)}
       ${optionReading ? `<span class="opt-translit muted">${esc(optionReading)} · ${esc(readingInfo(tgt).label)}</span>` : ""}
       ${stress}
     </button>`;
@@ -71,15 +71,17 @@ export function renderQuiz({ t, q, i, total, chosen, translit = true, src, tgt }
     : "";
 
   return page(t("quiz.title"), `
-    <p class="muted">${i + 1} / ${total}</p>
-    <p>${esc(t("quiz.question"))}</p>
-    <div class="card flashcard">
-      <div class="term" dir="auto">${esc(q.prompt)} ${audio(q.prompt, src)}</div>
+    <section class="learning-session quiz-session" aria-label="Sesión de evaluación">
+      <div class="session-meta"><span class="session-step">${String(i + 1).padStart(2, "0")} <span>/ ${String(total).padStart(2, "0")}</span></span><span class="session-caption">${esc(t("quiz.question"))}</span></div>
+      <div class="session-progress" role="progressbar" aria-label="Progreso del cuestionario" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${i + 1}"><span style="width:${((i + 1) / total) * 100}%"></span></div>
+    </section>
+    <div class="card flashcard quiz-prompt-card">
+      <span class="flashcard-overline">${esc(t("quiz.question"))} · ${String(i + 1).padStart(2, "0")}</span><div class="term" dir="auto">${esc(q.prompt)} ${audio(q.prompt, src)}</div>
       ${reading ? `<div class="sub translit">${esc(reading)} · ${esc(readingInfo(src).label)}</div>` : ""}
       ${q.promptStress ? `<div class="sub stress-hint">Acento: <strong>${esc(q.promptStress)}</strong></div>` : ""}
     </div>
-    <div class="row" id="options">${options}</div>
-    ${feedback}`);
+    <div class="quiz-options" id="options" role="group" aria-label="Opciones de respuesta">${options}</div>
+    <div class="quiz-feedback" aria-live="polite">${feedback}</div>`);
 }
 
 export function mountQuiz(root, { pairs, store, src, tgt, t, translit = true, onDone }) {
@@ -122,7 +124,8 @@ export function mountQuiz(root, { pairs, store, src, tgt, t, translit = true, on
 
   function next() {
     if (index + 1 >= questions.length) {
-      root.innerHTML = page(t("quiz.title"), `<p class="term">${esc(t("quiz.score"))}: ${score} / ${questions.length}</p><a class="btn" href="${toHash("quiz")}">${esc(t("quiz.again"))}</a>`);
+      const percentage = Math.round((score / questions.length) * 100);
+      root.innerHTML = page(t("quiz.title"), `<section class="learning-result quiz-result"><span class="eyebrow">${esc(t("quiz.score"))}</span><div class="result-score">${score}<span> / ${questions.length}</span></div><h2>${esc(t("quiz.score"))}</h2><div class="result-meter" role="progressbar" aria-label="Porcentaje de aciertos" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percentage}"><span style="width:${percentage}%"></span></div><p class="result-percent">${percentage}%</p><p class="muted">${esc(score === questions.length ? t("quiz.correct") : score === 0 ? t("quiz.wrong") : t("quiz.score"))}</p><a class="btn primary" href="${toHash("quiz")}">${esc(t("quiz.again"))} ↗</a></section>`);
       onDone?.({ score, total: questions.length });
       return;
     }

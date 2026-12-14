@@ -35,8 +35,14 @@ export function renderStudy({ t, pairs, i, flipped, translit = true, src, tgt, s
       <button type="button" class="btn" data-study-direction="forward" aria-pressed="${direction === "forward"}">${esc(forwardLabel)}</button>
       <button type="button" class="btn" data-study-direction="reverse" aria-pressed="${direction === "reverse"}">${esc(reverseLabel)}</button>
     </div>
-    <p class="muted">${i + 1} / ${pairs.length} · ${esc(src)} → ${esc(tgt)}</p>
-    <div class="card flashcard" id="card" tabindex="0" role="button" aria-pressed="${flipped ? "true" : "false"}">${flipped ? back : front}</div>
+    <section class="learning-session" aria-label="Sesión de tarjetas">
+      <div class="session-meta"><span class="session-step">${String(i + 1).padStart(2, "0")} <span>/ ${String(pairs.length).padStart(2, "0")}</span></span><span class="session-caption">${esc(src)} → ${esc(tgt)}</span></div>
+      <div class="session-progress" role="progressbar" aria-label="Progreso de tarjetas" aria-valuemin="0" aria-valuemax="${pairs.length}" aria-valuenow="${i + 1}"><span style="width:${((i + 1) / pairs.length) * 100}%"></span></div>
+    </section>
+    <div class="card flashcard flashcard-editorial ${flipped ? "is-flipped" : ""}" id="card" tabindex="0" role="button" aria-pressed="${flipped ? "true" : "false"}" aria-label="${esc(t("study.title"))}">
+      <span class="flashcard-overline">${flipped ? "02" : "01"} · ${esc(t("study.title"))}</span><div class="flashcard-face">${flipped ? back : front}</div>
+      <span class="flashcard-footnote">${esc(flipped ? t("study.knew") : t("study.flip"))}</span>
+    </div>
     <div class="study-hints" role="group" aria-label="Pistas de pronunciación">
       <button type="button" class="btn" data-study-hint="transliteration" aria-pressed="${showTransliteration}" ${translit === false ? "disabled" : ""}>${esc(t("study.showTranslit"))}</button>
       <button type="button" class="btn" data-study-hint="ipa" aria-pressed="${showIPA}">${esc(t("study.showIpa"))}</button>
@@ -130,7 +136,7 @@ export function mountStudy(root, { pairs, store, src, tgt, t, translit = true })
     idx += 1;
     flipped = false;
     if (idx >= list.length) {
-      root.innerHTML = page(t("study.title"), `<p class="term">${esc(t("study.done"))}</p><p class="muted">Tarjetas revisadas: ${list.length}</p><a class="btn primary" href="${toHash("study")}">${esc(t("study.restart"))}</a>`);
+      root.innerHTML = page(t("study.title"), `<section class="learning-result"><span class="eyebrow">${esc(t("study.done"))}</span><div class="result-score">${list.length}</div><h2>${esc(t("study.done"))}</h2><p class="muted">${list.length}</p><a class="btn primary" href="${toHash("study")}">${esc(t("study.restart"))} ↗</a></section>`);
       return;
     }
     draw();

@@ -75,3 +75,18 @@ test("renderStudy displays optional Russian stress and grammar hints", () => {
   assert.match(visible, /молоко́/);
   assert.match(visible, /sustantivo · neutro/);
 });
+
+
+test("renderStudy exposes session progress and a clear reveal affordance", () => {
+  const html = renderStudy({ t: tt, pairs: [...PAIRS, ...PAIRS], i: 0, flipped: false, src: "es", tgt: "fr" });
+  assert.match(html, /role="progressbar"/);
+  assert.match(html, /aria-valuemax="2"/);
+  assert.match(html, /aria-valuenow="1"/);
+  assert.match(html, /Toca la tarjeta para ver la respuesta/);
+});
+
+test("renderStudy keeps the answer out of the card until reveal", () => {
+  const html = renderStudy({ t: tt, pairs: PAIRS, i: 0, flipped: false, src: "es", tgt: "fr" });
+  assert.match(html, /flashcard-editorial/);
+  assert.doesNotMatch(html, /bonjour/);
+});
