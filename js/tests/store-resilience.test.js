@@ -62,13 +62,21 @@ test("blocked theme storage reads fail safely", () => {
 });
 
 
-test("detects stale writes from another tab instead of overwriting them", () => {
+test("detects a concurrent write between read and save", () => {
   const storage = memoryStorage();
-  const first = createStore(storage), second = createStore(storage);
-  first.getState();
-  second.getState();
-  first.markKnown("es", "fr", "bonjour");
-  assert.throws(() => second.markKnown("es", "ja", "こんにちは"), StorageConflictError);
+  const originalGet = storage.getItem, originalSet = storage.setItem;
+  let reads = 0, inject = false;
+  storage.getItem = key => {
+    const value = originalGet(key);
+    if (inject && key === "naira-lingua:progress:v1" && ++reads === 2) {
+      originalSet(key, JSON.stringify({ pairs: { "es>fr": { known: ["bonjour"] } } }));
+      return originalGet(key);
+    }
+    return value;
+  };
+  const store = createStore(storage);
+  inject = true;
+  assert.throws(() => store.markKnown("es", "ja", "こんにちは"), StorageConflictError);
   assert.deepEqual(createStore(storage).getPair("es", "fr").known, ["bonjour"]);
   assert.equal(createStore(storage).getPair("es", "ja"), null);
 });
