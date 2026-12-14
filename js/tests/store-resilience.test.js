@@ -105,3 +105,16 @@ test("preserves quota-failed changes for export and blocks further writes", () =
   store.markKnown("es", "ja", "hello");
   assert.deepEqual(createStore(storage).getPair("es", "ja").known, ["hello"]);
 });
+
+
+test("imports a validated backup to recover a corrupt progress key", () => {
+  const storage = memoryStorage();
+  storage.setItem("naira-lingua:progress:v1", "{broken");
+  const store = createStore(storage);
+  store.getState();
+  const backup = JSON.stringify({ schemaVersion: 1, state: { pairs: { "es>ja": { known: ["こんにちは"] } } } });
+  store.importData(backup);
+  assert.equal(store.getStorageMetrics().corrupted, false);
+  assert.deepEqual(store.getPair("es", "ja").known, ["こんにちは"]);
+  assert.equal(storage.getItem("naira-lingua:progress:v1:recovery"), null);
+});
