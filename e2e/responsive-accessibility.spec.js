@@ -104,7 +104,7 @@ test("la página corporativa no tiene infracciones críticas o graves", async ({
 });
 
 
-test("la PWA mantiene la portada disponible tras una primera visita y pérdida de red", async ({ page, context }) => {
+test("la PWA mantiene la portada y la navegación disponibles tras una primera visita y pérdida de red", async ({ page, context }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
   await expect(page.locator("#home-title")).toBeVisible();
@@ -118,6 +118,17 @@ test("la PWA mantiene la portada disponible tras una primera visita y pérdida d
   await context.setOffline(true);
   await page.reload();
   await expect(page.locator("#home-title")).toBeVisible();
-  await expect(page.locator("#nav")).toBeVisible();
+
+  // On mobile the navigation disclosure is intentionally collapsed by default.
+  // Verify the offline shell exposes the toggle and that it opens the cached nav.
+  const toggle = page.locator("#mobileMenuToggle");
+  const menu = page.locator("#topbarMenu");
+  await expect(toggle).toBeVisible();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await toggle.click();
+  await expect(toggle).toHaveAttribute("aria-expanded", "true");
+  await expect(menu).toHaveClass(/is-open/);
+  await expect(page.locator("#nav a").first()).toBeVisible();
+
   await context.setOffline(false);
 });
