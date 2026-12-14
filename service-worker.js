@@ -2,6 +2,7 @@ const CACHE = "naira-lingua-v3";
 const SHELL = [
   "./",
   "./index.html",
+  "./studio.html",
   "./app.css",
   "./manifest.webmanifest",
   "./assets/icons/icon.svg",

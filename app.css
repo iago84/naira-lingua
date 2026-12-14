@@ -553,3 +553,53 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
 .footer-company a:hover{text-decoration:underline}
 .footer-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:7px 18px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.75rem;line-height:1.5}
 @media(max-width:600px){.footer-inner{grid-template-columns:1fr;gap:20px}.footer-meta{grid-column:auto;flex-direction:column;gap:5px}}
+
+
+/* Responsive navigation: desktop bar + compact mobile disclosure */
+.mobile-menu-toggle{display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;width:44px;height:44px;padding:10px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--ink);cursor:pointer}
+.mobile-menu-toggle span{display:block;width:19px;height:2px;border-radius:2px;background:currentColor;transition:transform .18s ease,opacity .18s ease}
+.mobile-menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(7px) rotate(45deg)}
+.mobile-menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.mobile-menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-7px) rotate(-45deg)}
+.topbar-menu{display:flex;align-items:center;gap:14px;flex:1;min-width:0}
+.topbar-menu .nav{flex:1;min-width:0}
+.topbar-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.topbar-tools .ui-lang{margin-left:0}
+.topbar-tools .toggle-btn{margin-left:0}
+@media(max-width:760px){
+  .topbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0;padding:10px 14px}
+  .brand{font-size:21px}
+  .mobile-menu-toggle{display:flex}
+  .topbar-menu{display:none;flex:0 0 100%;width:100%;padding:14px 0 4px;margin-top:10px;border-top:1px solid var(--line);align-items:stretch;flex-direction:column;gap:14px}
+  .topbar-menu.is-open{display:flex}
+  .topbar-menu .nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;width:100%}
+  .topbar-menu .nav a{display:flex;align-items:center;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:14px}
+  .topbar-tools{display:grid;grid-template-columns:minmax(0,1fr) 48px 48px;gap:8px;width:100%;padding-top:12px;border-top:1px solid var(--line)}
+  .topbar-tools .ui-lang{width:100%;min-width:0;min-height:44px}
+  .topbar-tools .toggle-btn{width:48px;min-height:44px;padding:7px}
+  .topbar-tools .pronunciation-settings{grid-column:1/-1}
+  .topbar-tools .pronunciation-settings summary{display:flex;align-items:center;justify-content:center;min-height:44px}
+  .topbar-tools .pronunciation-panel{position:static;width:100%;margin-top:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .mobile-menu-toggle span{transition:none}
+}
+
+
+/* NAIRA STUDIO corporate page */
+.studio-page{max-width:var(--maxw);margin:0 auto;padding:clamp(24px,5vw,64px) 20px}
+.studio-hero{padding:clamp(28px,6vw,64px);border:1px solid var(--line);border-radius:24px;background:var(--panel);box-shadow:var(--shadow)}
+.studio-kicker{color:var(--muted);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.studio-hero h1{font-size:clamp(2.4rem,7vw,4.6rem);margin:.2em 0;letter-spacing:-.045em}
+.studio-hero h1 span{color:var(--accent)}
+.studio-lead{max-width:720px;font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--muted)}
+.studio-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.studio-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);font-weight:650}
+.studio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+.studio-section{padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.studio-section h2{margin-top:0;font-size:1.45rem}
+.studio-project{padding:14px 0;border-top:1px solid var(--line)}
+.studio-project:first-of-type{border-top:0}
+.studio-note{padding:14px 16px;border-left:3px solid var(--accent);background:var(--surface-2);color:var(--muted);font-size:.92rem}
+.studio-back{display:inline-block;margin-bottom:18px}
+@media(max-width:640px){.studio-grid{grid-template-columns:1fr}.studio-hero{border-radius:16px}.studio-section{padding:20px}}
