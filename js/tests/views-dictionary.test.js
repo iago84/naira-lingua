@@ -28,3 +28,13 @@ test("renderDictionary muestra el término en varios idiomas", () => {
   assert.match(html, /bonjour/);
   assert.doesNotMatch(html, /el número uno/);
 });
+
+test("renderDictionary exposes a language selector without forcing every language to load", () => {
+  const html = renderDictionary({ t: tt, concepts: CONCEPTS, byLang: BY_LANG,
+    langs: ["es", "fr", "ja"], selectedLangs: ["es", "fr"] });
+  assert.match(html, /Idiomas visibles/);
+  assert.match(html, /value="es" checked/);
+  assert.match(html, /value="fr" checked/);
+  assert.match(html, /value="ja"/);
+  assert.doesNotMatch(html, /value="ja" checked/);
+});
