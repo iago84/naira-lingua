@@ -3,16 +3,18 @@ import { page } from "./common.js";
 
 const labels = {
   title: "Datos y almacenamiento", intro: "Administra tu progreso y conserva una copia de seguridad local.",
-  export: "Descargar copia JSON", import: "Importar copia JSON",
   importHelp: "La importación sustituye el progreso actual. Se pedirá confirmación antes de hacerlo.",
-  recover: "Intentar recuperar datos dañados", discard: "Descartar datos dañados",
-  discardPending: "Descartar cambios pendientes", status: "Estado del almacenamiento",
-  size: "Tamaño guardado", mode: "Modo", corrupted: "Datos dañados",
-  recovery: "Copia de recuperación", pending: "Cambios pendientes de exportar", error: "Último error",
-  persistent: "Almacenamiento del navegador", unavailable: "Memoria temporal o almacenamiento no disponible",
-  yes: "Sí", no: "No", ready: "Almacenamiento disponible", exported: "Copia preparada para descargar.",
+  status: "Estado del almacenamiento", size: "Tamaño guardado", mode: "Modo",
+  corrupted: "Datos dañados", recovery: "Copia de recuperación", pending: "Cambios pendientes de exportar",
+  error: "Último error", persistent: "Almacenamiento del navegador",
+  unavailable: "Memoria temporal o almacenamiento no disponible", yes: "Sí", no: "No",
+  ready: "Almacenamiento disponible", exported: "Copia preparada para descargar.",
   imported: "Copia importada correctamente.", recovered: "Datos recuperados correctamente.",
   discarded: "Datos dañados descartados.", pendingDiscarded: "Cambios pendientes descartados.",
+  external: "El progreso ha cambiado en otra pestaña. Actualiza los datos antes de continuar trabajando.",
+  refresh: "Actualizar datos desde otra pestaña",
+  pendingRefresh: "Hay cambios locales pendientes. Descarga primero la copia JSON o descarta explícitamente esos cambios para poder actualizar.",
+  refreshed: "Progreso actualizado desde el almacenamiento compartido.",
   confirmImport: "La importación reemplazará el progreso guardado. ¿Continuar?",
   confirmDiscard: "Se eliminarán los datos dañados y su copia de recuperación. ¿Continuar?",
   confirmPending: "Se perderán los cambios pendientes que aún no se han guardado. ¿Continuar?"
@@ -29,19 +31,26 @@ export function renderDataManagement(metrics, message = "") {
   const actions = ['<button class="btn primary" id="dataExport" type="button">Descargar copia JSON</button>',
     '<label class="btn" for="dataImportFile">Importar copia JSON</label>',
     '<input id="dataImportFile" type="file" accept="application/json,.json" hidden>'];
+  if (metrics.externalChange) actions.push(`<button class="btn" id="dataRefresh" type="button" ${metrics.pendingWrite ? "disabled" : ""}>Actualizar datos desde otra pestaña</button>`);
   if (metrics.corrupted && metrics.recoveryAvailable) actions.push('<button class="btn" id="dataRecover" type="button">Intentar recuperar datos dañados</button>');
   if (metrics.corrupted) actions.push('<button class="btn" id="dataDiscard" type="button">Descartar datos dañados</button>');
   if (metrics.pendingWrite) actions.push('<button class="btn" id="dataDiscardPending" type="button">Descartar cambios pendientes</button>');
+  const externalNotice = metrics.externalChange
+    ? `<p class="notice" role="alert">${labels.external}</p>${metrics.pendingWrite ? `<p class="muted">${labels.pendingRefresh}</p>` : ""}`
+    : "";
   return page(labels.title, `<p class="muted">${labels.intro}</p>
     <section class="card data-management" aria-labelledby="dataStatusTitle"><h2 id="dataStatusTitle">${labels.status}</h2>
-    ${statusRows(metrics)}<p class="muted" id="dataMessage" role="status" aria-live="polite">${esc(message || labels.ready)}</p></section>
+    ${externalNotice}${statusRows(metrics)}<p class="muted" id="dataMessage" role="status" aria-live="polite">${esc(message || labels.ready)}</p></section>
     <section class="card data-management" aria-labelledby="dataBackupTitle"><h2 id="dataBackupTitle">Copia de seguridad</h2>
     <p>${labels.importHelp}</p><div class="data-actions">${actions.join("")}</div></section>`);
 }
 export function mountDataManagement(root, { store }) {
   let message = "";
+  let disposed = false;
   const draw = () => {
-    root.innerHTML = renderDataManagement(store.getStorageMetrics(), message);
+    if (disposed) return;
+    const metrics = { ...store.getStorageMetrics(), externalChange: store.hasExternalChanges() ? store.getStorageStatus().externalChange : null };
+    root.innerHTML = renderDataManagement(metrics, message);
     root.querySelector("#dataExport")?.addEventListener("click", () => {
       try {
         const blob = new Blob([store.exportData()], { type: "application/json" });
@@ -50,6 +59,11 @@ export function mountDataManagement(root, { store }) {
         document.body.append(link); link.click(); link.remove(); URL.revokeObjectURL(url);
         message = labels.exported;
       } catch (error) { message = error.message || String(error); }
+      draw();
+    });
+    root.querySelector("#dataRefresh")?.addEventListener("click", () => {
+      try { store.refreshFromStorage(); message = labels.refreshed; }
+      catch (error) { message = error.message || String(error); }
       draw();
     });
     root.querySelector("#dataImportFile")?.addEventListener("change", async event => {
@@ -75,5 +89,13 @@ export function mountDataManagement(root, { store }) {
       store.discardPendingWrite(); message = labels.pendingDiscarded; draw();
     });
   };
+  const unsubscribe = store.subscribeExternalChanges(() => {
+    message = labels.external;
+    draw();
+  });
   draw();
+  return () => {
+    disposed = true;
+    unsubscribe();
+  };
 }
