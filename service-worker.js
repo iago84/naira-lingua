@@ -24,7 +24,8 @@ const SHELL = [
   "./js/views/lessons.js",
   "./js/views/alphabet.js",
   "./js/views/dictionary.js",
-  "./js/views/progress.js",\n  "./js/views/data-management.js"
+  "./js/views/progress.js",
+  "./js/views/data-management.js"
 ];
 
 self.addEventListener("install", event => {
