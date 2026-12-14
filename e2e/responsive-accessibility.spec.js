@@ -102,3 +102,22 @@ test("la página corporativa no tiene infracciones críticas o graves", async ({
     })),
   ).toEqual([]);
 });
+
+
+test("la PWA mantiene la portada disponible tras una primera visita y pérdida de red", async ({ page, context }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await expect(page.locator("#home-title")).toBeVisible();
+
+  await page.evaluate(async () => {
+    if (!("serviceWorker" in navigator)) throw new Error("Service Worker no soportado");
+    await navigator.serviceWorker.ready;
+  });
+  await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
+
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.locator("#home-title")).toBeVisible();
+  await expect(page.locator("#nav")).toBeVisible();
+  await context.setOffline(false);
+});
