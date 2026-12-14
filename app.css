@@ -603,3 +603,17 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
 .studio-note{padding:14px 16px;border-left:3px solid var(--accent);background:var(--surface-2);color:var(--muted);font-size:.92rem}
 .studio-back{display:inline-block;margin-bottom:18px}
 @media(max-width:640px){.studio-grid{grid-template-columns:1fr}.studio-hero{border-radius:16px}.studio-section{padding:20px}}
+
+
+/* Voluntary support page */
+.support-page{max-width:var(--maxw);margin:0 auto;padding:clamp(24px,5vw,64px) 20px}
+.support-hero{padding:clamp(28px,6vw,64px);border:1px solid var(--line);border-radius:24px;background:var(--panel);box-shadow:var(--shadow)}
+.support-hero h1{max-width:18ch;font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.04;letter-spacing:-.045em;margin:.35em 0}
+.support-lead{max-width:66ch;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--muted)}
+.support-button{display:inline-flex;margin-top:1rem;text-decoration:none}
+.support-pending,.support-thanks{margin-top:1.2rem;color:var(--muted);font-size:.92rem}
+.support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.support-grid li{margin:.5rem 0}
+.support-transparency{margin-top:16px}
+.support-page [hidden]{display:none!important}
+@media(max-width:640px){.support-grid{grid-template-columns:1fr}.support-hero{border-radius:16px}}
