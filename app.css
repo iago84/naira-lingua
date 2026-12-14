@@ -644,3 +644,10 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
 .footer-support a:hover{text-decoration:underline}
 .footer-support span{color:var(--muted);font-size:.8rem}
 @media(max-width:640px){.support-grid{grid-template-columns:1fr}.support-hero{border-radius:16px}}
+
+/* Dictionary language selector */
+.dictionary-language-filter{margin:.75rem 0 1rem;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:.65rem .85rem}
+.dictionary-language-filter summary{cursor:pointer;font-weight:650}
+.dictionary-language-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.5rem;margin-top:.75rem}
+.dictionary-language-option{display:flex;align-items:center;gap:.45rem;font-size:.88rem}
+.dictionary-language-option input{width:1rem;height:1rem;accent-color:var(--accent)}
