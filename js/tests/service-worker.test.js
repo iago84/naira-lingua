@@ -55,7 +55,7 @@ test("elimina cachés antiguas y reclama las pestañas al activar", async () => 
   let completion;
   h.listeners.get("activate")({ waitUntil(promise) { completion = promise; } });
   await completion;
-  assert.deepEqual(h.deleted, ["naira-lingua-v2"]);
+  assert.deepEqual(h.deleted, ["naira-lingua-v2", "naira-lingua-v3"]);
   assert.equal(h.claimed, true);
 });
 
