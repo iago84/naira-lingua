@@ -38,7 +38,7 @@ test("el menú móvil abre, expone estado accesible y se cierra al navegar", asy
   await toggle.click();
   await expect(toggle).toHaveAttribute("aria-expanded", "true");
   await expect(menu).toHaveClass(/is-open/);
-  await page.locator("#nav a[href="#\/study"]').click();
+  await page.locator('#nav a[href="#/study"]').click();
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
   await expect(menu).not.toHaveClass(/is-open/);
 });
