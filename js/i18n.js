@@ -591,6 +591,7 @@ export const STRINGS = {
     "nav.dictionary": "Dicionario",
     "nav.progress": "Progreso",
     "nav.alphabet": "Alfabetos",
+    "nav.data": "Datos",
     "common.selectSource": "Idioma de orixe",
     "common.selectTarget": "Idioma de destino",
     "common.swap": "Intercambiar idiomas",
