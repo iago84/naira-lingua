@@ -400,3 +400,87 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
   .pick-continue{width:100%}
 }
 @media(prefers-reduced-motion:reduce){.pair-swap{transition:none}.pair-swap:hover{transform:none}}
+
+
+/* Learning experience — flashcards and quiz */
+.learning-session{display:grid;gap:10px;max-width:760px;margin:12px auto 18px}
+.session-meta{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.session-step{font:700 1rem Georgia,serif;font-variant-numeric:tabular-nums;color:var(--ink)}
+.session-step span{color:var(--muted);font:500 .8rem system-ui}
+.session-caption{color:var(--muted);font-size:12px;text-align:end}
+.session-progress,.result-meter{height:6px;overflow:hidden;border-radius:99px;background:var(--surface-2)}
+.session-progress>span,.result-meter>span{display:block;height:100%;border-radius:inherit;background:var(--accent);transition:width .3s ease}
+.flashcard-editorial{
+  position:relative;display:grid;align-content:center;justify-items:center;gap:18px;
+  max-width:760px;min-height:310px;margin:0 auto 18px;padding:clamp(28px,6vw,58px);
+  overflow:hidden;border:1px solid var(--line);border-radius:22px;
+  background:radial-gradient(circle at 85% 15%,color-mix(in srgb,var(--accent) 10%,transparent),transparent 36%),var(--panel);
+  box-shadow:var(--shadow);cursor:pointer;text-align:center;outline:none;
+  transition:border-color .2s,box-shadow .2s,transform .2s
+}
+.flashcard-editorial:hover{border-color:var(--accent);box-shadow:var(--shadow-hover)}
+.flashcard-editorial:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.flashcard-overline{color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.2em}
+.flashcard-face{display:grid;justify-items:center;gap:10px;min-width:0;max-width:100%;animation:learning-reveal .24s ease both}
+.flashcard-editorial .term{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.15;letter-spacing:-.04em;overflow-wrap:anywhere}
+.flashcard-editorial .sub{font-size:13px}
+.flashcard-footnote{color:var(--muted);font-size:11px;letter-spacing:.04em}
+@keyframes learning-reveal{from{opacity:.35;transform:translateY(7px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+.study-direction{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.study-direction [aria-pressed="true"]{border-color:var(--accent);background:var(--surface-2);color:var(--accent)}
+.study-hints{max-width:760px;margin:14px auto}
+.rating-row{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;max-width:760px;margin:16px auto}
+.rating-row .btn{min-width:112px;min-height:46px}
+.learning-result{
+  display:grid;justify-items:center;gap:14px;max-width:620px;margin:28px auto;padding:clamp(28px,6vw,54px);
+  border:1px solid var(--line);border-radius:22px;background:var(--panel);box-shadow:var(--shadow);text-align:center
+}
+.learning-result h2{margin:0;font:600 clamp(1.7rem,4vw,2.4rem) Georgia,serif}
+.result-score{color:var(--accent);font:700 clamp(3.5rem,12vw,6rem)/1 Georgia,serif;font-variant-numeric:tabular-nums}
+.result-score span{color:var(--muted);font-size:.42em}
+.learning-result .btn{margin-top:8px}
+.quiz-session{margin-bottom:18px}
+.quiz-prompt-card{
+  display:grid;justify-items:center;gap:18px;max-width:760px;min-height:190px;margin:0 auto 18px;padding:clamp(24px,5vw,42px);
+  border:1px solid var(--line);border-radius:20px;background:var(--panel);text-align:center
+}
+.quiz-prompt-card .term{font:600 clamp(2rem,6vw,3.5rem)/1.2 Georgia,serif;letter-spacing:-.035em;overflow-wrap:anywhere}
+.quiz-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:760px;margin:0 auto}
+.quiz-options .option{
+  position:relative;display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:12px;
+  min-width:0;min-height:76px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;
+  background:var(--panel);color:var(--ink);text-align:start;white-space:normal;
+  transition:border-color .15s,background .15s,transform .15s,box-shadow .15s
+}
+.quiz-options .option:hover:not(:disabled){transform:translateY(-2px);border-color:var(--accent);box-shadow:var(--shadow)}
+.option-letter{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--surface-2);color:var(--accent);font-size:11px;font-weight:800}
+.option-content{min-width:0;overflow-wrap:anywhere;font-size:clamp(14px,2vw,17px);font-weight:650}
+.quiz-options .option.correct{border-color:#238636;background:#23863612}
+.quiz-options .option.correct .option-letter{background:#238636;color:white}
+.quiz-options .option.wrong{border-color:#cf222e;background:#cf222e12}
+.quiz-options .option.wrong .option-letter{background:#cf222e;color:white}
+.quiz-options .option.is-muted{opacity:.55}
+.quiz-options .option:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.quiz-options .option:disabled{cursor:default}
+.quiz-options .audio-btn{justify-self:end}
+.quiz-feedback{max-width:760px;min-height:64px;margin:16px auto 0;text-align:center}
+.quiz-feedback .ok,.quiz-feedback .bad{margin:0 0 12px;font-weight:750}
+.quiz-feedback .ok{color:#238636}.quiz-feedback .bad{color:#cf222e}
+.quiz-result{margin-top:30px}
+.quiz-result .result-meter{width:100%;max-width:340px;height:9px}
+.result-percent{margin:0;color:var(--accent);font-weight:750;font-variant-numeric:tabular-nums}
+@media(max-width:640px){
+  .flashcard-editorial{min-height:250px;padding:28px 18px;border-radius:18px}
+  .flashcard-editorial .term{font-size:clamp(2rem,10vw,3.1rem)}
+  .session-caption{font-size:11px}
+  .rating-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rating-row .btn{min-width:0;width:100%}
+  .quiz-prompt-card{min-height:160px;padding:24px 16px}
+  .quiz-options{grid-template-columns:1fr;gap:8px}
+  .quiz-options .option{min-height:62px;padding:12px}
+  .learning-result{margin:20px 0;padding:30px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+  .flashcard-editorial,.flashcard-face,.session-progress>span,.result-meter>span,.quiz-options .option{animation:none;transition:none}
+  .quiz-options .option:hover:not(:disabled){transform:none}
+}
