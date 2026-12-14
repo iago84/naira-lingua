@@ -1,0 +1,104 @@
+import { test, expect } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+
+const viewports = [
+  { width: 360, height: 800, name: "small-mobile" },
+  { width: 390, height: 844, name: "mobile" },
+  { width: 430, height: 932, name: "large-mobile" },
+  { width: 768, height: 1024, name: "tablet-portrait" },
+  { width: 1024, height: 768, name: "tablet-landscape" },
+  { width: 1366, height: 768, name: "desktop" },
+];
+
+test("la portada no genera desbordamiento horizontal en la matriz responsive", async ({ page }) => {
+  for (const viewport of viewports) {
+    await page.setViewportSize({ width: viewport.width, height: viewport.height });
+    await page.goto("/");
+    await expect(page.locator("#home-title")).toBeVisible();
+    const dimensions = await page.evaluate(() => ({
+      viewport: window.innerWidth,
+      document: document.documentElement.scrollWidth,
+      body: document.body.scrollWidth,
+    }));
+    expect(
+      dimensions.document,
+      `overflow horizontal en ${viewport.name}: ${JSON.stringify(dimensions)}`,
+    ).toBeLessThanOrEqual(dimensions.viewport + 1);
+    expect(dimensions.body).toBeLessThanOrEqual(dimensions.viewport + 1);
+  }
+});
+
+test("el menú móvil abre, expone estado accesible y se cierra al navegar", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  const toggle = page.getByRole("button", { name: "Abrir menú" });
+  const menu = page.locator("#topbarMenu");
+  await expect(toggle).toBeVisible();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await toggle.click();
+  await expect(toggle).toHaveAttribute("aria-expanded", "true");
+  await expect(menu).toHaveClass(/is-open/);
+  await page.locator("#nav a[href="#\/study"]').click();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await expect(menu).not.toHaveClass(/is-open/);
+});
+
+test("el menú móvil se cierra con Escape", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Abrir menú" }).click();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("button", { name: "Abrir menú" })).toHaveAttribute("aria-expanded", "false");
+});
+
+test("la navegación de escritorio permanece visible y no usa el toggle móvil", async ({ page }) => {
+  await page.setViewportSize({ width: 1366, height: 768 });
+  await page.goto("/");
+  await expect(page.locator("#nav")).toBeVisible();
+  await expect(page.locator("#mobileMenuToggle")).toBeHidden();
+});
+
+test("el enlace de salto permite alcanzar el contenido principal con teclado", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".skip-link")).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#app")).toBeFocused();
+});
+
+test("axe no encuentra infracciones críticas o graves en portada móvil y escritorio", async ({ page }) => {
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1366, height: 768 }]) {
+    await page.setViewportSize(viewport);
+    await page.goto("/");
+    await expect(page.locator("#home-title")).toBeVisible();
+    const results = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
+      .analyze();
+    const blocking = results.violations.filter((violation) =>
+      ["critical", "serious"].includes(violation.impact),
+    );
+    expect(
+      blocking.map(({ id, impact, description, nodes }) => ({
+        id, impact, description, nodes: nodes.map((node) => node.target),
+      })),
+    ).toEqual([]);
+  }
+});
+
+test("la página corporativa no tiene infracciones críticas o graves", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/studio.html");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  const results = await new AxeBuilder({ page })
+    .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
+    .analyze();
+  const blocking = results.violations.filter((violation) =>
+    ["critical", "serious"].includes(violation.impact),
+  );
+  expect(
+    blocking.map(({ id, impact, description, nodes }) => ({
+      id, impact, description, nodes: nodes.map((node) => node.target),
+    })),
+  ).toEqual([]);
+});
