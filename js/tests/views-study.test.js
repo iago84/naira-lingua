@@ -82,7 +82,7 @@ test("renderStudy exposes session progress and a clear reveal affordance", () =>
   assert.match(html, /role="progressbar"/);
   assert.match(html, /aria-valuemax="2"/);
   assert.match(html, /aria-valuenow="1"/);
-  assert.match(html, /Toca la tarjeta para revelar la respuesta/);
+  assert.match(html, /Toca la tarjeta para ver la respuesta/);
 });
 
 test("renderStudy keeps the answer out of the card until reveal", () => {
