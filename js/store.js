@@ -246,6 +246,7 @@ export function createStore(storage) {
       characters: serialized.length,
       mode: storageMode,
       corrupted,
+      pendingWrite: pendingWrite !== null,
       recoveryAvailable: (() => { try { return storage.getItem(RECOVERY_KEY) != null; } catch (_) { return false; } })(),
       lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null
     };
