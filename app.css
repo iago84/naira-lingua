@@ -539,3 +539,17 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
 .lesson-nav-next{text-align:right}
 @media(max-width:600px){.lesson-cover{grid-template-columns:92px 1fr;min-height:170px}.lesson-cover-art{padding:.75rem}.lesson-cover-art strong{font-size:3.2rem}.lesson-cover-copy{padding:1rem}.lesson-cover-copy h2{font-size:1.45rem}.lesson-editorial-card{grid-template-columns:92px 1fr;min-height:160px}.lesson-card-content{padding:.8rem}.lesson-navigation{gap:.55rem}.lesson-nav-link{padding:.75rem}}
 @media(prefers-reduced-motion:reduce){.lesson-progress-track>span,.lesson-editorial-card{transition:none}.lesson-editorial-card:hover{transform:none}}
+
+
+/* Naira Studio corporate footer */
+.footer{max-width:none;margin:64px 0 0;padding:0;border-top:1px solid var(--line);text-align:left}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:32px 20px 28px;display:grid;grid-template-columns:1fr 1fr;gap:24px 40px}
+.footer-brand,.footer-company{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.footer-logo{font:700 1.25rem/1.2 system-ui,sans-serif;letter-spacing:-.04em;color:var(--ink);text-decoration:none}
+.footer-logo span{color:var(--accent)}
+.footer-brand p,.footer-company span{margin:0;color:var(--muted);font-size:.85rem;line-height:1.55}
+.footer-company strong{font-size:.9rem;letter-spacing:.04em;color:var(--ink)}
+.footer-company a{font-size:.85rem;color:var(--accent);text-decoration:none}
+.footer-company a:hover{text-decoration:underline}
+.footer-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:7px 18px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.75rem;line-height:1.5}
+@media(max-width:600px){.footer-inner{grid-template-columns:1fr;gap:20px}.footer-meta{grid-column:auto;flex-direction:column;gap:5px}}
