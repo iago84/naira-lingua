@@ -13,7 +13,7 @@ const labels = {
   discarded: "Datos dañados descartados.", pendingDiscarded: "Cambios pendientes descartados.",
   external: "El progreso ha cambiado en otra pestaña. Actualiza los datos antes de continuar trabajando.",
   refresh: "Actualizar datos desde otra pestaña",
-  pendingRefresh: "Hay cambios locales pendientes. Descarga primero la copia JSON o descarta explícitamente esos cambios para poder actualizar.",
+  pendingRefresh: "Hay cambios locales pendientes. Descarga una copia JSON y después descarta explícitamente esos cambios para poder actualizar.",
   refreshed: "Progreso actualizado desde el almacenamiento compartido.",
   confirmImport: "La importación reemplazará el progreso guardado. ¿Continuar?",
   confirmDiscard: "Se eliminarán los datos dañados y su copia de recuperación. ¿Continuar?",
