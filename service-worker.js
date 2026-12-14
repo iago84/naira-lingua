@@ -1,5 +1,78 @@
-const CACHE="naira-lingua-v2";
-const SHELL=["./","./index.html","./app.css","./manifest.webmanifest","./assets/icons/icon.svg","./js/main.js","./js/util.js","./js/i18n.js","./js/langs.js","./js/store.js","./js/router.js","./js/data.js","./js/pairs.js","./js/core/reading.js","./js/services/tts.js","./js/views/common.js","./js/views/home.js","./js/views/pick.js","./js/views/study.js","./js/views/quiz.js","./js/views/lessons.js","./js/views/alphabet.js","./js/views/dictionary.js","./js/views/progress.js"];
-self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
-self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener("fetch",e=>{const url=new URL(e.request.url);if(e.request.method!=="GET"||url.origin!==location.origin)return;if(url.pathname.includes("/data/")){e.respondWith(caches.open(CACHE).then(async c=>{const cached=await c.match(e.request),network=fetch(e.request).then(r=>{if(r.ok)c.put(e.request,r.clone());return r;}).catch(()=>cached);return cached||network;}));return;}e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{if(res.ok)caches.open(CACHE).then(c=>c.put(e.request,res.clone()));return res;}).catch(()=>caches.match("./index.html"))));});
+const CACHE = "naira-lingua-v3";
+const SHELL = [
+  "./",
+  "./index.html",
+  "./app.css",
+  "./manifest.webmanifest",
+  "./assets/icons/icon.svg",
+  "./js/main.js",
+  "./js/util.js",
+  "./js/i18n.js",
+  "./js/langs.js",
+  "./js/store.js",
+  "./js/router.js",
+  "./js/data.js",
+  "./js/pairs.js",
+  "./js/core/reading.js",
+  "./js/services/tts.js",
+  "./js/views/common.js",
+  "./js/views/home.js",
+  "./js/views/pick.js",
+  "./js/views/study.js",
+  "./js/views/quiz.js",
+  "./js/views/lessons.js",
+  "./js/views/alphabet.js",
+  "./js/views/dictionary.js",
+  "./js/views/progress.js"
+];
+
+self.addEventListener("install", event => {
+  event.waitUntil(
+    caches.open(CACHE)
+      .then(cache => cache.addAll(SHELL))
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener("activate", event => {
+  event.waitUntil(
+    caches.keys()
+      .then(keys => Promise.all(
+        keys.filter(key => key !== CACHE).map(key => caches.delete(key))
+      ))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener("fetch", event => {
+  const request = event.request;
+  const url = new URL(request.url);
+
+  if (request.method !== "GET" || url.origin !== location.origin) return;
+
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+
+    // Network-first keeps deployed HTML, modules, styles and lesson data fresh.
+    // Successful responses are cached so the app remains usable offline.
+    try {
+      const response = await fetch(request);
+      if (response.ok && response.type !== "opaque") {
+        await cache.put(request, response.clone());
+      }
+      return response;
+    } catch (error) {
+      const cached = await cache.match(request);
+      if (cached) return cached;
+
+      // GitHub Pages serves the app shell for the site root; use it as the
+      // offline fallback for navigation requests that were not cached yet.
+      if (request.mode === "navigate") {
+        const shell = await cache.match("./index.html");
+        if (shell) return shell;
+      }
+
+      throw error;
+    }
+  })());
+});
