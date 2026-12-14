@@ -31,7 +31,7 @@ test("la portada no genera desbordamiento horizontal en la matriz responsive", a
 test("el menú móvil abre, expone estado accesible y se cierra al navegar", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
-  const toggle = page.getByRole("button", { name: "Abrir menú" });
+  const toggle = page.locator("#mobileMenuToggle");
   const menu = page.locator("#topbarMenu");
   await expect(toggle).toBeVisible();
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
