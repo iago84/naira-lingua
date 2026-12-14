@@ -1,5 +1,6 @@
 import { esc } from "../util.js";
 import { page } from "./common.js";
+import { downloadLanguagePack, getLanguagePackStatus, removeLanguagePack } from "../offline-packs.js";
 
 const labels = {
   title: "Datos y almacenamiento", intro: "Administra tu progreso y conserva una copia de seguridad local.",
@@ -17,7 +18,11 @@ const labels = {
   refreshed: "Progreso actualizado desde el almacenamiento compartido.",
   confirmImport: "La importación reemplazará el progreso guardado. ¿Continuar?",
   confirmDiscard: "Se eliminarán los datos dañados y su copia de recuperación. ¿Continuar?",
-  confirmPending: "Se perderán los cambios pendientes que aún no se han guardado. ¿Continuar?"
+  confirmPending: "Se perderán los cambios pendientes que aún no se han guardado. ¿Continuar?",
+  offlineTitle: "Contenido sin conexión", offlineHelp: "Descarga los datos de un idioma para estudiar sin conexión. Cada paquete incluye vocabulario, lecciones y recursos compartidos.",
+  offlineDownload: "Descargar idioma", offlineRemove: "Eliminar descarga", offlineChecking: "Comprobando disponibilidad…",
+  offlineReady: "Paquete disponible sin conexión.", offlineMissing: "Paquete no descargado.", offlineDownloading: "Descargando paquete…",
+  offlineDownloaded: "Paquete descargado y disponible sin conexión.", offlineRemoved: "Descarga eliminada.", offlineError: "No se pudo gestionar el paquete:"
 };
 function statusRows(m) {
   const yn = value => value ? labels.yes : labels.no;
@@ -27,7 +32,7 @@ function statusRows(m) {
   <dt>${labels.recovery}</dt><dd>${yn(m.recoveryAvailable)}</dd><dt>${labels.pending}</dt><dd>${yn(m.pendingWrite)}</dd>
   <dt>${labels.error}</dt><dd>${esc(m.lastError || labels.no)}</dd></dl>`;
 }
-export function renderDataManagement(metrics, message = "") {
+export function renderDataManagement(metrics, message = "", languages = ["es"]) {
   const actions = ['<button class="btn primary" id="dataExport" type="button">Descargar copia JSON</button>',
     '<label class="btn" for="dataImportFile">Importar copia JSON</label>',
     '<input id="dataImportFile" type="file" accept="application/json,.json" hidden>'];
@@ -42,15 +47,51 @@ export function renderDataManagement(metrics, message = "") {
     <section class="card data-management" aria-labelledby="dataStatusTitle"><h2 id="dataStatusTitle">${labels.status}</h2>
     ${externalNotice}${statusRows(metrics)}<p class="muted" id="dataMessage" role="status" aria-live="polite">${esc(message || labels.ready)}</p></section>
     <section class="card data-management" aria-labelledby="dataBackupTitle"><h2 id="dataBackupTitle">Copia de seguridad</h2>
-    <p>${labels.importHelp}</p><div class="data-actions">${actions.join("")}</div></section>`);
+    <p>${labels.importHelp}</p><div class="data-actions">${actions.join("")}</div></section>
+    <section class="card data-management" aria-labelledby="offlinePackTitle"><h2 id="offlinePackTitle">${labels.offlineTitle}</h2>
+    <p>${labels.offlineHelp}</p><div class="data-actions"><label for="offlineLanguage">Idioma</label>
+    <select id="offlineLanguage">${languages.map(lang => `<option value="${esc(lang)}">${esc(lang.toUpperCase())}</option>`).join("")}</select>
+    <button class="btn primary" id="offlineDownload" type="button">${labels.offlineDownload}</button>
+    <button class="btn" id="offlineRemove" type="button" hidden>${labels.offlineRemove}</button></div>
+    <p class="muted" id="offlinePackStatus" role="status" aria-live="polite">${labels.offlineChecking}</p></section>`);
 }
-export function mountDataManagement(root, { store }) {
+export function mountDataManagement(root, { store, languages = ["es"] }) {
   let message = "";
   let disposed = false;
   const draw = () => {
     if (disposed) return;
     const metrics = { ...store.getStorageMetrics(), externalChange: store.hasExternalChanges() ? store.getStorageStatus().externalChange : null };
-    root.innerHTML = renderDataManagement(metrics, message);
+    root.innerHTML = renderDataManagement(metrics, message, languages);
+    const languageSelect = root.querySelector("#offlineLanguage");
+    const packStatus = root.querySelector("#offlinePackStatus");
+    const removeButton = root.querySelector("#offlineRemove");
+    const updatePackStatus = async () => {
+      try {
+        const status = await getLanguagePackStatus(languageSelect.value);
+        if (packStatus) packStatus.textContent = status.available ? labels.offlineReady : `${labels.offlineMissing} (${status.cached}/${status.total} archivos)`;
+        if (removeButton) removeButton.hidden = !status.available;
+      } catch (error) { if (packStatus) packStatus.textContent = `${labels.offlineError} ${error.message || error}`; }
+    };
+    languageSelect?.addEventListener("change", updatePackStatus);
+    root.querySelector("#offlineDownload")?.addEventListener("click", async () => {
+      const button = root.querySelector("#offlineDownload");
+      button.disabled = true;
+      if (packStatus) packStatus.textContent = labels.offlineDownloading;
+      try {
+        await downloadLanguagePack(languageSelect.value);
+        if (packStatus) packStatus.textContent = labels.offlineDownloaded;
+      } catch (error) {
+        if (packStatus) packStatus.textContent = `${labels.offlineError} ${error.message || error}`;
+      } finally { button.disabled = false; await updatePackStatus(); }
+    });
+    removeButton?.addEventListener("click", async () => {
+      try {
+        await removeLanguagePack(languageSelect.value);
+        if (packStatus) packStatus.textContent = labels.offlineRemoved;
+      } catch (error) { if (packStatus) packStatus.textContent = `${labels.offlineError} ${error.message || error}`; }
+      await updatePackStatus();
+    });
+    updatePackStatus();
     root.querySelector("#dataExport")?.addEventListener("click", () => {
       try {
         const blob = new Blob([store.exportData()], { type: "application/json" });
