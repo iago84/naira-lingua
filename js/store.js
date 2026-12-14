@@ -81,12 +81,62 @@ function normalizeState(data) {
   };
 }
 
-export function createStore(storage) {
+export function createStore(storage, options = {}) {
   let corrupted = false;
   let storageMode = "persistent";
   let lastStorageError = null;
   let baselineRaw = null;
   let pendingWrite = null;
+  let externalChange = null;
+  const listeners = new Set();
+  const eventTarget = options.eventTarget ?? (typeof globalThis.addEventListener === "function" ? globalThis : null);
+  let storageListener = null;
+
+  function notifyExternalChange(detail) {
+    if (!detail || (detail.key !== null && detail.key !== NS && detail.key !== RECOVERY_KEY)) return;
+    if (detail.key === NS && detail.newValue === baselineRaw) return;
+    externalChange = { key: detail.key, observedAt: Date.now() };
+    const snapshot = { ...externalChange };
+    for (const listener of listeners) listener(snapshot);
+  }
+
+  function handleStorageEvent(event) {
+    notifyExternalChange({ key: event.key, newValue: event.newValue });
+  }
+
+  function subscribeExternalChanges(callback) {
+    if (typeof callback !== "function") throw new TypeError("El listener debe ser una función.");
+    listeners.add(callback);
+    if (!storageListener && eventTarget?.addEventListener) {
+      storageListener = handleStorageEvent;
+      eventTarget.addEventListener("storage", storageListener);
+    }
+    return () => {
+      listeners.delete(callback);
+      if (listeners.size === 0 && storageListener) {
+        eventTarget.removeEventListener?.("storage", storageListener);
+        storageListener = null;
+      }
+    };
+  }
+
+  function hasExternalChanges() { return externalChange !== null; }
+
+  function refreshFromStorage() {
+    if (pendingWrite) throw new StorageQuotaError("Hay cambios pendientes. Expórtalos o descártalos antes de actualizar desde otra pestaña.");
+    if (corrupted) throw new StorageRecoveryError("Recupera los datos dañados antes de actualizar.");
+    const raw = storage.getItem(NS);
+    const state = raw ? normalizeState(JSON.parse(raw)) : clone(EMPTY);
+    baselineRaw = raw;
+    externalChange = null;
+    return clone(state);
+  }
+
+  function dispose() {
+    if (storageListener) eventTarget.removeEventListener?.("storage", storageListener);
+    storageListener = null;
+    listeners.clear();
+  }
 
   function readAll() {
     if (corrupted) return clone(EMPTY);
@@ -116,6 +166,7 @@ export function createStore(storage) {
   function save(state) {
     if (corrupted) throw new StorageRecoveryError();
     if (pendingWrite) throw new StorageQuotaError("Hay cambios pendientes de exportar. Exporta esos datos o descártalos antes de continuar.");
+    if (externalChange) throw new StorageConflictError("Otra pestaña ha modificado el progreso. Actualiza los datos antes de guardar.");
     const currentRaw = storage.getItem(NS);
     if (currentRaw !== baselineRaw) {
       lastStorageError = new StorageConflictError();
@@ -125,6 +176,7 @@ export function createStore(storage) {
     try {
       storage.setItem(NS, serialized);
       baselineRaw = serialized;
+      externalChange = null;
     } catch (error) {
       lastStorageError = error;
       if (error?.name === "QuotaExceededError" || error?.name === "NS_ERROR_DOM_QUOTA_REACHED" || error?.code === 22 || error?.code === 1014) {
@@ -281,6 +333,7 @@ export function createStore(storage) {
     getLessonProgress, recordLessonAnswer,
     resetPair(a, b) { const state = readAll(); delete state.pairs[pairKey(a, b)]; save(state); },
     getTheme, setTheme, exportData, importData, recoverData, discardCorruptedData, getStorageMetrics, hasPendingWrite, discardPendingWrite,
-    getStorageStatus() { return { corrupted, pendingWrite: pendingWrite !== null, mode: storageMode, lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null }; }
+    getStorageStatus() { return { corrupted, pendingWrite: pendingWrite !== null, externalChange: externalChange ? { ...externalChange } : null, mode: storageMode, lastError: lastStorageError ? String(lastStorageError.message || lastStorageError) : null }; },
+    subscribeExternalChanges, hasExternalChanges, refreshFromStorage, dispose
   };
 }
