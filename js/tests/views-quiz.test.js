@@ -86,3 +86,14 @@ test("renderQuiz displays explicit lexical stress annotations", () => {
   assert.match(html, /молоко́/);
   assert.match(html, /вода́/);
 });
+
+
+test("renderQuiz exposes progress and selected-answer state accessibly", () => {
+  const q = { prompt: "hola", answer: "bonjour", options: ["bonjour", "merci", "salut", "coucou"] };
+  const html = renderQuiz({ t: tt, q, i: 1, total: 4, chosen: "merci" });
+  assert.match(html, /role="progressbar"/);
+  assert.match(html, /aria-valuenow="2"/);
+  assert.match(html, /aria-pressed="true"/);
+  assert.match(html, /class="btn option wrong"/);
+  assert.match(html, /class="btn option correct"/);
+});
