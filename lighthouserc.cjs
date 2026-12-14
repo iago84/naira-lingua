@@ -14,8 +14,8 @@ module.exports = {
         "categories:accessibility": ["error", { minScore: 0.90 }],
         "categories:best-practices": ["warn", { minScore: 0.90 }],
         "categories:seo": ["warn", { minScore: 0.90 }],
-        "resource-summary:total:byte-weight": ["warn", { maxNumericValue: 2500000 }],
-        "resource-summary:total:requests": ["warn", { maxNumericValue: 80 }]
+        "resource-summary:total:size": ["warn", { maxNumericValue: 2500000 }],
+        "resource-summary:total:count": ["warn", { maxNumericValue: 80 }]
       }
     },
     upload: { target: "temporary-public-storage" }
