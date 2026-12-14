@@ -84,7 +84,9 @@ function normalizeState(data) {
 export function createStore(storage) {
   let corrupted = false;
   let storageMode = "persistent";
-  let lastStorageError = null;\n  let baselineRaw = null;\n  let pendingWrite = null;
+  let lastStorageError = null;
+  let baselineRaw = null;
+  let pendingWrite = null;
 
   function readAll() {
     if (corrupted) return clone(EMPTY);
