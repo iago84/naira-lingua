@@ -23,6 +23,17 @@ jobs:
           npx playwright install chromium
       - name: Browser QA (Playwright + axe)
         run: npx playwright test
+      - name: Lighthouse CI (performance and Core Web Vitals)
+        run: |
+          npm install --no-save --no-package-lock @lhci/cli@0.15.1
+          npx lhci autorun --config=lighthouserc.cjs
+      - name: Upload Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci/
+          if-no-files-found: ignore
       - name: Upload browser QA report
         if: always()
         uses: actions/upload-artifact@v4
