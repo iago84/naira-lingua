@@ -203,3 +203,8 @@ The pair-aware runtime now accepts all verified target-language variants for typ
 ## Active UI locale parity
 
 The interface catalogue now includes all 13 active lesson languages, including Russian. All 13 locale maps expose the same 100 interface keys. Theme labels were corrected from Spanish placeholders in the non-Spanish locales. The regression suite checks locale availability, key parity and translated theme labels.
+
+
+## Draft package exposure
+
+The first runtime review found that the generated manifest lists all 19 registered languages, including six empty draft packages. The app had been using that manifest list directly in pair selectors and related views. The runtime now uses the generated active-language registry (`js/langs.js`) for default pairs, home, pair selection, TTS controls and data management. The six draft codes are therefore not offered as study choices. Unit and browser regressions assert the active 13-language set and the exclusion of `bm, ha, ny, wo, yo, zu`.
