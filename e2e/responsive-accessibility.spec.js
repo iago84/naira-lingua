@@ -132,3 +132,55 @@ test("la PWA mantiene la portada y la navegación disponibles tras una primera v
 
   await context.setOffline(false);
 });
+
+test("el cambio manual entre tema claro y oscuro modifica toda la interfaz y persiste", async ({ page }) => {
+  // El tema oscuro debe funcionar aunque el sistema operativo prefiera el modo claro.
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("/");
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await expect(page.locator("#home-title")).toBeVisible();
+
+  const root = page.locator("html");
+  const themeToggle = page.locator("#themeToggle");
+  await expect(root).toHaveClass(/theme-light/);
+
+  const light = await page.evaluate(() => ({
+    background: getComputedStyle(document.body).backgroundImage,
+    text: getComputedStyle(document.body).color,
+    topbar: getComputedStyle(document.querySelector(".topbar")).backgroundColor,
+    scheme: getComputedStyle(document.documentElement).colorScheme,
+  }));
+  expect(light.background).toContain("rgb(253, 243, 215)");
+  expect(light.text).toBe("rgb(46, 42, 34)");
+  expect(light.scheme).toBe("light");
+
+  await themeToggle.click();
+  await expect(root).toHaveClass(/theme-dark/);
+  const dark = await page.evaluate(() => ({
+    background: getComputedStyle(document.body).backgroundImage,
+    text: getComputedStyle(document.body).color,
+    topbar: getComputedStyle(document.querySelector(".topbar")).backgroundColor,
+    scheme: getComputedStyle(document.documentElement).colorScheme,
+    themeColor: document.querySelector('meta[name="theme-color"]').content,
+  }));
+  expect(dark.background).toContain("rgb(28, 25, 18)");
+  expect(dark.background).toContain("rgb(20, 19, 15)");
+  expect(dark.text).toBe("rgb(239, 233, 220)");
+  expect(dark.topbar).toBe("rgba(28, 26, 21, 0.88)");
+  expect(dark.scheme).toBe("dark");
+  expect(dark.themeColor).toBe("#14130f");
+
+  // La preferencia elegida debe sobrevivir a una recarga.
+  await page.reload();
+  await expect(root).toHaveClass(/theme-dark/);
+
+  await themeToggle.click();
+  await expect(root).toHaveClass(/theme-light/);
+  const restoredLight = await page.evaluate(() => ({
+    background: getComputedStyle(document.body).backgroundImage,
+    scheme: getComputedStyle(document.documentElement).colorScheme,
+  }));
+  expect(restoredLight.background).toContain("rgb(253, 243, 215)");
+  expect(restoredLight.scheme).toBe("light");
+});
