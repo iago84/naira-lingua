@@ -164,6 +164,26 @@ test("renderLesson shows source-backed stress and morphology hints when availabl
   assert.match(html, /Género: neutro/);
 });
 
+
+test("renderLesson localiza las pistas léxicas según el idioma de interfaz", () => {
+  const lesson = {
+    ...LESSON,
+    concepts: ["c:milk"],
+    lexical_metadata: { "c:milk": { term: "молоко", stress_marked: "молоко́",
+      gender: "neuter", morphology: { aspect: "perfective" } } },
+    exercises: [{ type: "choice", items: [{ concept: "c:milk", prompt: "leche",
+      answer: "молоко", options: ["молоко", "вода"] }] }],
+  };
+  const german = renderLesson({ t: tt, lesson, uiLang: "de", srcLang: "es" });
+  assert.match(german, /Betonung: молоко́/);
+  assert.match(german, /Genus: Neutrum/);
+  assert.match(german, /Aspekt: perfektiv/);
+  const japanese = renderLesson({ t: tt, lesson, uiLang: "ja", srcLang: "es" });
+  assert.match(japanese, /アクセント: молоко́/);
+  assert.match(japanese, /性: 中性/);
+  assert.match(japanese, /アスペクト: 完了相/);
+});
+
 test("renderLessonList agrupa unidades y refleja el progreso persistido", () => {
   const lessons = [
     { ...LESSON, id: "fr-u1-l1", unit: 1, lesson: 1 },
