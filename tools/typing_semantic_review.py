@@ -76,14 +76,14 @@ def collect_typing_review(repo_root: Path) -> dict:
                         totals["verified_variant_matches"] += 1
                         verified_aliases.append({**base, "matched_verified_variants": matched})
                     else:
+                        if not canonical:
+                            totals["missing_target_term"] += 1
                         english_matches = [value for value in authored if normalize(value) in english_by_concept.get(concept, set())]
                         if lang != "en" and english_matches:
                             totals["english_gloss_leak"] += 1
                             candidates.append({**base, "diagnosis": "english-gloss-leak", "matched_english_glosses": english_matches})
                         else:
                             totals["semantic_review"] += 1
-                            if not canonical:
-                                totals["missing_target_term"] += 1
                             candidates.append({**base, "diagnosis": "semantic-review", "matched_english_glosses": []})
     return {
         "schema_version": 1,
