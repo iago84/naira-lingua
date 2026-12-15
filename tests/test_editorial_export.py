@@ -96,3 +96,30 @@ def test_xlsx_export_contains_review_sheets(tmp_path):
     assert "00_RESUMEN" in workbook.sheetnames
     assert any(name.endswith("QUIZ") for name in workbook.sheetnames)
     assert any(name.endswith("REVIEW") for name in workbook.sheetnames)
+
+
+def test_unknown_exercise_types_are_preserved_in_other_sheet(tmp_path):
+    root = _repo(tmp_path)
+    lesson_path = root / "corpus/languages/zh/lessons/u1-l1.json"
+    lesson = json.loads(lesson_path.read_text(encoding="utf-8"))
+    lesson["exercises"].append({
+        "type": "cloze", "title": {"zh": "填空"},
+        "items": [{"concept": "c:g.hello", "prompt": "Fill it", "answer": "你好",
+                   "customField": {"keep": True}}],
+    })
+    lesson_path.write_text(json.dumps(lesson, ensure_ascii=False), encoding="utf-8")
+    package = collect_pair(root, "es", "zh")
+    other = package["sheets"]["OTROS"][0]
+    assert other["exercise_type"] == "cloze"
+    assert json.loads(other["raw_item"])["customField"] == {"keep": True}
+
+
+def test_choice_answer_mismatch_is_flagged_without_rewriting_corpus(tmp_path):
+    root = _repo(tmp_path)
+    lesson_path = root / "corpus/languages/zh/lessons/u1-l1.json"
+    lesson = json.loads(lesson_path.read_text(encoding="utf-8"))
+    lesson["exercises"][0]["items"][0]["answer"] = "不匹配"
+    lesson_path.write_text(json.dumps(lesson, ensure_ascii=False), encoding="utf-8")
+    package = collect_pair(root, "es", "zh")
+    assert any(issue["issue_type"] == "answer_not_in_options"
+               for issue in package["sheets"]["ISSUES"])
