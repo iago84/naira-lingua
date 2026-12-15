@@ -237,6 +237,9 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
   let checkedItems = 0;
   let originalItems = 0;
   const droppedByType = {};
+  const droppedBySource = {};
+  const droppedByTarget = {};
+  const droppedByPair = {};
   for (const targetLang of activeLanguages) {
     const targetTerms = termPacks[targetLang];
     const targetTermByConcept = new Map([...preferredTerms(targetTerms)].map(([concept, row]) => [concept, row.term]));
@@ -267,7 +270,12 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
           const originalCount = (original.items || []).length;
           const adaptedCount = (current.items || []).length;
           originalItems += originalCount;
-          droppedByType[original.type] = (droppedByType[original.type] || 0) + originalCount - adaptedCount;
+          const dropped = originalCount - adaptedCount;
+          droppedByType[original.type] = (droppedByType[original.type] || 0) + dropped;
+          droppedBySource[sourceLang] = (droppedBySource[sourceLang] || 0) + dropped;
+          droppedByTarget[targetLang] = (droppedByTarget[targetLang] || 0) + dropped;
+          const pairKey = sourceLang + "->" + targetLang;
+          droppedByPair[pairKey] = (droppedByPair[pairKey] || 0) + dropped;
         }
         for (const exercise of adapted) {
           for (const item of exercise.items || []) {
@@ -303,7 +311,7 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
   }
   assert.equal(checkedLessons, 13 * 12 * 20);
   assert.ok(checkedItems > 0, "la integración debe validar ejercicios reales");
-  t.diagnostic(`real-corpus pair audit: lessons=${checkedLessons}, originalItems=${originalItems}, adaptedItems=${checkedItems}, droppedByType=${JSON.stringify(droppedByType)}`);
+  t.diagnostic("real-corpus pair audit: lessons=" + checkedLessons + ", originalItems=" + originalItems + ", adaptedItems=" + checkedItems + ", droppedByType=" + JSON.stringify(droppedByType) + ", droppedBySource=" + JSON.stringify(droppedBySource) + ", droppedByTarget=" + JSON.stringify(droppedByTarget) + ", droppedByPair=" + JSON.stringify(droppedByPair));
 });
 
 
