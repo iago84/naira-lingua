@@ -203,5 +203,8 @@ test("renderLesson localiza los controles de ejercicio según el idioma de inter
   assert.match(german, /Nach oben/);
   const japanese = renderLesson({ t: tt, lesson, uiLang: "ja", srcLang: "es" });
   assert.match(japanese, /答えを入力してください/);
-  assert.match(japanese, /聞いて答えてください/);\n  assert.match(japanese, /訳を書いてください/);\n  const chinese = renderLesson({ t: tt, lesson, uiLang: "zh", srcLang: "es" });\n  assert.match(chinese, /写出翻译/);
+  assert.match(japanese, /聞いて答えてください/);
+  assert.match(japanese, /訳を書いてください/);
+  const chinese = renderLesson({ t: tt, lesson, uiLang: "zh", srcLang: "es" });
+  assert.match(chinese, /写出翻译/);
 });
