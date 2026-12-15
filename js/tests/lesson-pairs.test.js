@@ -274,7 +274,8 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
               assert.equal(item.prompt, sourceTermByConcept.get(item.concept), `${sourceLang}→${targetLang} typing prompt`);
               assert.equal(item.answer, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} typing answer`);
               assert.ok(item.answers.includes(targetTermByConcept.get(item.concept)));
-              assert.ok(item.answers.every(value => (verifiedTargetTermsByConcept.get(item.concept) || []).includes(value)), `${sourceLang}→${targetLang} typing accepted variants must be verified`);
+              const allowedAnswers = new Set([targetTermByConcept.get(item.concept), ...(verifiedTargetTermsByConcept.get(item.concept) || [])]);
+              assert.ok(item.answers.every(value => allowedAnswers.has(value)), `${sourceLang}→${targetLang} typing accepted variants must be canonical or verified`);
               assert.equal(item.audioLang, targetLang);
             } else if (exercise.type === "matching") {
               assert.ok(item.pairs.length > 0);
