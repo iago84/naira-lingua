@@ -64,3 +64,27 @@ well-phrased. Those require a competent human review.
 - JSON/list values are serialized as JSON strings in CSV/XLSX cells.
 - Source/target direction is explicit: ES→ZH and ZH→ES are separate packages.
 - XLSX is the multi-sheet review format; CSV is the interoperable flat format.
+
+
+## Import approved corrections
+
+The `REVIEW` sheet includes `target_field`. After editing the review sheet,
+export that sheet as CSV and mark only fully checked rows as `APPROVED`.
+The importer defaults to dry-run:
+
+```bash
+python -m tools.editorial_import . --input reviewed-ES-ZH.csv
+```
+
+Inspect `reports/editorial/import-preview.json`. To apply the approved rows:
+
+```bash
+python -m tools.editorial_import . --input reviewed-ES-ZH.csv --apply
+```
+
+Before writing, the importer creates byte-for-byte backups under
+`reports/editorial/backups/`. It refuses the entire apply operation if any
+APPROVED row is invalid. Non-approved rows are ignored. Only a narrow field
+allowlist is supported; unsupported fields are rejected rather than guessed.
+Run `python -m tools.check_all .` and the test suite after applying changes,
+then commit through a normal review PR.
