@@ -25,7 +25,7 @@ def valid_pack():
 def test_current_repository_registry_is_valid():
     errors, total, active = language_registry.audit_registry(ROOT)
     assert errors == []
-    assert total == 19
+    assert total == 28  # 13 active + 15 draft language packs
     assert active == 13
     assert language_registry.check_generated_registry(ROOT) == []
     assert language_registry.run(ROOT, check_generated=True) == 0
