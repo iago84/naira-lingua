@@ -45,6 +45,11 @@ function matchingLookupKey(value) {
   return norm(value).replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
 }
 
+function matchingAliases(value) {
+  const full = String(value ?? "");
+  return [...new Set([full, ...full.split(/[\/／]/u)].map(matchingLookupKey).filter(Boolean))];
+}
+
 function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms, referenceTerms) {
   const exact = new Map();
   const relaxed = new Map();
@@ -58,12 +63,12 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
   for (const row of targetTerms) {
     if (!lessonConcepts.includes(row.concept) || !row.term) continue;
     add(exact, norm(row.term), row.concept);
-    add(relaxed, matchingLookupKey(row.term), row.concept);
+    for (const alias of matchingAliases(row.term)) add(relaxed, alias, row.concept);
   }
   for (const row of referenceTerms || []) {
     if (!lessonConcepts.includes(row.concept) || !row.term) continue;
     add(referenceExact, norm(row.term), row.concept);
-    add(referenceRelaxed, matchingLookupKey(row.term), row.concept);
+    for (const alias of matchingAliases(row.term)) add(referenceRelaxed, alias, row.concept);
   }
   const resolveFrom = (value, exactIndex, relaxedIndex) => {
     const exactMatches = exactIndex.get(norm(value));
