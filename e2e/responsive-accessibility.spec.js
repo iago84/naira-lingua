@@ -276,6 +276,8 @@ test("pares con escritura RTL, kana/kanji, devanagari y cirílico conservan sus 
 
 test("los selectores de pares solo muestran idiomas activos", async ({ page }) => {
   await page.goto("/#/pick");
+  await expect(page.locator("#srcLang")).toBeVisible();
+  await expect(page.locator("#tgtLang")).toBeVisible();
   const sourceCodes = await page.locator("#srcLang option").evaluateAll(options => options.map(option => option.value));
   const targetCodes = await page.locator("#tgtLang option").evaluateAll(options => options.map(option => option.value));
   const active = ["de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh"];
