@@ -143,7 +143,7 @@ def main(argv=None) -> int:
         destination = Path(args.output)
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(rendered, encoding="utf-8", newline="\n")
-        print(f"Review queue: {destination}; candidates={report['summary']['semantic_review']}; verified variants={report['summary']['verified_variant_matches']}")
+        print(f"Review queue: {destination}; total={len(report['candidates'])}; English gloss leaks={report['summary']['english_gloss_leak']}; semantic review={report['summary']['semantic_review']}; verified variants={report['summary']['verified_variant_matches']}")
     else:
         print(rendered)
     return 0
