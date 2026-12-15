@@ -165,7 +165,7 @@ def main(argv=None) -> int:
     elif args.format == "csv":
         import io
         stream = io.StringIO(newline="")
-        fields = ["language", "lesson_id", "diagnosis", "concept", "prompt", "authored_answer", "authored_answers", "canonical_term", "canonical_review", "verified_variants", "matched_english_glosses"]
+        fields = ["language", "lesson_id", "diagnosis", "concept", "prompt", "authored_answer", "authored_answers", "canonical_term", "canonical_review", "verified_variants", "matched_english_glosses", "english_gloss_source"]
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         for row in report["candidates"]:
