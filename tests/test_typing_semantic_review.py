@@ -41,11 +41,15 @@ def test_typing_queue_separates_verified_variants_from_unreviewed_candidates(tmp
     }], ensure_ascii=False), encoding="utf-8")
 
     report = collect_typing_review(tmp_path)
-    assert report["summary"]["typing_items"] == 3
+    assert report["summary"]["typing_items"] == 4
+    assert report["summary"]["canonical_matches"] == 0
     assert report["summary"]["verified_variant_matches"] == 1
     assert report["summary"]["semantic_review"] == 1
-    assert report["summary"]["english_gloss_leak"] == 1
+    assert report["summary"]["english_gloss_leak"] == 2
+    assert report["summary"]["english_term_gloss_leak"] == 1
+    assert report["summary"]["english_dialogue_gloss_leak"] == 1
     assert report["candidates"][1]["diagnosis"] == "english-gloss-leak"
+    assert report["candidates"][1]["english_gloss_source"] == "lesson-dialogue"
     assert report["verified_variant_matches"][0]["matched_verified_variants"] == ["您好"]
     assert report["candidates"][0]["canonical_term"] == "谢谢"
     assert "never rewrites" in render_markdown(report)
@@ -59,6 +63,8 @@ def test_real_corpus_queue_accounts_for_all_active_typing_items():
     assert summary["canonical_matches"] == 129
     assert summary["verified_variant_matches"] == 0
     assert summary["english_gloss_leak"] == 218
+    assert summary["english_term_gloss_leak"] == 141
+    assert summary["english_dialogue_gloss_leak"] == 77
     assert summary["semantic_review"] == 7
     assert summary["missing_target_term"] == 0
     assert summary["canonical_matches"] + summary["verified_variant_matches"] + summary["english_gloss_leak"] + summary["semantic_review"] == 354
