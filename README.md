@@ -139,3 +139,33 @@ npx playwright test
 ```
 
 El workflow de GitHub Actions ejecuta estas pruebas en Chromium y publica el informe HTML, capturas y trazas como artefacto cuando corresponde. Consulta [la auditoría responsive y de accesibilidad](docs/ACCESSIBILITY_RESPONSIVE_AUDIT.md) para conocer cobertura, limitaciones y matriz de dispositivos.
+
+
+## Paquetes editoriales por pareja de idiomas
+
+El exportador `tools.editorial_export` genera libros XLSX con hojas por modalidad
+(lecciones, vocabulario, flashcards, quiz, diálogos, listening, matching,
+ordering, escritura, incidencias y revisión), además de CSV independientes.
+Los paquetes son de solo lectura respecto al corpus y distinguen cada dirección
+(ES→ZH no es lo mismo que ZH→ES). Consulta [la guía de paquetes editoriales](docs/EDITORIAL_PAIR_WORKBOOKS.md).
+
+Exportar una pareja:
+
+```bash
+python -m pip install openpyxl
+python -m tools.editorial_export . --source es --target zh --format both --output reports/editorial
+```
+
+Exportar todos los pares dirigidos activos:
+
+```bash
+python -m tools.editorial_export . --all --format both --output reports/editorial
+```
+
+También existe el workflow manual **Editorial pair exports** en GitHub Actions,
+que publica un ZIP de los paquetes como artefacto descargable.
+
+Las correcciones editoriales aprobadas pueden reconciliarse desde la hoja REVIEW
+con `python -m tools.editorial_import . --input reviewed-ES-ZH.csv` (vista previa).
+La escritura requiere `--apply`, crea copias de seguridad y rechaza el lote si
+alguna fila aprobada no cumple las reglas. Consulta la guía antes de aplicar.
