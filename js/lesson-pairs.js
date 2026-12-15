@@ -41,22 +41,41 @@ function optionTransliterations(options, termIndex, lessonConcepts) {
   return Object.fromEntries(options.map(term => [term, byTerm.get(norm(term)) || ""]));
 }
 
+function matchingLookupKey(value) {
+  return norm(value)
+    .replace(/^[\\p{P}\\p{S}]+|[\\p{P}\\p{S}]+$/gu, "")
+    .replace(/\\s+/g, " ");
+}
+
 function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms) {
-  const targetConceptByTerm = new Map();
+  const exact = new Map();
+  const relaxed = new Map();
+  const add = (map, key, concept) => {
+    if (!key) return;
+    if (!map.has(key)) map.set(key, new Set());
+    map.get(key).add(concept);
+  };
   for (const row of targetTerms) {
     if (!lessonConcepts.includes(row.concept) || !row.term) continue;
-    const key = norm(row.term);
-    const previous = targetConceptByTerm.get(key);
-    if (!previous || (row.review === "verified" && previous.review !== "verified")) {
-      targetConceptByTerm.set(key, row);
-    }
+    add(exact, norm(row.term), row.concept);
+    add(relaxed, matchingLookupKey(row.term), row.concept);
   }
-  return (item.pairs || []).flatMap(pair => {
-    const targetRow = targetConceptByTerm.get(norm(pair.left));
-    const source = targetRow && sourceIndex.get(targetRow.concept);
-    const target = targetRow && targetIndex.get(targetRow.concept);
-    return source?.term && target?.term ? [{ left: source.term, right: target.term }] : [];
+  const resolveConcept = value => {
+    const exactMatches = exact.get(norm(value));
+    const matches = exactMatches?.size ? exactMatches : relaxed.get(matchingLookupKey(value));
+    return matches?.size === 1 ? [...matches][0] : null;
+  };
+  const seen = new Set();
+  const pairs = (item.pairs || []).flatMap(pair => {
+    const concept = resolveConcept(pair.left);
+    if (!concept || seen.has(concept)) return [];
+    const source = sourceIndex.get(concept);
+    const target = targetIndex.get(concept);
+    if (!source?.term || !target?.term) return [];
+    seen.add(concept);
+    return [{ left: source.term, right: target.term }];
   });
+  return pairs.length >= 2 ? pairs : [];
 }
 
 /**
