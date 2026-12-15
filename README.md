@@ -106,6 +106,8 @@ Los niveles se marcan `needs_review` porque son estimaciones editoriales por tem
 
 ## Añadir idiomas
 
+El procedimiento operativo completo está en [docs/ADDING_LANGUAGES_RUNBOOK.md](docs/ADDING_LANGUAGES_RUNBOOK.md): preparar corpus y metadatos, actualizar el registro, generar datos, validar, ejecutar CI y publicar mediante PR. La especificación del formato y del scaffold sigue en [docs/LANGUAGE_PACKS.md](docs/LANGUAGE_PACKS.md).
+
 El alta de idiomas se gestiona mediante Language Packs declarativos. La guía
 incluye el scaffold seguro, metadatos, transliteración, revisión editorial y
 validación previa a PR: [docs/LANGUAGE_PACKS.md](docs/LANGUAGE_PACKS.md#12-contributor-workflow--add-a-language).
