@@ -274,3 +274,23 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", () => {
   assert.equal(checkedLessons, 13 * 12 * 20);
   assert.ok(checkedItems > 0, "la integración debe validar ejercicios reales");
 });
+
+
+test("typing acepta variantes explícitamente verificadas del idioma objetivo", () => {
+  const [typing] = adaptLessonExercises([{ type: "typing", items: [
+    { concept: "hello", prompt: "hola", answer: "Hello.", answers: ["Hello."] },
+  ] }], {
+    lessonConcepts: ["hello"],
+    sourceTerms: [{ concept: "hello", term: "hola", review: "verified" }],
+    targetTerms: [
+      { concept: "hello", term: "你好", review: "verified" },
+      { concept: "hello", term: "您好", review: "verified" },
+      { concept: "hello", term: "你好呀", review: "needs_review" },
+    ],
+    sourceLang: "es",
+    targetLang: "zh",
+  });
+  assert.equal(typing.items[0].answer, "你好");
+  assert.deepEqual(typing.items[0].answers, ["你好", "您好"]);
+  assert.ok(!typing.items[0].answers.includes("你好呀"));
+});
