@@ -193,6 +193,14 @@ def collect_pair(root: str | Path, source: str, target: str) -> dict[str, Any]:
                 }
                 if sheet == "OTROS":
                     sheets[sheet].append({k: record.get(k, "") for k in SHEET_FIELDS[sheet]})
+                elif sheet == "FLASHCARDS":
+                    sheets[sheet].append({
+                        "item_id": item_id, "lesson_id": lesson_id, "concept": item.get("concept", ""),
+                        "front": item.get("prompt", ""), "back": _json(item.get("answer", "")),
+                        "transliteration": item.get("answerTranslit", ""), "ipa": item.get("ipa", ""),
+                        "speaker": item.get("speaker", ""), "editorial_status": INITIAL_STATUS,
+                        "raw_item": _json(item),
+                    })
                 elif sheet == "QUIZ":
                     sheets[sheet].append({k: record.get(k, "") for k in SHEET_FIELDS[sheet]})
                 elif sheet == "LISTENING":
