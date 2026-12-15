@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from . import common
 
-UI_LANGUAGES = ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "sw", "ur", "zh")
+UI_LANGUAGES = ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh")
 
 
 def audit_lesson(lesson: dict, ui_languages=UI_LANGUAGES) -> dict:
