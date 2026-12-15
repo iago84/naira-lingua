@@ -70,14 +70,14 @@ def collect_report(repo_dir) -> dict:
     if russian_dir.exists():
         for path in sorted(russian_dir.glob("*.json")):
             row = common.read_json(path, default={})
-            russian_metadata[row.get("id", "")] = {field: (row.get(field) or {}).get("ru") for field in ("title", "objectives", "explanation")}
+            russian_metadata[(row.get("unit"), row.get("lesson"))] = {field: (row.get(field) or {}).get("ru") for field in ("title", "objectives", "explanation")}
     for lang_dir in sorted(path for path in root.iterdir() if path.is_dir()):
         lesson_dir = lang_dir / "lessons"
         if not lesson_dir.exists():
             continue
         for path in sorted(lesson_dir.glob("*.json")):
             lesson = common.read_json(path, default={})
-            item = audit_lesson(lesson, metadata_fallback=russian_metadata.get(lesson.get("id", "")))
+            item = audit_lesson(lesson, metadata_fallback=russian_metadata.get((lesson.get("unit"), lesson.get("lesson"))))
             item["path"] = path.relative_to(Path(repo_dir)).as_posix()
             lessons.append(item)
 
