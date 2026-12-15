@@ -23,7 +23,7 @@
 | Matriz sintética de 156 pares | Implementada | Contrato de dirección fuente → destino cubierto por tests. |
 | Integración con corpus real | Implementada y cubierta | Recorre 3.120 combinaciones (260 lecciones × 12 idiomas de origen alternativos); última ejecución válida: 52.584/52.584 ítems conservados, cero pérdidas por tipo. El test ahora falla si se descarta cualquier ejercicio. |
 | Variantes de escritura verificadas | Implementado | Se aceptan variantes del mismo concepto solo si su estado es `verified`. |
-| Cola de revisión semántica | Implementada y clasificada | 354 ítems: 129 coinciden con el término canónico; 218 son respuestas estáticas que coinciden con la glosa inglesa en un destino no inglés; 7 siguen requiriendo adjudicación semántica en el paquete inglés; 1 término alemán para cero permanece en estado needs_review, pero existe como valor. No modifica datos. |
+| Cola de revisión semántica | Implementada y clasificada | 354 ítems: 129 coinciden con el término canónico; 218 son respuestas estáticas que coinciden con la glosa inglesa en un destino no inglés; 7 respuestas inglesas coinciden exactamente con el texto inglés del diálogo de su lección (alineación editorial, no certificación léxica); 0 discrepancias de respuesta semántica permanecen en la cola. El término alemán para cero está presente como `null` y sigue en `needs_review`. No modifica datos. |
 | Localización de controles de lección | Implementada | Labels, títulos, metadatos léxicos y etiquetas TTS adaptados al idioma de interfaz. |
 | Paridad de idiomas de interfaz | Implementada | 13 locales y 100 claves compartidas. Los metadatos de lección en ruso se completan en runtime desde el paquete común ru, alineando por unidad/lección; el auditor ya reconoce ese fallback. |
 | Auditoría de cobertura editorial | Sin huecos de metadatos | `tools.audit_lessons` revisa los 13 locales y el fallback ruso compartido. Último resultado: 260 lecciones, 13 idiomas, cero huecos en títulos, objetivos y explicaciones. |
@@ -91,11 +91,11 @@ La PR #83 permanece abierta hasta que todos los criterios automatizables estén 
 |---|---:|---|
 | Respuesta igual al término canónico | 129 | Correcta estructuralmente |
 | Respuesta estática que coincide con la glosa inglesa en destino no inglés | 218 | Fuga de glosa detectada; el adaptador runtime la sustituye por el término del destino |
-| Candidatos semánticos restantes en inglés | 7 | Requieren adjudicación; no reescribir automáticamente |
+| Respuestas inglesas alineadas con el diálogo de la lección | 7 | Coincidencia exacta con la forma inglesa del diálogo; no implica verificación del término del corpus |
 | Variantes adicionales verificadas | 0 | No se inventan variantes |
 | Conceptos sin término destino | 0 | No se detectaron términos ausentes; el término alemán para cero existe, pero sigue en needs_review |
 
-La cola conserva el diagnóstico de los 225 registros no canónicos y no modifica los JSON editoriales. La fuga inglesa es un defecto direccional demostrado, no una certificación de la calidad del término canónico. El término alemán para cero está presente como null, pero permanece en needs_review y no se promueve a verified.
+La cola conserva el diagnóstico de los 225 registros no canónicos y no modifica los JSON editoriales. La fuga inglesa se desglosa en 141 coincidencias con el índice de términos inglés y 77 coincidencias con la glosa inglesa del diálogo. En el paquete inglés, las siete respuestas restantes coinciden con el diálogo inglés correspondiente y se clasifican como alineadas, no como errores semánticos. La fuga inglesa es un defecto direccional demostrado, no una certificación de la calidad del término canónico. El término alemán para cero está presente como null, pero permanece en needs_review y no se promueve a verified.
 
 ### Revisión del corpus léxico\n\nLa auditoría de estados de revisión encontró 24.660 términos en los 13 paquetes activos: 7.289 verified, 15.434 auto_imported y 1.937 needs_review. Se ha creado la cola de revisión con ancla española por concepto y se publica como artefacto unverified-term-review. La prioridad por idioma y los criterios están en docs/LINGUISTIC_REVIEW_PLAN.md. Esta revisión humana es el principal trabajo lingüístico pendiente.\n\n### Diagnóstico de transliteraciones
 
@@ -107,7 +107,7 @@ La cola conserva el diagnóstico de los 225 registros no canónicos y no modific
 ### Pendiente real para cierre total
 
 1. Confirmar CI verde en el último SHA de PR #83, incluidos el nuevo test de cero pérdidas y la clasificación de fugas inglesas.
-2. Revisar los 7 casos semánticos ingleses y el término alemán ausente.
+2. Revisar el término alemán para cero, que está presente pero sigue en `needs_review`; las siete respuestas inglesas ya se han contrastado con el diálogo y no presentan discrepancia de ejercicio.
 3. Completar revisión humana de las 4.241 lecturas/transliteraciones o mantenerlas expresamente marcadas como no verificadas.
 4. Mantener bm, ha, ny, wo, yo y zu en draft hasta disponer de corpus completo y fixtures.
 5. Tras merge autorizado, comprobar GitHub Pages, carga de recursos, selección de pares, progreso persistente y Service Worker actualizado.
