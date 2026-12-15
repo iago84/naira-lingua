@@ -62,6 +62,28 @@ def test_typing_queue_separates_verified_variants_from_unreviewed_candidates(tmp
     assert "never rewrites" in render_markdown(report)
 
 
+def test_english_typing_answer_matching_dialogue_is_not_a_semantic_mismatch(tmp_path):
+    data = tmp_path / "data"
+    data.mkdir()
+    for lang in ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh"):
+        (data / f"terms.{lang}.json").write_text("[]", encoding="utf-8")
+        (data / f"lessons.{lang}.json").write_text("[]", encoding="utf-8")
+    (data / "terms.en.json").write_text(json.dumps([
+        {"concept": "work", "term": "work /", "review": "auto_imported"},
+    ]), encoding="utf-8")
+    (data / "lessons.en.json").write_text(json.dumps([{
+        "id": "en-u1-l1",
+        "dialogue": [{"concept": "work", "en": "work"}],
+        "exercises": [{"type": "typing", "items": [
+            {"concept": "work", "prompt": "trabajo", "answer": "work", "answers": ["work"]},
+        ]}],
+    }]), encoding="utf-8")
+    report = collect_typing_review(tmp_path)
+    assert report["summary"]["dialogue_aligned"] == 1
+    assert report["summary"]["semantic_review"] == 0
+    assert report["candidates"][0]["diagnosis"] == "dialogue-aligned"
+
+
 def test_real_corpus_queue_accounts_for_all_active_typing_items():
     repo_root = Path(__file__).resolve().parents[1]
     report = collect_typing_review(repo_root)
@@ -72,8 +94,9 @@ def test_real_corpus_queue_accounts_for_all_active_typing_items():
     assert summary["english_gloss_leak"] == 218
     assert summary["english_term_gloss_leak"] == 141
     assert summary["english_dialogue_gloss_leak"] == 77
-    assert summary["semantic_review"] == 7
+    assert summary["dialogue_aligned"] == 7
+    assert summary["semantic_review"] == 0
     assert summary["missing_target_term"] == 0
-    assert summary["canonical_matches"] + summary["verified_variant_matches"] + summary["english_gloss_leak"] + summary["semantic_review"] == 354
-    assert len(report["candidates"]) == summary["semantic_review"] + summary["english_gloss_leak"]
+    assert summary["canonical_matches"] + summary["verified_variant_matches"] + summary["english_gloss_leak"] + summary["dialogue_aligned"] + summary["semantic_review"] == 354
+    assert len(report["candidates"]) == summary["semantic_review"] + summary["english_gloss_leak"] + summary["dialogue_aligned"]
     assert len(report["verified_variant_matches"]) == summary["verified_variant_matches"]
