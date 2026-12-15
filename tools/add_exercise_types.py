@@ -113,7 +113,7 @@ def add_exercises_to_lesson(lesson):
 
     if dialogue:
         first = dialogue[0]
-        target = first.get(lang) or first.get("es") or ""
+        target = first.get(lang) or ""
         tokens = dedup_preserve_order(tokenize(target, lang))
         if len(tokens) >= 2:
             new_exercises.append({
