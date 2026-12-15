@@ -164,3 +164,8 @@ python -m tools.editorial_export . --all --format both --output reports/editoria
 
 También existe el workflow manual **Editorial pair exports** en GitHub Actions,
 que publica un ZIP de los paquetes como artefacto descargable.
+
+Las correcciones editoriales aprobadas pueden reconciliarse desde la hoja REVIEW
+con `python -m tools.editorial_import . --input reviewed-ES-ZH.csv` (vista previa).
+La escritura requiere `--apply`, crea copias de seguridad y rechaza el lote si
+alguna fila aprobada no cumple las reglas. Consulta la guía antes de aplicar.
