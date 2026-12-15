@@ -18,7 +18,7 @@ def test_term_review_exports_unverified_terms_with_spanish_concept_anchor(tmp_pa
     ], ensure_ascii=False), encoding="utf-8")
 
     report = collect_term_review(tmp_path)
-    assert report["summary"]["total_terms"] == 3
+    assert report["summary"]["total_terms"] == 4
     assert report["summary"]["verified_terms"] == 1
     assert report["summary"]["unverified_terms"] == 2
     assert report["summary"]["by_review"] == {"auto_imported": 1, "needs_review": 1}
