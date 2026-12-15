@@ -22,7 +22,8 @@ function optionsFor(concept, lessonConcepts, termIndex, limit = 4) {
   const start = distractors.length ? seed % distractors.length : 0;
   const rotated = [...distractors.slice(start), ...distractors.slice(0, start)];
   const selected = [{ concept, term: answer }, ...rotated.slice(0, Math.max(0, limit - 1))];
-  const shift = selected.length ? seed % selected.length : 0;
+  if (selected.length < 2) return [];
+  const shift = seed % selected.length;
   return [...selected.slice(shift), ...selected.slice(0, shift)].map(row => row.term);
 }
 
@@ -31,16 +32,20 @@ function optionTransliterations(options, termIndex, lessonConcepts) {
   return Object.fromEntries(options.map(term => [term, byTerm.get(norm(term)) || ""]));
 }
 
-function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex) {
+function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms) {
   const targetConceptByTerm = new Map();
-  for (const id of lessonConcepts) {
-    const term = targetIndex.get(id)?.term;
-    if (term && !targetConceptByTerm.has(norm(term))) targetConceptByTerm.set(norm(term), id);
+  for (const row of targetTerms) {
+    if (!lessonConcepts.includes(row.concept) || !row.term) continue;
+    const key = norm(row.term);
+    const previous = targetConceptByTerm.get(key);
+    if (!previous || (row.review === "verified" && previous.review !== "verified")) {
+      targetConceptByTerm.set(key, row);
+    }
   }
   return (item.pairs || []).flatMap(pair => {
-    const concept = targetConceptByTerm.get(norm(pair.left));
-    const source = concept && sourceIndex.get(concept);
-    const target = concept && targetIndex.get(concept);
+    const targetRow = targetConceptByTerm.get(norm(pair.left));
+    const source = targetRow && sourceIndex.get(targetRow.concept);
+    const target = targetRow && targetIndex.get(targetRow.concept);
     return source?.term && target?.term ? [{ left: source.term, right: target.term }] : [];
   });
 }
@@ -103,7 +108,7 @@ export function adaptLessonExercises(exercises = [], {
       }
 
       if (exercise.type === "matching") {
-        const pairs = matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex);
+        const pairs = matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms);
         if (!pairs.length) return [];
         return [{
           ...item,
