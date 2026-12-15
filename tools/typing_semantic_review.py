@@ -27,7 +27,7 @@ def preferred_terms(rows: list[dict]) -> dict[str, dict]:
 def collect_typing_review(repo_root: Path) -> dict:
     candidates = []
     verified_aliases = []
-    totals = {"typing_items": 0, "canonical_matches": 0, "verified_variant_matches": 0, "english_gloss_leak": 0, "semantic_review": 0, "missing_target_term": 0}
+    totals = {"typing_items": 0, "canonical_matches": 0, "verified_variant_matches": 0, "english_gloss_leak": 0, "english_term_gloss_leak": 0, "english_dialogue_gloss_leak": 0, "semantic_review": 0, "missing_target_term": 0}
     english_terms_path = repo_root / "data" / "terms.en.json"
     english_rows = json.loads(english_terms_path.read_text(encoding="utf-8"))
     english_by_concept: dict[str, set[str]] = {}
@@ -44,6 +44,11 @@ def collect_typing_review(repo_root: Path) -> dict:
         for row in terms:
             by_concept.setdefault(row.get("concept", ""), []).append(row)
         for lesson in lessons:
+            english_dialogue_by_concept = {
+                row.get("concept", ""): normalize(row.get("en", ""))
+                for row in lesson.get("dialogue", [])
+                if row.get("en")
+            }
             for group in lesson.get("exercises", []):
                 if group.get("type") != "typing":
                     continue
@@ -78,10 +83,28 @@ def collect_typing_review(repo_root: Path) -> dict:
                     else:
                         if not canonical:
                             totals["missing_target_term"] += 1
-                        english_matches = [value for value in authored if normalize(value) in english_by_concept.get(concept, set())]
+                        english_term_matches = [
+                            value for value in authored
+                            if normalize(value) in english_by_concept.get(concept, set())
+                        ]
+                        dialogue_gloss = english_dialogue_by_concept.get(concept, "")
+                        english_dialogue_matches = [
+                            value for value in authored
+                            if dialogue_gloss and normalize(value) == dialogue_gloss
+                        ]
+                        english_matches = list(dict.fromkeys(english_term_matches + english_dialogue_matches))
                         if lang != "en" and english_matches:
                             totals["english_gloss_leak"] += 1
-                            candidates.append({**base, "diagnosis": "english-gloss-leak", "matched_english_glosses": english_matches})
+                            if english_term_matches:
+                                totals["english_term_gloss_leak"] += 1
+                            else:
+                                totals["english_dialogue_gloss_leak"] += 1
+                            candidates.append({
+                                **base,
+                                "diagnosis": "english-gloss-leak",
+                                "matched_english_glosses": english_matches,
+                                "english_gloss_source": "term-index" if english_term_matches else "lesson-dialogue",
+                            })
                         else:
                             totals["semantic_review"] += 1
                             candidates.append({**base, "diagnosis": "semantic-review", "matched_english_glosses": []})
@@ -103,7 +126,9 @@ def render_markdown(report: dict) -> str:
         f"- Typing items: {summary['typing_items']}",
         f"- Canonical matches: {summary['canonical_matches']}",
         f"- Authored answers matching verified variants: {summary['verified_variant_matches']}",
-        f"- Static answers matching the English gloss for a non-English target: {summary['english_gloss_leak']}",
+        f"- Static answers matching an English gloss for a non-English target: {summary['english_gloss_leak']}",
+        f"  - English term-index matches: {summary['english_term_gloss_leak']}",
+        f"  - English lesson-dialogue matches: {summary['english_dialogue_gloss_leak']}",
         f"- Remaining semantic review candidates: {summary['semantic_review']}",
         f"- Missing target terms: {summary['missing_target_term']}",
         "", "## Review protocol", "",
