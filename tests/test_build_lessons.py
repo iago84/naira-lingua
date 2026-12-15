@@ -117,3 +117,16 @@ def test_run_can_overwrite_only_when_explicitly_requested(tmp_path):
     generated = json.loads(target.read_text(encoding="utf-8"))
     assert generated["id"] == "fr-u1-l1"
     assert generated["generator"] == "build_lessons"
+
+
+def test_build_lesson_accepts_an_explicit_source_language():
+    terms = {
+        "es": [_term("c:g.hola", "es", "hola"), _term("c:g.adios", "es", "adiós")],
+        "fr": [_term("c:g.hola", "fr", "bonjour"), _term("c:g.adios", "fr", "au revoir")],
+        "ja": [_term("c:g.hola", "ja", "こんにちは"), _term("c:g.adios", "ja", "さようなら")],
+    }
+    lesson = build_lessons.build_lesson(CONCEPTS, terms, "ja", THEME, source_lang="fr")
+    assert lesson["dialogue"][0]["fr"] == "bonjour"
+    assert lesson["dialogue"][0]["ja"] == "こんにちは"
+    assert lesson["tables"][0]["columns"] == ["es", "fr", "ja"]
+    assert lesson["tables"][0]["rows"][0] == ["hola", "bonjour", "こんにちは"]
