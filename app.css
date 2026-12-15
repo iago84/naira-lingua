@@ -579,9 +579,9 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
 .topbar-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .topbar-tools .ui-lang{margin-left:0}
 .topbar-tools .toggle-btn{margin-left:0}
-.pwa-install-button{white-space:nowrap;min-height:40px;padding:7px 12px;font-size:13px}
+.pwa-install-button{white-space:nowrap;min-height:40px;padding:7px 12px;font-size:13px;flex:0 0 auto}
 .pwa-install-button[hidden],.pwa-install-help[hidden]{display:none}
-.pwa-install-help{flex-basis:100%;margin:0;max-width:420px;color:var(--muted);font-size:12px;line-height:1.45}
+.pwa-install-help{flex-basis:100%;width:100%;margin:0;max-width:520px;color:var(--muted);font-size:12px;line-height:1.45}
 @media(max-width:760px){
   .topbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0;padding:10px 14px}
   .brand{font-size:21px}
@@ -593,7 +593,8 @@ thead th{background:var(--surface-2); color:var(--muted); font-weight:600; text-
   .topbar-tools{display:grid;grid-template-columns:minmax(0,1fr) 48px 48px;gap:8px;width:100%;padding-top:12px;border-top:1px solid var(--line)}
   .topbar-tools .ui-lang{width:100%;min-width:0;min-height:44px}
   .topbar-tools .toggle-btn{width:48px;min-height:44px;padding:7px}
-  .topbar-tools .pwa-install-button,.topbar-tools .pwa-install-help{grid-column:1/-1;width:100%}
+  .pwa-install-button{min-height:44px;padding:7px 10px;font-size:12px}
+  .pwa-install-help{flex-basis:100%;width:100%}
   .topbar-tools .pronunciation-settings{grid-column:1/-1}
   .topbar-tools .pronunciation-settings summary{display:flex;align-items:center;justify-content:center;min-height:44px}
   .topbar-tools .pronunciation-panel{position:static;width:100%;margin-top:8px}
