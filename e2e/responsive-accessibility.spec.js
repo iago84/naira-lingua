@@ -213,3 +213,27 @@ test("el botón PWA invoca el diálogo nativo cuando beforeinstallprompt está d
   await expect.poll(() => page.evaluate(() => window.__pwaPromptCalls())).toBe(1);
   await expect(page.locator("#pwaInstallHelp")).toContainText(/Solicitud de instalación|Installation request sent/);
 });
+
+test("una lección china desde español adapta listening, typing y matching al par activo", async ({ page }) => {
+  await page.goto("/#/pick");
+  await expect(page.locator("#srcLang")).toBeVisible();
+  await page.locator("#uiLang").selectOption("es");
+  await page.locator("#srcLang").selectOption("es");
+  await page.locator("#tgtLang").selectOption("zh");
+  await page.locator("#pickGo").click();
+
+  await page.goto("/#/lessons/zh-u1-l1");
+  const typing = page.locator('[data-exercise-type="typing"]').first();
+  await expect(typing.locator("p").first()).toContainText("hola");
+  await typing.locator("[data-typing-input]").fill("你好");
+  await typing.locator("[data-typing-check]").click();
+  await expect(typing.locator(".lesson-answer-feedback")).toContainText(/Correcto|Correct!/);
+
+  const listening = page.locator('[data-exercise-type="listening"]').first();
+  await expect(listening.locator(".lesson-option").first()).toContainText("hola");
+  await expect(listening.locator(".lesson-option")).not.toContainText("Hello.");
+
+  const matching = page.locator('[data-exercise-type="matching"]').first();
+  await expect(matching.locator(".lesson-match-row").first().locator("span")).toHaveText("hola");
+  await expect(matching.locator(".lesson-match-row").first().locator("select option").nth(1)).toHaveText("你好");
+});
