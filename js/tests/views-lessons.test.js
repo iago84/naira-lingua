@@ -189,3 +189,19 @@ test("renderLesson muestra portada editorial, progreso y navegación secuencial"
   assert.match(html, /Anterior/);
   assert.match(html, /Siguiente/);
 });
+
+test("renderLesson localiza los controles de ejercicio según el idioma de interfaz", () => {
+  const lesson = { ...LESSON, exercises: [
+    { type: "typing", title: { es: "Escritura" }, items: [{ prompt: "bonjour", answer: "hello" }] },
+    { type: "listening", title: { es: "Escucha" }, items: [{ prompt: "bonjour", audioText: "bonjour", audioLang: "fr", answer: "hello", options: ["hello", "goodbye"] }] },
+    { type: "ordering", title: { es: "Orden" }, items: [{ tokens: ["bonjour", "!"], answer: ["bonjour", "!"] }] },
+  ] };
+  const german = renderLesson({ t: tt, lesson, uiLang: "de", srcLang: "es" });
+  assert.match(german, /Schreibe deine Antwort/);
+  assert.match(german, />Prüfen<\\/button>/);
+  assert.match(german, /Höre zu und antworte/);
+  assert.match(german, /Nach oben/);
+  const japanese = renderLesson({ t: tt, lesson, uiLang: "ja", srcLang: "es" });
+  assert.match(japanese, /答えを入力してください/);
+  assert.match(japanese, /聞いて答えてください/);
+});
