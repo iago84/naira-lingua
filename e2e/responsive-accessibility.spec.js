@@ -230,8 +230,9 @@ test("una lección china desde español adapta listening, typing y matching al p
   await expect(typing.locator(".lesson-answer-feedback")).toContainText(/Correcto|Correct!/);
 
   const listening = page.locator('[data-exercise-type="listening"]').first();
-  await expect(listening.locator(".lesson-option")).toContainText("hola");
-  await expect(listening.locator(".lesson-option")).not.toContainText("Hello.");
+  const listeningOptions = (await listening.locator(".lesson-option").allTextContents()).join(" ");
+  expect(listeningOptions).toContain("hola");
+  expect(listeningOptions).not.toContain("Hello.");
 
   const matching = page.locator('[data-exercise-type="matching"]').first();
   await expect(matching.locator(".lesson-match-row").first().locator("span")).toHaveText("hola");
