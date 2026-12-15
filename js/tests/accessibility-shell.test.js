@@ -25,3 +25,14 @@ test("el shell respeta la preferencia de movimiento reducido", () => {
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
   assert.match(css, /scroll-behavior:auto!important/);
 });
+
+test("el modo oscuro aplica una paleta completa al documento y a la barra superior", async () => {
+  const main = await readFile(new URL("../main.js", import.meta.url), "utf8");
+  assert.match(css, /\.theme-dark\s*\{/);
+  assert.match(css, /--bg:#14130f/);
+  assert.match(css, /--panel:#1c1a15/);
+  assert.match(css, /background:var\(--grad\)/);
+  assert.match(css, /background:var\(--topbar-bg\)/);
+  assert.match(main, /classList\.toggle\("theme-dark",isDark\)/);
+  assert.match(main, /classList\.toggle\("theme-light",!isDark\)/);
+});
