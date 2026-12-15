@@ -469,3 +469,31 @@ test("matching rechaza anclas exactas que apuntan a conceptos distintos", () => 
   });
   assert.equal(matching.items.length, 0);
 });
+
+
+
+test("typing conserva respuestas inglesas alineadas con el diálogo solo para destino inglés", () => {
+  const exercise = [{ type: "typing", items: [{
+    concept: "work", prompt: "trabajo", answer: "work", answers: ["work"],
+  }] }];
+  const lessonDialogue = [{ concept: "work", en: "work" }];
+  const [english] = adaptLessonExercises(exercise, {
+    lessonConcepts: ["work"],
+    sourceTerms: [{ concept: "work", term: "trabajo", review: "verified" }],
+    targetTerms: [{ concept: "work", term: "work /", review: "auto_imported" }],
+    sourceLang: "es",
+    targetLang: "en",
+    lessonDialogue,
+  });
+  assert.deepEqual(english.items[0].answers, ["work /", "work"]);
+
+  const [german] = adaptLessonExercises(exercise, {
+    lessonConcepts: ["work"],
+    sourceTerms: [{ concept: "work", term: "trabajo", review: "verified" }],
+    targetTerms: [{ concept: "work", term: "Arbeit", review: "verified" }],
+    sourceLang: "es",
+    targetLang: "de",
+    lessonDialogue,
+  });
+  assert.deepEqual(german.items[0].answers, ["Arbeit"]);
+});
