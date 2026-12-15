@@ -72,6 +72,7 @@ def build_patch(root: str | Path, csv_path: str | Path) -> dict:
     changes = []
     errors = []
     seen = set()
+    working: dict[str, dict] = {}
     with csv_path.open(encoding="utf-8-sig", newline="") as stream:
         for line_number, row in enumerate(csv.DictReader(stream), 2):
             status = str(row.get("editorial_status", "")).strip().upper()
@@ -88,7 +89,9 @@ def build_patch(root: str | Path, csv_path: str | Path) -> dict:
                 if not lesson_id or not item_id or not field or correction == "":
                     raise ValueError("approved row requires lesson_id, item_id, target_field and correction")
                 path = _find_lesson(root, target, lesson_id)
-                lesson = json.loads(path.read_text(encoding="utf-8"))
+                lesson = working.get(str(path))
+                if lesson is None:
+                    lesson = json.loads(path.read_text(encoding="utf-8"))
                 record, kind = _locate_record(lesson, item_id, target)
                 if kind == "lesson":
                     if field not in LESSON_FIELDS:
@@ -117,14 +120,13 @@ def build_patch(root: str | Path, csv_path: str | Path) -> dict:
                 if key in seen:
                     raise ValueError(f"duplicate approved correction for {item_id}/{field}")
                 seen.add(key)
+                working[str(path)] = lesson
                 changes.append({"path": str(path.relative_to(root)), "item_id": item_id,
                                 "target_language": target, "target_field": field,
                                 "line": line_number, "lesson": lesson})
             except (ValueError, KeyError, json.JSONDecodeError) as exc:
                 errors.append({"line": line_number, "item_id": item_id, "error": str(exc)})
-    grouped = {}
-    for change in changes:
-        grouped[change["path"]] = change["lesson"]
+    grouped = {str(Path(path).relative_to(root)): payload for path, payload in working.items()}
     return {
         "schema_version": 1, "mode": "approved-only",
         "approved_rows": len(changes), "error_count": len(errors),
