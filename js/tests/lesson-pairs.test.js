@@ -16,7 +16,7 @@ const targetTerms = [
 test("adapta typing a la lengua objetivo y conserva el prompt de origen", () => {
   const [typing] = adaptLessonExercises([{ type: "typing", items: [
     { concept: "hello", prompt: "hola", answer: "Hello.", answers: ["Hello."] },
-  ] }], { lessonConcepts: ["hello"], sourceTerms, targetTerms, sourceLang: "fr", targetLang: "zh" });
+  ] }], { lessonConcepts: ["hello", "morning"], sourceTerms, targetTerms, sourceLang: "fr", targetLang: "zh" });
   assert.equal(typing.items[0].prompt, "bonjour");
   assert.equal(typing.items[0].answer, "你好");
   assert.deepEqual(typing.items[0].answers, ["你好"]);
@@ -166,5 +166,35 @@ test("no conserva opciones ni respuestas de otro idioma si falta un término", (
   });
   assert.equal(listening.items.length, 0);
   assert.equal(typing.items.length, 0);
+  assert.equal(choice.items.length, 0);
+});
+
+
+test("matching reconoce variantes autorizadas del término objetivo", () => {
+  const [matching] = adaptLessonExercises([{ type: "matching", items: [{
+    pairs: [{ left: "你好呀", right: "hola" }],
+  }] }], {
+    lessonConcepts: ["hello"],
+    sourceTerms: [{ concept: "hello", term: "bonjour", review: "verified" }],
+    targetTerms: [
+      { concept: "hello", term: "你好", review: "verified" },
+      { concept: "hello", term: "你好呀", review: "verified" },
+    ],
+    sourceLang: "fr",
+    targetLang: "zh",
+  });
+  assert.deepEqual(matching.items[0].pairs, [{ left: "bonjour", right: "你好" }]);
+});
+
+test("no crea preguntas de elección con una sola opción", () => {
+  const [choice] = adaptLessonExercises([{ type: "choice", items: [
+    { concept: "hello", prompt: "hola", answer: "你好", options: ["你好"] },
+  ] }], {
+    lessonConcepts: ["hello"],
+    sourceTerms: [{ concept: "hello", term: "hola", review: "verified" }],
+    targetTerms: [{ concept: "hello", term: "你好", review: "verified" }],
+    sourceLang: "es",
+    targetLang: "zh",
+  });
   assert.equal(choice.items.length, 0);
 });
