@@ -28,7 +28,7 @@
 | Paridad de idiomas de interfaz | Implementada; CI final pendiente | 13 locales y 100 claves compartidas; ruso añadido. Etiquetas de tema corregidas. |
 | Auditoría de cobertura editorial | Ampliada | `tools.audit_lessons` incluye ahora ruso además de los otros 12 locales. Revisar huecos que informe CI. |
 | Browser QA de escrituras | Añadido; CI final pendiente | Prueba de chino desde español y casos Urdu/Japonés/Hindi/Ruso para RTL, CJK, devanagari y cirílico. |
-| Seis idiomas draft | Deliberadamente bloqueados | No activar hasta disponer de términos, lecciones, metadatos y fixtures completos. |
+| Seis idiomas draft | Bloqueados y ocultos del producto | El runtime usa el registro de 13 idiomas activos en selectores, portada, TTS y gestión de datos. No activar hasta disponer de términos, lecciones, metadatos y fixtures completos. |
 | Revisión lingüística nativa | Pendiente | Requiere revisión competente por idioma; los tests estructurales no certifican naturalidad ni adecuación cultural. |
 | Publicación GitHub Pages | Pendiente | Solo después de superar la aceptación, fusionar y comprobar el despliegue real. |
 
