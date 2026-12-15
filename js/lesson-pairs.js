@@ -97,6 +97,7 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
   const seen = new Set();
   const seenSource = new Set();
   const seenTarget = new Set();
+  let duplicateLabel = false;
   const pairs = (item.pairs || []).flatMap(pair => {
     const targetMatch = resolveFrom(pair.left, exact, relaxed);
     const referenceMatch = resolveFrom(pair.right, referenceExact, referenceRelaxed);
@@ -117,7 +118,11 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
     const targetKey = matchingUniquenessKey(target.term);
     // Homonyms can be valid in a language but make a matching exercise
     // ambiguous. Keep the first authored concept and omit later collisions.
-    if (!sourceKey || !targetKey || seenSource.has(sourceKey) || seenTarget.has(targetKey)) return [];
+    if (!sourceKey || !targetKey) return [];
+    if (seenSource.has(sourceKey) || seenTarget.has(targetKey)) {
+      duplicateLabel = true;
+      return [];
+    }
     seen.add(concept);
     seenSource.add(sourceKey);
     seenTarget.add(targetKey);
