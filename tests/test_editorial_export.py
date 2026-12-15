@@ -144,17 +144,23 @@ def test_approved_dialogue_correction_requires_apply_and_creates_backup(tmp_path
             "target_field": "target_text", "correction": "您好",
         })
         writer.writerow({
+            "item_id": "zh-u1-l1:choice:01:001", "lesson_id": "zh-u1-l1",
+            "target_language": "zh", "editorial_status": "APPROVED",
+            "target_field": "answer", "correction": "您好",
+        })
+        writer.writerow({
             "item_id": "zh-u1-l1:dialogue:001:card", "lesson_id": "zh-u1-l1",
             "target_language": "zh", "editorial_status": "PENDING",
             "target_field": "target_text", "correction": "ignored",
         })
     patch = build_patch(root, review_csv)
-    assert patch["approved_rows"] == 1
+    assert patch["approved_rows"] == 2
     assert lesson_path.read_text(encoding="utf-8") == original
     written = apply_patch(root, patch, root / "backups")
     assert written == [lesson_path]
     updated = json.loads(lesson_path.read_text(encoding="utf-8"))
     assert updated["dialogue"][0]["zh"] == "您好"
+    assert updated["exercises"][0]["items"][0]["answer"] == "您好"
     assert (root / "backups/corpus/languages/zh/lessons/u1-l1.json").read_text(encoding="utf-8") == original
 
 
