@@ -177,8 +177,8 @@ These six packages are not counted among the 13 active targets or the 156 direct
 - The 225/354 typing items that did not exactly match the canonical term remain candidates for semantic review. They must be adjudicated against authorized variants and context before any editorial JSON is changed.
 - Exercise controls (typing label/check, listening instruction, matching/order checks, ordering movement labels, and answer-options accessibility label) now use the selected `uiLang` for all 13 active interface languages. The mapping is covered by German and Japanese rendering regressions. Listening fallback support text is localized as well.
 - A second corpus-wide title scan found that exercise-title values for the target locale were identical to Spanish placeholders in 87/95 German, 89/97 French, 89/97 Galician, 86/94 Hindi, 90/98 Italian, 87/96 Japanese, 89/97 Portuguese, 56/96 Russian, 91/99 Swahili, 88/96 Urdu, and 87/96 Chinese exercise blocks. The renderer now uses explicit exercise-type titles localized for all 13 active UI languages rather than displaying these placeholder values. Regression coverage includes Japanese and Chinese.
-- Lexical metadata hints (stress, gender, aspect and grammatical values) and TTS audio accessibility labels now use the selected UI language for all 13 active locales. German and Japanese regression tests cover the lexical labels; the CI run for the latest commit is pending.
-- Latest branch commits add localized controls and real-corpus integration regression coverage. CI must be checked against the latest HEAD before merge; this report does not claim semantic/native-speaker certification.
+- Lexical metadata hints (stress, gender, aspect and grammatical values) and TTS audio accessibility labels use the selected UI language for all 13 active locales. German and Japanese regression tests cover the lexical labels. The Russian interface locale has also been added to the shared UI catalogue, bringing its 13 locales into parity with the active lesson languages; theme labels are localized in every interface locale.
+- Latest branch commits add localized controls, real-corpus integration regression coverage, verified typing-variant acceptance and a read-only semantic review queue. CI must be checked against the latest HEAD before merge; this report does not claim semantic/native-speaker certification.
 
 
 ## Semantic typing review workflow
@@ -198,3 +198,8 @@ python -m tools.typing_semantic_review . --format json --output reports/typing-s
 ```
 
 The pair-aware runtime now accepts all verified target-language variants for typing, while keeping the canonical term as the displayed answer. Terms marked `needs_review`, `auto_imported` or any other non-verified state are not silently accepted as variants. The queue is diagnostic; no candidate is automatically rewritten or certified.
+
+
+## Active UI locale parity
+
+The interface catalogue now includes all 13 active lesson languages, including Russian. All 13 locale maps expose the same 100 interface keys. Theme labels were corrected from Spanish placeholders in the non-Spanish locales. The regression suite checks locale availability, key parity and translated theme labels.
