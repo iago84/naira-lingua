@@ -10,6 +10,8 @@ const ALPHABETS = {
         title: { es: "Alfabeto francés" } },
   ja: { lang: "ja", script: "japanese", direction: "ltr",
         title: { es: "Kanas" } },
+  bm: { lang: "bm", script: "latin", direction: "ltr",
+        title: { es: "Bambara draft" } },
 };
 
 const ALPHABET = {
@@ -80,4 +82,11 @@ test("renderAlphabet exposes guided, recognition and writing practice modes", ()
   assert.match(html, /value="write"/);
   assert.match(html, /alphabetStudyChoices/);
   assert.match(html, /alphabetStudyAnswer/);
+});
+
+
+test("renderAlphabetList no muestra paquetes de escritura en borrador", () => {
+  const html = renderAlphabetList({ t: tt, alphabets: ALPHABETS, uiLang: "es" });
+  assert.doesNotMatch(html, /Bambara draft/);
+  assert.match(html, /Kanas/);
 });

@@ -39,3 +39,10 @@ test("langInfo admite códigos de idioma de tres letras", () => {
     delete LANGS.abc;
   }
 });
+
+
+test("el registro público de idiomas no expone paquetes en borrador", () => {
+  const draftCodes = ["bm", "ha", "ny", "wo", "yo", "zu"];
+  assert.deepEqual(draftCodes.filter(code => Object.hasOwn(LANGS, code)), []);
+  assert.deepEqual(Object.keys(LANGS).sort(), ["de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh"]);
+});

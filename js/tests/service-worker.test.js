@@ -24,7 +24,7 @@ function harness({ network = async () => ({ ok: true, type: "basic", clone() { r
     fetch: network,
     caches: {
       async open() { return cache; },
-      async keys() { return ["naira-lingua-v2", "naira-lingua-v3", "naira-lingua-pack-en-v1"]; },
+      async keys() { return ["naira-lingua-v2", "naira-lingua-v3", "naira-lingua-v4", "naira-lingua-v5", "naira-lingua-v6", "naira-lingua-pack-en-v1"]; },
       async match(request) { return cache.match(request); },
       async delete(key) { deleted.push(key); return true; },
     },
@@ -43,6 +43,11 @@ function harness({ network = async () => ({ ok: true, type: "basic", clone() { r
   };
 }
 
+test("la versión de caché incluye el adaptador de lecciones por pareja", () => {
+  assert.match(source, /const CACHE = "naira-lingua-v7"/);
+  assert.match(source, /"\.\/js\/lesson-pairs\.js"/);
+});
+
 test("instala el shell en una nueva versión de caché", async () => {
   const h = harness();
   let completion;
@@ -50,6 +55,7 @@ test("instala el shell en una nueva versión de caché", async () => {
   await completion;
   assert.ok(h.entries.has("./index.html"));
   assert.ok(h.entries.has("./js/views/lessons.js"));
+  assert.ok(h.entries.has("./js/lesson-pairs.js"));
   assert.equal(h.skipped, true);
 });
 
@@ -58,7 +64,7 @@ test("elimina cachés antiguas y reclama las pestañas al activar", async () => 
   let completion;
   h.listeners.get("activate")({ waitUntil(promise) { completion = promise; } });
   await completion;
-  assert.deepEqual(h.deleted, ["naira-lingua-v2", "naira-lingua-v3"]);
+  assert.deepEqual(h.deleted, ["naira-lingua-v2", "naira-lingua-v3", "naira-lingua-v4", "naira-lingua-v5", "naira-lingua-v6"]);
   assert.equal(h.claimed, true);
 });
 

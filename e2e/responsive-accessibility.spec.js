@@ -184,3 +184,106 @@ test("el cambio manual entre tema claro y oscuro modifica toda la interfaz y per
   expect(restoredLight.background).toContain("rgb(253, 243, 215)");
   expect(restoredLight.scheme).toBe("light");
 });
+
+test("el botón PWA ofrece instrucciones de instalación cuando el navegador no expone el prompt", async ({ page }) => {
+  await page.goto("/");
+  await page.setViewportSize({ width: 390, height: 844 });
+  const install = page.locator("#pwaInstallButton");
+  const help = page.locator("#pwaInstallHelp");
+  await expect(page.locator("#topbarMenu")).not.toHaveClass(/is-open/);
+  await expect(install).toBeVisible();
+  await expect(install).toBeVisible();
+  await expect(install).toHaveText(/Instalar aplicación|Install app/);
+  await install.click();
+  await expect(help).toBeVisible();
+  await expect(help).toContainText(/menú del navegador|browser menu/);
+});
+
+test("el botón PWA invoca el diálogo nativo cuando beforeinstallprompt está disponible", async ({ page }) => {
+  await page.goto("/");
+  await page.evaluate(() => {
+    let calls = 0;
+    const event = new Event("beforeinstallprompt", { cancelable: true });
+    event.prompt = async () => { calls += 1; };
+    event.userChoice = Promise.resolve({ outcome: "accepted", platform: "web" });
+    window.__pwaPromptCalls = () => calls;
+    window.dispatchEvent(event);
+  });
+  await page.locator("#pwaInstallButton").click();
+  await expect.poll(() => page.evaluate(() => window.__pwaPromptCalls())).toBe(1);
+  await expect(page.locator("#pwaInstallHelp")).toContainText(/Solicitud de instalación|Installation request sent/);
+});
+
+test("una lección china desde español adapta listening, typing y matching al par activo", async ({ page }) => {
+  await page.goto("/#/pick");
+  await expect(page.locator("#srcLang")).toBeVisible();
+  await page.locator("#uiLang").selectOption("es");
+  await page.locator("#srcLang").selectOption("es");
+  await page.locator("#tgtLang").selectOption("zh");
+  await page.locator("#pickGo").click();
+
+  await page.goto("/#/lessons/zh-u1-l1");
+  const typing = page.locator('[data-exercise-type="typing"]').first();
+  await expect(typing.locator("p").first()).toContainText("hola");
+  await typing.locator("[data-typing-input]").fill("你好");
+  await typing.locator("[data-typing-check]").click();
+  await expect(typing.locator(".lesson-answer-feedback")).toContainText(/Correcto|Correct!/);
+
+  const listening = page.locator('[data-exercise-type="listening"]').first();
+  const listeningOptions = (await listening.locator(".lesson-option").allTextContents()).join(" ");
+  expect(listeningOptions).toContain("hola");
+  expect(listeningOptions).not.toContain("Hello.");
+
+  const matching = page.locator('[data-exercise-type="matching"]').first();
+  await expect(matching.locator(".lesson-match-row").first().locator("span")).toHaveText("hola");
+  await expect(matching.locator(".lesson-match-row").first().locator("select option").nth(1)).toHaveText("你好");
+});
+
+
+test("pares con escritura RTL, kana/kanji, devanagari y cirílico conservan sus idiomas", async ({ page }) => {
+  const cases = [
+    { ui: "ru", source: "ur", target: "ja", direction: "ltr" },
+    { ui: "ur", source: "ja", target: "hi", direction: "rtl" },
+    { ui: "ja", source: "hi", target: "ru", direction: "ltr" },
+  ];
+  for (const pair of cases) {
+    await page.goto("/#/pick");
+    await page.locator("#uiLang").selectOption(pair.ui);
+    await page.locator("#tgtLang").selectOption(pair.target);
+    await page.locator("#srcLang").selectOption(pair.source);
+    await page.locator("#pickGo").click();
+    await page.goto(`/#/lessons/${pair.target}-u1-l1`);
+
+    await expect(page.locator("html")).toHaveAttribute("lang", pair.ui);
+    await expect(page.locator("html")).toHaveAttribute("dir", pair.direction);
+    if (pair.ui === "ru") await expect(page.locator(".lesson-cover h2")).toContainText("Приветствия");
+    const typing = page.locator('[data-exercise-type="typing"]').first();
+    await expect(typing).toBeVisible();
+    const prompt = typing.locator('p span[lang]').first();
+    await expect(prompt).toHaveAttribute("lang", pair.source);
+    const accepted = await typing.locator("[data-typing-check]").getAttribute("data-answers");
+    const acceptedAnswers = JSON.parse(accepted || "[]");
+    expect(acceptedAnswers.length).toBeGreaterThan(0);
+    const hasTargetScript = {
+      ja: value => [...value].some(char => { const cp = char.codePointAt(0); return (cp >= 0x3040 && cp <= 0x30ff) || (cp >= 0x3400 && cp <= 0x9fff); }),
+      hi: value => [...value].some(char => { const cp = char.codePointAt(0); return cp >= 0x0900 && cp <= 0x097f; }),
+      ru: value => [...value].some(char => { const cp = char.codePointAt(0); return cp >= 0x0400 && cp <= 0x04ff; }),
+    };
+    expect(hasTargetScript[pair.target](acceptedAnswers.join(" "))).toBe(true);
+    await expect(typing.locator("[data-typing-check]")).toBeVisible();
+  }
+});
+
+
+test("los selectores de pares solo muestran idiomas activos", async ({ page }) => {
+  await page.goto("/#/pick");
+  await expect(page.locator("#srcLang")).toBeVisible();
+  await expect(page.locator("#tgtLang")).toBeVisible();
+  const sourceCodes = await page.locator("#srcLang option").evaluateAll(options => options.map(option => option.value));
+  const targetCodes = await page.locator("#tgtLang option").evaluateAll(options => options.map(option => option.value));
+  const active = ["de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh"];
+  const drafts = ["bm", "ha", "ny", "wo", "yo", "zu"];
+  expect(sourceCodes).toEqual(expect.arrayContaining(active.filter(code => code !== "en")));
+  expect(targetCodes).toEqual(expect.arrayContaining(active.filter(code => code !== "de")));
+  expect([...sourceCodes, ...targetCodes].some(code => drafts.includes(code))).toBe(false);
+});

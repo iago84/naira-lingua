@@ -164,6 +164,26 @@ test("renderLesson shows source-backed stress and morphology hints when availabl
   assert.match(html, /Género: neutro/);
 });
 
+
+test("renderLesson localiza las pistas léxicas según el idioma de interfaz", () => {
+  const lesson = {
+    ...LESSON,
+    concepts: ["c:milk"],
+    lexical_metadata: { "c:milk": { term: "молоко", stress_marked: "молоко́",
+      gender: "neuter", morphology: { aspect: "perfective" } } },
+    exercises: [{ type: "choice", items: [{ concept: "c:milk", prompt: "leche",
+      answer: "молоко", options: ["молоко", "вода"] }] }],
+  };
+  const german = renderLesson({ t: tt, lesson, uiLang: "de", srcLang: "es" });
+  assert.match(german, /Betonung: молоко́/);
+  assert.match(german, /Genus: Neutrum/);
+  assert.match(german, /Aspekt: perfektiv/);
+  const japanese = renderLesson({ t: tt, lesson, uiLang: "ja", srcLang: "es" });
+  assert.match(japanese, /アクセント: молоко́/);
+  assert.match(japanese, /性: 中性/);
+  assert.match(japanese, /アスペクト: 完了相/);
+});
+
 test("renderLessonList agrupa unidades y refleja el progreso persistido", () => {
   const lessons = [
     { ...LESSON, id: "fr-u1-l1", unit: 1, lesson: 1 },
@@ -188,4 +208,45 @@ test("renderLesson muestra portada editorial, progreso y navegación secuencial"
   assert.match(html, /fr-u1-l3/);
   assert.match(html, /Anterior/);
   assert.match(html, /Siguiente/);
+});
+
+test("renderLesson localiza los controles de ejercicio según el idioma de interfaz", () => {
+  const lesson = { ...LESSON, exercises: [
+    { type: "typing", title: { es: "Escritura" }, items: [{ prompt: "bonjour", answer: "hello" }] },
+    { type: "listening", title: { es: "Escucha" }, items: [{ prompt: "bonjour", audioText: "bonjour", audioLang: "fr", answer: "hello", options: ["hello", "goodbye"] }] },
+    { type: "ordering", title: { es: "Orden" }, items: [{ tokens: ["bonjour", "!"], answer: ["bonjour", "!"] }] },
+  ] };
+  const german = renderLesson({ t: tt, lesson, uiLang: "de", srcLang: "es" });
+  assert.match(german, /Schreibe deine Antwort/);
+  assert.match(german, /Prüfen/);
+  assert.match(german, /Höre zu und antworte/);
+  assert.match(german, /Nach oben/);
+  const japanese = renderLesson({ t: tt, lesson, uiLang: "ja", srcLang: "es" });
+  assert.match(japanese, /答えを入力してください/);
+  assert.match(japanese, /聞いて答えてください/);
+  assert.match(japanese, /訳を書いてください/);
+  const chinese = renderLesson({ t: tt, lesson, uiLang: "zh", srcLang: "es" });
+  assert.match(chinese, /写出翻译/);
+});
+
+
+test("renderLesson локализует упражнения и лексические подсказки на русском", () => {
+  const lesson = {
+    ...LESSON,
+    concepts: ["c:milk"],
+    lexical_metadata: { "c:milk": { term: "молоко", stress_marked: "молоко́",
+      gender: "neuter", morphology: { aspect: "perfective" } } },
+    exercises: [
+      { type: "choice", items: [{ concept: "c:milk", prompt: "leche", answer: "молоко", options: ["молоко", "вода"] }] },
+      { type: "typing", items: [{ concept: "c:milk", prompt: "молоко", answer: "milk" }] },
+      { type: "listening", items: [{ concept: "c:milk", prompt: "молоко", audioText: "молоко", audioLang: "ru", answer: "milk", options: ["milk", "water"] }] },
+    ],
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "ru", srcLang: "es" });
+  assert.match(html, /Напишите перевод/);
+  assert.match(html, /Введите ответ/);
+  assert.match(html, /Прослушайте и ответьте/);
+  assert.match(html, /Ударение: молоко́/);
+  assert.match(html, /Род: средний/);
+  assert.match(html, /Вид: совершенный/);
 });

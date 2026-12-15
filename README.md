@@ -15,6 +15,10 @@ offline**. El código es **MIT** y el contenido **CC-BY-SA**.
 - `tests/`: tests Python de las herramientas.
 - `js/tests/`: tests JS (Node).
 
+## Instalación como aplicación
+
+NAIRA LINGUA puede instalarse como PWA desde el botón **Instalar aplicación** de la barra superior. En Android y navegadores compatibles abre el diálogo nativo; en iPhone/iPad muestra el flujo Safari → Compartir → Añadir a pantalla de inicio. Requiere HTTPS (GitHub Pages) o localhost. Consulta [la guía de instalación y uso sin conexión](docs/PWA_INSTALLATION.md).
+
 ## Servir en local
 
 ```powershell
