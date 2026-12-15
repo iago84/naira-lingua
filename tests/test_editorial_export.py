@@ -46,7 +46,10 @@ def _repo(tmp_path):
     }
     _write(tmp_path / "corpus/languages/es/lessons/u1-l1.json", lesson_es)
     _write(tmp_path / "corpus/languages/zh/lessons/u1-l1.json", lesson_zh)
-    (tmp_path / "corpus/alphabets").mkdir(parents=True)
+    alphabets = tmp_path / "corpus" / "alphabets"
+    alphabets.mkdir(parents=True)
+    for code, script in (("es", "latin"), ("zh", "han")):
+        _write(alphabets / f"{code}.json", {"lang": code, "script": script, "direction": "ltr"})
     return tmp_path
 
 
