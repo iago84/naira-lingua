@@ -12,6 +12,8 @@ Installation requires HTTPS (GitHub Pages provides HTTPS) or localhost during de
 
 ## Offline limitations
 
+The **Install app** button remains visible in the top bar on mobile even while the navigation menu is collapsed.
+
 The application shell and static assets are cached after the first visit. Language data packs may need to be downloaded once while online. Browser speech synthesis depends on voices installed on the device and may not be available offline for every language.
 
 ## QA
