@@ -62,7 +62,8 @@ No se migra a IndexedDB: no existe una medición que demuestre que localStorage 
 CI ejecuta Playwright/axe, Lighthouse CI, pruebas JavaScript, pruebas Python y validación del corpus. La auditoría encontró 183 artefactos retenidos en Actions en el momento de la consulta.
 
 Para evitar guardar informes de ejecuciones correctas de forma rutinaria:
-- Los informes Playwright y Lighthouse se conservan solo cuando falla el workflow.
+- Lighthouse CI guarda sus informes en el directorio local del runner; no los sube a almacenamiento público temporal de terceros.
+- Los informes Playwright y Lighthouse se adjuntan a GitHub Actions solo cuando falla el workflow.
 - La retención de esos informes se limita a 7 días.
 - Los logs y resultados de ejecución siguen disponibles en GitHub Actions según la política de GitHub.
 
