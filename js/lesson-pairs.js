@@ -104,7 +104,7 @@ export function adaptLessonExercises(exercises = [], {
       }
 
       // Ordering is intentionally target-language-only; preserve its authored sequence.
-      return { ...item, ...sourceFields };
+      return { ...item };
     }),
   }));
 }
