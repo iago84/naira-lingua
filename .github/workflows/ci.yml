@@ -56,7 +56,15 @@ jobs:
       - name: Typing semantic review queue
         run: |
           python -m tools.typing_semantic_review . --format markdown --output /tmp/typing-semantic-review.md
+          python -m tools.typing_semantic_review . --format csv --output /tmp/typing-semantic-review.csv
           cat /tmp/typing-semantic-review.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload typing semantic review queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: typing-semantic-review
+          path: /tmp/typing-semantic-review.csv
+          if-no-files-found: error
+          retention-days: 7
       - name: Corpus validation and transliteration audit
         run: |
           python -m tools.check_all .
