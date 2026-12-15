@@ -1,0 +1,44 @@
+import json
+from pathlib import Path
+
+from tools.typing_semantic_review import collect_typing_review, normalize, preferred_terms, render_markdown
+
+
+def test_normalize_uses_unicode_nfc_and_casefold():
+    assert normalize("  E\u0301COLE ") == "école"
+
+
+def test_preferred_terms_selects_verified_record():
+    rows = [
+        {"concept": "hello", "term": "salut", "review": "auto_imported"},
+        {"concept": "hello", "term": "bonjour", "review": "verified"},
+    ]
+    assert preferred_terms(rows)["hello"]["term"] == "bonjour"
+
+
+def test_typing_queue_separates_verified_variants_from_unreviewed_candidates(tmp_path):
+    data = tmp_path / "data"
+    data.mkdir()
+    for lang in ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh"):
+        (data / f"terms.{lang}.json").write_text("[]", encoding="utf-8")
+        (data / f"lessons.{lang}.json").write_text("[]", encoding="utf-8")
+    (data / "terms.zh.json").write_text(json.dumps([
+        {"concept": "hello", "term": "你好", "review": "verified"},
+        {"concept": "hello", "term": "您好", "review": "verified"},
+        {"concept": "thanks", "term": "谢谢", "review": "verified"},
+    ], ensure_ascii=False), encoding="utf-8")
+    (data / "lessons.zh.json").write_text(json.dumps([{
+        "id": "zh-u1-l1",
+        "exercises": [{"type": "typing", "items": [
+            {"concept": "hello", "prompt": "hello", "answer": "您好", "answers": ["您好"]},
+            {"concept": "thanks", "prompt": "thanks", "answer": "多谢", "answers": ["多谢"]},
+        ]}],
+    }], ensure_ascii=False), encoding="utf-8")
+
+    report = collect_typing_review(tmp_path)
+    assert report["summary"]["typing_items"] == 2
+    assert report["summary"]["verified_variant_matches"] == 1
+    assert report["summary"]["semantic_review"] == 1
+    assert report["verified_variant_matches"][0]["matched_verified_variants"] == ["您好"]
+    assert report["candidates"][0]["canonical_term"] == "谢谢"
+    assert "never rewrites" in render_markdown(report)
