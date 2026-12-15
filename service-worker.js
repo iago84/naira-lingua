@@ -13,6 +13,7 @@ const SHELL = [
   "./js/store.js",
   "./js/router.js",
   "./js/data.js",
+  "./js/offline-packs.js",
   "./js/pairs.js",
   "./js/core/reading.js",
   "./js/services/tts.js",
@@ -40,8 +41,9 @@ self.addEventListener("activate", event => {
   event.waitUntil(
     caches.keys()
       .then(keys => Promise.all(
-        keys.filter(key => key !== CACHE).map(key => caches.delete(key))
+        keys.filter(key => key !== CACHE && !key.startsWith("naira-lingua-pack-")).map(key => caches.delete(key))
       ))
+      .then(async () => { const shell = await caches.open(CACHE); const requests = await shell.keys(); await Promise.all(requests.filter(request => new URL(request.url).pathname.includes("/data/")).map(request => shell.delete(request))); })
       .then(() => self.clients.claim())
   );
 });
@@ -59,12 +61,12 @@ self.addEventListener("fetch", event => {
     // Successful responses are cached so the app remains usable offline.
     try {
       const response = await fetch(request);
-      if (response.ok && response.type !== "opaque") {
+      if (response.ok && response.type !== "opaque" && !url.pathname.includes("/data/")) {
         await cache.put(request, response.clone());
       }
       return response;
     } catch (error) {
-      const cached = await cache.match(request);
+      const cached = await caches.match(request);
       if (cached) return cached;
 
       // GitHub Pages serves the app shell for the site root; use it as the
