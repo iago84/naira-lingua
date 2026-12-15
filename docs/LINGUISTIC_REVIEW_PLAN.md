@@ -25,6 +25,31 @@ Hay 24.660 términos en los paquetes activos. Solo 7.289 están marcados como ve
 
 El estado auto_imported significa que el término fue importado/generado automáticamente y no debe presentarse como lingüísticamente verificado. needs_review requiere revisión explícita. Los contadores son estados de revisión, no tasas de error demostradas.
 
+### Procedencia de los 17.371 términos pendientes
+
+| Fuente | Registros |
+|---|---:|
+| LibreTranslate (auto_imported) | 15.434 |
+| Modelo de IA (needs_review) | 1.082 |
+| Borradores estáticos de ChatGPT (needs_review) | 600 |
+| Edición asistida por IA (needs_review) | 240 |
+| LibreTranslate (needs_review) | 15 |
+| **Total** | **17.371** |
+
+### Estado de la auditoría de lecturas/transliteraciones
+
+La exportación de CI contiene 4.241 avisos, todos clasificados como unverified-reading-needs-human-review:
+
+| Idioma | Avisos |
+|---|---:|
+| Japonés (ja) | 2.000 |
+| Chino (zh) | 2.000 |
+| Ruso (ru) | 240 |
+| Urdu (ur) | 1 |
+| **Total** | **4.241** |
+
+No se detectaron incidencias estructurales de lectura ausente, lectura idéntica a la escritura ni incompatibilidad de script. Los 4.241 registros requieren confirmación humana por su estado editorial, no porque el auditor haya demostrado que sus lecturas sean incorrectas.
+
 ## Prioridad de revisión
 
 1. **Prioridad alta — de, en, fr, gl, it, pt y ru.** Tienen entre cero y nueve términos verificados, o un corpus ruso reducido de 240 entradas sin ninguna verificada. No deben considerarse paquetes lingüísticamente certificados.
