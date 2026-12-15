@@ -15,6 +15,8 @@ function harness({ network = async () => ({ ok: true, type: "basic", clone() { r
     async addAll(paths) { for (const path of paths) entries.set(path, { body: path }); },
     async match(request) { return entries.get(typeof request === "string" ? request : request.url); },
     async put(request, response) { entries.set(typeof request === "string" ? request : request.url, response); },
+    async keys() { return [...entries.keys()].map(key => ({ url: new URL(key, "https://example.test").href })); },
+    async delete(request) { return entries.delete(typeof request === "string" ? request : request.url); },
   };
   const context = {
     URL,
@@ -22,7 +24,8 @@ function harness({ network = async () => ({ ok: true, type: "basic", clone() { r
     fetch: network,
     caches: {
       async open() { return cache; },
-      async keys() { return ["naira-lingua-v2", "naira-lingua-v3"]; },
+      async keys() { return ["naira-lingua-v2", "naira-lingua-v3", "naira-lingua-pack-en-v1"]; },
+      async match(request) { return cache.match(request); },
       async delete(key) { deleted.push(key); return true; },
     },
     self: {
