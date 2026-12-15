@@ -220,9 +220,11 @@ const preferredTerms = rows => {
   return index;
 };
 
-test("integra los 13 paquetes reales en las 156 parejas dirigidas", () => {
+test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
   let checkedLessons = 0;
   let checkedItems = 0;
+  let originalItems = 0;
+  const droppedByType = {};
   for (const targetLang of activeLanguages) {
     const targetTerms = termPacks[targetLang];
     const targetTermByConcept = new Map([...preferredTerms(targetTerms)].map(([concept, row]) => [concept, row.term]));
@@ -247,6 +249,14 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", () => {
           targetLang,
         });
         checkedLessons += 1;
+        for (let exerciseIndex = 0; exerciseIndex < (lesson.exercises || []).length; exerciseIndex += 1) {
+          const original = lesson.exercises[exerciseIndex];
+          const current = adapted[exerciseIndex];
+          const originalCount = (original.items || []).length;
+          const adaptedCount = (current.items || []).length;
+          originalItems += originalCount;
+          droppedByType[original.type] = (droppedByType[original.type] || 0) + originalCount - adaptedCount;
+        }
         for (const exercise of adapted) {
           for (const item of exercise.items || []) {
             checkedItems += 1;
@@ -280,6 +290,7 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", () => {
   }
   assert.equal(checkedLessons, 13 * 12 * 20);
   assert.ok(checkedItems > 0, "la integración debe validar ejercicios reales");
+  t.diagnostic(`real-corpus pair audit: lessons=${checkedLessons}, originalItems=${originalItems}, adaptedItems=${checkedItems}, droppedByType=${JSON.stringify(droppedByType)}`);
 });
 
 
