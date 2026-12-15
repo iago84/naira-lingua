@@ -1,4 +1,4 @@
-const CACHE = "naira-lingua-v6";
+const CACHE = "naira-lingua-v7";
 const SHELL = [
   "./",
   "./index.html",
