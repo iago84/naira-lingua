@@ -11,6 +11,14 @@ function indexTerms(rows = []) {
   return index;
 }
 
+function acceptedTerms(concept, termRows, canonical) {
+  const values = [canonical, ...termRows
+    .filter(row => row.concept === concept && row.review === "verified")
+    .map(row => row.term)]
+    .filter(Boolean);
+  return [...new Map(values.map(value => [norm(value), value])).values()];
+}
+
 function optionsFor(concept, lessonConcepts, termIndex, limit = 4) {
   const available = [...new Set(lessonConcepts)]
     .filter(id => termIndex.has(id) && termIndex.get(id)?.term)
@@ -19,8 +27,9 @@ function optionsFor(concept, lessonConcepts, termIndex, limit = 4) {
   if (!answer || !available.some(row => row.concept === concept)) return [];
   const seed = [...String(concept || "")].reduce((sum, char) => sum + char.charCodeAt(0), 0);
   const distractors = available.filter(row => row.concept !== concept && norm(row.term) !== norm(answer));
-  const start = distractors.length ? seed % distractors.length : 0;
-  const rotated = [...distractors.slice(start), ...distractors.slice(0, start)];
+  const uniqueDistractors = [...new Map(distractors.map(row => [norm(row.term), row])).values()];
+  const start = uniqueDistractors.length ? seed % uniqueDistractors.length : 0;
+  const rotated = [...uniqueDistractors.slice(start), ...uniqueDistractors.slice(0, start)];
   const selected = [{ concept, term: answer }, ...rotated.slice(0, Math.max(0, limit - 1))];
   if (selected.length < 2) return [];
   const shift = seed % selected.length;
@@ -100,7 +109,7 @@ export function adaptLessonExercises(exercises = [], {
           ...item,
           ...sourceFields,
           answer: target.term,
-          answers: [target.term],
+          answers: acceptedTerms(item.concept, targetTerms, target.term),
           answerTranslit: target.translit || "",
           audioText: target.term,
           audioLang: targetLang,
