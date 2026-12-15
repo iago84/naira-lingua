@@ -82,7 +82,7 @@ La PR #83 permanece abierta hasta que todos los criterios automatizables estén 
 - Matching reconstruye conceptos con las anclas bilingües de español/inglés, reconoce variantes separadas por barra y normaliza calificadores parentéticos solo cuando la correspondencia resultante es única.
 - El runtime carga los metadatos rusos compartidos solo cuando la interfaz está en ruso, los alinea por unidad y lección y no bloquea la carga normal si el paquete ruso no está disponible offline.
 - La auditoría editorial ahora usa ese mismo fallback compartido. El resultado más reciente fue 260/260 lecciones sin huecos en título, objetivos o explicación para los 13 locales.
-- La CI genera y publica artefactos separados para la cola de escritura y la revisión de transliteraciones. La auditoría estricta de transliteraciones bloquea errores estructurales, pero no confunde advertencias de revisión humana con fallos automáticos. Se eliminaron los tres snapshots de transliteración obsoletos que contenían diagnósticos ya corregidos.
+- La CI genera y publica artefactos separados para las colas de escritura, términos no verificados y transliteraciones. La auditoría estricta de transliteraciones bloquea errores estructurales, pero no confunde advertencias de revisión humana con fallos automáticos. Se eliminaron los tres snapshots de transliteración obsoletos que contenían diagnósticos ya corregidos.
 - El Service Worker pasa a caché v7 para que la actualización del adaptador y de la localización se propague a instalaciones PWA existentes.
 
 ### Diagnóstico semántico de los 354 ejercicios de escritura
@@ -97,7 +97,7 @@ La PR #83 permanece abierta hasta que todos los criterios automatizables estén 
 
 La cola conserva el diagnóstico de los 225 registros no canónicos y no modifica los JSON editoriales. La fuga inglesa es un defecto direccional demostrado, no una certificación de la calidad del término canónico. El término alemán para cero está presente como null, pero permanece en needs_review y no se promueve a verified.
 
-### Diagnóstico de transliteraciones
+### Revisión del corpus léxico\n\nLa auditoría de estados de revisión encontró 24.660 términos en los 13 paquetes activos: 7.289 verified, 15.434 auto_imported y 1.937 needs_review. Se ha creado la cola de revisión con ancla española por concepto y se publica como artefacto unverified-term-review. La prioridad por idioma y los criterios están en docs/LINGUISTIC_REVIEW_PLAN.md. Esta revisión humana es el principal trabajo lingüístico pendiente.\n\n### Diagnóstico de transliteraciones
 
 - Última auditoría: 4.241 advertencias de lectura/transliteración que requieren revisión humana.
 - Errores estructurales bloqueantes: 0 en la ejecución estricta consultada.
