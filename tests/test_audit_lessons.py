@@ -1,4 +1,4 @@
-from tools.audit_lessons import audit_lesson, collect_report
+from tools.audit_lessons import UI_LANGUAGES, audit_lesson, collect_report
 
 
 def test_audit_lesson_reports_missing_localized_fields_and_pedagogy():
@@ -31,3 +31,7 @@ def test_audit_report_counts_lessons_per_language(tmp_path):
     assert report["total_lessons"] == 1
     assert report["by_language"]["es"]["lessons"] == 1
     assert report["level_review"]["needs_review"] == 1
+
+
+def test_localization_audit_covers_all_active_ui_languages():
+    assert UI_LANGUAGES == ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh")
