@@ -128,6 +128,10 @@ Tras revisar el plan, añade `--apply`. Antes de abrir PR, ejecuta
 `python -m tools.language_registry --check-generated .` y la suite de CI.
 
 
+## Estado de cobertura multilingüe y expansión
+
+La matriz estructural de pares dirigidos y el plan de ampliación se documentan en [reports/2026-12-15-directed-pair-audit.md](reports/2026-12-15-directed-pair-audit.md) y [docs/LANGUAGE_EXPANSION_ROADMAP.md](docs/LANGUAGE_EXPANSION_ROADMAP.md). Los paquetes nuevos permanecen en `draft` hasta disponer de contenido, revisión y pruebas suficientes.
+
 ## QA de navegador y accesibilidad
 
 La batería E2E usa Playwright y axe-core. Para ejecutarla localmente:
