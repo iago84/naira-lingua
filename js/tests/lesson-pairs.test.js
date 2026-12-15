@@ -320,6 +320,8 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
   }
   assert.equal(checkedLessons, 13 * 12 * 20);
   assert.ok(checkedItems > 0, "la integración debe validar ejercicios reales");
+  assert.equal(checkedItems, originalItems, "ningún ítem de ejercicio debe perderse en las 156 parejas");
+  assert.equal(droppedByType.matching || 0, 0, "todos los ejercicios de asociación originales deben reconstruirse");
   t.diagnostic("real-corpus pair audit: lessons=" + checkedLessons + ", originalItems=" + originalItems + ", adaptedItems=" + checkedItems + ", droppedByType=" + JSON.stringify(droppedByType) + ", droppedBySource=" + JSON.stringify(droppedBySource) + ", droppedByTarget=" + JSON.stringify(droppedByTarget) + ", droppedByPair=" + JSON.stringify(droppedByPair) + ", droppedMatchingLessons=" + JSON.stringify(droppedMatchingLessons));
 });
 
