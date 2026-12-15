@@ -19,7 +19,7 @@ def test_term_review_exports_unverified_terms_with_spanish_concept_anchor(tmp_pa
 
     report = collect_term_review(tmp_path)
     assert report["summary"]["total_terms"] == 4
-    assert report["summary"]["verified_terms"] == 1
+    assert report["summary"]["verified_terms"] == 2
     assert report["summary"]["unverified_terms"] == 2
     assert report["summary"]["by_review"] == {"auto_imported": 1, "needs_review": 1}
     hello = next(row for row in report["records"] if row["concept"] == "c:hello")
