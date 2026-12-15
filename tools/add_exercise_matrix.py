@@ -243,6 +243,7 @@ def add_exercises_to_lesson(lesson):
             added.append("ordering")
 
     # Repair missing or previously copied Spanish fallback titles.
+    localized_titles_changed = False
     for ex in new_exercises:
         title = ex.get("title")
         ex_type = ex.get("type", "choice")
@@ -253,9 +254,12 @@ def add_exercises_to_lesson(lesson):
             expected = exercise_text(key, lang)
             if lang not in title or (lang != "es" and title.get(lang) == title.get("es")):
                 title[lang] = expected
+                localized_titles_changed = True
 
     lesson["exercises"] = new_exercises
-    return bool(added), f"añadidos: {', '.join(added) if added else 'ninguno' }"
+    changed = bool(added) or localized_titles_changed
+    reason = ', '.join(added) if added else ('títulos localizados' if localized_titles_changed else 'ninguno')
+    return changed, f"añadidos: {reason}"
 
 
 def main():
