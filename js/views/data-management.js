@@ -103,6 +103,31 @@ export function mountDataManagement(root, { store, languages = ["es"] }) {
       await updatePackStatus();
     });
     updatePackStatus();
+    const formatBytes = value => {
+      if (!Number.isFinite(value)) return "—";
+      const units = ["B", "KB", "MB", "GB", "TB"];
+      let amount = value, unit = 0;
+      while (amount >= 1024 && unit < units.length - 1) { amount /= 1024; unit++; }
+      return `${amount.toLocaleString("es-ES", { maximumFractionDigits: 1 })} ${units[unit]}`;
+    };
+    const storageEstimate = root.querySelector("#storageEstimate");
+    estimateStorage().then(result => {
+      if (!storageEstimate) return;
+      if (!result.supported) storageEstimate.textContent = labels.storageUnsupported;
+      else if (!result.available) storageEstimate.textContent = labels.storageUnavailable;
+      else storageEstimate.textContent = `${labels.storageUsage}: ${formatBytes(result.usage)} · ${labels.storageQuota}: ${formatBytes(result.quota)} · ${labels.storageRemaining}: ${formatBytes(result.remaining)}`;
+    });
+    root.querySelector("#storagePersist")?.addEventListener("click", async event => {
+      const button = event.currentTarget;
+      const status = root.querySelector("#storagePersistenceStatus");
+      button.disabled = true;
+      try {
+        const result = await requestStoragePersistence();
+        if (status) status.textContent = !result.supported ? labels.persistUnsupported : result.persisted ? labels.persistGranted : labels.persistDenied;
+      } catch (error) {
+        if (status) status.textContent = `${labels.persistDenied} ${error.message || error}`;
+      } finally { button.disabled = false; }
+    });
     root.querySelector("#dataExport")?.addEventListener("click", () => {
       try {
         const blob = new Blob([store.exportData()], { type: "application/json" });
