@@ -17,12 +17,12 @@ from typing import Any
 from .language_registry import load_descriptors
 
 SHEET_FIELDS = {
-    "LECCIONES": ["item_id", "lesson_id", "unit", "lesson", "level", "title_source", "title_target", "objectives_source", "objectives_target", "explanation_source", "explanation_target", "editorial_status", "raw_item"],
+    "LECCIONES": ["item_id", "lesson_id", "unit", "lesson", "level", "title_source", "title_target", "objectives_source", "objectives_target", "explanation_source", "explanation_target", "editorial_status"],
     "VOCABULARIO": ["item_id", "lesson_id", "concept", "source_text", "target_text", "target_transliteration", "target_ipa", "target_review", "notes"],
     "FLASHCARDS": ["item_id", "lesson_id", "concept", "front", "back", "transliteration", "ipa", "speaker", "editorial_status", "raw_item"],
-    "QUIZ": ["item_id", "lesson_id", "exercise_type", "exercise_title", "concept", "prompt", "expected_answer", "options", "instruction", "audio_text", "editorial_status"],
-    "DIALOGOS": ["item_id", "lesson_id", "concept", "speaker", "source_text", "target_text", "target_transliteration", "editorial_status"],
-    "LISTENING": ["item_id", "lesson_id", "concept", "prompt", "expected_answer", "options", "audio_lang", "audio_text", "instruction", "editorial_status"],
+    "QUIZ": ["item_id", "lesson_id", "exercise_type", "exercise_title", "concept", "prompt", "expected_answer", "options", "instruction", "audio_text", "editorial_status", "raw_item"],
+    "DIALOGOS": ["item_id", "lesson_id", "concept", "speaker", "source_text", "target_text", "target_transliteration", "editorial_status", "raw_item"],
+    "LISTENING": ["item_id", "lesson_id", "concept", "prompt", "expected_answer", "options", "audio_lang", "audio_text", "instruction", "editorial_status", "raw_item"],
     "MATCHING": ["item_id", "lesson_id", "concept", "pairs", "editorial_status", "raw_item"],
     "ORDERING": ["item_id", "lesson_id", "concept", "tokens", "expected_answer", "editorial_status", "raw_item"],
     "WRITING": ["item_id", "lesson_id", "concept", "prompt", "expected_answer", "accepted_answers", "editorial_status", "raw_item"],
