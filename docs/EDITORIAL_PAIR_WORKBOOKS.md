@@ -38,7 +38,7 @@ out of the web root and publish them as CI artifacts or release attachments.
 ## Workbook sheets
 
 `00_RESUMEN`, `LECCIONES`, `VOCABULARIO`, `FLASHCARDS`, `QUIZ`,
-`DIALOGOS`, `LISTENING`, `MATCHING`, `ORDERING`, `WRITING`,
+`DIALOGOS`, `LISTENING`, `MATCHING`, `ORDERING`, `WRITING`, `OTROS` (unknown or future exercise types),
 `ISSUES`, and `REVIEW`. The exporter includes the section sheets even when
 they are empty, so the review template remains consistent across pairs.
 
