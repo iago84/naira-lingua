@@ -89,6 +89,8 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
     return matches?.size === 1 ? { concept: [...matches][0], strength: "relaxed" } : null;
   };
   const seen = new Set();
+  const seenSource = new Set();
+  const seenTarget = new Set();
   const pairs = (item.pairs || []).flatMap(pair => {
     const targetMatch = resolveFrom(pair.left, exact, relaxed);
     const referenceMatch = resolveFrom(pair.right, referenceExact, referenceRelaxed);
@@ -105,7 +107,14 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
     const source = sourceIndex.get(concept);
     const target = targetIndex.get(concept);
     if (!source?.term || !target?.term) return [];
+    const sourceKey = matchingLookupKey(source.term);
+    const targetKey = matchingLookupKey(target.term);
+    // Homonyms can be valid in a language but make a matching exercise
+    // ambiguous. Keep the first authored concept and omit later collisions.
+    if (!sourceKey || !targetKey || seenSource.has(sourceKey) || seenTarget.has(targetKey)) return [];
     seen.add(concept);
+    seenSource.add(sourceKey);
+    seenTarget.add(targetKey);
     return [{ left: source.term, right: target.term }];
   });
   return pairs.length >= 2 ? pairs : [];
