@@ -55,7 +55,7 @@ La referencia española ayuda a localizar el concepto, pero no demuestra que la 
 ## Relación con los otros hallazgos
 
 - 3.120 combinaciones reales de lección/origen probadas; última ejecución completa: 52.584/52.584 ejercicios conservados.
-- 354 ejercicios de escritura: 129 respuestas canónicas, 218 fugas de glosa inglesa detectadas y 7 casos semánticos ingleses que requieren adjudicación.
+- 354 ejercicios de escritura: 129 respuestas canónicas, 218 fugas de glosa inglesa detectadas y corregidas en runtime, 7 respuestas inglesas alineadas con el diálogo y preservadas como aceptadas para destino inglés; 0 candidatos semánticos pendientes.
 - 4.241 lecturas/transliteraciones requieren revisión humana; la auditoría estricta no detectó errores estructurales bloqueantes en la ejecución consultada.
 - Seis paquetes (bm, ha, ny, wo, yo, zu) permanecen en draft y fuera del inventario activo.
 
