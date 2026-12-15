@@ -11,31 +11,45 @@ function indexTerms(rows = []) {
   return index;
 }
 
-function listeningOptions(item, lessonConcepts, sourceIndex) {
-  const answer = sourceIndex.get(item.concept)?.term;
-  if (!answer) return item.options || [];
-  const unique = new Map();
-  for (const conceptId of lessonConcepts) {
-    if (conceptId === item.concept) continue;
-    const term = sourceIndex.get(conceptId)?.term;
-    if (term && norm(term) !== norm(answer) && !unique.has(norm(term))) {
-      unique.set(norm(term), term);
-    }
+function optionsFor(concept, lessonConcepts, termIndex, limit = 4) {
+  const available = [...new Set(lessonConcepts)]
+    .filter(id => termIndex.has(id) && termIndex.get(id)?.term)
+    .map(id => ({ concept: id, term: termIndex.get(id).term }));
+  const answer = termIndex.get(concept)?.term;
+  if (!answer || !available.some(row => row.concept === concept)) return [];
+  const seed = [...String(concept || "")].reduce((sum, char) => sum + char.charCodeAt(0), 0);
+  const distractors = available.filter(row => row.concept !== concept && norm(row.term) !== norm(answer));
+  const start = distractors.length ? seed % distractors.length : 0;
+  const rotated = [...distractors.slice(start), ...distractors.slice(0, start)];
+  const selected = [{ concept, term: answer }, ...rotated.slice(0, Math.max(0, limit - 1))];
+  const shift = selected.length ? seed % selected.length : 0;
+  return [...selected.slice(shift), ...selected.slice(0, shift)].map(row => row.term);
+}
+
+function optionTransliterations(options, termIndex, lessonConcepts) {
+  const byTerm = new Map(lessonConcepts.map(id => [norm(termIndex.get(id)?.term), termIndex.get(id)?.translit || ""]));
+  return Object.fromEntries(options.map(term => [term, byTerm.get(norm(term)) || ""]));
+}
+
+function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex) {
+  const targetConceptByTerm = new Map();
+  for (const id of lessonConcepts) {
+    const term = targetIndex.get(id)?.term;
+    if (term && !targetConceptByTerm.has(norm(term))) targetConceptByTerm.set(norm(term), id);
   }
-  const candidates = [...unique.values()];
-  if (!candidates.length) return [answer];
-  const wanted = Math.max(2, Math.min(4, (item.options || []).length || 4));
-  const seed = [...String(item.concept || "")].reduce((sum, char) => sum + char.charCodeAt(0), 0);
-  const start = seed % candidates.length;
-  const rotated = [...candidates.slice(start), ...candidates.slice(0, start)];
-  const choices = [answer, ...rotated.slice(0, wanted - 1)];
-  const shift = seed % choices.length;
-  return [...choices.slice(shift), ...choices.slice(0, shift)];
+  return (item.pairs || []).flatMap(pair => {
+    const concept = targetConceptByTerm.get(norm(pair.left));
+    const source = concept && sourceIndex.get(concept);
+    const target = concept && targetIndex.get(concept);
+    return source?.term && target?.term ? [{ left: source.term, right: target.term }] : [];
+  });
 }
 
 /**
  * Rebuild language-bearing exercise fields for the active source/target pair.
  * Editorial source files remain untouched; only the runtime lesson copy is adapted.
+ * Items requiring a missing source or target term are omitted rather than shown
+ * with stale English/Spanish answers from the original static lesson.
  */
 export function adaptLessonExercises(exercises = [], {
   lessonConcepts = [],
@@ -47,17 +61,9 @@ export function adaptLessonExercises(exercises = [], {
   const sourceIndex = indexTerms(sourceTerms);
   const targetIndex = indexTerms(targetTerms);
 
-  const matchingPairs = lessonConcepts.flatMap(conceptId => {
-    const source = sourceIndex.get(conceptId);
-    const target = targetIndex.get(conceptId);
-    return source?.term && target?.term
-      ? [{ left: source.term, right: target.term }]
-      : [];
-  });
-
   return exercises.map(exercise => ({
     ...exercise,
-    items: (exercise.items || []).map(item => {
+    items: (exercise.items || []).flatMap(item => {
       const source = sourceIndex.get(item.concept);
       const target = targetIndex.get(item.concept);
       const sourceFields = source ? {
@@ -67,47 +73,61 @@ export function adaptLessonExercises(exercises = [], {
       } : {};
 
       if (exercise.type === "listening") {
-        return {
+        if (!source?.term || !target?.term) return [];
+        const options = optionsFor(item.concept, lessonConcepts, sourceIndex);
+        if (!options.length) return [];
+        return [{
           ...item,
-          ...(target ? {
-            prompt: target.term,
-            promptTranslit: target.translit || "",
-            promptLang: targetLang,
-            audioText: target.term,
-            audioLang: targetLang,
-          } : {}),
-          ...(source ? { answer: source.term } : {}),
-          options: listeningOptions(item, lessonConcepts, sourceIndex),
-        };
+          prompt: target.term,
+          promptTranslit: target.translit || "",
+          promptLang: targetLang,
+          audioText: target.term,
+          audioLang: targetLang,
+          answer: source.term,
+          options,
+          optionTranslit: optionTransliterations(options, sourceIndex, lessonConcepts),
+        }];
       }
 
       if (exercise.type === "typing") {
-        return {
+        if (!source?.term || !target?.term) return [];
+        return [{
           ...item,
           ...sourceFields,
-          ...(target ? { answer: target.term, answers: [target.term] } : {}),
-          ...(target ? { audioText: target.term, audioLang: targetLang } : {}),
-        };
+          answer: target.term,
+          answers: [target.term],
+          answerTranslit: target.translit || "",
+          audioText: target.term,
+          audioLang: targetLang,
+        }];
       }
 
       if (exercise.type === "matching") {
-        return {
+        const pairs = matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex);
+        if (!pairs.length) return [];
+        return [{
           ...item,
-          pairs: matchingPairs,
-          options: matchingPairs.map(pair => pair.right),
-        };
+          pairs,
+          options: pairs.map(pair => pair.right),
+        }];
       }
 
       if (exercise.type === "choice") {
-        return {
+        if (!source?.term || !target?.term) return [];
+        const options = optionsFor(item.concept, lessonConcepts, targetIndex);
+        if (!options.length) return [];
+        return [{
           ...item,
           ...sourceFields,
-          ...(target ? { answer: target.term } : {}),
-        };
+          answer: target.term,
+          answerTranslit: target.translit || "",
+          options,
+          optionTranslit: optionTransliterations(options, targetIndex, lessonConcepts),
+        }];
       }
 
       // Ordering is intentionally target-language-only; preserve its authored sequence.
-      return { ...item };
+      return [{ ...item }];
     }),
   }));
 }
