@@ -97,10 +97,10 @@ La PR #83 permanece abierta hasta que todos los criterios automatizables estén 
 
 La cola conserva el diagnóstico de los 225 registros no canónicos y no modifica los JSON editoriales. La fuga inglesa se desglosa en 141 coincidencias con el índice de términos inglés y 77 coincidencias con la glosa inglesa del diálogo. En el paquete inglés, las siete respuestas restantes coinciden con el diálogo inglés correspondiente y se clasifican como alineadas, no como errores semánticos. La fuga inglesa es un defecto direccional demostrado, no una certificación de la calidad del término canónico. El término alemán para cero está presente como null, pero permanece en needs_review y no se promueve a verified.
 
-### Revisión del corpus léxico\n\nLa auditoría de estados de revisión encontró 24.660 términos en los 13 paquetes activos: 7.289 verified, 15.434 auto_imported y 1.937 needs_review. Se ha creado la cola de revisión con ancla española por concepto y se publica como artefacto unverified-term-review. La prioridad por idioma y los criterios están en docs/LINGUISTIC_REVIEW_PLAN.md. Esta revisión humana es el principal trabajo lingüístico pendiente.\n\n### Diagnóstico de transliteraciones
+### Revisión del corpus léxico\n\nLa auditoría de estados de revisión encontró 24.660 términos en los 13 paquetes activos: 7.289 verified, 15.434 auto_imported y 1.937 needs_review. Los 17.371 pendientes proceden de LibreTranslate (15.449), modelo de IA (1.082), borradores estáticos de ChatGPT (600) y edición asistida por IA (240). Se ha creado la cola de revisión con ancla española por concepto y se publica como artefacto unverified-term-review. La prioridad por idioma y los criterios están en docs/LINGUISTIC_REVIEW_PLAN.md. Esta revisión humana es el principal trabajo lingüístico pendiente.\n\n### Diagnóstico de transliteraciones
 
-- Última auditoría: 4.241 advertencias de lectura/transliteración que requieren revisión humana.
-- Errores estructurales bloqueantes: 0 en la ejecución estricta consultada.
+- Última auditoría: 4.241 advertencias de lectura/transliteración que requieren revisión humana: ja 2.000, zh 2.000, ru 240 y ur 1. Todas son advertencias de estado no verificado.
+- Errores estructurales bloqueantes: 0 (sin missing-reading, same-as-source ni script-mismatch) en la ejecución estricta consultada.
 - La cola CSV/JSON se publica como artefacto transliteration-review de GitHub Actions.
 - Las advertencias requieren revisión por personas competentes en japonés, chino, ruso y urdu; no se promoverán a verified por pasar CI.
 
