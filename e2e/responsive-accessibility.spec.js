@@ -238,3 +238,30 @@ test("una lección china desde español adapta listening, typing y matching al p
   await expect(matching.locator(".lesson-match-row").first().locator("span")).toHaveText("hola");
   await expect(matching.locator(".lesson-match-row").first().locator("select option").nth(1)).toHaveText("你好");
 });
+
+
+test("pares con escritura RTL, kana/kanji, devanagari y cirílico conservan sus idiomas", async ({ page }) => {
+  const cases = [
+    { ui: "ru", source: "ur", target: "ja", direction: "ltr" },
+    { ui: "ur", source: "ja", target: "hi", direction: "rtl" },
+    { ui: "ja", source: "hi", target: "ru", direction: "ltr" },
+  ];
+  for (const pair of cases) {
+    await page.goto("/#/pick");
+    await page.locator("#uiLang").selectOption(pair.ui);
+    await page.locator("#srcLang").selectOption(pair.source);
+    await page.locator("#tgtLang").selectOption(pair.target);
+    await page.locator("#pickGo").click();
+    await page.goto(`/#/lessons/${pair.target}-u1-l1`);
+
+    await expect(page.locator("html")).toHaveAttribute("lang", pair.ui);
+    await expect(page.locator("html")).toHaveAttribute("dir", pair.direction);
+    const typing = page.locator('[data-exercise-type="typing"]').first();
+    await expect(typing).toBeVisible();
+    const prompt = typing.locator('p span[lang]').first();
+    await expect(prompt).toHaveAttribute("lang", pair.source);
+    const accepted = await typing.locator("[data-typing-check]").getAttribute("data-answers");
+    expect(JSON.parse(accepted || "[]").length).toBeGreaterThan(0);
+    expect(typing.locator("[data-typing-check]")).toBeVisible();
+  }
+});
