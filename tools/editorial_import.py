@@ -111,7 +111,8 @@ def build_patch(root: str | Path, csv_path: str | Path) -> dict:
                     if field not in EXERCISE_FIELDS:
                         raise ValueError(f"field not allowed for exercise: {field}")
                     record[field] = _parse_correction(field, correction)
-                canonical_item_id = ":".join(parts[:3]) if kind == "dialogue" else item_id
+                item_parts = item_id.split(":")
+                canonical_item_id = ":".join(item_parts[:3]) if kind == "dialogue" else item_id
                 key = (str(path), canonical_item_id, field)
                 if key in seen:
                     raise ValueError(f"duplicate approved correction for {item_id}/{field}")
