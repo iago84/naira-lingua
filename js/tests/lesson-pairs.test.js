@@ -403,3 +403,39 @@ test("matching resuelve variantes separadas por barra en las anclas editoriales"
     { left: "trajet", right: "viaggio / viaggi" },
   ]);
 });
+
+
+
+test("matching prioriza el ancla bilingüe cuando una variante objetivo colisiona", () => {
+  const [matching] = adaptLessonExercises([{ type: "matching", items: [{
+    pairs: [
+      { left: "tempo", right: "tiempo / hora" },
+      { left: "reloxo / hora", right: "reloj / hora" },
+      { left: "segundo", right: "segundo (unidad de tiempo)" },
+    ],
+  }] }], {
+    lessonConcepts: ["time", "clock", "second"],
+    sourceTerms: [
+      { concept: "time", term: "temps", review: "verified" },
+      { concept: "clock", term: "horloge", review: "verified" },
+      { concept: "second", term: "seconde", review: "verified" },
+    ],
+    targetTerms: [
+      { concept: "time", term: "Hora / hora", review: "auto_imported" },
+      { concept: "clock", term: "Reloxo / Tempo", review: "auto_imported" },
+      { concept: "second", term: "Segundo (tempo)", review: "auto_imported" },
+    ],
+    referenceTerms: [
+      { concept: "time", term: "tiempo / hora", review: "verified" },
+      { concept: "clock", term: "reloj / hora", review: "verified" },
+      { concept: "second", term: "segundo (tiempo)", review: "verified" },
+    ],
+    sourceLang: "fr",
+    targetLang: "gl",
+  });
+  assert.deepEqual(matching.items[0].pairs, [
+    { left: "temps", right: "Hora / hora" },
+    { left: "horloge", right: "Reloxo / Tempo" },
+    { left: "seconde", right: "Segundo (tempo)" },
+  ]);
+});
