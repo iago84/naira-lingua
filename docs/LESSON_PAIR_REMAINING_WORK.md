@@ -21,15 +21,15 @@
 |---|---|---|
 | Adaptación runtime por par | Implementado; CI final pendiente | Prompts, respuestas, opciones, escucha y asociaciones se reconstruyen con los términos del par seleccionado. |
 | Matriz sintética de 156 pares | Implementada | Contrato de dirección fuente → destino cubierto por tests. |
-| Integración con corpus real | Implementada; verificar métricas CI | Recorre 3.120 combinaciones. El test informa ejercicios conservados y omitidos por tipo. |
+| Integración con corpus real | Implementada y cubierta | Recorre 3.120 combinaciones (260 lecciones × 12 idiomas de origen alternativos); última ejecución válida: 52.584/52.584 ítems conservados, cero pérdidas por tipo. El test ahora falla si se descarta cualquier ejercicio. |
 | Variantes de escritura verificadas | Implementado | Se aceptan variantes del mismo concepto solo si su estado es `verified`. |
-| Cola de revisión semántica | Implementada; ejecutar/inspeccionar resumen CI | Herramienta `tools.typing_semantic_review.py`; el workflow publica la cola en el resumen de ejecución. No modifica datos. |
+| Cola de revisión semántica | Implementada y clasificada | 354 ítems: 129 coinciden con el término canónico; 218 son respuestas estáticas que coinciden con la glosa inglesa en un destino no inglés; 7 siguen requiriendo adjudicación semántica en el paquete inglés; 1 concepto carece de término alemán. No modifica datos. |
 | Localización de controles de lección | Implementada | Labels, títulos, metadatos léxicos y etiquetas TTS adaptados al idioma de interfaz. |
-| Paridad de idiomas de interfaz | Implementada; CI final pendiente | 13 locales y 100 claves compartidas; ruso añadido. Etiquetas de tema corregidas. |
-| Auditoría de cobertura editorial | Ampliada | `tools.audit_lessons` incluye ahora ruso además de los otros 12 locales. Revisar huecos que informe CI. |
-| Browser QA de escrituras | Añadido; CI final pendiente | Prueba de chino desde español y casos Urdu/Japonés/Hindi/Ruso para RTL, CJK, devanagari y cirílico. |
+| Paridad de idiomas de interfaz | Implementada | 13 locales y 100 claves compartidas. Los metadatos de lección en ruso se completan en runtime desde el paquete común ru, alineando por unidad/lección; el auditor ya reconoce ese fallback. |
+| Auditoría de cobertura editorial | Sin huecos de metadatos | `tools.audit_lessons` revisa los 13 locales y el fallback ruso compartido. Último resultado: 260 lecciones, 13 idiomas, cero huecos en títulos, objetivos y explicaciones. |
+| Browser QA de escrituras | Aprobado en última ejecución | 16 pruebas Playwright/axe; incluye chino desde español, Urdu/Japonés/Hindi/Ruso, RTL, CJK, devanagari, cirílico y título ruso en un destino japonés. |
 | Seis idiomas draft | Bloqueados y ocultos del producto | El runtime usa el registro de 13 idiomas activos en selectores, portada, TTS y gestión de datos. No activar hasta disponer de términos, lecciones, metadatos y fixtures completos. |
-| Revisión lingüística nativa | Pendiente | Requiere revisión competente por idioma; los tests estructurales no certifican naturalidad ni adecuación cultural. |
+| Revisión lingüística nativa | Pendiente | 7 respuestas de escritura en inglés requieren adjudicación semántica; 4.241 lecturas/transliteraciones están pendientes de revisión humana. Los tests estructurales no certifican naturalidad ni adecuación cultural. |
 | Publicación GitHub Pages | Pendiente | Solo después de superar la aceptación, fusionar y comprobar el despliegue real. |
 
 ## Criterios de aceptación antes de fusionar
@@ -72,3 +72,43 @@ npx playwright test
 La reparación de runtime, la cobertura de pruebas, la localización y la generación de la cola de revisión pueden automatizarse. La certificación semántica de cada traducción no. El cierre técnico no debe presentarse como certificación lingüística completa hasta que la revisión humana de los candidatos y de los contenidos de alto impacto haya concluido.
 
 La PR #83 permanece abierta hasta que todos los criterios automatizables estén verdes y los hallazgos lingüísticos bloqueantes estén resueltos o explícitamente documentados como pendientes no bloqueantes.
+
+## Actualización de cierre técnico — 15 de diciembre de 2026
+
+### Correcciones ya realizadas
+
+- La integración real ejecuta 3.120 combinaciones de lección/origen sobre los 13 paquetes activos.
+- La última ejecución completa antes de endurecer la aserción de pérdida conservó los 52.584 ítems originales: 0 pérdidas de choice, listening, matching, typing y ordering. La prueba ahora exige explícitamente ese resultado.
+- Matching reconstruye conceptos con las anclas bilingües de español/inglés, reconoce variantes separadas por barra y normaliza calificadores parentéticos solo cuando la correspondencia resultante es única.
+- El runtime carga los metadatos rusos compartidos solo cuando la interfaz está en ruso, los alinea por unidad y lección y no bloquea la carga normal si el paquete ruso no está disponible offline.
+- La auditoría editorial ahora usa ese mismo fallback compartido. El resultado más reciente fue 260/260 lecciones sin huecos en título, objetivos o explicación para los 13 locales.
+- La CI genera y publica artefactos separados para la cola de escritura y la revisión de transliteraciones. La auditoría estricta de transliteraciones bloquea errores estructurales, pero no confunde advertencias de revisión humana con fallos automáticos.
+
+### Diagnóstico semántico de los 354 ejercicios de escritura
+
+| Clasificación | Casos | Tratamiento |
+|---|---:|---|
+| Respuesta igual al término canónico | 129 | Correcta estructuralmente |
+| Respuesta estática que coincide con la glosa inglesa en destino no inglés | 218 | Fuga de glosa detectada; el adaptador runtime la sustituye por el término del destino |
+| Candidatos semánticos restantes en inglés | 7 | Requieren adjudicación; no reescribir automáticamente |
+| Variantes adicionales verificadas | 0 | No se inventan variantes |
+| Conceptos sin término destino | 1 | Incidencia de cobertura; no se acepta una respuesta inglesa como sustituto |
+
+La cola conserva el diagnóstico de los 225 registros no canónicos y no modifica los JSON editoriales. La fuga inglesa es un defecto direccional demostrado, no una certificación de la calidad del término canónico. El único concepto sin término destino permanece sin solución léxica.
+
+### Diagnóstico de transliteraciones
+
+- Última auditoría: 4.241 advertencias de lectura/transliteración que requieren revisión humana.
+- Errores estructurales bloqueantes: 0 en la ejecución estricta consultada.
+- La cola CSV/JSON se publica como artefacto transliteration-review de GitHub Actions.
+- Las advertencias requieren revisión por personas competentes en japonés, chino, ruso y urdu; no se promoverán a verified por pasar CI.
+
+### Pendiente real para cierre total
+
+1. Confirmar CI verde en el último SHA de PR #83, incluidos el nuevo test de cero pérdidas y la clasificación de fugas inglesas.
+2. Revisar los 7 casos semánticos ingleses y el término alemán ausente.
+3. Completar revisión humana de las 4.241 lecturas/transliteraciones o mantenerlas expresamente marcadas como no verificadas.
+4. Mantener bm, ha, ny, wo, yo y zu en draft hasta disponer de corpus completo y fixtures.
+5. Tras merge autorizado, comprobar GitHub Pages, carga de recursos, selección de pares, progreso persistente y Service Worker actualizado.
+
+No se considera cerrado el trabajo lingüístico por el mero hecho de que CI esté verde. La aceptación técnica y la certificación lingüística son hitos distintos.
