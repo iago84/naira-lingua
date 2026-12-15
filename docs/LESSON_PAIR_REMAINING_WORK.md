@@ -1,0 +1,74 @@
+# NAIRA LINGUA — Plan maestro de cierre de coherencia entre idiomas
+
+**Fecha:** 2026-12-15  
+**PR de trabajo:** #83 — `audit/lesson-pair-coherence`  
+**Política:** no alterar traducciones dudosas ni activar paquetes incompletos.
+
+## Alcance auditado
+
+- 13 idiomas activos: `de, en, es, fr, gl, hi, it, ja, pt, ru, sw, ur, zh`.
+- 156 pares dirigidos de origen → destino.
+- 260 lecciones compiladas.
+- 3.120 combinaciones de lección y lengua de origen.
+- 354 ejercicios de escritura estáticos.
+- 516 ejercicios de escucha.
+- 226 ejercicios de ordenación.
+- 6 paquetes adicionales en estado `draft`: `bm, ha, ny, wo, yo, zu`.
+
+## Estado de trabajo
+
+| Área | Estado | Resultado / condición de cierre |
+|---|---|---|
+| Adaptación runtime por par | Implementado; CI final pendiente | Prompts, respuestas, opciones, escucha y asociaciones se reconstruyen con los términos del par seleccionado. |
+| Matriz sintética de 156 pares | Implementada | Contrato de dirección fuente → destino cubierto por tests. |
+| Integración con corpus real | Implementada; verificar métricas CI | Recorre 3.120 combinaciones. El test informa ejercicios conservados y omitidos por tipo. |
+| Variantes de escritura verificadas | Implementado | Se aceptan variantes del mismo concepto solo si su estado es `verified`. |
+| Cola de revisión semántica | Implementada; ejecutar/inspeccionar resumen CI | Herramienta `tools.typing_semantic_review.py`; el workflow publica la cola en el resumen de ejecución. No modifica datos. |
+| Localización de controles de lección | Implementada | Labels, títulos, metadatos léxicos y etiquetas TTS adaptados al idioma de interfaz. |
+| Paridad de idiomas de interfaz | Implementada; CI final pendiente | 13 locales y 100 claves compartidas; ruso añadido. Etiquetas de tema corregidas. |
+| Auditoría de cobertura editorial | Ampliada | `tools.audit_lessons` incluye ahora ruso además de los otros 12 locales. Revisar huecos que informe CI. |
+| Browser QA de escrituras | Añadido; CI final pendiente | Prueba de chino desde español y casos Urdu/Japonés/Hindi/Ruso para RTL, CJK, devanagari y cirílico. |
+| Seis idiomas draft | Deliberadamente bloqueados | No activar hasta disponer de términos, lecciones, metadatos y fixtures completos. |
+| Revisión lingüística nativa | Pendiente | Requiere revisión competente por idioma; los tests estructurales no certifican naturalidad ni adecuación cultural. |
+| Publicación GitHub Pages | Pendiente | Solo después de superar la aceptación, fusionar y comprobar el despliegue real. |
+
+## Criterios de aceptación antes de fusionar
+
+1. El último SHA de la PR debe tener CI verde en ambos eventos (push y pull request), incluyendo Playwright/axe, Lighthouse, registro generado, JS, Python, validación de corpus y auditoría de transliteración.
+2. Inspeccionar el diagnóstico de integración real: `lessons=3120`, número de ítems originales/adaptados y pérdidas por tipo. Toda omisión debe corresponder a una falta real de término o a un ejercicio no construible; no se acepta pérdida silenciosa sin explicación.
+3. Confirmar que elección y escucha tienen opciones únicas y una sola respuesta correcta, que el matching conserva solo los conceptos del ejercicio original y que escritura acepta únicamente términos canónicos y variantes verificadas.
+4. Revisar en navegador al menos un flujo por cada familia de escritura: latino, cirílico, japonés/chino, devanagari y RTL urdu.
+5. Revisar el resumen de `tools.typing_semantic_review`. Los candidatos restantes se deben resolver con evidencia lingüística, no por igualdad aproximada ni por una traducción automática sin verificar.
+6. Ejecutar `tools.audit_lessons` con los 13 locales. Resolver los huecos de títulos, objetivos y explicaciones que se consideren bloqueantes para la interfaz publicada.
+7. No promover registros `auto_imported` o `needs_review` a `verified` sin una revisión documentada.
+8. Tras el merge, verificar GitHub Pages, carga de recursos, selección de pares, persistencia del progreso y actualización del Service Worker.
+
+## Revisión semántica: protocolo obligatorio
+
+La comparación literal solo sirve para localizar candidatos. Para cada respuesta pendiente:
+
+- Contrastar el concepto, el prompt, el diálogo y la explicación de la lección.
+- Revisar la respuesta canónica y las variantes del mismo concepto.
+- Distinguir sinónimos válidos, diferencias de registro, variantes regionales, errores ortográficos y traducciones incorrectas.
+- Registrar decisión y evidencia antes de editar el corpus.
+- Mantener la respuesta original cuando sea válida y añadirla como variante aceptada únicamente tras verificarla.
+- Si no hay una persona competente para el idioma, mantener el caso pendiente; no inventar una certificación.
+
+## Comandos de revisión
+
+```bash
+python -m tools.typing_semantic_review . --format markdown --output reports/typing-semantic-review.md
+python -m tools.typing_semantic_review . --format csv --output reports/typing-semantic-review.csv
+python -m tools.typing_semantic_review . --format json --output reports/typing-semantic-review.json
+python -m tools.audit_lessons . --format markdown
+python -m tools.check_all .
+node --test js/tests/*.test.js
+python -m pytest tests -q
+npx playwright test
+```
+
+## Decisión de cierre
+
+La reparación de runtime, la cobertura de pruebas, la localización y la generación de la cola de revisión pueden automatizarse. La certificación semántica de cada traducción no. El cierre técnico no debe presentarse como certificación lingüística completa hasta que la revisión humana de los candidatos y de los contenidos de alto impacto haya concluido.
+
+La PR #83 permanece abierta hasta que todos los criterios automatizables estén verdes y los hallazgos lingüísticos bloqueantes estén resueltos o explícitamente documentados como pendientes no bloqueantes.
