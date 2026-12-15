@@ -100,12 +100,10 @@ def render_markdown(report: dict) -> str:
         "| Language | Lesson | Concept | Authored answer | Canonical term | Review state |",
         "|---|---|---|---|---|---|",
     ]
-    for row in report["candidates"][:100]:
+    for row in report["candidates"]:
         def cell(value: object) -> str:
             return str(value or "").replace("|", "\\|").replace("\\n", " ")
         lines.append(f"| {cell(row['language'])} | {cell(row['lesson_id'])} | {cell(row['concept'])} | {cell(row['authored_answer'])} | {cell(row['canonical_term'])} | {cell(row['canonical_review'])} |")
-    if len(report["candidates"]) > 100:
-        lines += ["", f"Showing first 100 of {len(report['candidates'])} candidates; use JSON or CSV for the complete queue."]
     return "\n".join(lines) + "\n"
 
 
