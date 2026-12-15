@@ -35,3 +35,26 @@ def test_audit_report_counts_lessons_per_language(tmp_path):
 
 def test_localization_audit_covers_all_active_ui_languages():
     assert UI_LANGUAGES == ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh")
+
+
+
+def test_audit_lesson_accepts_shared_russian_metadata_fallback():
+    lesson = {
+        "id": "ja-u1-l1", "lang": "ja", "unit": 1, "lesson": 1,
+        "title": {"es": "Saludos", "en": "Greetings"},
+        "objectives": {"es": ["Saludar"], "en": ["Greet"]},
+        "explanation": {"es": "Expresiones básicas", "en": "Basic expressions"},
+        "dialogue": [{"speaker": "A", "ja": "こんにちは"}],
+        "tables": [{"rows": [["hola", "こんにちは"]]}],
+        "exercises": [{"type": "choice", "items": [{"prompt": "hola"}]}],
+        "level": "A1",
+    }
+    fallback = {
+        "title": "Приветствия и вежливость",
+        "objectives": ["Приветствовать и прощаться"],
+        "explanation": "Основные выражения вежливости.",
+    }
+    result = audit_lesson(lesson, ui_languages=("es", "en", "ru"), metadata_fallback=fallback)
+    assert "title:ru" not in result["gaps"]
+    assert "objectives:ru" not in result["gaps"]
+    assert "explanation:ru" not in result["gaps"]
