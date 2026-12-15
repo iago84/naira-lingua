@@ -272,3 +272,15 @@ test("pares con escritura RTL, kana/kanji, devanagari y cirílico conservan sus 
     await expect(typing.locator("[data-typing-check]")).toBeVisible();
   }
 });
+
+
+test("los selectores de pares solo muestran idiomas activos", async ({ page }) => {
+  await page.goto("/#/pick");
+  const sourceCodes = await page.locator("#srcLang option").evaluateAll(options => options.map(option => option.value));
+  const targetCodes = await page.locator("#tgtLang option").evaluateAll(options => options.map(option => option.value));
+  const active = ["de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh"];
+  const drafts = ["bm", "ha", "ny", "wo", "yo", "zu"];
+  expect(sourceCodes).toEqual(expect.arrayContaining(active.filter(code => code !== "en")));
+  expect(targetCodes).toEqual(expect.arrayContaining(active.filter(code => code !== "de")));
+  expect([...sourceCodes, ...targetCodes].some(code => drafts.includes(code))).toBe(false);
+});
