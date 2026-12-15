@@ -518,27 +518,29 @@ test("matching elimina homónimos que harían ambiguo el lado de origen", () => 
       { left: "Hallo.", right: "hola" },
       { left: "Guten Morgen.", right: "buenos días" },
       { left: "Guten Tag.", right: "buenas tardes" },
-      { left: "Danke.", right: "gracias" },
     ],
   }] }], {
-    lessonConcepts: ["hello", "morning", "afternoon", "thanks"],
+    lessonConcepts: ["hello", "morning", "afternoon", "thanks", "night"],
     sourceTerms: [
       { concept: "hello", term: "bonjour", review: "verified" },
       { concept: "morning", term: "Bonjour.", review: "auto_imported" },
       { concept: "afternoon", term: "Bonjour.", review: "auto_imported" },
       { concept: "thanks", term: "merci", review: "verified" },
+      { concept: "night", term: "bonne nuit", review: "verified" },
     ],
     targetTerms: [
       { concept: "hello", term: "Hallo.", review: "verified" },
       { concept: "morning", term: "Guten Morgen.", review: "verified" },
       { concept: "afternoon", term: "Guten Tag.", review: "verified" },
       { concept: "thanks", term: "Danke.", review: "verified" },
+      { concept: "night", term: "Gute Nacht.", review: "verified" },
     ],
     referenceTerms: [
       { concept: "hello", term: "hola", review: "verified" },
       { concept: "morning", term: "buenos días", review: "verified" },
       { concept: "afternoon", term: "buenas tardes", review: "verified" },
       { concept: "thanks", term: "gracias", review: "verified" },
+      { concept: "night", term: "buenas noches", review: "verified" },
     ],
     sourceLang: "fr",
     targetLang: "de",
@@ -546,5 +548,6 @@ test("matching elimina homónimos que harían ambiguo el lado de origen", () => 
   assert.deepEqual(matching.items[0].pairs, [
     { left: "bonjour", right: "Hallo." },
     { left: "merci", right: "Danke." },
+    { left: "bonne nuit", right: "Gute Nacht." },
   ]);
 });
