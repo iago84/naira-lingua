@@ -10,7 +10,7 @@ ACTIVE_LANGUAGES = ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", 
 
 
 def normalize(value: object) -> str:
-    return str(value or "").normalize("NFC").strip().casefold()
+    return unicodedata.normalize("NFC", str(value or "")).strip().casefold()
 
 
 def preferred_terms(rows: list[dict]) -> dict[str, dict]:
@@ -105,7 +105,7 @@ def render_markdown(report: dict) -> str:
         lines.append(f"| {cell(row['language'])} | {cell(row['lesson_id'])} | {cell(row['concept'])} | {cell(row['authored_answer'])} | {cell(row['canonical_term'])} | {cell(row['canonical_review'])} |")
     if len(report["candidates"]) > 100:
         lines += ["", f"Showing first 100 of {len(report['candidates'])} candidates; use JSON or CSV for the complete queue."]
-    return "\\n".join(lines) + "\\n"
+    return "\n".join(lines) + "\n"
 
 
 def main(argv=None) -> int:
@@ -116,7 +116,7 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
     report = collect_typing_review(Path(args.repo))
     if args.format == "json":
-        rendered = json.dumps(report, ensure_ascii=False, indent=2) + "\\n"
+        rendered = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
     elif args.format == "csv":
         import io
         stream = io.StringIO(newline="")
@@ -131,7 +131,7 @@ def main(argv=None) -> int:
     if args.output:
         destination = Path(args.output)
         destination.parent.mkdir(parents=True, exist_ok=True)
-        destination.write_text(rendered, encoding="utf-8", newline="\\n")
+        destination.write_text(rendered, encoding="utf-8", newline="\n")
         print(f"Review queue: {destination}; candidates={report['summary']['semantic_review']}; verified variants={report['summary']['verified_variant_matches']}")
     else:
         print(rendered)
