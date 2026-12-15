@@ -79,8 +79,9 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
   const pairs = (item.pairs || []).flatMap(pair => {
     const targetConcept = resolveFrom(pair.left, exact, relaxed);
     const referenceConcept = resolveFrom(pair.right, referenceExact, referenceRelaxed);
-    if (targetConcept && referenceConcept && targetConcept !== referenceConcept) return [];
-    const concept = targetConcept || referenceConcept;
+    // The authored bilingual anchor is the disambiguator when an auto-imported
+    // target term reuses a short alias belonging to another concept.
+    const concept = referenceConcept || targetConcept;
     if (!concept || seen.has(concept)) return [];
     const source = sourceIndex.get(concept);
     const target = targetIndex.get(concept);
