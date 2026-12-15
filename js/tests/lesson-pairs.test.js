@@ -45,7 +45,7 @@ test("reconstruye matching en el sentido origen-destino seleccionado", () => {
     { left: "bonjour", right: "你好" },
     { left: "bonjour matin", right: "早上好" },
   ]);
-  assert.deepEqual(matching.items[0].options, ["你好"]);
+  assert.deepEqual(matching.items[0].options, ["你好", "早上好"]);
 });
 
 test("choice mantiene opciones objetivo y sustituye la respuesta por el término destino", () => {
