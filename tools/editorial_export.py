@@ -28,7 +28,7 @@ SHEET_FIELDS = {
     "WRITING": ["item_id", "lesson_id", "concept", "prompt", "expected_answer", "accepted_answers", "editorial_status", "raw_item"],
     "OTROS": ["item_id", "lesson_id", "exercise_type", "exercise_title", "concept", "raw_item", "editorial_status"],
     "ISSUES": ["issue_id", "lesson_id", "item_id", "severity", "issue_type", "description", "evidence", "editorial_status"],
-    "REVIEW": ["item_id", "lesson_id", "source_language", "target_language", "editorial_status", "issue_type", "correction", "reviewer_notes", "reviewer", "reviewed_at"],
+    "REVIEW": ["item_id", "lesson_id", "source_language", "target_language", "editorial_status", "issue_type", "target_field", "correction", "reviewer_notes", "reviewer", "reviewed_at"],
 }
 TYPE_TO_SHEET = {
     "choice": "QUIZ", "quiz": "QUIZ", "flashcards": "FLASHCARDS",
@@ -245,7 +245,7 @@ def collect_pair(root: str | Path, source: str, target: str) -> dict[str, Any]:
     sheets["REVIEW"] = [{
         "item_id": row["item_id"], "lesson_id": row["lesson_id"],
         "source_language": source, "target_language": target,
-        "editorial_status": INITIAL_STATUS, "issue_type": "", "correction": "",
+        "editorial_status": INITIAL_STATUS, "issue_type": "", "target_field": "", "correction": "",
         "reviewer_notes": "", "reviewer": "", "reviewed_at": "",
     } for name, rows in sheets.items() if name not in ("ISSUES", "REVIEW") for row in rows]
     return {
