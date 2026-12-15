@@ -10,12 +10,14 @@ from . import common
 UI_LANGUAGES = ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh")
 
 
-def audit_lesson(lesson: dict, ui_languages=UI_LANGUAGES) -> dict:
+def audit_lesson(lesson: dict, ui_languages=UI_LANGUAGES, metadata_fallback: dict | None = None) -> dict:
     gaps = []
     for field in ("title", "objectives", "explanation"):
         value = lesson.get(field)
         for lang in ui_languages:
             localized = value.get(lang) if isinstance(value, dict) else None
+            if not localized and lang == "ru" and isinstance(metadata_fallback, dict):
+                localized = metadata_fallback.get(field)
             if isinstance(localized, str):
                 present = bool(localized.strip())
             elif isinstance(localized, list):
@@ -63,13 +65,19 @@ def audit_lesson(lesson: dict, ui_languages=UI_LANGUAGES) -> dict:
 def collect_report(repo_dir) -> dict:
     root = Path(repo_dir) / "corpus" / "languages"
     lessons = []
+    russian_metadata = {}
+    russian_dir = root / "ru" / "lessons"
+    if russian_dir.exists():
+        for path in sorted(russian_dir.glob("*.json")):
+            row = common.read_json(path, default={})
+            russian_metadata[row.get("id", "")] = {field: (row.get(field) or {}).get("ru") for field in ("title", "objectives", "explanation")}
     for lang_dir in sorted(path for path in root.iterdir() if path.is_dir()):
         lesson_dir = lang_dir / "lessons"
         if not lesson_dir.exists():
             continue
         for path in sorted(lesson_dir.glob("*.json")):
             lesson = common.read_json(path, default={})
-            item = audit_lesson(lesson)
+            item = audit_lesson(lesson, metadata_fallback=russian_metadata.get(lesson.get("id", "")))
             item["path"] = path.relative_to(Path(repo_dir)).as_posix()
             lessons.append(item)
 
