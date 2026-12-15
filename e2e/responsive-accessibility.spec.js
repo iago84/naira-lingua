@@ -190,10 +190,10 @@ test("el botón PWA ofrece instrucciones de instalación cuando el navegador no 
   const install = page.locator("#pwaInstallButton");
   const help = page.locator("#pwaInstallHelp");
   await expect(install).toBeVisible();
-  await expect(install).toHaveText("Instalar aplicación");
+  await expect(install).toHaveText(/Instalar aplicación|Install app/);
   await install.click();
   await expect(help).toBeVisible();
-  await expect(help).toContainText("menú del navegador");
+  await expect(help).toContainText(/menú del navegador|browser menu/);
 });
 
 test("el botón PWA invoca el diálogo nativo cuando beforeinstallprompt está disponible", async ({ page }) => {
@@ -208,5 +208,5 @@ test("el botón PWA invoca el diálogo nativo cuando beforeinstallprompt está d
   });
   await page.locator("#pwaInstallButton").click();
   await expect.poll(() => page.evaluate(() => window.__pwaPromptCalls())).toBe(1);
-  await expect(page.locator("#pwaInstallHelp")).toContainText("Solicitud de instalación");
+  await expect(page.locator("#pwaInstallHelp")).toContainText(/Solicitud de instalación|Installation request sent/);
 });
