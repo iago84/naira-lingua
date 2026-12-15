@@ -227,6 +227,12 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", () => {
     const targetTerms = termPacks[targetLang];
     const targetTermByConcept = new Map([...preferredTerms(targetTerms)].map(([concept, row]) => [concept, row.term]));
     const targetTermSet = new Set(targetTerms.map(row => row.term).filter(Boolean));
+    const verifiedTargetTermsByConcept = new Map();
+    for (const row of targetTerms) if (row.review === "verified" && row.term) {
+      const values = verifiedTargetTermsByConcept.get(row.concept) || [];
+      values.push(row.term);
+      verifiedTargetTermsByConcept.set(row.concept, values);
+    }
     for (const sourceLang of activeLanguages) {
       if (sourceLang === targetLang) continue;
       const sourceTerms = termPacks[sourceLang];
@@ -257,7 +263,8 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", () => {
             } else if (exercise.type === "typing") {
               assert.equal(item.prompt, sourceTermByConcept.get(item.concept), `${sourceLang}→${targetLang} typing prompt`);
               assert.equal(item.answer, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} typing answer`);
-              assert.deepEqual(item.answers, [targetTermByConcept.get(item.concept)]);
+              assert.ok(item.answers.includes(targetTermByConcept.get(item.concept)));
+              assert.ok(item.answers.every(value => (verifiedTargetTermsByConcept.get(item.concept) || []).includes(value)), `${sourceLang}→${targetLang} typing accepted variants must be verified`);
               assert.equal(item.audioLang, targetLang);
             } else if (exercise.type === "matching") {
               assert.ok(item.pairs.length > 0);
