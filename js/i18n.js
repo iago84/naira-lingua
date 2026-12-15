@@ -1,5 +1,5 @@
 // js/i18n.js
-// Cadenas de la interfaz en los 12 idiomas del corpus. La clave ausente cae a es.
+// Cadenas de la interfaz para los 13 idiomas activos. Las claves ausentes recurren al español.
 export const STRINGS = {
   es: {
     "nav.home": "Inicio",
@@ -202,9 +202,9 @@ export const STRINGS = {
     "alphabet.practice.placeholder": "Type the glyph here",
     "alphabet.practice.complete": "Practice completed",
   
-    "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme": "Theme",
+    "common.theme.light": "Light",
+    "common.theme.dark": "Dark",
 },
   fr: {
     "nav.home": "Accueil",
@@ -305,9 +305,9 @@ export const STRINGS = {
     "alphabet.practice.placeholder": "Écrivez le signe ici",
     "alphabet.practice.complete": "Pratique terminée",
   
-    "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme": "Thème",
+    "common.theme.light": "Clair",
+    "common.theme.dark": "Sombre",
 },
   it: {
     "nav.home": "Home",
@@ -409,8 +409,8 @@ export const STRINGS = {
     "alphabet.practice.complete": "Pratica completata",
   
     "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme.light": "Chiaro",
+    "common.theme.dark": "Scuro",
 },
   pt: {
     "nav.home": "Início",
@@ -513,7 +513,7 @@ export const STRINGS = {
   
     "common.theme": "Tema",
     "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme.dark": "Escuro",
 },
   de: {
     "nav.home": "Start",
@@ -614,9 +614,9 @@ export const STRINGS = {
     "alphabet.practice.placeholder": "Zeichen hier eingeben",
     "alphabet.practice.complete": "Übung abgeschlossen",
   
-    "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme": "Darstellung",
+    "common.theme.light": "Hell",
+    "common.theme.dark": "Dunkel",
 },
   gl: {
     "nav.home": "Inicio",
@@ -719,9 +719,9 @@ export const STRINGS = {
   
     "common.theme": "Tema",
     "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme.dark": "Escuro",
 },
-  sw: {
+  ru: {\n    "nav.home": "Главная",\n    "nav.pick": "Учиться",\n    "nav.study": "Карточки",\n    "nav.quiz": "Викторина",\n    "nav.lessons": "Уроки",\n    "nav.dictionary": "Словарь",\n    "nav.progress": "Прогресс",\n    "nav.alphabet": "Алфавиты",\n    "nav.data": "Данные",\n    "common.selectSource": "Исходный язык",\n    "common.selectTarget": "Целевой язык",\n    "common.swap": "Поменять языки местами",\n    "common.selectLang": "Язык интерфейса",\n    "common.loading": "Загрузка…",\n    "common.error": "Не удалось загрузить данные.",\n    "common.all": "Все",\n    "common.showTranslit": "Показать транслитерацию",\n    "pwa.install": "Установить приложение",\n    "pwa.iosHelp": "На iPhone или iPad нажмите «Поделиться», затем «На экран Домой».",\n    "pwa.browserHelp": "Откройте меню браузера и выберите «Установить приложение» или «Добавить на главный экран». Используйте совместимый браузер через HTTPS.",\n    "pwa.installing": "Запрос на установку отправлен.",\n    "pwa.installDismissed": "Установка отменена. Вы можете повторить попытку этой кнопкой.",\n    "pwa.installed": "NAIRA LINGUA успешно установлено.",\n    "home.lead": "Изучайте любой язык с любого другого. Бесплатно, открыто и без учётных записей.",\n    "home.start": "Начать обучение",\n    "pick.title": "Выберите способ обучения",\n    "pick.mode": "Режим",\n    "pick.domain": "Тема",\n    "pick.go": "Продолжить",\n    "study.title": "Карточки",\n    "study.showTranslit": "Показать транслитерацию",\n    "study.showIpa": "Показать МФА",\n    "study.flip": "Нажмите на карточку, чтобы увидеть ответ",\n    "study.knew": "Я это знаю",\n    "study.review": "Повторить",\n    "study.empty": "Для этой языковой пары и темы нет карточек.",\n    "study.done": "Раунд завершён!",\n    "study.restart": "Ещё один раунд",\n    "quiz.title": "Викторина",\n    "quiz.question": "Как сказать?",\n    "quiz.correct": "Верно!",\n    "quiz.wrong": "Неверно",\n    "quiz.next": "Далее",\n    "quiz.finish": "Посмотреть результат",\n    "quiz.score": "Результат",\n    "quiz.again": "Ещё один раунд",\n    "lessons.title": "Уроки",\n    "lessons.level": "Ориентировочный уровень",\n    "lessons.back": "Вернуться к урокам",\n    "lessons.dialogue": "Диалог",\n    "lessons.explanation": "Объяснение",\n    "lessons.tables": "Таблицы",\n    "lessons.exercises": "Упражнения",\n    "lessons.objectives": "Цели",\n    "lessons.answered": "отвечено",\n    "lessons.completed": "Урок завершён! Вы выполнили все упражнения.",\n    "lessons.answer": "ответ",\n    "lessons.empty": "Для этого языка пока нет уроков.",\n    "lessons.unit": "Раздел",\n    "lessons.lesson": "Урок",\n    "lessons.start": "Начать",\n    "lessons.continue": "Продолжить",\n    "lessons.completedShort": "Завершено",\n    "lessons.inProgress": "В процессе",\n    "lessons.previous": "Назад",\n    "lessons.next": "Далее",\n    "lessons.unitProgress": "Прогресс по разделам",\n    "lessons.navigation": "Навигация по урокам",\n    "dictionary.title": "Словарь",\n    "dictionary.placeholder": "Поиск…",\n    "dictionary.empty": "Ничего не найдено.",\n    "dictionary.more": "Показаны первые 100 результатов",\n    "dictionary.inAll": "На всех языках",\n    "progress.title": "Прогресс",\n    "progress.known": "Выучено",\n    "progress.review": "Повторить",\n    "progress.correct": "Правильные ответы в викторине",\n    "progress.reset": "Сбросить прогресс этой пары",\n    "progress.resetConfirm": "Сбросить прогресс для этой языковой пары?",\n    "alphabet.title": "Алфавиты и письменности",\n    "alphabet.back": "Вернуться к алфавитам",\n    "alphabet.hint": "Нажмите на символ, чтобы увеличить его",\n    "alphabet.close": "Закрыть",\n    "alphabet.empty": "Для этого языка нет алфавита.",\n    "alphabet.list": "Выберите язык, чтобы увидеть его письменность",\n    "alphabet.practice.mode": "Режим практики",\n    "alphabet.practice.guided": "Карточки с подсказками",\n    "alphabet.practice.identify": "Распознать символ",\n    "alphabet.practice.write": "Написать символ",\n    "alphabet.practice.start": "Начать практику",\n    "alphabet.practice.reveal": "Показать чтение",\n    "alphabet.practice.next": "Далее",\n    "alphabet.practice.check": "Проверить",\n    "alphabet.practice.correct": "Верно",\n    "alphabet.practice.wrong": "Не совпадает. Попробуйте ещё раз.",\n    "alphabet.practice.placeholder": "Введите символ здесь",\n    "alphabet.practice.complete": "Практика завершена",\n    "common.theme": "Тема",\n    "common.theme.light": "Светлая",\n    "common.theme.dark": "Тёмная",\n  },\n  sw: {
     "nav.home": "Nyumbani",
     "nav.pick": "Soma",
     "nav.study": "Kadi",
@@ -820,9 +820,9 @@ export const STRINGS = {
     "alphabet.practice.placeholder": "Andika herufi hapa",
     "alphabet.practice.complete": "Mazoezi yamekamilika",
   
-    "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme": "Mandhari",
+    "common.theme.light": "Mwanga",
+    "common.theme.dark": "Giza",
 },
   hi: {
     "nav.home": "होम",
@@ -923,9 +923,9 @@ export const STRINGS = {
     "alphabet.practice.placeholder": "यहाँ अक्षर लिखें",
     "alphabet.practice.complete": "अभ्यास पूरा हुआ",
   
-    "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme": "थीम",
+    "common.theme.light": "हल्का",
+    "common.theme.dark": "गहरा",
 },
   ja: {
     "nav.home": "ホーム",
@@ -1026,9 +1026,9 @@ export const STRINGS = {
     "alphabet.practice.placeholder": "ここに文字を入力",
     "alphabet.practice.complete": "練習完了",
   
-    "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme": "テーマ",
+    "common.theme.light": "ライト",
+    "common.theme.dark": "ダーク",
 },
   zh: {
     "nav.home": "首页",
@@ -1129,9 +1129,9 @@ export const STRINGS = {
     "alphabet.practice.placeholder": "在此输入文字",
     "alphabet.practice.complete": "练习完成",
   
-    "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme": "主题",
+    "common.theme.light": "浅色",
+    "common.theme.dark": "深色",
 },
   ur: {
     "nav.home": "ہوم",
@@ -1232,9 +1232,9 @@ export const STRINGS = {
     "alphabet.practice.placeholder": "یہاں حرف لکھیں",
     "alphabet.practice.complete": "مشق مکمل",
   
-    "common.theme": "Tema",
-    "common.theme.light": "Claro",
-    "common.theme.dark": "Oscuro",
+    "common.theme": "تھیم",
+    "common.theme.light": "روشن",
+    "common.theme.dark": "تاریک",
 },
 };
 
