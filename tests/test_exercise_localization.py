@@ -1,7 +1,8 @@
 from pathlib import Path
 
 from tools.exercise_localization import LANGUAGES, TEXT, exercise_text, validate_catalog
-from tools.add_exercise_matrix import add_exercises_to_lesson
+from tools.add_exercise_matrix import add_exercises_to_lesson, add_typing_exercise
+from tools.add_exercise_types import add_exercises_to_lesson as add_legacy_exercises
 
 
 def test_catalog_is_complete_for_all_supported_languages():
@@ -39,3 +40,23 @@ def test_matrix_generator_repairs_legacy_spanish_fallback_title():
     }
     add_exercises_to_lesson(lesson)
     assert lesson["exercises"][0]["title"]["zh"] == exercise_text("listening_title", "zh")
+
+
+def test_generators_do_not_substitute_spanish_for_missing_target_text():
+    lesson = {
+        "lang": "zh",
+        "dialogue": [{"es": "Buenos días", "en": "Good morning", "concept": "greeting"}],
+        "exercises": [],
+    }
+    changed, _ = add_exercises_to_lesson(lesson)
+    assert changed is False
+    assert lesson["exercises"] == []
+    assert add_typing_exercise(lesson["dialogue"], [], "zh", []) is None
+
+    legacy = {
+        "lang": "zh",
+        "dialogue": [{"es": "Buenos días", "en": "Good morning", "concept": "greeting"}],
+        "exercises": [],
+    }
+    add_legacy_exercises(legacy)
+    assert legacy["exercises"] == []
