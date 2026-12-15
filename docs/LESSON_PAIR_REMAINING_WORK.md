@@ -23,7 +23,7 @@
 | Matriz sintética de 156 pares | Implementada | Contrato de dirección fuente → destino cubierto por tests. |
 | Integración con corpus real | Implementada y cubierta | Recorre 3.120 combinaciones (260 lecciones × 12 idiomas de origen alternativos); última ejecución válida: 52.584/52.584 ítems conservados, cero pérdidas por tipo. El test ahora falla si se descarta cualquier ejercicio. |
 | Variantes de escritura verificadas | Implementado | Se aceptan variantes del mismo concepto solo si su estado es `verified`. |
-| Cola de revisión semántica | Implementada y clasificada | 354 ítems: 129 coinciden con el término canónico; 218 son respuestas estáticas que coinciden con la glosa inglesa en un destino no inglés; 7 siguen requiriendo adjudicación semántica en el paquete inglés; 1 concepto carece de término alemán. No modifica datos. |
+| Cola de revisión semántica | Implementada y clasificada | 354 ítems: 129 coinciden con el término canónico; 218 son respuestas estáticas que coinciden con la glosa inglesa en un destino no inglés; 7 siguen requiriendo adjudicación semántica en el paquete inglés; 1 término alemán para cero permanece en estado needs_review, pero existe como valor. No modifica datos. |
 | Localización de controles de lección | Implementada | Labels, títulos, metadatos léxicos y etiquetas TTS adaptados al idioma de interfaz. |
 | Paridad de idiomas de interfaz | Implementada | 13 locales y 100 claves compartidas. Los metadatos de lección en ruso se completan en runtime desde el paquete común ru, alineando por unidad/lección; el auditor ya reconoce ese fallback. |
 | Auditoría de cobertura editorial | Sin huecos de metadatos | `tools.audit_lessons` revisa los 13 locales y el fallback ruso compartido. Último resultado: 260 lecciones, 13 idiomas, cero huecos en títulos, objetivos y explicaciones. |
@@ -92,9 +92,9 @@ La PR #83 permanece abierta hasta que todos los criterios automatizables estén 
 | Respuesta estática que coincide con la glosa inglesa en destino no inglés | 218 | Fuga de glosa detectada; el adaptador runtime la sustituye por el término del destino |
 | Candidatos semánticos restantes en inglés | 7 | Requieren adjudicación; no reescribir automáticamente |
 | Variantes adicionales verificadas | 0 | No se inventan variantes |
-| Conceptos sin término destino | 1 | Incidencia de cobertura; no se acepta una respuesta inglesa como sustituto |
+| Conceptos sin término destino | 0 | No se detectaron términos ausentes; el término alemán para cero existe, pero sigue en needs_review |
 
-La cola conserva el diagnóstico de los 225 registros no canónicos y no modifica los JSON editoriales. La fuga inglesa es un defecto direccional demostrado, no una certificación de la calidad del término canónico. El único concepto sin término destino permanece sin solución léxica.
+La cola conserva el diagnóstico de los 225 registros no canónicos y no modifica los JSON editoriales. La fuga inglesa es un defecto direccional demostrado, no una certificación de la calidad del término canónico. El término alemán para cero está presente como null, pero permanece en needs_review y no se promueve a verified.
 
 ### Diagnóstico de transliteraciones
 
