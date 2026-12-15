@@ -54,6 +54,20 @@ This sample establishes a cross-language schema/runtime problem. It is not a ful
 
 A previous direct review of all 20 Chinese lesson files found that 19/20 contain a typing exercise with the prompt `Traduce al inglés` and an English expected answer, despite Chinese being the target language. The twentieth lesson did not trigger that exact text check and remains unverified.
 
+## Deterministic corpus-wide structural pass
+
+The compiled lesson packs for all 13 active languages were inspected: **260/260 lessons**. The language term indexes were then checked against the exercise payloads. These are structural checks, not a native-speaker translation certification.
+
+- 260 lessons contain 260 choice exercise blocks.
+- 258 listening blocks, 258 matching blocks and 258 typing blocks were found.
+- 226 ordering blocks were found; the expected token sequence and token set matched in all 226.
+- All 516 listening items in the corpus sample declared an audio language matching the lesson target language.
+- 354 typing items were found. **238 contain the instruction “Traduce al inglés” / “Translate to English”; 218 of those belong to non-English target packs.** This is a confirmed direction/instruction defect for those non-English targets.
+- An exact normalized comparison against the canonical target term matched 129/354 typing answers. The other 225 are flagged for review, not automatically overwritten: punctuation, variants and editorial alternatives can affect exact matching.
+- The 13 language packs have matching exercise blocks, but their pairs are statically authored against the original gloss direction. Runtime reconstruction is now covered by the pair-aware adapter and unit tests.
+
+The full corpus scan also confirmed that Russian uses a different typing pattern: multiple source-to-Russian items per lesson, so the repair must preserve each item and map by concept rather than assume one typing question per lesson.
+
 ## Runtime correction added in this branch
 
 The first pair-aware runtime adapter is now implemented in `js/lesson-pairs.js` and called when a lesson is opened:
