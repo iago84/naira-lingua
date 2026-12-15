@@ -3,7 +3,7 @@
 import { esc } from "../util.js";
 import { page } from "./common.js";
 import { toHash } from "../router.js";
-import { langLabel } from "../langs.js";
+import { LANGS, langLabel } from "../langs.js";
 import { speakText, isTtsSupported } from "../services/tts.js";
 
 function textFor(map, lang, fallback = "es") {
@@ -13,7 +13,7 @@ function textFor(map, lang, fallback = "es") {
 }
 
 export function renderAlphabetList({ t, alphabets, uiLang }) {
-  const langs = Object.keys(alphabets || {});
+  const langs = Object.keys(alphabets || {}).filter(code => Object.hasOwn(LANGS, code));
   if (langs.length === 0) {
     return page(t("alphabet.title"),
       `<p class="muted">${esc(t("alphabet.empty"))}</p>`);
