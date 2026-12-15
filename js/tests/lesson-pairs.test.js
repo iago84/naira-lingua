@@ -441,3 +441,31 @@ test("matching prioriza el ancla bilingüe cuando una variante objetivo colision
     { left: "seconde", right: "Segundo (tempo)" },
   ]);
 });
+
+
+
+test("matching rechaza anclas exactas que apuntan a conceptos distintos", () => {
+  const [matching] = adaptLessonExercises([{ type: "matching", items: [{
+    pairs: [
+      { left: "eins", right: "dos" },
+      { left: "zwei", right: "uno" },
+    ],
+  }] }], {
+    lessonConcepts: ["one", "two"],
+    sourceTerms: [
+      { concept: "one", term: "un", review: "verified" },
+      { concept: "two", term: "deux", review: "verified" },
+    ],
+    targetTerms: [
+      { concept: "one", term: "eins", review: "verified" },
+      { concept: "two", term: "zwei", review: "verified" },
+    ],
+    referenceTerms: [
+      { concept: "one", term: "uno", review: "verified" },
+      { concept: "two", term: "dos", review: "verified" },
+    ],
+    sourceLang: "fr",
+    targetLang: "de",
+  });
+  assert.equal(matching.items.length, 0);
+});
