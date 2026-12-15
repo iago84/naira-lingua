@@ -179,3 +179,22 @@ These six packages are not counted among the 13 active targets or the 156 direct
 - A second corpus-wide title scan found that exercise-title values for the target locale were identical to Spanish placeholders in 87/95 German, 89/97 French, 89/97 Galician, 86/94 Hindi, 90/98 Italian, 87/96 Japanese, 89/97 Portuguese, 56/96 Russian, 91/99 Swahili, 88/96 Urdu, and 87/96 Chinese exercise blocks. The renderer now uses explicit exercise-type titles localized for all 13 active UI languages rather than displaying these placeholder values. Regression coverage includes Japanese and Chinese.
 - Lexical metadata hints (stress, gender, aspect and grammatical values) and TTS audio accessibility labels now use the selected UI language for all 13 active locales. German and Japanese regression tests cover the lexical labels; the CI run for the latest commit is pending.
 - Latest branch commits add localized controls and real-corpus integration regression coverage. CI must be checked against the latest HEAD before merge; this report does not claim semantic/native-speaker certification.
+
+
+## Semantic typing review workflow
+
+A read-only review-queue generator now distinguishes three cases without changing editorial data:
+
+1. Answers matching the canonical term.
+2. Answers matching another term explicitly marked `verified` for the same concept (valid accepted variant).
+3. Remaining candidates requiring contextual linguistic review, including concepts without a target term.
+
+Run from the repository root:
+
+```bash
+python -m tools.typing_semantic_review . --format markdown --output reports/typing-semantic-review.md
+python -m tools.typing_semantic_review . --format csv --output reports/typing-semantic-review.csv
+python -m tools.typing_semantic_review . --format json --output reports/typing-semantic-review.json
+```
+
+The pair-aware runtime now accepts all verified target-language variants for typing, while keeping the canonical term as the displayed answer. Terms marked `needs_review`, `auto_imported` or any other non-verified state are not silently accepted as variants. The queue is diagnostic; no candidate is automatically rewritten or certified.
