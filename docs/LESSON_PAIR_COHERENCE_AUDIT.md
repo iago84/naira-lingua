@@ -54,6 +54,20 @@ This sample establishes a cross-language schema/runtime problem. It is not a ful
 
 A previous direct review of all 20 Chinese lesson files found that 19/20 contain a typing exercise with the prompt `Traduce al inglés` and an English expected answer, despite Chinese being the target language. The twentieth lesson did not trigger that exact text check and remains unverified.
 
+## Runtime correction added in this branch
+
+The first pair-aware runtime adapter is now implemented in `js/lesson-pairs.js` and called when a lesson is opened:
+
+- Choice prompts use the selected source term and keep the answer in the selected target language.
+- Listening audio and prompt remain in the target language; known Spanish/English gloss options are mapped to source-language terms.
+- Typing answers and accepted answers are rebuilt from the selected target-language term.
+- Matching pairs are rebuilt from concept IDs in source → target direction.
+- Ordering exercises retain their authored target-language sequence.
+- Prompt audio and transliteration use the declared prompt language.
+- Unit tests cover the pair-aware behavior for choice, listening, typing and matching.
+
+This is an initial runtime repair, not proof that every source/target pair is linguistically correct. Unmapped listening distractors and content-level translation quality remain audit targets. Editorial JSON is not rewritten by this adapter.
+
 ## Required pair-aware contract
 
 The runtime must treat the active pair as first-class input:
@@ -93,10 +107,10 @@ For every lesson and supported pair, inspect:
 
 1. Build a deterministic structural audit over all 260 lesson files and all 156 directed pairs.
 2. Separate machine-verifiable errors from semantic/translation review items; never auto-correct uncertain linguistic content.
-3. Correct the lesson builder and renderer so source/target/interface languages are explicit inputs rather than implicit Spanish/English fallbacks.
-4. Add regression tests for pair direction, answer language, option consistency, exercise-specific invariants, and UI localization.
+3. Extend the pair-aware runtime adapter to cover unmapped distractors, transliteration, exercise instructions and missing terms.
+4. Add regression tests for all supported lesson types and multiple language pairs.
 5. Produce machine-readable JSON, Markdown findings, and a CSV pair matrix.
-6. Fix content in small batches, with CI and human review before merging.
+6. Fix static content in small batches, with linguistic review and CI before merging.
 
 ## Severity
 
