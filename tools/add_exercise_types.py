@@ -2,7 +2,9 @@ import json
 import unicodedata
 from pathlib import Path
 
-UI_LANGUAGES = ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "sw", "ur", "zh")
+from tools.exercise_localization import LANGUAGES, exercise_text
+
+UI_LANGUAGES = LANGUAGES
 CJK_LANGS = {"ja", "zh"}
 
 
@@ -66,19 +68,14 @@ def add_exercises_to_lesson(lesson):
                 "answer": answer,
                 "audioLang": lang,
                 "audioText": target,
-                "instruction": localize_text(
-                    {"es": "Escucha y elige el significado", "en": "Listen and choose the meaning"}, lang
-                ),
+                "instruction": exercise_text("listening_instruction", lang),
                 "options": options[:4],
             })
             if len(items) >= 2:
                 break
         if items:
             new_exercises.append({
-                "title": {
-                    "es": "Escucha y elige el significado",
-                    "en": "Listen and choose the meaning",
-                },
+                "title": {locale: exercise_text("listening_title", locale) for locale in LANGUAGES},
                 "type": "listening",
                 "items": items,
             })
@@ -108,10 +105,7 @@ def add_exercises_to_lesson(lesson):
                     break
             if len(pairs) >= 2:
                 new_exercises.append({
-                    "title": {
-                        "es": "Relaciona las expresiones",
-                        "en": "Match the expressions",
-                    },
+                    "title": {locale: exercise_text("matching_title", locale) for locale in LANGUAGES},
                     "type": "matching",
                     "items": [{"concept": first_concept, "pairs": pairs}],
                 })
@@ -122,10 +116,7 @@ def add_exercises_to_lesson(lesson):
         tokens = dedup_preserve_order(tokenize(target, lang))
         if len(tokens) >= 2:
             new_exercises.append({
-                "title": {
-                    "es": "Ordena las palabras",
-                    "en": "Order the words",
-                },
+                "title": {locale: exercise_text("ordering_title", locale) for locale in LANGUAGES},
                 "type": "ordering",
                 "items": [{
                     "concept": first.get("concept", ""),
