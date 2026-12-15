@@ -1,0 +1,37 @@
+name: Editorial pair exports
+on:
+  workflow_dispatch:
+    inputs:
+      format:
+        description: Export format
+        required: true
+        type: choice
+        options:
+          - both
+          - xlsx
+          - csv
+        default: both
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install exporter dependency
+        run: python -m pip install openpyxl
+      - name: Generate all directed pair packages
+        run: python -m tools.editorial_export . --all --format "${{ inputs.format }}" --output /tmp/naira-editorial
+      - name: Package exports
+        run: |
+          cd /tmp
+          zip -qr naira-lingua-editorial-${{ inputs.format }}.zip naira-editorial
+      - uses: actions/upload-artifact@v4
+        with:
+          name: naira-lingua-editorial-${{ inputs.format }}
+          path: /tmp/naira-lingua-editorial-${{ inputs.format }}.zip
+          if-no-files-found: error
+          retention-days: 30
