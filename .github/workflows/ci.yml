@@ -54,7 +54,7 @@ jobs:
         run: node --test js/tests/*.test.js
       - name: Python tests
         run: |
-          python -m pip install pytest pykakasi pypinyin
+          python -m pip install pytest pykakasi pypinyin openpyxl
           python -m pytest tests -q
       - name: Typing semantic review queue
         run: |
