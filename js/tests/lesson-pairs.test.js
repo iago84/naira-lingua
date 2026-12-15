@@ -49,7 +49,7 @@ test("reconstruye matching en el sentido origen-destino seleccionado", () => {
 test("choice mantiene opciones objetivo y sustituye la respuesta por el término destino", () => {
   const [choice] = adaptLessonExercises([{ type: "choice", items: [
     { concept: "hello", prompt: "hola", answer: "你好", options: ["你好", "早上好"] },
-  ] }], { lessonConcepts: ["hello"], sourceTerms, targetTerms, sourceLang: "fr", targetLang: "zh" });
+  ] }], { lessonConcepts: ["hello", "morning"], sourceTerms, targetTerms, sourceLang: "fr", targetLang: "zh" });
   assert.equal(choice.items[0].prompt, "bonjour");
   assert.equal(choice.items[0].answer, "你好");
 });
