@@ -3,6 +3,9 @@ import assert from "node:assert/strict";
 import { adaptLessonExercises } from "../lesson-pairs.js";
 
 const normalizeTerm = value => String(value ?? "").normalize("NFC").trim().toLocaleLowerCase();
+const normalizeMatchingLabel = value => normalizeTerm(value)
+  .replace(/\s*\([^)]*\)/gu, "")
+  .replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
 
 const sourceTerms = [
   { concept: "hello", term: "bonjour", lang: "fr", review: "verified" },
@@ -316,8 +319,8 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
               assert.equal(item.audioLang, targetLang);
             } else if (exercise.type === "matching") {
               assert.ok(item.pairs.length >= 2);
-              assert.equal(new Set(item.pairs.map(pair => normalizeTerm(pair.left))).size, item.pairs.length, `${sourceLang}→${targetLang} matching source terms must be unique`);
-              assert.equal(new Set(item.pairs.map(pair => normalizeTerm(pair.right))).size, item.pairs.length, `${sourceLang}→${targetLang} matching target terms must be unique`);
+              assert.equal(new Set(item.pairs.map(pair => normalizeMatchingLabel(pair.left))).size, item.pairs.length, `${sourceLang}→${targetLang} matching source terms must be unique`);
+              assert.equal(new Set(item.pairs.map(pair => normalizeMatchingLabel(pair.right))).size, item.pairs.length, `${sourceLang}→${targetLang} matching target terms must be unique`);
               for (const pair of item.pairs) {
                 assert.ok(sourceTermSet.has(pair.left), `${sourceLang}→${targetLang} matching source`);
                 assert.ok(targetTermSet.has(pair.right), `${sourceLang}→${targetLang} matching target`);
@@ -506,4 +509,43 @@ test("typing conserva respuestas inglesas alineadas con el diálogo solo para de
     lessonDialogue,
   });
   assert.deepEqual(german.items[0].answers, ["Arbeit"]);
+});
+
+
+
+test("matching elimina homónimos que harían ambiguo el lado de origen", () => {
+  const [matching] = adaptLessonExercises([{ type: "matching", items: [{
+    pairs: [
+      { left: "Hallo.", right: "hola" },
+      { left: "Guten Morgen.", right: "buenos días" },
+      { left: "Guten Tag.", right: "buenas tardes" },
+      { left: "Danke.", right: "gracias" },
+    ],
+  }] }], {
+    lessonConcepts: ["hello", "morning", "afternoon", "thanks"],
+    sourceTerms: [
+      { concept: "hello", term: "bonjour", review: "verified" },
+      { concept: "morning", term: "Bonjour.", review: "auto_imported" },
+      { concept: "afternoon", term: "Bonjour.", review: "auto_imported" },
+      { concept: "thanks", term: "merci", review: "verified" },
+    ],
+    targetTerms: [
+      { concept: "hello", term: "Hallo.", review: "verified" },
+      { concept: "morning", term: "Guten Morgen.", review: "verified" },
+      { concept: "afternoon", term: "Guten Tag.", review: "verified" },
+      { concept: "thanks", term: "Danke.", review: "verified" },
+    ],
+    referenceTerms: [
+      { concept: "hello", term: "hola", review: "verified" },
+      { concept: "morning", term: "buenos días", review: "verified" },
+      { concept: "afternoon", term: "buenas tardes", review: "verified" },
+      { concept: "thanks", term: "gracias", review: "verified" },
+    ],
+    sourceLang: "fr",
+    targetLang: "de",
+  });
+  assert.deepEqual(matching.items[0].pairs, [
+    { left: "bonjour", right: "Hallo." },
+    { left: "merci", right: "Danke." },
+  ]);
 });
