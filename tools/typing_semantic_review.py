@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import unicodedata
 from pathlib import Path
 
 ACTIVE_LANGUAGES = ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh")
