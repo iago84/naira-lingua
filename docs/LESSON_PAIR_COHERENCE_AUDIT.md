@@ -53,3 +53,19 @@ For every lesson and exercise, inspect:
 - Do not bulk-rewrite translations based on language codes or English/Spanish fallbacks.
 - Preserve source corpus and progress compatibility.
 - Do not merge until the complete CI suite passes and representative lessons have been checked in-browser for multiple source languages and scripts.
+
+## First content sample: Chinese target lessons
+
+A direct review of all 20 Chinese lesson files found the same critical direction mismatch in 19 lessons:
+
+- Each affected lesson contains a typing exercise with the prompt `Traduce al inglés`.
+- Its expected answer is an English gloss (for example `Hello.`, `zero`, `red`, `Family`, `body`, `food / to eat`).
+- The lesson's target language is Chinese (`lang: "zh"`), and the rest of the lesson vocabulary is built around Chinese.
+
+This confirms a systematic content-generation defect rather than an isolated typo. Lesson `zh-u20-l1` did not trigger this specific check, but has not yet been semantically certified.
+
+The English target lesson sample also shows a separate design concern: listening and typing exercises can use the target language as both the audio/prompt language and the expected answer, which may test recognition/repetition rather than translation. This is not automatically wrong, but exercise intent and direction must be explicit in the schema.
+
+## First implementation priority
+
+Before editing lesson text, replace the implicit `src="es"` assumption in the generator with explicit source-language input and define exercise direction in lesson data. Existing generated content must not be silently treated as valid for every source/target pair.
