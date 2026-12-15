@@ -57,6 +57,12 @@ function matchingLookupKey(value) {
   return norm(value).replace(/\s*\([^)]*\)/gu, "").replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
 }
 
+function matchingUniquenessKey(value) {
+  // Ignore decorative edge punctuation but retain parenthetical qualifiers
+  // that may be essential to distinguish homonyms such as bank (river/bank).
+  return norm(value).replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
+}
+
 function matchingAliases(value) {
   const full = String(value ?? "");
   return [...new Set([full, ...full.split(/[\/／]/u)].map(matchingLookupKey).filter(Boolean))];
@@ -107,8 +113,8 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
     const source = sourceIndex.get(concept);
     const target = targetIndex.get(concept);
     if (!source?.term || !target?.term) return [];
-    const sourceKey = matchingLookupKey(source.term);
-    const targetKey = matchingLookupKey(target.term);
+    const sourceKey = matchingUniquenessKey(source.term);
+    const targetKey = matchingUniquenessKey(target.term);
     // Homonyms can be valid in a language but make a matching exercise
     // ambiguous. Keep the first authored concept and omit later collisions.
     if (!sourceKey || !targetKey || seenSource.has(sourceKey) || seenTarget.has(targetKey)) return [];
