@@ -45,9 +45,11 @@ function matchingLookupKey(value) {
   return norm(value).replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
 }
 
-function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms) {
+function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms, referenceTerms) {
   const exact = new Map();
   const relaxed = new Map();
+  const referenceExact = new Map();
+  const referenceRelaxed = new Map();
   const add = (map, key, concept) => {
     if (!key) return;
     if (!map.has(key)) map.set(key, new Set());
@@ -58,14 +60,22 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
     add(exact, norm(row.term), row.concept);
     add(relaxed, matchingLookupKey(row.term), row.concept);
   }
-  const resolveConcept = value => {
-    const exactMatches = exact.get(norm(value));
-    const matches = exactMatches?.size ? exactMatches : relaxed.get(matchingLookupKey(value));
+  for (const row of referenceTerms || []) {
+    if (!lessonConcepts.includes(row.concept) || !row.term) continue;
+    add(referenceExact, norm(row.term), row.concept);
+    add(referenceRelaxed, matchingLookupKey(row.term), row.concept);
+  }
+  const resolveFrom = (value, exactIndex, relaxedIndex) => {
+    const exactMatches = exactIndex.get(norm(value));
+    const matches = exactMatches?.size ? exactMatches : relaxedIndex.get(matchingLookupKey(value));
     return matches?.size === 1 ? [...matches][0] : null;
   };
   const seen = new Set();
   const pairs = (item.pairs || []).flatMap(pair => {
-    const concept = resolveConcept(pair.left);
+    const targetConcept = resolveFrom(pair.left, exact, relaxed);
+    const referenceConcept = resolveFrom(pair.right, referenceExact, referenceRelaxed);
+    if (targetConcept && referenceConcept && targetConcept !== referenceConcept) return [];
+    const concept = targetConcept || referenceConcept;
     if (!concept || seen.has(concept)) return [];
     const source = sourceIndex.get(concept);
     const target = targetIndex.get(concept);
@@ -88,6 +98,7 @@ export function adaptLessonExercises(exercises = [], {
   targetTerms = [],
   sourceLang = "es",
   targetLang = "",
+  referenceTerms = [],
 } = {}) {
   const sourceIndex = indexTerms(sourceTerms);
   const targetIndex = indexTerms(targetTerms);
@@ -134,7 +145,7 @@ export function adaptLessonExercises(exercises = [], {
       }
 
       if (exercise.type === "matching") {
-        const pairs = matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms);
+        const pairs = matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms, referenceTerms);
         if (!pairs.length) return [];
         return [{
           ...item,
