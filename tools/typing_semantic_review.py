@@ -27,7 +27,13 @@ def preferred_terms(rows: list[dict]) -> dict[str, dict]:
 def collect_typing_review(repo_root: Path) -> dict:
     candidates = []
     verified_aliases = []
-    totals = {"typing_items": 0, "canonical_matches": 0, "verified_variant_matches": 0, "semantic_review": 0, "missing_target_term": 0}
+    totals = {"typing_items": 0, "canonical_matches": 0, "verified_variant_matches": 0, "english_gloss_leak": 0, "semantic_review": 0, "missing_target_term": 0}
+    english_terms_path = repo_root / "data" / "terms.en.json"
+    english_rows = json.loads(english_terms_path.read_text(encoding="utf-8"))
+    english_by_concept: dict[str, set[str]] = {}
+    for row in english_rows:
+        if row.get("term"):
+            english_by_concept.setdefault(row.get("concept", ""), set()).add(normalize(row["term"]))
     for lang in ACTIVE_LANGUAGES:
         terms_path = repo_root / "data" / f"terms.{lang}.json"
         lessons_path = repo_root / "data" / f"lessons.{lang}.json"
@@ -70,10 +76,15 @@ def collect_typing_review(repo_root: Path) -> dict:
                         totals["verified_variant_matches"] += 1
                         verified_aliases.append({**base, "matched_verified_variants": matched})
                     else:
-                        totals["semantic_review"] += 1
-                        if not canonical:
-                            totals["missing_target_term"] += 1
-                        candidates.append(base)
+                        english_matches = [value for value in authored if normalize(value) in english_by_concept.get(concept, set())]
+                        if lang != "en" and english_matches:
+                            totals["english_gloss_leak"] += 1
+                            candidates.append({**base, "diagnosis": "english-gloss-leak", "matched_english_glosses": english_matches})
+                        else:
+                            totals["semantic_review"] += 1
+                            if not canonical:
+                                totals["missing_target_term"] += 1
+                            candidates.append({**base, "diagnosis": "semantic-review", "matched_english_glosses": []})
     return {
         "schema_version": 1,
         "policy": "read-only; no answer or corpus mutation",
@@ -92,18 +103,19 @@ def render_markdown(report: dict) -> str:
         f"- Typing items: {summary['typing_items']}",
         f"- Canonical matches: {summary['canonical_matches']}",
         f"- Authored answers matching verified variants: {summary['verified_variant_matches']}",
+        f"- Static answers matching the English gloss for a non-English target: {summary['english_gloss_leak']}",
         f"- Remaining semantic review candidates: {summary['semantic_review']}",
         f"- Missing target terms: {summary['missing_target_term']}",
         "", "## Review protocol", "",
         "For each candidate, compare the authored answer with the concept, lesson context, target-language term and verified variants. Accept natural synonyms only after a competent language review. Preserve valid variants and record evidence before changing editorial data.",
         "", "## Candidate sample", "",
-        "| Language | Lesson | Concept | Authored answer | Canonical term | Review state |",
-        "|---|---|---|---|---|---|",
+        "| Language | Lesson | Diagnosis | Concept | Authored answer | Canonical term | Review state |",
+        "|---|---|---|---|---|---|---|",
     ]
     for row in report["candidates"]:
         def cell(value: object) -> str:
             return str(value or "").replace("|", "\\|").replace("\n", " ")
-        lines.append(f"| {cell(row['language'])} | {cell(row['lesson_id'])} | {cell(row['concept'])} | {cell(row['authored_answer'])} | {cell(row['canonical_term'])} | {cell(row['canonical_review'])} |")
+        lines.append(f"| {cell(row['language'])} | {cell(row['lesson_id'])} | {cell(row.get('diagnosis', 'verified-variant'))} | {cell(row['concept'])} | {cell(row['authored_answer'])} | {cell(row['canonical_term'])} | {cell(row['canonical_review'])} |")
     return "\n".join(lines) + "\n"
 
 
@@ -119,11 +131,11 @@ def main(argv=None) -> int:
     elif args.format == "csv":
         import io
         stream = io.StringIO(newline="")
-        fields = ["language", "lesson_id", "concept", "prompt", "authored_answer", "authored_answers", "canonical_term", "canonical_review", "verified_variants"]
+        fields = ["language", "lesson_id", "diagnosis", "concept", "prompt", "authored_answer", "authored_answers", "canonical_term", "canonical_review", "verified_variants", "matched_english_glosses"]
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         for row in report["candidates"]:
-            writer.writerow({**row, "authored_answers": json.dumps(row["authored_answers"], ensure_ascii=False), "verified_variants": json.dumps(row["verified_variants"], ensure_ascii=False)})
+            writer.writerow({**row, "authored_answers": json.dumps(row["authored_answers"], ensure_ascii=False), "verified_variants": json.dumps(row["verified_variants"], ensure_ascii=False), "matched_english_glosses": json.dumps(row.get("matched_english_glosses", []), ensure_ascii=False)})
         rendered = stream.getvalue()
     else:
         rendered = render_markdown(report)
