@@ -123,3 +123,58 @@ def test_choice_answer_mismatch_is_flagged_without_rewriting_corpus(tmp_path):
     package = collect_pair(root, "es", "zh")
     assert any(issue["issue_type"] == "answer_not_in_options"
                for issue in package["sheets"]["ISSUES"])
+
+
+def test_approved_dialogue_correction_requires_apply_and_creates_backup(tmp_path):
+    import csv
+    from tools.editorial_import import build_patch, apply_patch
+    root = _repo(tmp_path)
+    lesson_path = root / "corpus/languages/zh/lessons/u1-l1.json"
+    original = lesson_path.read_text(encoding="utf-8")
+    review_csv = root / "review.csv"
+    with review_csv.open("w", encoding="utf-8-sig", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=[
+            "item_id", "lesson_id", "target_language", "editorial_status",
+            "target_field", "correction",
+        ])
+        writer.writeheader()
+        writer.writerow({
+            "item_id": "zh-u1-l1:dialogue:001", "lesson_id": "zh-u1-l1",
+            "target_language": "zh", "editorial_status": "APPROVED",
+            "target_field": "target_text", "correction": "您好",
+        })
+        writer.writerow({
+            "item_id": "zh-u1-l1:dialogue:001:card", "lesson_id": "zh-u1-l1",
+            "target_language": "zh", "editorial_status": "PENDING",
+            "target_field": "target_text", "correction": "ignored",
+        })
+    patch = build_patch(root, review_csv)
+    assert patch["approved_rows"] == 1
+    assert lesson_path.read_text(encoding="utf-8") == original
+    written = apply_patch(root, patch, root / "backups")
+    assert written == [lesson_path]
+    updated = json.loads(lesson_path.read_text(encoding="utf-8"))
+    assert updated["dialogue"][0]["zh"] == "您好"
+    assert (root / "backups/corpus/languages/zh/lessons/u1-l1.json").read_text(encoding="utf-8") == original
+
+
+def test_importer_refuses_unapproved_or_unsafe_corrections(tmp_path):
+    import csv
+    from tools.editorial_import import build_patch, apply_patch
+    root = _repo(tmp_path)
+    review_csv = root / "review.csv"
+    with review_csv.open("w", encoding="utf-8-sig", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=[
+            "item_id", "lesson_id", "target_language", "editorial_status",
+            "target_field", "correction",
+        ])
+        writer.writeheader()
+        writer.writerow({
+            "item_id": "zh-u1-l1:dialogue:001", "lesson_id": "zh-u1-l1",
+            "target_language": "zh", "editorial_status": "APPROVED",
+            "target_field": "generator", "correction": "unsafe",
+        })
+    patch = build_patch(root, review_csv)
+    assert patch["error_count"] == 1
+    with pytest.raises(ValueError, match="resolve all"):
+        apply_patch(root, patch, root / "backups")
