@@ -17,15 +17,16 @@ from typing import Any
 from .language_registry import load_descriptors
 
 SHEET_FIELDS = {
-    "LECCIONES": ["item_id", "lesson_id", "unit", "lesson", "level", "title_source", "title_target", "objectives_source", "objectives_target", "explanation_source", "explanation_target", "editorial_status"],
+    "LECCIONES": ["item_id", "lesson_id", "unit", "lesson", "level", "title_source", "title_target", "objectives_source", "objectives_target", "explanation_source", "explanation_target", "editorial_status", "raw_item"],
     "VOCABULARIO": ["item_id", "lesson_id", "concept", "source_text", "target_text", "target_transliteration", "target_ipa", "target_review", "notes"],
-    "FLASHCARDS": ["item_id", "lesson_id", "concept", "front", "back", "transliteration", "ipa", "speaker", "editorial_status"],
+    "FLASHCARDS": ["item_id", "lesson_id", "concept", "front", "back", "transliteration", "ipa", "speaker", "editorial_status", "raw_item"],
     "QUIZ": ["item_id", "lesson_id", "exercise_type", "exercise_title", "concept", "prompt", "expected_answer", "options", "instruction", "audio_text", "editorial_status"],
     "DIALOGOS": ["item_id", "lesson_id", "concept", "speaker", "source_text", "target_text", "target_transliteration", "editorial_status"],
     "LISTENING": ["item_id", "lesson_id", "concept", "prompt", "expected_answer", "options", "audio_lang", "audio_text", "instruction", "editorial_status"],
-    "MATCHING": ["item_id", "lesson_id", "concept", "pairs", "editorial_status"],
-    "ORDERING": ["item_id", "lesson_id", "concept", "tokens", "expected_answer", "editorial_status"],
-    "WRITING": ["item_id", "lesson_id", "concept", "prompt", "expected_answer", "accepted_answers", "editorial_status"],
+    "MATCHING": ["item_id", "lesson_id", "concept", "pairs", "editorial_status", "raw_item"],
+    "ORDERING": ["item_id", "lesson_id", "concept", "tokens", "expected_answer", "editorial_status", "raw_item"],
+    "WRITING": ["item_id", "lesson_id", "concept", "prompt", "expected_answer", "accepted_answers", "editorial_status", "raw_item"],
+    "OTROS": ["item_id", "lesson_id", "exercise_type", "exercise_title", "concept", "raw_item", "editorial_status"],
     "ISSUES": ["issue_id", "lesson_id", "item_id", "severity", "issue_type", "description", "evidence", "editorial_status"],
     "REVIEW": ["item_id", "lesson_id", "source_language", "target_language", "editorial_status", "issue_type", "correction", "reviewer_notes", "reviewer", "reviewed_at"],
 }
@@ -139,7 +140,7 @@ def collect_pair(root: str | Path, source: str, target: str) -> dict[str, Any]:
                 "item_id": item_id, "lesson_id": lesson_id, "concept": concept,
                 "speaker": row.get("speaker", ""), "source_text": source_text,
                 "target_text": target_text, "target_transliteration": row.get("translit", ""),
-                "editorial_status": INITIAL_STATUS,
+                "editorial_status": INITIAL_STATUS, "raw_item": _json(row),
             })
             if source_text and target_text:
                 sheets["FLASHCARDS"].append({
@@ -147,6 +148,7 @@ def collect_pair(root: str | Path, source: str, target: str) -> dict[str, Any]:
                     "front": source_text, "back": target_text,
                     "transliteration": row.get("translit", ""), "ipa": target_term.get("ipa", ""),
                     "speaker": row.get("speaker", ""), "editorial_status": INITIAL_STATUS,
+                    "raw_item": _json(row),
                 })
             elif concept:
                 issues.append(_issue(lesson_id, item_id, "warning", "missing_pair_text",
@@ -175,7 +177,7 @@ def collect_pair(root: str | Path, source: str, target: str) -> dict[str, Any]:
             exercise_type = str(group.get("type", "unknown")).lower()
             sheet = TYPE_TO_SHEET.get(exercise_type)
             if not sheet:
-                continue
+                sheet = "OTROS"
             exercise_title = _localized(group.get("title"), target)
             for item_index, item in enumerate(group.get("items", []), 1):
                 item_id = f"{lesson_id}:{exercise_type}:{group_index:02d}:{item_index:03d}"
@@ -187,9 +189,11 @@ def collect_pair(root: str | Path, source: str, target: str) -> dict[str, Any]:
                     "audio_text": item.get("audioText", ""), "editorial_status": INITIAL_STATUS,
                     "pairs": _json(item.get("pairs", [])), "tokens": _json(item.get("tokens", [])),
                     "accepted_answers": _json(item.get("answers", [])),
-                    "audio_lang": item.get("audioLang", ""),
+                    "audio_lang": item.get("audioLang", ""), "raw_item": _json(item),
                 }
-                if sheet == "QUIZ":
+                if sheet == "OTROS":
+                    sheets[sheet].append({k: record.get(k, "") for k in SHEET_FIELDS[sheet]})
+                elif sheet == "QUIZ":
                     sheets[sheet].append({k: record.get(k, "") for k in SHEET_FIELDS[sheet]})
                 elif sheet == "LISTENING":
                     sheets[sheet].append({k: record.get(k, "") for k in SHEET_FIELDS[sheet]})
