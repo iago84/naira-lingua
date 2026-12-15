@@ -43,6 +43,11 @@ function harness({ network = async () => ({ ok: true, type: "basic", clone() { r
   };
 }
 
+test("la versión de caché incluye el adaptador de lecciones por pareja", () => {
+  assert.match(source, /const CACHE = "naira-lingua-v5"/);
+  assert.match(source, /"\.\/js\/lesson-pairs\.js"/);
+});
+
 test("instala el shell en una nueva versión de caché", async () => {
   const h = harness();
   let completion;
@@ -50,6 +55,7 @@ test("instala el shell en una nueva versión de caché", async () => {
   await completion;
   assert.ok(h.entries.has("./index.html"));
   assert.ok(h.entries.has("./js/views/lessons.js"));
+  assert.ok(h.entries.has("./js/lesson-pairs.js"));
   assert.equal(h.skipped, true);
 });
 
