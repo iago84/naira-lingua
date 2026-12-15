@@ -4,7 +4,6 @@ import { adaptLessonExercises } from "../lesson-pairs.js";
 
 const normalizeTerm = value => String(value ?? "").normalize("NFC").trim().toLocaleLowerCase();
 const normalizeMatchingLabel = value => normalizeTerm(value)
-  .replace(/\s*\([^)]*\)/gu, "")
   .replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
 
 const sourceTerms = [
