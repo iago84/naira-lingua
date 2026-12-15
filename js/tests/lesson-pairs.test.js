@@ -97,3 +97,74 @@ test("la adaptación mantiene la dirección correcta en las 156 parejas de idiom
     }
   }
 });
+
+
+test("choice rebuilds options from canonical target terms, including Chinese variants", () => {
+  const target = [
+    { concept: "hello", term: "你好", lang: "zh", review: "verified", translit: "nǐ hǎo" },
+    { concept: "yes", term: "是", lang: "zh", review: "verified", translit: "shì" },
+    { concept: "no", term: "不", lang: "zh", review: "verified", translit: "bù" },
+  ];
+  const [choice] = adaptLessonExercises([{ type: "choice", items: [
+    { concept: "yes", prompt: "sí", answer: "是的", options: ["是的", "不是", "你好"] },
+  ] }], {
+    lessonConcepts: ["hello", "yes", "no"],
+    sourceTerms: [
+      { concept: "hello", term: "hola", review: "verified" },
+      { concept: "yes", term: "sí", review: "verified" },
+      { concept: "no", term: "no", review: "verified" },
+    ],
+    targetTerms: target,
+    sourceLang: "es",
+    targetLang: "zh",
+  });
+  assert.equal(choice.items[0].answer, "是");
+  assert.ok(choice.items[0].options.includes("是"));
+  assert.ok(choice.items[0].options.every(option => ["你好", "是", "不"].includes(option)));
+  assert.equal(choice.items[0].optionTranslit["是"], "shì");
+});
+
+test("matching conserva los conceptos incluidos en el ejercicio original", () => {
+  const [matching] = adaptLessonExercises([{ type: "matching", items: [{
+    concept: "hello",
+    pairs: [
+      { left: "你好", right: "hola" },
+      { left: "早上好", right: "buenos días" },
+    ],
+  }] }], {
+    lessonConcepts: ["hello", "morning", "thanks"],
+    sourceTerms: [
+      { concept: "hello", term: "bonjour", review: "verified" },
+      { concept: "morning", term: "bon matin", review: "verified" },
+      { concept: "thanks", term: "merci", review: "verified" },
+    ],
+    targetTerms: [
+      { concept: "hello", term: "你好", review: "verified" },
+      { concept: "morning", term: "早上好", review: "verified" },
+      { concept: "thanks", term: "谢谢", review: "verified" },
+    ],
+    sourceLang: "fr",
+    targetLang: "zh",
+  });
+  assert.deepEqual(matching.items[0].pairs, [
+    { left: "bonjour", right: "你好" },
+    { left: "bon matin", right: "早上好" },
+  ]);
+});
+
+test("no conserva opciones ni respuestas de otro idioma si falta un término", () => {
+  const [listening, typing, choice] = adaptLessonExercises([
+    { type: "listening", items: [{ concept: "hello", answer: "Hello.", options: ["Hello.", "Bye."] }] },
+    { type: "typing", items: [{ concept: "hello", answer: "Hello.", answers: ["Hello."] }] },
+    { type: "choice", items: [{ concept: "hello", answer: "Hello.", options: ["Hello.", "Bye."] }] },
+  ], {
+    lessonConcepts: ["hello"],
+    sourceTerms: [],
+    targetTerms: [{ concept: "hello", term: "你好", review: "verified" }],
+    sourceLang: "es",
+    targetLang: "zh",
+  });
+  assert.equal(listening.items.length, 0);
+  assert.equal(typing.items.length, 0);
+  assert.equal(choice.items.length, 0);
+});
