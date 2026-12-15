@@ -256,6 +256,7 @@ test("pares con escritura RTL, kana/kanji, devanagari y cirílico conservan sus 
 
     await expect(page.locator("html")).toHaveAttribute("lang", pair.ui);
     await expect(page.locator("html")).toHaveAttribute("dir", pair.direction);
+    if (pair.ui === "ru") await expect(page.locator(".lesson-cover h2")).toContainText("Приветствия");
     const typing = page.locator('[data-exercise-type="typing"]').first();
     await expect(typing).toBeVisible();
     const prompt = typing.locator('p span[lang]').first();
