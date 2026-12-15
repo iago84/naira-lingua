@@ -1,4 +1,4 @@
-const CACHE = "naira-lingua-v4";
+const CACHE = "naira-lingua-v5";
 const SHELL = [
   "./",
   "./index.html",
@@ -15,6 +15,7 @@ const SHELL = [
   "./js/data.js",
   "./js/offline-packs.js",
   "./js/pairs.js",
+  "./js/lesson-pairs.js",
   "./js/core/reading.js",
   "./js/services/tts.js",
   "./js/views/common.js",
