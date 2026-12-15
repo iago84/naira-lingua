@@ -27,7 +27,7 @@ def preferred_terms(rows: list[dict]) -> dict[str, dict]:
 def collect_typing_review(repo_root: Path) -> dict:
     candidates = []
     verified_aliases = []
-    totals = {"typing_items": 0, "canonical_matches": 0, "verified_variant_matches": 0, "english_gloss_leak": 0, "english_term_gloss_leak": 0, "english_dialogue_gloss_leak": 0, "semantic_review": 0, "missing_target_term": 0}
+    totals = {"typing_items": 0, "canonical_matches": 0, "verified_variant_matches": 0, "english_gloss_leak": 0, "english_term_gloss_leak": 0, "english_dialogue_gloss_leak": 0, "dialogue_aligned": 0, "semantic_review": 0, "missing_target_term": 0}
     english_terms_path = repo_root / "data" / "terms.en.json"
     english_rows = json.loads(english_terms_path.read_text(encoding="utf-8"))
     english_by_concept: dict[str, set[str]] = {}
@@ -105,6 +105,14 @@ def collect_typing_review(repo_root: Path) -> dict:
                                 "matched_english_glosses": english_matches,
                                 "english_gloss_source": "term-index" if english_term_matches else "lesson-dialogue",
                             })
+                        elif lang == "en" and english_dialogue_matches:
+                            totals["dialogue_aligned"] += 1
+                            candidates.append({
+                                **base,
+                                "diagnosis": "dialogue-aligned",
+                                "matched_english_glosses": english_dialogue_matches,
+                                "english_gloss_source": "lesson-dialogue",
+                            })
                         else:
                             totals["semantic_review"] += 1
                             candidates.append({**base, "diagnosis": "semantic-review", "matched_english_glosses": []})
@@ -129,6 +137,7 @@ def render_markdown(report: dict) -> str:
         f"- Static answers matching an English gloss for a non-English target: {summary['english_gloss_leak']}",
         f"  - English term-index matches: {summary['english_term_gloss_leak']}",
         f"  - English lesson-dialogue matches: {summary['english_dialogue_gloss_leak']}",
+        f"- English answers aligned with their lesson dialogue: {summary['dialogue_aligned']}",
         f"- Remaining semantic review candidates: {summary['semantic_review']}",
         f"- Missing target terms: {summary['missing_target_term']}",
         "", "## Review protocol", "",
