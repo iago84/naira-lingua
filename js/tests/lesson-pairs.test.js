@@ -39,11 +39,11 @@ test("reconstruye matching en el sentido origen-destino seleccionado", () => {
   const [matching] = adaptLessonExercises([{ type: "matching", items: [{ pairs: [
     { left: "你好", right: "hola" },
   ] }] }], { lessonConcepts: ["hello", "morning"], sourceTerms, targetTerms, sourceLang: "fr", targetLang: "zh" });
+  // Only concepts represented in the authored matching exercise are retained.
   assert.deepEqual(matching.items[0].pairs, [
     { left: "bonjour", right: "你好" },
-    { left: "bonjour matin", right: "早上好" },
   ]);
-  assert.deepEqual(matching.items[0].options, ["你好", "早上好"]);
+  assert.deepEqual(matching.items[0].options, ["你好"]);
 });
 
 test("choice mantiene opciones objetivo y sustituye la respuesta por el término destino", () => {
@@ -72,7 +72,10 @@ test("la adaptación mantiene la dirección correcta en las 156 parejas de idiom
         { type: "choice", items: [{ concept: "hello", prompt: "hola", answer: "en:hello", options: ["en:hello", "en:morning"] }] },
         { type: "listening", items: [{ concept: "hello", prompt: "en:hello", answer: "en:hello", audioLang: targetLang, audioText: "en:hello", options: ["en:hello", "en:morning", "hola", "buenos días", `${targetLang}:hello`] }] },
         { type: "typing", items: [{ concept: "hello", prompt: "hola", answer: "en:hello", answers: ["en:hello"] }] },
-        { type: "matching", items: [{ pairs: [] }] },
+        { type: "matching", items: [{ pairs: [
+          { left: `${targetLang}:hello`, right: `${sourceLang}:hello` },
+          { left: `${targetLang}:morning`, right: `${sourceLang}:morning` },
+        ] }] },
       ], {
         lessonConcepts: ids,
         sourceTerms,
