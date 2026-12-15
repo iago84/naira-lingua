@@ -208,3 +208,8 @@ The interface catalogue now includes all 13 active lesson languages, including R
 ## Draft package exposure
 
 The first runtime review found that the generated manifest lists all 19 registered languages, including six empty draft packages. The app had been using that manifest list directly in pair selectors and related views. The runtime now uses the generated active-language registry (`js/langs.js`) for default pairs, home, pair selection, TTS controls and data management. The six draft codes are therefore not offered as study choices. Unit and browser regressions assert the active 13-language set and the exclusion of `bm, ha, ny, wo, yo, zu`.
+
+
+## Offline shell refresh
+
+The active-language selector fix changes `main.js` and the Russian locale changes `i18n.js`. The Service Worker shell cache has therefore been bumped to `naira-lingua-v6`; regression tests verify that v2–v5 shell caches are retired while per-language data-pack caches are preserved.
