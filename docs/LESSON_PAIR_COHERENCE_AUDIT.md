@@ -81,6 +81,7 @@ The first pair-aware runtime adapter is now implemented in `js/lesson-pairs.js` 
 - Matching pairs are rebuilt from concept IDs in source → target direction.
 - Ordering exercises retain their authored target-language sequence.
 - Prompt audio and transliteration use the declared prompt language.
+- The static lesson builder now accepts an explicit `source_lang` / `--source-lang` input (default `es`) and loads that source pack even when only a target pack is being generated.
 - Unit tests cover the pair-aware behavior for choice, listening, typing and matching across all 156 directed language pairs.
 - A browser regression exercises a real Chinese lesson from Spanish and checks listening, typing and matching directions.
 
