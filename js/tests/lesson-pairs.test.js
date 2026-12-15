@@ -38,10 +38,12 @@ test("adapta listening: audio en destino y significado en origen", () => {
 test("reconstruye matching en el sentido origen-destino seleccionado", () => {
   const [matching] = adaptLessonExercises([{ type: "matching", items: [{ pairs: [
     { left: "你好", right: "hola" },
+    { left: "早上好", right: "buenos días" },
   ] }] }], { lessonConcepts: ["hello", "morning"], sourceTerms, targetTerms, sourceLang: "fr", targetLang: "zh" });
   // Only concepts represented in the authored matching exercise are retained.
   assert.deepEqual(matching.items[0].pairs, [
     { left: "bonjour", right: "你好" },
+    { left: "bonjour matin", right: "早上好" },
   ]);
   assert.deepEqual(matching.items[0].options, ["你好"]);
 });
@@ -175,9 +177,12 @@ test("no conserva opciones ni respuestas de otro idioma si falta un término", (
 
 test("matching reconoce variantes autorizadas del término objetivo", () => {
   const [matching] = adaptLessonExercises([{ type: "matching", items: [{
-    pairs: [{ left: "你好呀", right: "hola" }],
+    pairs: [
+      { left: "你好呀", right: "hola" },
+      { left: "早上好", right: "buenos días" },
+    ],
   }] }], {
-    lessonConcepts: ["hello"],
+    lessonConcepts: ["hello", "morning"],
     sourceTerms: [{ concept: "hello", term: "bonjour", review: "verified" }],
     targetTerms: [
       { concept: "hello", term: "你好", review: "verified" },
@@ -186,7 +191,10 @@ test("matching reconoce variantes autorizadas del término objetivo", () => {
     sourceLang: "fr",
     targetLang: "zh",
   });
-  assert.deepEqual(matching.items[0].pairs, [{ left: "bonjour", right: "你好" }]);
+  assert.deepEqual(matching.items[0].pairs, [
+    { left: "bonjour", right: "你好" },
+    { left: "bonjour matin", right: "早上好" },
+  ]);
 });
 
 test("no crea preguntas de elección con una sola opción", () => {
