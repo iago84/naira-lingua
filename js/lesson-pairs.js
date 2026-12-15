@@ -72,16 +72,23 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
   }
   const resolveFrom = (value, exactIndex, relaxedIndex) => {
     const exactMatches = exactIndex.get(norm(value));
-    const matches = exactMatches?.size ? exactMatches : relaxedIndex.get(matchingLookupKey(value));
-    return matches?.size === 1 ? [...matches][0] : null;
+    if (exactMatches?.size === 1) return { concept: [...exactMatches][0], strength: "exact" };
+    const matches = relaxedIndex.get(matchingLookupKey(value));
+    return matches?.size === 1 ? { concept: [...matches][0], strength: "relaxed" } : null;
   };
   const seen = new Set();
   const pairs = (item.pairs || []).flatMap(pair => {
-    const targetConcept = resolveFrom(pair.left, exact, relaxed);
-    const referenceConcept = resolveFrom(pair.right, referenceExact, referenceRelaxed);
-    // The authored bilingual anchor is the disambiguator when an auto-imported
-    // target term reuses a short alias belonging to another concept.
-    const concept = referenceConcept || targetConcept;
+    const targetMatch = resolveFrom(pair.left, exact, relaxed);
+    const referenceMatch = resolveFrom(pair.right, referenceExact, referenceRelaxed);
+    let concept = referenceMatch?.concept || targetMatch?.concept || null;
+    if (targetMatch && referenceMatch && targetMatch.concept !== referenceMatch.concept) {
+      // A unique exact match outranks a relaxed alias. Conflicting exact
+      // anchors are rejected instead of silently teaching a cross-concept pair.
+      if (targetMatch.strength === "exact" && referenceMatch.strength === "exact") return [];
+      if (targetMatch.strength === "exact") concept = targetMatch.concept;
+      else if (referenceMatch.strength === "exact") concept = referenceMatch.concept;
+      else return [];
+    }
     if (!concept || seen.has(concept)) return [];
     const source = sourceIndex.get(concept);
     const target = targetIndex.get(concept);
