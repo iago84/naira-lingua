@@ -48,7 +48,7 @@ def add_exercises_to_lesson(lesson):
         items = []
         seen_answers = set()
         for line in dialogue:
-            target = line.get(lang) or line.get("es") or ""
+            target = line.get(lang) or ""
             answer = localize_text(line.get("en", ""), lang)
             if not target or answer in seen_answers:
                 continue
@@ -91,6 +91,7 @@ def add_exercises_to_lesson(lesson):
                     lang_col_idx = i
                     break
             if lang_col_idx is None:
+                rows = []
                 lang_col_idx = 0
             other_col_idx = 1 if lang_col_idx == 0 else 0
             pairs = []
