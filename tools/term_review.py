@@ -83,6 +83,7 @@ def render_markdown(report: dict) -> str:
         f"- Total terms: {summary['total_terms']}",
         f"- Verified terms: {summary['verified_terms']}",
         f"- Terms requiring review: {summary['unverified_terms']}",
+        *([f"- Records in this export: {summary['records_exported']} of {summary['records_available']} (offset {summary['record_offset']})"] if "records_exported" in summary else []),
         "", "## By language", "",
         "| Language | Total | Verified | Auto-imported | Needs review |",
         "|---|---:|---:|---:|---:|",
@@ -130,7 +131,7 @@ def main(argv=None) -> int:
         destination = Path(args.output)
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(rendered, encoding="utf-8", newline="\n")
-        print(f"Term review queue: {destination}; terms={report['summary']['unverified_terms']}")
+        print(f"Term review queue: {destination}; unverified={report['summary']['unverified_terms']}; exported={len(report['records'])}")
     else:
         print(rendered, end="")
     return 0
