@@ -261,7 +261,10 @@ test("pares con escritura RTL, kana/kanji, devanagari y cirílico conservan sus 
     const prompt = typing.locator('p span[lang]').first();
     await expect(prompt).toHaveAttribute("lang", pair.source);
     const accepted = await typing.locator("[data-typing-check]").getAttribute("data-answers");
-    expect(JSON.parse(accepted || "[]").length).toBeGreaterThan(0);
-    expect(typing.locator("[data-typing-check]")).toBeVisible();
+    const acceptedAnswers = JSON.parse(accepted || "[]");
+    expect(acceptedAnswers.length).toBeGreaterThan(0);
+    const targetScripts = { ja: /[\\u3040-\\u30ff\\u3400-\\u9fff]/, hi: /[\\u0900-\\u097f]/, ru: /[\\u0400-\\u04ff]/ };
+    expect(acceptedAnswers.join(" ")).toMatch(targetScripts[pair.target]);
+    await expect(typing.locator("[data-typing-check]")).toBeVisible();
   }
 });
