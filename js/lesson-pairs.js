@@ -11,40 +11,41 @@ function indexTerms(rows = []) {
   return index;
 }
 
+function listeningOptions(item, lessonConcepts, sourceIndex) {
+  const answer = sourceIndex.get(item.concept)?.term;
+  if (!answer) return item.options || [];
+  const unique = new Map();
+  for (const conceptId of lessonConcepts) {
+    if (conceptId === item.concept) continue;
+    const term = sourceIndex.get(conceptId)?.term;
+    if (term && norm(term) !== norm(answer) && !unique.has(norm(term))) {
+      unique.set(norm(term), term);
+    }
+  }
+  const candidates = [...unique.values()];
+  if (!candidates.length) return [answer];
+  const wanted = Math.max(2, Math.min(4, (item.options || []).length || 4));
+  const seed = [...String(item.concept || "")].reduce((sum, char) => sum + char.charCodeAt(0), 0);
+  const start = seed % candidates.length;
+  const rotated = [...candidates.slice(start), ...candidates.slice(0, start)];
+  const choices = [answer, ...rotated.slice(0, wanted - 1)];
+  const shift = seed % choices.length;
+  return [...choices.slice(shift), ...choices.slice(0, shift)];
+}
+
 /**
  * Rebuild language-bearing exercise fields for the active source/target pair.
  * Editorial source files remain untouched; only the runtime lesson copy is adapted.
  */
 export function adaptLessonExercises(exercises = [], {
   lessonConcepts = [],
-  concepts = [],
   sourceTerms = [],
   targetTerms = [],
-  englishTerms = [],
   sourceLang = "es",
   targetLang = "",
 } = {}) {
   const sourceIndex = indexTerms(sourceTerms);
   const targetIndex = indexTerms(targetTerms);
-  const englishIndex = indexTerms(englishTerms);
-  const conceptRows = new Map(concepts.map(concept => [concept.id, concept]));
-  const sourceGlossIndex = new Map();
-
-  for (const conceptId of lessonConcepts) {
-    const concept = conceptRows.get(conceptId);
-    if (concept?.gloss_es) sourceGlossIndex.set(norm(concept.gloss_es), conceptId);
-    const english = englishIndex.get(conceptId)?.term;
-    if (english) sourceGlossIndex.set(norm(english), conceptId);
-    const source = sourceIndex.get(conceptId)?.term;
-    if (source) sourceGlossIndex.set(norm(source), conceptId);
-    const target = targetIndex.get(conceptId)?.term;
-    if (target) sourceGlossIndex.set(norm(target), conceptId);
-  }
-
-  const sourceMeaning = value => {
-    const conceptId = sourceGlossIndex.get(norm(value));
-    return conceptId ? (sourceIndex.get(conceptId)?.term || value) : value;
-  };
 
   const matchingPairs = lessonConcepts.flatMap(conceptId => {
     const source = sourceIndex.get(conceptId);
@@ -76,7 +77,7 @@ export function adaptLessonExercises(exercises = [], {
             audioLang: targetLang,
           } : {}),
           ...(source ? { answer: source.term } : {}),
-          options: (item.options || []).map(sourceMeaning),
+          options: listeningOptions(item, lessonConcepts, sourceIndex),
         };
       }
 
