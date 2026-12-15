@@ -2,7 +2,9 @@ import json
 import unicodedata
 from pathlib import Path
 
-UI_LANGUAGES = ("de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "sw", "ur", "zh")
+from tools.exercise_localization import LANGUAGES, exercise_text
+
+UI_LANGUAGES = LANGUAGES
 CJK_LANGS = {"ja", "zh"}
 
 
@@ -33,7 +35,7 @@ def find_multiword_phrase(dialogue, tables, lang, min_tokens=2):
     """Busca una frase con >= min_tokens en diálogos o tablas de vocabulario."""
     # Primero probar diálogos
     for line in dialogue:
-        target = line.get(lang) or line.get("es") or ""
+        target = line.get(lang) or ""
         tokens = tokenize(target, lang)
         if len(tokens) >= min_tokens:
             return tokens, line.get("concept", "")
@@ -47,7 +49,7 @@ def find_multiword_phrase(dialogue, tables, lang, min_tokens=2):
                 lang_col = i
                 break
         if lang_col is None:
-            lang_col = 0
+            continue
         for row in rows:
             if len(row) > lang_col:
                 tokens = tokenize(row[lang_col], lang)
@@ -60,14 +62,12 @@ def add_typing_exercise(dialogue, tables, lang, concepts):
     """Crea un ejercicio de typing a partir del diálogo o tabla de vocabulario."""
     # Buscar una línea de diálogo con texto en el idioma objetivo y en inglés
     for line in dialogue:
-        target = line.get(lang) or line.get("es") or ""
+        target = line.get(lang) or ""
         en_text = localize_text(line.get("en", ""), lang)
         if target and en_text and target != en_text:
             return {
                 "concept": line.get("concept", ""),
-                "prompt": localize_text(
-                    {"es": "Traduce al inglés", "en": "Translate to English"}, lang
-                ),
+                "prompt": exercise_text("typing_prompt", lang),
                 "answer": en_text,
                 "answers": [en_text],
                 "audioLang": lang,
@@ -89,9 +89,7 @@ def add_typing_exercise(dialogue, tables, lang, concepts):
                 if len(row) > max(lang_col, en_col):
                     return {
                         "concept": concepts[0] if concepts else "",
-                        "prompt": localize_text(
-                            {"es": "Traduce al inglés", "en": "Translate to English"}, lang
-                        ),
+                        "prompt": exercise_text("typing_prompt", lang),
                         "answer": row[en_col],
                         "answers": [row[en_col]],
                         "audioLang": lang,
@@ -105,7 +103,7 @@ def add_listening_exercise(dialogue, lang):
     items = []
     seen = set()
     for line in dialogue:
-        target = line.get(lang) or line.get("es") or ""
+        target = line.get(lang) or ""
         answer = localize_text(line.get("en", ""), lang)
         if not target or answer in seen:
             continue
@@ -125,9 +123,7 @@ def add_listening_exercise(dialogue, lang):
             "answer": answer,
             "audioLang": lang,
             "audioText": target,
-            "instruction": localize_text(
-                {"es": "Escucha y elige el significado", "en": "Listen and choose the meaning"}, lang
-            ),
+            "instruction": exercise_text("listening_instruction", lang),
             "options": options[:4],
         })
         if len(items) >= 2:
@@ -135,10 +131,7 @@ def add_listening_exercise(dialogue, lang):
     if not items:
         return None
     return {
-        "title": {
-            "es": "Escucha y elige el significado",
-            "en": "Listen and choose the meaning",
-        },
+        "title": {locale: exercise_text("listening_title", locale) for locale in LANGUAGES},
         "type": "listening",
         "items": items,
     }
@@ -160,7 +153,7 @@ def add_matching_exercise(tables, lang, concepts):
             elif c == "en":
                 other_col = i
         if lang_col is None:
-            lang_col = 0
+            continue
         if other_col is None:
             other_col = 1 if lang_col == 0 else 0
         pairs = []
@@ -175,10 +168,7 @@ def add_matching_exercise(tables, lang, concepts):
                     break
         if len(pairs) >= 2:
             return {
-                "title": {
-                    "es": "Relaciona las expresiones",
-                    "en": "Match the expressions",
-                },
+                "title": {locale: exercise_text("matching_title", locale) for locale in LANGUAGES},
                 "type": "matching",
                 "items": [{"concept": first_concept, "pairs": pairs}],
             }
@@ -194,10 +184,7 @@ def add_ordering_exercise(dialogue, tables, lang, concepts):
     if len(tokens) < 2:
         return None
     return {
-        "title": {
-            "es": "Ordena las palabras",
-            "en": "Order the words",
-        },
+        "title": {locale: exercise_text("ordering_title", locale) for locale in LANGUAGES},
         "type": "ordering",
         "items": [{
             "concept": concept,
@@ -242,10 +229,7 @@ def add_exercises_to_lesson(lesson):
         ex = add_typing_exercise(dialogue, tables, lang, concepts)
         if ex:
             new_exercises.append({
-                "title": {
-                    "es": "Escribe la traducción",
-                    "en": "Write the translation",
-                },
+                "title": {locale: exercise_text("typing_title", locale) for locale in LANGUAGES},
                 "type": "typing",
                 "items": [ex],
             })
@@ -258,15 +242,24 @@ def add_exercises_to_lesson(lesson):
             new_exercises.append(ex)
             added.append("ordering")
 
-    # Ensure every exercise title has the lesson's lang key (needed for ru test)
+    # Repair missing or previously copied Spanish fallback titles.
+    localized_titles_changed = False
     for ex in new_exercises:
         title = ex.get("title")
-        if isinstance(title, dict) and lang not in title:
-            # Use es value as fallback, or the first value
-            title[lang] = title.get("es") or next(iter(v for v in title.values() if isinstance(v, str)), "")
+        ex_type = ex.get("type", "choice")
+        key = f"{ex_type}_title"
+        if isinstance(title, dict) and key in {
+            "choice_title", "typing_title", "listening_title", "matching_title", "ordering_title"
+        }:
+            expected = exercise_text(key, lang)
+            if lang not in title or (lang != "es" and title.get(lang) == title.get("es")):
+                title[lang] = expected
+                localized_titles_changed = True
 
     lesson["exercises"] = new_exercises
-    return bool(added), f"añadidos: {', '.join(added) if added else 'ninguno' }"
+    changed = bool(added) or localized_titles_changed
+    reason = ', '.join(added) if added else ('títulos localizados' if localized_titles_changed else 'ninguno')
+    return changed, f"añadidos: {reason}"
 
 
 def main():

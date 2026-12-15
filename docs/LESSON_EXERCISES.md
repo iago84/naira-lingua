@@ -94,6 +94,9 @@ Each item uses \`tokens\` and an \`answer\` array containing the exact correct t
 ## Authoring and quality rules
 
 - Keep the exercise prompt in the intended learner/source language and answers in the lesson target language where appropriate.
+- Generator UI labels are localized independently from lesson content; they must never be copied from Spanish as a silent fallback.
+- Exercise generators may only use content explicitly present under the lesson's target-language key. If that field or table column is missing, skip the generated item instead of substituting Spanish.
+- A localized instruction does not change exercise direction. In particular, prompts such as “Translate into English” retain their existing English-answer contract until the exercise-direction model is deliberately revised.
 - Every item must have one unambiguous answer. Avoid duplicate distractors and ambiguous translations.
 - For \`typing\`, list only orthographic variants that are genuinely accepted.
 - For Japanese, Chinese, Hindi and Urdu, decide explicitly whether the answer requires native script, transliteration, or either; do not silently accept romanization as equivalent.
