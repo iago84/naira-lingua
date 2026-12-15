@@ -80,7 +80,7 @@ test("la adaptación mantiene la dirección correcta en las 156 parejas de idiom
       const englishTerms = rows("en");
       const [choice, listening, typing, matching] = adaptLessonExercises([
         { type: "choice", items: [{ concept: "hello", prompt: "hola", answer: "en:hello", options: ["en:hello", "en:morning"] }] },
-        { type: "listening", items: [{ concept: "hello", prompt: "en:hello", answer: "en:hello", audioLang: targetLang, audioText: "en:hello", options: ["en:hello", "en:morning", "hola", "buenos días"] }] },
+        { type: "listening", items: [{ concept: "hello", prompt: "en:hello", answer: "en:hello", audioLang: targetLang, audioText: "en:hello", options: ["en:hello", "en:morning", "hola", "buenos días", `${targetLang}:hello`] }] },
         { type: "typing", items: [{ concept: "hello", prompt: "hola", answer: "en:hello", answers: ["en:hello"] }] },
         { type: "matching", items: [{ pairs: [] }] },
       ], {
@@ -102,6 +102,7 @@ test("la adaptación mantiene la dirección correcta en las 156 parejas de idiom
         `${sourceLang}:morning`,
         `${sourceLang}:hello`,
         `${sourceLang}:morning`,
+        `${sourceLang}:hello`,
       ]);
       assert.equal(typing.items[0].prompt, `${sourceLang}:hello`);
       assert.equal(typing.items[0].answer, `${targetLang}:hello`);
