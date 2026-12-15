@@ -183,10 +183,14 @@ test("matching reconoce variantes autorizadas del término objetivo", () => {
     ],
   }] }], {
     lessonConcepts: ["hello", "morning"],
-    sourceTerms: [{ concept: "hello", term: "bonjour", review: "verified" }],
+    sourceTerms: [
+      { concept: "hello", term: "bonjour", review: "verified" },
+      { concept: "morning", term: "bonjour matin", review: "verified" },
+    ],
     targetTerms: [
       { concept: "hello", term: "你好", review: "verified" },
       { concept: "hello", term: "你好呀", review: "verified" },
+      { concept: "morning", term: "早上好", review: "verified" },
     ],
     sourceLang: "fr",
     targetLang: "zh",
