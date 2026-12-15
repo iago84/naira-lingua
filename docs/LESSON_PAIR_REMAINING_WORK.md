@@ -29,7 +29,7 @@
 | Auditoría de cobertura editorial | Sin huecos de metadatos | `tools.audit_lessons` revisa los 13 locales y el fallback ruso compartido. Último resultado: 260 lecciones, 13 idiomas, cero huecos en títulos, objetivos y explicaciones. |
 | Browser QA de escrituras | Aprobado en última ejecución | 16 pruebas Playwright/axe; incluye chino desde español, Urdu/Japonés/Hindi/Ruso, RTL, CJK, devanagari, cirílico y título ruso en un destino japonés. |
 | Seis idiomas draft | Bloqueados y ocultos del producto | El runtime usa el registro de 13 idiomas activos en selectores, portada, TTS y gestión de datos. No activar hasta disponer de términos, lecciones, metadatos y fixtures completos. |
-| Revisión lingüística nativa | Pendiente | 7 respuestas de escritura en inglés requieren adjudicación semántica; 4.241 lecturas/transliteraciones están pendientes de revisión humana. Los tests estructurales no certifican naturalidad ni adecuación cultural. |
+| Revisión lingüística nativa | Pendiente de trabajo humano | No quedan discrepancias semánticas en los 354 ejercicios de escritura: las 7 respuestas inglesas no canónicas coinciden con el diálogo de su lección. Quedan 17.371 términos sin verificación lingüística completa y 4.241 lecturas/transliteraciones para revisión humana. Los tests estructurales no certifican naturalidad ni adecuación cultural. |
 | Publicación GitHub Pages | Pendiente | Solo después de superar la aceptación, fusionar y comprobar el despliegue real. |
 
 ## Criterios de aceptación antes de fusionar
