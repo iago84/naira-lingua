@@ -237,6 +237,7 @@ test("renderLesson локализует упражнения и лексичес
     lexical_metadata: { "c:milk": { term: "молоко", stress_marked: "молоко́",
       gender: "neuter", morphology: { aspect: "perfective" } } },
     exercises: [
+      { type: "choice", items: [{ concept: "c:milk", prompt: "leche", answer: "молоко", options: ["молоко", "вода"] }] },
       { type: "typing", items: [{ concept: "c:milk", prompt: "молоко", answer: "milk" }] },
       { type: "listening", items: [{ concept: "c:milk", prompt: "молоко", audioText: "молоко", audioLang: "ru", answer: "milk", options: ["milk", "water"] }] },
     ],
