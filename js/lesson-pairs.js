@@ -11,11 +11,23 @@ function indexTerms(rows = []) {
   return index;
 }
 
-function acceptedTerms(concept, termRows, canonical) {
+function acceptedTerms(concept, termRows, canonical, item, lessonDialogue, targetLang) {
   const values = [canonical, ...termRows
     .filter(row => row.concept === concept && row.review === "verified")
     .map(row => row.term)]
     .filter(Boolean);
+  // Preserve an authored English answer when it exactly matches the same
+  // lesson's English dialogue. This is not a verified lexical variant; it is
+  // a context-backed accepted answer for the English target only.
+  if (targetLang === "en") {
+    const dialogueAnswer = lessonDialogue.find(row => row.concept === concept)?.en;
+    if (dialogueAnswer) {
+      const authored = item.answers || [item.answer];
+      for (const value of authored) {
+        if (value && norm(value) === norm(dialogueAnswer)) values.push(value);
+      }
+    }
+  }
   return [...new Map(values.map(value => [norm(value), value])).values()];
 }
 
@@ -112,6 +124,7 @@ export function adaptLessonExercises(exercises = [], {
   sourceLang = "es",
   targetLang = "",
   referenceTerms = [],
+  lessonDialogue = [],
 } = {}) {
   const sourceIndex = indexTerms(sourceTerms);
   const targetIndex = indexTerms(targetTerms);
@@ -150,7 +163,7 @@ export function adaptLessonExercises(exercises = [], {
           ...item,
           ...sourceFields,
           answer: target.term,
-          answers: acceptedTerms(item.concept, targetTerms, target.term),
+          answers: acceptedTerms(item.concept, targetTerms, target.term, item, lessonDialogue, targetLang),
           answerTranslit: target.translit || "",
           audioText: target.term,
           audioLang: targetLang,
