@@ -249,8 +249,8 @@ test("pares con escritura RTL, kana/kanji, devanagari y cirílico conservan sus 
   for (const pair of cases) {
     await page.goto("/#/pick");
     await page.locator("#uiLang").selectOption(pair.ui);
-    await page.locator("#srcLang").selectOption(pair.source);
     await page.locator("#tgtLang").selectOption(pair.target);
+    await page.locator("#srcLang").selectOption(pair.source);
     await page.locator("#pickGo").click();
     await page.goto(`/#/lessons/${pair.target}-u1-l1`);
 
