@@ -42,7 +42,7 @@ function optionTransliterations(options, termIndex, lessonConcepts) {
 }
 
 function matchingLookupKey(value) {
-  return norm(value).replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
+  return norm(value).replace(/\s*\([^)]*\)/gu, "").replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
 }
 
 function matchingAliases(value) {
