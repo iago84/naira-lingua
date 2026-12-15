@@ -228,3 +228,24 @@ test("renderLesson localiza los controles de ejercicio según el idioma de inter
   const chinese = renderLesson({ t: tt, lesson, uiLang: "zh", srcLang: "es" });
   assert.match(chinese, /写出翻译/);
 });
+
+
+test("renderLesson локализует упражнения и лексические подсказки на русском", () => {
+  const lesson = {
+    ...LESSON,
+    concepts: ["c:milk"],
+    lexical_metadata: { "c:milk": { term: "молоко", stress_marked: "молоко́",
+      gender: "neuter", morphology: { aspect: "perfective" } } },
+    exercises: [
+      { type: "typing", items: [{ concept: "c:milk", prompt: "молоко", answer: "milk" }] },
+      { type: "listening", items: [{ concept: "c:milk", prompt: "молоко", audioText: "молоко", audioLang: "ru", answer: "milk", options: ["milk", "water"] }] },
+    ],
+  };
+  const html = renderLesson({ t: tt, lesson, uiLang: "ru", srcLang: "es" });
+  assert.match(html, /Напишите перевод/);
+  assert.match(html, /Введите ответ/);
+  assert.match(html, /Прослушайте и ответьте/);
+  assert.match(html, /Ударение: молоко́/);
+  assert.match(html, /Род: средний/);
+  assert.match(html, /Вид: совершенный/);
+});
