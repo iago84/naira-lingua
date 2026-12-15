@@ -53,6 +53,10 @@ jobs:
         run: |
           python -m pip install pytest pykakasi pypinyin
           python -m pytest tests -q
+      - name: Typing semantic review queue
+        run: |
+          python -m tools.typing_semantic_review . --format markdown --output /tmp/typing-semantic-review.md
+          cat /tmp/typing-semantic-review.md >> "$GITHUB_STEP_SUMMARY"
       - name: Corpus validation and transliteration audit
         run: |
           python -m tools.check_all .
