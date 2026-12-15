@@ -65,6 +65,22 @@ jobs:
           path: /tmp/typing-semantic-review.csv
           if-no-files-found: error
           retention-days: 7
+      - name: Unverified term review queue
+        run: |
+          python -m tools.term_review . --format markdown --output /tmp/term-review.md
+          python -m tools.term_review . --format json --output /tmp/term-review.json
+          python -m tools.term_review . --format csv --output /tmp/term-review.csv
+          cat /tmp/term-review.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload unverified term review queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: unverified-term-review
+          path: |
+            /tmp/term-review.md
+            /tmp/term-review.json
+            /tmp/term-review.csv
+          if-no-files-found: error
+          retention-days: 7
       - name: Corpus validation and transliteration audit
         run: |
           python -m tools.check_all .
