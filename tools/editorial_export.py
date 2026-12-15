@@ -247,7 +247,7 @@ def collect_pair(root: str | Path, source: str, target: str) -> dict[str, Any]:
         "source_language": source, "target_language": target,
         "editorial_status": INITIAL_STATUS, "issue_type": "", "target_field": "", "correction": "",
         "reviewer_notes": "", "reviewer": "", "reviewed_at": "",
-    } for name, rows in sheets.items() if name not in ("ISSUES", "REVIEW") for row in rows]
+    } for name, rows in sheets.items() if name not in ("ISSUES", "REVIEW", "VOCABULARIO") for row in rows]
     return {
         "schema_version": 1, "source_language": source, "target_language": target,
         "source_name": descriptors[source]["name"], "target_name": descriptors[target]["name"],
