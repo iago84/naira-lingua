@@ -184,3 +184,29 @@ test("el cambio manual entre tema claro y oscuro modifica toda la interfaz y per
   expect(restoredLight.background).toContain("rgb(253, 243, 215)");
   expect(restoredLight.scheme).toBe("light");
 });
+
+test("el botón PWA ofrece instrucciones de instalación cuando el navegador no expone el prompt", async ({ page }) => {
+  await page.goto("/");
+  const install = page.locator("#pwaInstallButton");
+  const help = page.locator("#pwaInstallHelp");
+  await expect(install).toBeVisible();
+  await expect(install).toHaveText("Instalar aplicación");
+  await install.click();
+  await expect(help).toBeVisible();
+  await expect(help).toContainText("menú del navegador");
+});
+
+test("el botón PWA invoca el diálogo nativo cuando beforeinstallprompt está disponible", async ({ page }) => {
+  await page.goto("/");
+  await page.evaluate(() => {
+    let calls = 0;
+    const event = new Event("beforeinstallprompt", { cancelable: true });
+    event.prompt = async () => { calls += 1; };
+    event.userChoice = Promise.resolve({ outcome: "accepted", platform: "web" });
+    window.__pwaPromptCalls = () => calls;
+    window.dispatchEvent(event);
+  });
+  await page.locator("#pwaInstallButton").click();
+  await expect.poll(() => page.evaluate(() => window.__pwaPromptCalls())).toBe(1);
+  await expect(page.locator("#pwaInstallHelp")).toContainText("Solicitud de instalación");
+});
