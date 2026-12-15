@@ -143,3 +143,13 @@ For every lesson and supported pair, inspect:
 - Do not bulk-rewrite translations based on language codes or English/Spanish fallbacks.
 - Preserve source corpus and progress compatibility.
 - Do not merge until the complete CI suite passes and representative lessons have been checked in-browser for multiple source languages and scripts.
+
+
+## Follow-up defect found in runtime verification
+
+A focused fixture check against `corpus/languages/zh/lessons/u1-l1.json` found two additional structural defects in the first adapter draft:
+
+- Choice answers were canonicalized from the target term index, but their options remained the original authored strings. For example, the canonical target term for the concept “yes” is `是`, while the authored option/answer variant is `是的`; the UI could therefore show no option matching the expected answer.
+- Matching rebuilt every concept in the lesson rather than only the concepts represented by the authored matching pairs, changing the exercise scope and potentially introducing unrelated rows.
+
+The adapter now rebuilds choice options from canonical target terms, reconstructs matching pairs by resolving the target-side terms in the original exercise, and omits choice/listening/typing items when either language term is unavailable instead of leaking stale English/Spanish strings. Regression tests cover these cases. This remains a structural correction; it does not certify that all canonical term choices are linguistically ideal.
