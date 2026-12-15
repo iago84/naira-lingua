@@ -3,8 +3,9 @@ import { page } from "./common.js";
 import { downloadLanguagePack, getLanguagePackStatus, removeLanguagePack } from "../offline-packs.js";
 
 const labels = {
-  title: "Datos y almacenamiento", intro: "Administra tu progreso y conserva una copia de seguridad local.",
-  importHelp: "La importación sustituye el progreso actual. Se pedirá confirmación antes de hacerlo.",
+  title: "Datos y almacenamiento", intro: "Administra tu progreso de aprendizaje y conserva una copia de seguridad local.",
+  backupHelp: "Esta copia contiene únicamente tu progreso personal de aprendizaje guardado en este navegador: avance de lecciones, respuestas, vocabulario aprendido y repasos, además de tus preferencias de estudio. No incluye los idiomas, corpus, vocabularios, traducciones, transliteraciones ni otros contenidos de NAIRA LINGUA.",
+  importHelp: "Al importar, se sustituirá el progreso de aprendizaje guardado en este navegador. Se pedirá confirmación antes de hacerlo.",
   status: "Estado del almacenamiento", size: "Tamaño guardado", mode: "Modo",
   corrupted: "Datos dañados", recovery: "Copia de recuperación", pending: "Cambios pendientes de exportar",
   error: "Último error", persistent: "Almacenamiento del navegador",
@@ -47,7 +48,7 @@ export function renderDataManagement(metrics, message = "", languages = ["es"]) 
     <section class="card data-management" aria-labelledby="dataStatusTitle"><h2 id="dataStatusTitle">${labels.status}</h2>
     ${externalNotice}${statusRows(metrics)}<p class="muted" id="dataMessage" role="status" aria-live="polite">${esc(message || labels.ready)}</p></section>
     <section class="card data-management" aria-labelledby="dataBackupTitle"><h2 id="dataBackupTitle">Copia de seguridad</h2>
-    <p>${labels.importHelp}</p><div class="data-actions">${actions.join("")}</div></section>
+    <p>${labels.backupHelp}</p><p class="muted">${labels.importHelp}</p><div class="data-actions">${actions.join("")}</div></section>
     <section class="card data-management" aria-labelledby="offlinePackTitle"><h2 id="offlinePackTitle">${labels.offlineTitle}</h2>
     <p>${labels.offlineHelp}</p><div class="data-actions"><label for="offlineLanguage">Idioma</label>
     <select id="offlineLanguage">${languages.map(lang => `<option value="${esc(lang)}">${esc(lang.toUpperCase())}</option>`).join("")}</select>
