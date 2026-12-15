@@ -60,7 +60,7 @@ def test_real_corpus_queue_accounts_for_all_active_typing_items():
     assert summary["verified_variant_matches"] == 0
     assert summary["english_gloss_leak"] == 218
     assert summary["semantic_review"] == 7
-    assert summary["missing_target_term"] == 1
+    assert summary["missing_target_term"] == 0
     assert summary["canonical_matches"] + summary["verified_variant_matches"] + summary["english_gloss_leak"] + summary["semantic_review"] == 354
     assert len(report["candidates"]) == summary["semantic_review"] + summary["english_gloss_leak"]
     assert len(report["verified_variant_matches"]) == summary["verified_variant_matches"]
