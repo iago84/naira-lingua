@@ -33,9 +33,22 @@ El estado auto_imported significa que el término fue importado/generado automá
 4. **Prioridad baja — ur.** 2.034/2.035 verificados; resolver la única entrada pendiente.
 5. **Paquetes de referencia — es y hi.** 2.035/2.035 verificados en este snapshot. Mantener control de regresiones.
 
-## Artefactos de revisión
+## Artefactos y lotes de revisión
 
-La CI genera el artefacto unverified-term-review con Markdown, JSON y CSV. Cada fila incluye:
+La CI genera el artefacto unverified-term-review con Markdown, JSON y CSV. El exportador permite filtrar idiomas y paginar lotes pequeños sin alterar el corpus. Ejemplos:
+
+```bash
+# Primer lote de 100 términos japoneses y chinos
+python -m tools.term_review . --languages ja,zh --limit 100 --offset 0 --format csv --output reports/term-review-ja-zh-001.csv
+
+# Siguiente lote
+python -m tools.term_review . --languages ja,zh --limit 100 --offset 100 --format csv --output reports/term-review-ja-zh-002.csv
+
+# Cola completa de un idioma
+python -m tools.term_review . --languages de --format csv --output reports/term-review-de.csv
+```
+
+Cada fila incluye:
 - idioma, concepto y término de destino;
 - término español de referencia del mismo concepto;
 - estado de revisión, fuente, referencia, escritura y transliteración;
