@@ -242,7 +242,7 @@ EXERCISE_LIMIT = 8
 EXERCISE_OPTIONS = 4
 
 
-def _build_exercises(selected, index, lang, src="es"):
+def _build_exercises(selected, index, lang, src):
     """Ejercicios de elección múltiple: dada la glosa en ``src``, elige el
     término correcto en ``lang``. Los distractores salen del mismo dominio.
 
@@ -285,12 +285,12 @@ def _build_exercises(selected, index, lang, src="es"):
     }]
 
 
-def build_lesson(concepts, terms_by_lang, lang, theme) -> dict:
-    """Construye la lección de ``theme`` para el idioma ``lang`` desde el corpus."""
+def build_lesson(concepts, terms_by_lang, lang, theme, source_lang="es") -> dict:
+    """Construye la lección de ``theme`` para el idioma destino desde ``source_lang``."""
     selected = _theme_concepts(concepts, theme)
     index = {lg: _index(rows) for lg, rows in terms_by_lang.items()}
     cols = []
-    for lg in (*GLOSS_LANGS, lang):
+    for lg in (*GLOSS_LANGS, source_lang, lang):
         if lg in terms_by_lang and lg not in cols:
             cols.append(lg)
 
@@ -317,7 +317,7 @@ def build_lesson(concepts, terms_by_lang, lang, theme) -> dict:
         used.append(cid)
 
     title, objectives, explanation = _scaffold(theme, lang)
-    exercises = _build_exercises(selected, index, lang)
+    exercises = _build_exercises(selected, index, lang, src=source_lang)
     return {
         "id": lesson_id(lang, theme), "lang": lang,
         "unit": theme["unit"], "lesson": theme["lesson"],
@@ -335,19 +335,23 @@ def build_lesson(concepts, terms_by_lang, lang, theme) -> dict:
     }
 
 
-def run(repo_dir, langs=None, themes=None, overwrite=False) -> None:
-    """Genera lecciones estáticas; langs/themes permiten acotar el trabajo."""
+def run(repo_dir, langs=None, themes=None, overwrite=False, source_lang="es") -> None:
+    """Genera lecciones estáticas; la lengua de origen es explícita y configurable."""
     repo = Path(repo_dir)
     concepts = common.read_jsonl(repo / "corpus" / "concepts.jsonl")
     langs_dir = repo / "corpus" / "languages"
     langs = langs or sorted(p.name for p in langs_dir.iterdir() if p.is_dir())
     themes = themes or THEMES
-    terms_by_lang = {lg: common.read_jsonl(langs_dir / lg / "terms.jsonl")
-                     for lg in langs}
+    load_langs = list(dict.fromkeys([*langs, source_lang]))
+    terms_by_lang = {
+        lg: common.read_jsonl(langs_dir / lg / "terms.jsonl")
+        for lg in load_langs
+        if (langs_dir / lg / "terms.jsonl").exists()
+    }
     for lg in langs:
         written = 0
         for theme in themes:
-            lesson = build_lesson(concepts, terms_by_lang, lg, theme)
+            lesson = build_lesson(concepts, terms_by_lang, lg, theme, source_lang=source_lang)
             if not lesson["dialogue"]:
                 continue
             path = langs_dir / lg / "lessons" / f"u{theme['unit']}-l{theme['lesson']}.json"
@@ -365,11 +369,13 @@ def main(argv=None) -> int:
     parser.add_argument("repo", nargs="?", default=".")
     parser.add_argument("--overwrite", action="store_true",
                         help="sobrescribe lecciones existentes; puede reemplazar ejercicios editados")
+    parser.add_argument("--source-lang", default="es",
+                        help="idioma de origen usado para construir los ejercicios (por defecto: es)")
     parser.add_argument("--langs", default="",
                         help="idiomas separados por coma; vacío significa todos")
     args = parser.parse_args(argv)
     langs = [value.strip() for value in args.langs.split(",") if value.strip()] or None
-    run(repo_dir=args.repo, langs=langs, overwrite=args.overwrite)
+    run(repo_dir=args.repo, langs=langs, overwrite=args.overwrite, source_lang=args.source_lang)
     return 0
 
 
