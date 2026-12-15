@@ -372,3 +372,34 @@ test("matching resuelve puntuación editorial alrededor de los términos", () =>
     { left: "merci", right: "Danke" },
   ]);
 });
+
+
+
+test("matching resuelve variantes separadas por barra en las anclas editoriales", () => {
+  const [matching] = adaptLessonExercises([{ type: "matching", items: [{
+    pairs: [
+      { left: "viaggio", right: "viaje" },
+      { left: "tragitto", right: "trayecto" },
+    ],
+  }] }], {
+    lessonConcepts: ["trip", "journey"],
+    sourceTerms: [
+      { concept: "trip", term: "voyage", review: "verified" },
+      { concept: "journey", term: "trajet", review: "verified" },
+    ],
+    targetTerms: [
+      { concept: "trip", term: "viaggio", review: "verified" },
+      { concept: "journey", term: "viaggio / viaggi", review: "auto_imported" },
+    ],
+    referenceTerms: [
+      { concept: "trip", term: "viaje", review: "verified" },
+      { concept: "journey", term: "viaje / trayecto", review: "verified" },
+    ],
+    sourceLang: "fr",
+    targetLang: "it",
+  });
+  assert.deepEqual(matching.items[0].pairs, [
+    { left: "voyage", right: "viaggio" },
+    { left: "trajet", right: "viaggio / viaggi" },
+  ]);
+});
