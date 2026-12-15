@@ -18,14 +18,17 @@ FIELDS = (
 )
 
 
-def collect_term_review(repo_root: Path) -> dict:
+def collect_term_review(repo_root: Path, languages: tuple[str, ...] = ACTIVE_LANGUAGES) -> dict:
+    unknown = set(languages) - set(ACTIVE_LANGUAGES)
+    if unknown:
+        raise ValueError(f"Unknown active language(s): {', '.join(sorted(unknown))}")
     data = repo_root / "data"
     spanish_rows = json.loads((data / "terms.es.json").read_text(encoding="utf-8"))
     spanish = {row.get("concept"): row for row in spanish_rows}
     records = []
     by_language = {}
     by_review = Counter()
-    for lang in ACTIVE_LANGUAGES:
+    for lang in languages:
         rows = json.loads((data / f"terms.{lang}.json").read_text(encoding="utf-8"))
         counts = Counter()
         for row in rows:
@@ -59,7 +62,7 @@ def collect_term_review(repo_root: Path) -> dict:
         "schema_version": 1,
         "policy": "read-only; no term or review-state mutation",
         "summary": {
-            "active_languages": len(ACTIVE_LANGUAGES),
+            "active_languages": len(languages),
             "total_terms": sum(item["total"] for item in by_language.values()),
             "verified_terms": sum(item["verified"] for item in by_language.values()),
             "unverified_terms": len(records),
@@ -96,8 +99,22 @@ def main(argv=None) -> int:
     parser.add_argument("repo", nargs="?", default=".")
     parser.add_argument("--format", choices=("json", "csv", "markdown"), default="markdown")
     parser.add_argument("--output")
+    parser.add_argument("--languages", help="Comma-separated active language codes; defaults to all active languages.")
+    parser.add_argument("--limit", type=int, help="Maximum number of review records to export.")
+    parser.add_argument("--offset", type=int, default=0, help="Zero-based offset into the selected review queue.")
     args = parser.parse_args(argv)
-    report = collect_term_review(Path(args.repo))
+    if args.offset < 0 or (args.limit is not None and args.limit < 1):
+        parser.error("--offset must be non-negative and --limit must be positive.")
+    selected = tuple(dict.fromkeys(part.strip() for part in args.languages.split(",") if part.strip())) if args.languages else ACTIVE_LANGUAGES
+    unknown = set(selected) - set(ACTIVE_LANGUAGES)
+    if unknown:
+        parser.error(f"Unknown active language(s): {', '.join(sorted(unknown))}")
+    report = collect_term_review(Path(args.repo), selected)
+    available = len(report["records"])
+    report["summary"]["records_available"] = available
+    report["summary"]["record_offset"] = args.offset
+    report["records"] = report["records"][args.offset:args.offset + args.limit if args.limit is not None else None]
+    report["summary"]["records_exported"] = len(report["records"])
     if args.format == "json":
         rendered = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
     elif args.format == "csv":
