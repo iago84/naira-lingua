@@ -201,3 +201,68 @@ test("no crea preguntas de elección con una sola opción", () => {
   });
   assert.equal(choice.items.length, 0);
 });
+
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { resolve } from "node:path";
+
+const activeLanguages = ["de", "en", "es", "fr", "gl", "hi", "it", "ja", "pt", "ru", "sw", "ur", "zh"];
+const repoRoot = resolve(fileURLToPath(new URL("../../", import.meta.url)));
+const readPack = name => JSON.parse(readFileSync(resolve(repoRoot, name), "utf8"));
+const termPacks = Object.fromEntries(activeLanguages.map(lang => [lang, readPack(`data/terms.${lang}.json`)]));
+const lessonPacks = Object.fromEntries(activeLanguages.map(lang => [lang, readPack(`data/lessons.${lang}.json`)]));
+
+test("integra los 13 paquetes reales en las 156 parejas dirigidas", () => {
+  let checkedLessons = 0;
+  let checkedItems = 0;
+  for (const targetLang of activeLanguages) {
+    const targetTerms = termPacks[targetLang];
+    const targetTermByConcept = new Map(targetTerms.map(row => [row.concept, row.term]));
+    const targetTermSet = new Set(targetTerms.map(row => row.term).filter(Boolean));
+    for (const sourceLang of activeLanguages) {
+      if (sourceLang === targetLang) continue;
+      const sourceTerms = termPacks[sourceLang];
+      const sourceTermByConcept = new Map(sourceTerms.map(row => [row.concept, row.term]));
+      const sourceTermSet = new Set(sourceTerms.map(row => row.term).filter(Boolean));
+      for (const lesson of lessonPacks[targetLang]) {
+        const adapted = adaptLessonExercises(lesson.exercises, {
+          lessonConcepts: lesson.concepts || [],
+          sourceTerms,
+          targetTerms,
+          sourceLang,
+          targetLang,
+        });
+        checkedLessons += 1;
+        for (const exercise of adapted) {
+          for (const item of exercise.items || []) {
+            checkedItems += 1;
+            if (exercise.type === "choice") {
+              assert.equal(item.prompt, sourceTermByConcept.get(item.concept), `${sourceLang}→${targetLang} choice prompt ${item.concept}`);
+              assert.equal(item.answer, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} choice answer ${item.concept}`);
+              assert.ok(item.options.length >= 2 && item.options.every(value => targetTermSet.has(value)), `${sourceLang}→${targetLang} choice options`);
+            } else if (exercise.type === "listening") {
+              assert.equal(item.prompt, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} listening prompt`);
+              assert.equal(item.audioText, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} listening audio`);
+              assert.equal(item.audioLang, targetLang);
+              assert.equal(item.answer, sourceTermByConcept.get(item.concept), `${sourceLang}→${targetLang} listening answer`);
+              assert.ok(item.options.length >= 2 && item.options.every(value => sourceTermSet.has(value)), `${sourceLang}→${targetLang} listening options`);
+            } else if (exercise.type === "typing") {
+              assert.equal(item.prompt, sourceTermByConcept.get(item.concept), `${sourceLang}→${targetLang} typing prompt`);
+              assert.equal(item.answer, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} typing answer`);
+              assert.deepEqual(item.answers, [targetTermByConcept.get(item.concept)]);
+              assert.equal(item.audioLang, targetLang);
+            } else if (exercise.type === "matching") {
+              assert.ok(item.pairs.length > 0);
+              for (const pair of item.pairs) {
+                assert.ok(sourceTermSet.has(pair.left), `${sourceLang}→${targetLang} matching source`);
+                assert.ok(targetTermSet.has(pair.right), `${sourceLang}→${targetLang} matching target`);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  assert.equal(checkedLessons, 13 * 12 * 20);
+  assert.ok(checkedItems > 0, "la integración debe validar ejercicios reales");
+});
