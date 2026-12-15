@@ -18,10 +18,10 @@ def test_exercise_titles_match_the_existing_interface_localization():
 
 
 def test_typing_prompt_is_localized_without_changing_its_direction():
-    for lang in LANGUAGES:
-        prompt = exercise_text("typing_prompt", lang)
-        assert prompt
-        assert "English" in prompt or lang != "en"
+    assert exercise_text("typing_prompt", "es") == "Traduce al inglés"
+    assert exercise_text("typing_prompt", "en") == "Translate into English"
+    assert exercise_text("typing_prompt", "zh") == "翻译成英语"
+    assert exercise_text("typing_prompt", "de") == "Übersetze ins Englische"
 
 
 def test_matrix_generator_repairs_legacy_spanish_fallback_title():
