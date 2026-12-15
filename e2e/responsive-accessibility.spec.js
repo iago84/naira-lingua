@@ -263,7 +263,7 @@ test("pares con escritura RTL, kana/kanji, devanagari y cirílico conservan sus 
     const accepted = await typing.locator("[data-typing-check]").getAttribute("data-answers");
     const acceptedAnswers = JSON.parse(accepted || "[]");
     expect(acceptedAnswers.length).toBeGreaterThan(0);
-    const targetScripts = { ja: /[\u3040-\u30ff\u3400-\u9fff]/, hi: /[\u0900-\u097f]/, ru: /[\u0400-\u04ff]/ };
+    const targetScripts = { ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u, hi: /\p{Script=Devanagari}/u, ru: /\p{Script=Cyrillic}/u };
     expect(acceptedAnswers.join(" ")).toMatch(targetScripts[pair.target]);
     await expect(typing.locator("[data-typing-check]")).toBeVisible();
   }
