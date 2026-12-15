@@ -211,18 +211,26 @@ const repoRoot = resolve(fileURLToPath(new URL("../../", import.meta.url)));
 const readPack = name => JSON.parse(readFileSync(resolve(repoRoot, name), "utf8"));
 const termPacks = Object.fromEntries(activeLanguages.map(lang => [lang, readPack(`data/terms.${lang}.json`)]));
 const lessonPacks = Object.fromEntries(activeLanguages.map(lang => [lang, readPack(`data/lessons.${lang}.json`)]));
+const preferredTerms = rows => {
+  const index = new Map();
+  for (const row of rows) {
+    const current = index.get(row.concept);
+    if (!current || (row.review === "verified" && current.review !== "verified")) index.set(row.concept, row);
+  }
+  return index;
+};
 
 test("integra los 13 paquetes reales en las 156 parejas dirigidas", () => {
   let checkedLessons = 0;
   let checkedItems = 0;
   for (const targetLang of activeLanguages) {
     const targetTerms = termPacks[targetLang];
-    const targetTermByConcept = new Map(targetTerms.map(row => [row.concept, row.term]));
+    const targetTermByConcept = new Map([...preferredTerms(targetTerms)].map(([concept, row]) => [concept, row.term]));
     const targetTermSet = new Set(targetTerms.map(row => row.term).filter(Boolean));
     for (const sourceLang of activeLanguages) {
       if (sourceLang === targetLang) continue;
       const sourceTerms = termPacks[sourceLang];
-      const sourceTermByConcept = new Map(sourceTerms.map(row => [row.concept, row.term]));
+      const sourceTermByConcept = new Map([...preferredTerms(sourceTerms)].map(([concept, row]) => [concept, row.term]));
       const sourceTermSet = new Set(sourceTerms.map(row => row.term).filter(Boolean));
       for (const lesson of lessonPacks[targetLang]) {
         const adapted = adaptLessonExercises(lesson.exercises, {
