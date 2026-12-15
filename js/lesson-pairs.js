@@ -42,9 +42,7 @@ function optionTransliterations(options, termIndex, lessonConcepts) {
 }
 
 function matchingLookupKey(value) {
-  return norm(value)
-    .replace(/^[\\p{P}\\p{S}]+|[\\p{P}\\p{S}]+$/gu, "")
-    .replace(/\\s+/g, " ");
+  return norm(value).replace(/^[.,!?;:。！？、，؛؟।]+|[.,!?;:。！？、，؛؟।]+$/g, "");
 }
 
 function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, targetTerms) {
