@@ -27,16 +27,22 @@ def test_typing_queue_separates_verified_variants_from_unreviewed_candidates(tmp
         {"concept": "hello", "term": "您好", "review": "verified"},
         {"concept": "thanks", "term": "谢谢", "review": "verified"},
         {"concept": "goodbye", "term": "再见", "review": "verified"},
+        {"concept": "sorry", "term": "对不起", "review": "verified"},
     ], ensure_ascii=False), encoding="utf-8")
     (data / "terms.en.json").write_text(json.dumps([
         {"concept": "goodbye", "term": "Goodbye", "review": "verified"},
     ], ensure_ascii=False), encoding="utf-8")
     (data / "lessons.zh.json").write_text(json.dumps([{
         "id": "zh-u1-l1",
+        "dialogue": [
+            {"concept": "thanks", "en": "Many thanks."},
+            {"concept": "sorry", "en": "Sorry."},
+        ],
         "exercises": [{"type": "typing", "items": [
             {"concept": "hello", "prompt": "hello", "answer": "您好", "answers": ["您好"]},
-            {"concept": "thanks", "prompt": "thanks", "answer": "多谢", "answers": ["多谢"]},
+            {"concept": "thanks", "prompt": "thanks", "answer": "Many thanks.", "answers": ["Many thanks."]},
             {"concept": "goodbye", "prompt": "adiós", "answer": "Goodbye", "answers": ["Goodbye"]},
+            {"concept": "sorry", "prompt": "sorry", "answer": "不好意思", "answers": ["不好意思"]},
         ]}],
     }], ensure_ascii=False), encoding="utf-8")
 
@@ -48,8 +54,9 @@ def test_typing_queue_separates_verified_variants_from_unreviewed_candidates(tmp
     assert report["summary"]["english_gloss_leak"] == 2
     assert report["summary"]["english_term_gloss_leak"] == 1
     assert report["summary"]["english_dialogue_gloss_leak"] == 1
-    assert report["candidates"][1]["diagnosis"] == "english-gloss-leak"
-    assert report["candidates"][1]["english_gloss_source"] == "lesson-dialogue"
+    assert report["candidates"][0]["diagnosis"] == "english-gloss-leak"
+    assert report["candidates"][0]["english_gloss_source"] == "lesson-dialogue"
+    assert report["candidates"][1]["english_gloss_source"] == "term-index"
     assert report["verified_variant_matches"][0]["matched_verified_variants"] == ["您好"]
     assert report["candidates"][0]["canonical_term"] == "谢谢"
     assert "never rewrites" in render_markdown(report)
