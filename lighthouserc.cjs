@@ -17,6 +17,6 @@ module.exports = {
         "resource-summary:total:count": ["warn", { maxNumericValue: 80 }]
       }
     },
-    upload: { target: "temporary-public-storage" }
+    upload: { target: "filesystem", outputDir: "./.lighthouseci" }
   }
 };
