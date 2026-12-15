@@ -57,5 +57,5 @@ def test_real_corpus_queue_accounts_for_all_active_typing_items():
     summary = report["summary"]
     assert summary["typing_items"] == 354
     assert summary["canonical_matches"] + summary["verified_variant_matches"] + summary["english_gloss_leak"] + summary["semantic_review"] == 354
-    assert len(report["candidates"]) == summary["semantic_review"]
+    assert len(report["candidates"]) == summary["semantic_review"] + summary["english_gloss_leak"]
     assert len(report["verified_variant_matches"]) == summary["verified_variant_matches"]
