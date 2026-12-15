@@ -36,7 +36,7 @@
 
 1. El último SHA de la PR debe tener CI verde en ambos eventos (push y pull request), incluyendo Playwright/axe, Lighthouse, registro generado, JS, Python, validación de corpus y auditoría de transliteración.
 2. Inspeccionar el diagnóstico de integración real: `lessons=3120`, número de ítems originales/adaptados y pérdidas por tipo. Toda omisión debe corresponder a una falta real de término o a un ejercicio no construible; no se acepta pérdida silenciosa sin explicación.
-3. Confirmar que elección y escucha tienen opciones únicas y una sola respuesta correcta, que el matching conserva solo los conceptos del ejercicio original y que escritura acepta únicamente términos canónicos y variantes verificadas.
+3. Confirmar que elección y escucha tienen opciones únicas y una sola respuesta correcta; que matching conserva los conceptos originales salvo colisiones de etiquetas, que se sustituyen por conceptos únicos de la misma lección; y que escritura acepta términos canónicos y variantes verificadas (más alineación contextual explícita para destino inglés).
 4. Revisar en navegador al menos un flujo por cada familia de escritura: latino, cirílico, japonés/chino, devanagari y RTL urdu.
 5. Revisar el resumen de `tools.typing_semantic_review`. Los candidatos restantes se deben resolver con evidencia lingüística, no por igualdad aproximada ni por una traducción automática sin verificar.
 6. Ejecutar `tools.audit_lessons` con los 13 locales. Resolver los huecos de títulos, objetivos y explicaciones que se consideren bloqueantes para la interfaz publicada.
@@ -78,8 +78,8 @@ La PR #83 permanece abierta hasta que todos los criterios automatizables estén 
 ### Correcciones ya realizadas
 
 - La integración real ejecuta 3.120 combinaciones de lección/origen sobre los 13 paquetes activos.
-- La última ejecución completa antes de endurecer la aserción de pérdida conservó los 52.584 ítems originales: 0 pérdidas de choice, listening, matching, typing y ordering. La prueba ahora exige explícitamente ese resultado.
-- Matching reconstruye conceptos con las anclas bilingües de español/inglés, reconoce variantes separadas por barra y normaliza calificadores parentéticos solo cuando la correspondencia resultante es única.
+- La última ejecución completa tras endurecer la integridad y unicidad conservó los 52.584 ítems originales: 0 pérdidas de choice, listening, matching, typing y ordering. Las pruebas también comprueban opciones únicas, exactamente una respuesta correcta y etiquetas de matching no ambiguas.
+- Matching reconstruye conceptos con las anclas bilingües de español/inglés, reconoce variantes separadas por barra y normaliza calificadores parentéticos solo cuando la correspondencia resultante es única. Si aparecen homónimos con etiquetas idénticas tras quitar puntuación decorativa, sustituye las filas ambiguas por conceptos no usados de la misma lección; conserva calificadores parentéticos explícitos.
 - El runtime carga los metadatos rusos compartidos solo cuando la interfaz está en ruso, los alinea por unidad y lección y no bloquea la carga normal si el paquete ruso no está disponible offline.
 - La auditoría editorial ahora usa ese mismo fallback compartido. El resultado más reciente fue 260/260 lecciones sin huecos en título, objetivos o explicación para los 13 locales.
 - La CI genera y publica artefactos separados para las colas de escritura, términos no verificados y transliteraciones. La auditoría estricta de transliteraciones bloquea errores estructurales, pero no confunde advertencias de revisión humana con fallos automáticos. Se eliminaron los tres snapshots de transliteración obsoletos que contenían diagnósticos ya corregidos.
