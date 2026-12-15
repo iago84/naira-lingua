@@ -14,6 +14,7 @@ const SHELL = [
   "./js/router.js",
   "./js/data.js",
   "./js/offline-packs.js",
+  "./js/storage-resilience.js",
   "./js/pairs.js",
   "./js/core/reading.js",
   "./js/services/tts.js",
