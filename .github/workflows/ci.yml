@@ -73,7 +73,9 @@ jobs:
           python -m tools.term_review . --format markdown --output /tmp/term-review.md
           python -m tools.term_review . --format json --output /tmp/term-review.json
           python -m tools.term_review . --format csv --output /tmp/term-review.csv
-          python -m tools.term_review . --languages de,en,fr,gl,it,pt,ru --limit 200 --offset 0 --format csv --output /tmp/term-review-priority-batch-001.csv
+          for lang in de en fr gl it pt ru; do
+            python -m tools.term_review . --languages "$lang" --limit 100 --offset 0 --format csv --output "/tmp/term-review-${lang}-batch-001.csv"
+          done
           cat /tmp/term-review.md >> "$GITHUB_STEP_SUMMARY"
       - name: Upload unverified term review queue
         uses: actions/upload-artifact@v4
@@ -83,7 +85,7 @@ jobs:
             /tmp/term-review.md
             /tmp/term-review.json
             /tmp/term-review.csv
-            /tmp/term-review-priority-batch-001.csv
+            /tmp/term-review-*-batch-001.csv
           if-no-files-found: error
           retention-days: 7
       - name: Corpus validation and transliteration audit
