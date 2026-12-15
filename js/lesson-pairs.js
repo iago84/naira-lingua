@@ -128,6 +128,26 @@ function matchingPairsForItem(item, lessonConcepts, sourceIndex, targetIndex, ta
     seenTarget.add(targetKey);
     return [{ left: source.term, right: target.term }];
   });
+  // If an authored matching item contains homonyms, replace only the
+  // ambiguous pair rows with other unique concepts from the same lesson.
+  // This keeps the exercise usable without teaching indistinguishable labels.
+  if (duplicateLabel) {
+    const desiredPairCount = (item.pairs || []).length;
+    for (const concept of lessonConcepts) {
+      if (pairs.length >= desiredPairCount) break;
+      if (seen.has(concept)) continue;
+      const source = sourceIndex.get(concept);
+      const target = targetIndex.get(concept);
+      if (!source?.term || !target?.term) continue;
+      const sourceKey = matchingUniquenessKey(source.term);
+      const targetKey = matchingUniquenessKey(target.term);
+      if (!sourceKey || !targetKey || seenSource.has(sourceKey) || seenTarget.has(targetKey)) continue;
+      seen.add(concept);
+      seenSource.add(sourceKey);
+      seenTarget.add(targetKey);
+      pairs.push({ left: source.term, right: target.term });
+    }
+  }
   return pairs.length >= 2 ? pairs : [];
 }
 
