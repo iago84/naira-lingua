@@ -38,7 +38,9 @@ def test_matrix_generator_repairs_legacy_spanish_fallback_title():
             "items": [],
         }],
     }
-    add_exercises_to_lesson(lesson)
+    changed, reason = add_exercises_to_lesson(lesson)
+    assert changed is True
+    assert "títulos localizados" in reason
     assert lesson["exercises"][0]["title"]["zh"] == exercise_text("listening_title", "zh")
 
 
