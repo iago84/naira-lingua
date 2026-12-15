@@ -108,7 +108,7 @@ La cola conserva el diagnóstico de los 225 registros no canónicos y no modific
 
 1. Confirmar CI verde en el último SHA de PR #83, incluidos el nuevo test de cero pérdidas y la clasificación de fugas inglesas.
 2. Revisar el término alemán para cero, que está presente pero sigue en `needs_review`; las siete respuestas inglesas ya se han contrastado con el diálogo y no presentan discrepancia de ejercicio.
-3. Completar revisión humana de las 4.241 lecturas/transliteraciones o mantenerlas expresamente marcadas como no verificadas.
+3. Organizar y completar por lotes la revisión humana de los 17.371 términos no verificados y las 4.241 lecturas/transliteraciones; hasta entonces, conservar sus estados y no presentarlos como certificados.
 4. Mantener bm, ha, ny, wo, yo y zu en draft hasta disponer de corpus completo y fixtures.
 5. Tras merge autorizado, comprobar GitHub Pages, carga de recursos, selección de pares, progreso persistente y Service Worker actualizado.
 
