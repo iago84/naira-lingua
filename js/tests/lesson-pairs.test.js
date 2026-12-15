@@ -278,7 +278,7 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
               assert.ok(item.answers.every(value => allowedAnswers.has(value)), `${sourceLang}→${targetLang} typing accepted variants must be canonical or verified`);
               assert.equal(item.audioLang, targetLang);
             } else if (exercise.type === "matching") {
-              assert.ok(item.pairs.length > 0);
+              assert.ok(item.pairs.length >= 2);
               for (const pair of item.pairs) {
                 assert.ok(sourceTermSet.has(pair.left), `${sourceLang}→${targetLang} matching source`);
                 assert.ok(targetTermSet.has(pair.right), `${sourceLang}→${targetLang} matching target`);
@@ -312,4 +312,34 @@ test("typing acepta variantes explícitamente verificadas del idioma objetivo", 
   assert.equal(typing.items[0].answer, "你好");
   assert.deepEqual(typing.items[0].answers, ["你好", "您好"]);
   assert.ok(!typing.items[0].answers.includes("你好呀"));
+});
+
+
+test("matching resuelve puntuación editorial alrededor de los términos", () => {
+  const [matching] = adaptLessonExercises([{ type: "matching", items: [{
+    pairs: [
+      { left: "Hallo.", right: "hola" },
+      { left: "Guten Morgen!", right: "buenos días" },
+      { left: "Danke.", right: "gracias" },
+    ],
+  }] }], {
+    lessonConcepts: ["hello", "morning", "thanks"],
+    sourceTerms: [
+      { concept: "hello", term: "bonjour", review: "verified" },
+      { concept: "morning", term: "bon matin", review: "verified" },
+      { concept: "thanks", term: "merci", review: "verified" },
+    ],
+    targetTerms: [
+      { concept: "hello", term: "Hallo", review: "verified" },
+      { concept: "morning", term: "Guten Morgen", review: "verified" },
+      { concept: "thanks", term: "Danke", review: "verified" },
+    ],
+    sourceLang: "fr",
+    targetLang: "de",
+  });
+  assert.deepEqual(matching.items[0].pairs, [
+    { left: "bonjour", right: "Hallo" },
+    { left: "bon matin", right: "Guten Morgen" },
+    { left: "merci", right: "Danke" },
+  ]);
 });
