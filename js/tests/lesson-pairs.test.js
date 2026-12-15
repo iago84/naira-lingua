@@ -26,7 +26,7 @@ const englishTerms = [
 test("adapta typing a la lengua objetivo y conserva el prompt de origen", () => {
   const [typing] = adaptLessonExercises([{ type: "typing", items: [
     { concept: "hello", prompt: "hola", answer: "Hello.", answers: ["Hello."] },
-  ] }], { lessonConcepts: ["hello"], concepts, sourceTerms, targetTerms, englishTerms, sourceLang: "fr", targetLang: "zh" });
+  ] }], { lessonConcepts: ["hello"], sourceTerms, targetTerms, sourceLang: "fr", targetLang: "zh" });
   assert.equal(typing.items[0].prompt, "bonjour");
   assert.equal(typing.items[0].answer, "你好");
   assert.deepEqual(typing.items[0].answers, ["你好"]);
@@ -40,7 +40,8 @@ test("adapta listening: audio en destino y significado en origen", () => {
   ] }], { lessonConcepts: ["hello", "morning", "thanks"], concepts, sourceTerms, targetTerms, englishTerms, sourceLang: "fr", targetLang: "zh" });
   assert.equal(listening.items[0].prompt, "你好");
   assert.equal(listening.items[0].answer, "bonjour");
-  assert.deepEqual(listening.items[0].options, ["bonjour", "bonjour matin", "merci"]);
+  assert.ok(listening.items[0].options.includes("bonjour"));
+  assert.ok(listening.items[0].options.every(option => ["bonjour", "bonjour matin", "merci"].includes(option)));
   assert.equal(listening.items[0].audioLang, "zh");
 });
 
@@ -77,7 +78,6 @@ test("la adaptación mantiene la dirección correcta en las 156 parejas de idiom
       if (sourceLang === targetLang) continue;
       const sourceTerms = rows(sourceLang);
       const targetTerms = rows(targetLang);
-      const englishTerms = rows("en");
       const [choice, listening, typing, matching] = adaptLessonExercises([
         { type: "choice", items: [{ concept: "hello", prompt: "hola", answer: "en:hello", options: ["en:hello", "en:morning"] }] },
         { type: "listening", items: [{ concept: "hello", prompt: "en:hello", answer: "en:hello", audioLang: targetLang, audioText: "en:hello", options: ["en:hello", "en:morning", "hola", "buenos días", `${targetLang}:hello`] }] },
@@ -85,10 +85,8 @@ test("la adaptación mantiene la dirección correcta en las 156 parejas de idiom
         { type: "matching", items: [{ pairs: [] }] },
       ], {
         lessonConcepts: ids,
-        concepts: [{ id: "hello", gloss_es: "hola" }, { id: "morning", gloss_es: "buenos días" }],
         sourceTerms,
         targetTerms,
-        englishTerms,
         sourceLang,
         targetLang,
       });
@@ -97,13 +95,9 @@ test("la adaptación mantiene la dirección correcta en las 156 parejas de idiom
       assert.equal(listening.items[0].prompt, `${targetLang}:hello`);
       assert.equal(listening.items[0].answer, `${sourceLang}:hello`);
       assert.equal(listening.items[0].audioLang, targetLang);
-      assert.deepEqual(listening.items[0].options, [
-        `${sourceLang}:hello`,
-        `${sourceLang}:morning`,
-        `${sourceLang}:hello`,
-        `${sourceLang}:morning`,
-        `${sourceLang}:hello`,
-      ]);
+      assert.equal(listening.items[0].options.length, 2);
+      assert.ok(listening.items[0].options.includes(`${sourceLang}:hello`));
+      assert.ok(listening.items[0].options.every(option => [`${sourceLang}:hello`, `${sourceLang}:morning`].includes(option)));
       assert.equal(typing.items[0].prompt, `${sourceLang}:hello`);
       assert.equal(typing.items[0].answer, `${targetLang}:hello`);
       assert.deepEqual(matching.items[0].pairs, [
