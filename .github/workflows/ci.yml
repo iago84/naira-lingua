@@ -88,6 +88,28 @@ jobs:
             /tmp/term-review-*-batch-001.csv
           if-no-files-found: error
           retention-days: 7
+      - name: Directed language-pair audit
+        run: |
+          python -m tools.audit_directed_pairs . --format markdown --output /tmp/directed-pair-audit.md
+          python -m tools.audit_directed_pairs . --format json --output /tmp/directed-pair-audit.json
+          python - <<'PY'
+          import json
+          report = json.load(open("/tmp/directed-pair-audit.json", encoding="utf-8"))
+          print(f"Active languages: {len(report['active_languages'])}")
+          print(f"Directed pairs: {report['directed_pair_count']}")
+          print(f"Lessons: {report['lesson_count']}")
+          print(f"Issues: {report['issue_summary']['total']}")
+          print("Issue codes:", report["issue_summary"]["by_code"])
+          PY
+      - name: Upload directed-pair audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: directed-pair-audit
+          path: |
+            /tmp/directed-pair-audit.md
+            /tmp/directed-pair-audit.json
+          if-no-files-found: error
+          retention-days: 14
       - name: Corpus validation and transliteration audit
         run: |
           python -m tools.check_all .
