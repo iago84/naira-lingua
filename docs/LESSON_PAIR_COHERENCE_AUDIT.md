@@ -68,6 +68,9 @@ The compiled lesson packs for all 13 active languages were inspected: **260/260 
 
 The full corpus scan also confirmed that Russian uses a different typing pattern: multiple source-to-Russian items per lesson, so the repair must preserve each item and map by concept rather than assume one typing question per lesson.
 
+A first attempt to translate listening distractors by exact English/Spanish string lookup was insufficient: the first six packs alone contained 217/960 option strings that were synonyms or alternative glosses rather than the canonical term. The runtime adapter therefore no longer translates those strings individually. It builds the distractor set from the lesson's shared concept IDs and selected source-language term index, ensuring every displayed option belongs to the active source language. The original distractor wording is not silently treated as a canonical translation.
+
+
 ## Runtime correction added in this branch
 
 The first pair-aware runtime adapter is now implemented in `js/lesson-pairs.js` and called when a lesson is opened:
@@ -78,7 +81,8 @@ The first pair-aware runtime adapter is now implemented in `js/lesson-pairs.js` 
 - Matching pairs are rebuilt from concept IDs in source → target direction.
 - Ordering exercises retain their authored target-language sequence.
 - Prompt audio and transliteration use the declared prompt language.
-- Unit tests cover the pair-aware behavior for choice, listening, typing and matching.
+- Unit tests cover the pair-aware behavior for choice, listening, typing and matching across all 156 directed language pairs.
+- A browser regression exercises a real Chinese lesson from Spanish and checks listening, typing and matching directions.
 
 This is an initial runtime repair, not proof that every source/target pair is linguistically correct. Unmapped listening distractors and content-level translation quality remain audit targets. Editorial JSON is not rewritten by this adapter.
 
