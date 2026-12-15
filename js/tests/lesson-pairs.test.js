@@ -263,6 +263,7 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
           targetTerms,
           sourceLang,
           targetLang,
+          referenceTerms: [...termPacks.es, ...termPacks.en],
         });
         checkedLessons += 1;
         for (let exerciseIndex = 0; exerciseIndex < (lesson.exercises || []).length; exerciseIndex += 1) {
