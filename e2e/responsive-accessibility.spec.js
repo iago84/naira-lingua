@@ -187,8 +187,11 @@ test("el cambio manual entre tema claro y oscuro modifica toda la interfaz y per
 
 test("el botón PWA ofrece instrucciones de instalación cuando el navegador no expone el prompt", async ({ page }) => {
   await page.goto("/");
+  await page.setViewportSize({ width: 390, height: 844 });
   const install = page.locator("#pwaInstallButton");
   const help = page.locator("#pwaInstallHelp");
+  await expect(page.locator("#topbarMenu")).not.toHaveClass(/is-open/);
+  await expect(install).toBeVisible();
   await expect(install).toBeVisible();
   await expect(install).toHaveText(/Instalar aplicación|Install app/);
   await install.click();
