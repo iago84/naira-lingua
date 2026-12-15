@@ -1,6 +1,7 @@
 import { esc } from "../util.js";
 import { page } from "./common.js";
 import { downloadLanguagePack, getLanguagePackStatus, removeLanguagePack } from "../offline-packs.js";
+import { estimateStorage, requestStoragePersistence } from "../storage-resilience.js";
 
 const labels = {
   title: "Datos y almacenamiento", intro: "Administra tu progreso y conserva una copia de seguridad local.",
@@ -22,7 +23,14 @@ const labels = {
   offlineTitle: "Contenido sin conexión", offlineHelp: "Descarga los datos de un idioma para estudiar sin conexión. Cada paquete incluye vocabulario, lecciones y recursos compartidos.",
   offlineDownload: "Descargar idioma", offlineRemove: "Eliminar descarga", offlineChecking: "Comprobando disponibilidad…",
   offlineReady: "Paquete disponible sin conexión.", offlineMissing: "Paquete no descargado.", offlineDownloading: "Descargando paquete…",
-  offlineDownloaded: "Paquete descargado y disponible sin conexión.", offlineRemoved: "Descarga eliminada.", offlineError: "No se pudo gestionar el paquete:"
+  offlineDownloaded: "Paquete descargado y disponible sin conexión.", offlineRemoved: "Descarga eliminada.", offlineError: "No se pudo gestionar el paquete:",
+  storageTitle: "Espacio del navegador", storageChecking: "Consultando espacio disponible…",
+  storageUnsupported: "Este navegador no ofrece una estimación de almacenamiento.",
+  storageUnavailable: "No se pudo consultar el almacenamiento. La descarga puede seguir funcionando, pero el espacio no está garantizado.",
+  storageUsage: "En uso", storageQuota: "Cuota aproximada", storageRemaining: "Disponible aproximado",
+  storageDisclaimer: "Estimaciones orientativas: el navegador puede cambiar la cuota y una descarga todavía puede fallar.",
+  persistButton: "Solicitar protección del almacenamiento", persistGranted: "El navegador ha concedido almacenamiento persistente.",
+  persistDenied: "El navegador no ha concedido almacenamiento persistente.", persistUnsupported: "Este navegador no permite solicitar almacenamiento persistente."
 };
 function statusRows(m) {
   const yn = value => value ? labels.yes : labels.no;
@@ -53,7 +61,10 @@ export function renderDataManagement(metrics, message = "", languages = ["es"]) 
     <select id="offlineLanguage">${languages.map(lang => `<option value="${esc(lang)}">${esc(lang.toUpperCase())}</option>`).join("")}</select>
     <button class="btn primary" id="offlineDownload" type="button">${labels.offlineDownload}</button>
     <button class="btn" id="offlineRemove" type="button" hidden>${labels.offlineRemove}</button></div>
-    <p class="muted" id="offlinePackStatus" role="status" aria-live="polite">${labels.offlineChecking}</p></section>`);
+    <p class="muted" id="offlinePackStatus" role="status" aria-live="polite">${labels.offlineChecking}</p>
+    <h3>${labels.storageTitle}</h3><p class="muted" id="storageEstimate" role="status" aria-live="polite">${labels.storageChecking}</p>
+    <p class="muted">${labels.storageDisclaimer}</p><button class="btn" id="storagePersist" type="button">${labels.persistButton}</button>
+    <p class="muted" id="storagePersistenceStatus" role="status" aria-live="polite"></p></section>`);
 }
 export function mountDataManagement(root, { store, languages = ["es"] }) {
   let message = "";
