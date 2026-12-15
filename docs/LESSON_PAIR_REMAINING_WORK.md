@@ -82,7 +82,8 @@ La PR #83 permanece abierta hasta que todos los criterios automatizables estén 
 - Matching reconstruye conceptos con las anclas bilingües de español/inglés, reconoce variantes separadas por barra y normaliza calificadores parentéticos solo cuando la correspondencia resultante es única.
 - El runtime carga los metadatos rusos compartidos solo cuando la interfaz está en ruso, los alinea por unidad y lección y no bloquea la carga normal si el paquete ruso no está disponible offline.
 - La auditoría editorial ahora usa ese mismo fallback compartido. El resultado más reciente fue 260/260 lecciones sin huecos en título, objetivos o explicación para los 13 locales.
-- La CI genera y publica artefactos separados para la cola de escritura y la revisión de transliteraciones. La auditoría estricta de transliteraciones bloquea errores estructurales, pero no confunde advertencias de revisión humana con fallos automáticos.
+- La CI genera y publica artefactos separados para la cola de escritura y la revisión de transliteraciones. La auditoría estricta de transliteraciones bloquea errores estructurales, pero no confunde advertencias de revisión humana con fallos automáticos. Se eliminaron los tres snapshots de transliteración obsoletos que contenían diagnósticos ya corregidos.
+- El Service Worker pasa a caché v7 para que la actualización del adaptador y de la localización se propague a instalaciones PWA existentes.
 
 ### Diagnóstico semántico de los 354 ejercicios de escritura
 
