@@ -35,7 +35,7 @@ def find_multiword_phrase(dialogue, tables, lang, min_tokens=2):
     """Busca una frase con >= min_tokens en diálogos o tablas de vocabulario."""
     # Primero probar diálogos
     for line in dialogue:
-        target = line.get(lang) or line.get("es") or ""
+        target = line.get(lang) or ""
         tokens = tokenize(target, lang)
         if len(tokens) >= min_tokens:
             return tokens, line.get("concept", "")
@@ -49,7 +49,7 @@ def find_multiword_phrase(dialogue, tables, lang, min_tokens=2):
                 lang_col = i
                 break
         if lang_col is None:
-            lang_col = 0
+            continue
         for row in rows:
             if len(row) > lang_col:
                 tokens = tokenize(row[lang_col], lang)
@@ -62,7 +62,7 @@ def add_typing_exercise(dialogue, tables, lang, concepts):
     """Crea un ejercicio de typing a partir del diálogo o tabla de vocabulario."""
     # Buscar una línea de diálogo con texto en el idioma objetivo y en inglés
     for line in dialogue:
-        target = line.get(lang) or line.get("es") or ""
+        target = line.get(lang) or ""
         en_text = localize_text(line.get("en", ""), lang)
         if target and en_text and target != en_text:
             return {
@@ -103,7 +103,7 @@ def add_listening_exercise(dialogue, lang):
     items = []
     seen = set()
     for line in dialogue:
-        target = line.get(lang) or line.get("es") or ""
+        target = line.get(lang) or ""
         answer = localize_text(line.get("en", ""), lang)
         if not target or answer in seen:
             continue
@@ -153,7 +153,7 @@ def add_matching_exercise(tables, lang, concepts):
             elif c == "en":
                 other_col = i
         if lang_col is None:
-            lang_col = 0
+            continue
         if other_col is None:
             other_col = 1 if lang_col == 0 else 0
         pairs = []
