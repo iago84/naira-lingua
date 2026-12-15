@@ -102,7 +102,7 @@ def render_markdown(report: dict) -> str:
     ]
     for row in report["candidates"]:
         def cell(value: object) -> str:
-            return str(value or "").replace("|", "\\|").replace("\\n", " ")
+            return str(value or "").replace("|", "\\|").replace("\n", " ")
         lines.append(f"| {cell(row['language'])} | {cell(row['lesson_id'])} | {cell(row['concept'])} | {cell(row['authored_answer'])} | {cell(row['canonical_term'])} | {cell(row['canonical_review'])} |")
     return "\n".join(lines) + "\n"
 
