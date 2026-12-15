@@ -8,6 +8,9 @@ test("renders storage diagnostics without exposing learning data", () => {
   const html = renderDataManagement({ ...base, pendingWrite:true });
   assert.match(html,/128 bytes/); assert.match(html,/Descargar copia JSON/);
   assert.match(html,/Descartar cambios pendientes/); assert.doesNotMatch(html,/hello|bonjour/i);
+  assert.match(html,/progreso personal de aprendizaje/);
+  assert.match(html,/No incluye los idiomas, corpus, vocabularios, traducciones, transliteraciones/);
+  assert.match(html,/progreso de aprendizaje guardado en este navegador/);
 });
 
 test("shows recovery controls only when corrupt data and backup exist", () => {
