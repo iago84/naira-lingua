@@ -153,3 +153,26 @@ A focused fixture check against `corpus/languages/zh/lessons/u1-l1.json` found t
 - Matching rebuilt every concept in the lesson rather than only the concepts represented by the authored matching pairs, changing the exercise scope and potentially introducing unrelated rows.
 
 The adapter now rebuilds choice options from canonical target terms, reconstructs matching pairs by resolving the target-side terms in the original exercise, and omits choice/listening/typing items when either language term is unavailable instead of leaking stale English/Spanish strings. Regression tests cover these cases. This remains a structural correction; it does not certify that all canonical term choices are linguistically ideal.
+
+
+## Language packages outside the active lesson matrix
+
+The repository contains 19 language directories in `corpus/languages`, but only 13 are active and have lesson content plus non-empty term indexes. The following six are intentionally `draft` in `data/languages.json` and currently have empty `terms.jsonl` files and empty compiled lesson packs:
+
+| Code | Language | Registry status | Current corpus |
+|---|---|---|---|
+| `bm` | Bamanankan (Bambara) | draft | no terms / no lessons |
+| `ha` | Hausa | draft | no terms / no lessons |
+| `ny` | Chichewa | draft | no terms / no lessons |
+| `wo` | Wolof | draft | no terms / no lessons |
+| `yo` | Yorùbá | draft | no terms / no lessons |
+| `zu` | isiZulu | draft | no terms / no lessons |
+
+These six packages are not counted among the 13 active targets or the 156 directed active-language pairs. They must not be activated or inserted into the pair matrix until their term corpus, lesson packs, language metadata, and validation fixtures exist. This is a completeness gap, not a lesson answer mismatch that can safely be repaired by copying another language's content.
+
+## Remaining acceptance boundary
+
+- The pair-aware runtime repair prevents stale authored English/Spanish answers from being displayed when the selected pair has canonical terms.
+- The 156-pair unit test is a synthetic contract test; it proves direction and adapter behavior, not real-world translation quality or complete term coverage for every concept in every language.
+- The 225/354 typing items that did not exactly match the canonical term remain candidates for semantic review. They must be adjudicated against authorized variants and context before any editorial JSON is changed.
+- Exercise UI labels and feedback still contain Spanish literals in `js/views/lessons.js`; localizing these to `uiLang` is a separate interface-localization task and must not be confused with source/target answer correctness.
