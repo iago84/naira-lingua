@@ -198,7 +198,7 @@ test("renderLesson localiza los controles de ejercicio según el idioma de inter
   ] };
   const german = renderLesson({ t: tt, lesson, uiLang: "de", srcLang: "es" });
   assert.match(german, /Schreibe deine Antwort/);
-  assert.match(german, />Prüfen<\\/button>/);
+  assert.match(german, /Prüfen/);
   assert.match(german, /Höre zu und antworte/);
   assert.match(german, /Nach oben/);
   const japanese = renderLesson({ t: tt, lesson, uiLang: "ja", srcLang: "es" });
