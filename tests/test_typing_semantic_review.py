@@ -42,3 +42,13 @@ def test_typing_queue_separates_verified_variants_from_unreviewed_candidates(tmp
     assert report["verified_variant_matches"][0]["matched_verified_variants"] == ["您好"]
     assert report["candidates"][0]["canonical_term"] == "谢谢"
     assert "never rewrites" in render_markdown(report)
+
+
+def test_real_corpus_queue_accounts_for_all_active_typing_items():
+    repo_root = Path(__file__).resolve().parents[1]
+    report = collect_typing_review(repo_root)
+    summary = report["summary"]
+    assert summary["typing_items"] == 354
+    assert summary["canonical_matches"] + summary["verified_variant_matches"] + summary["semantic_review"] == 354
+    assert len(report["candidates"]) == summary["semantic_review"]
+    assert len(report["verified_variant_matches"]) == summary["verified_variant_matches"]
