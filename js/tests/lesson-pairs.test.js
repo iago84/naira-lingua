@@ -2,6 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { adaptLessonExercises } from "../lesson-pairs.js";
 
+const normalizeTerm = value => String(value ?? "").normalize("NFC").trim().toLocaleLowerCase();
+
 const sourceTerms = [
   { concept: "hello", term: "bonjour", lang: "fr", review: "verified" },
   { concept: "morning", term: "bonjour matin", lang: "fr", review: "verified" },
@@ -293,12 +295,18 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
               assert.equal(item.prompt, sourceTermByConcept.get(item.concept), `${sourceLang}→${targetLang} choice prompt ${item.concept}`);
               assert.equal(item.answer, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} choice answer ${item.concept}`);
               assert.ok(item.options.length >= 2 && item.options.every(value => targetTermSet.has(value)), `${sourceLang}→${targetLang} choice options`);
+              const choiceOptions = item.options.map(normalizeTerm);
+              assert.equal(new Set(choiceOptions).size, choiceOptions.length, `${sourceLang}→${targetLang} choice options must be unique`);
+              assert.equal(choiceOptions.filter(value => value === normalizeTerm(item.answer)).length, 1, `${sourceLang}→${targetLang} choice must contain exactly one correct option`);
             } else if (exercise.type === "listening") {
               assert.equal(item.prompt, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} listening prompt`);
               assert.equal(item.audioText, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} listening audio`);
               assert.equal(item.audioLang, targetLang);
               assert.equal(item.answer, sourceTermByConcept.get(item.concept), `${sourceLang}→${targetLang} listening answer`);
               assert.ok(item.options.length >= 2 && item.options.every(value => sourceTermSet.has(value)), `${sourceLang}→${targetLang} listening options`);
+              const listeningOptions = item.options.map(normalizeTerm);
+              assert.equal(new Set(listeningOptions).size, listeningOptions.length, `${sourceLang}→${targetLang} listening options must be unique`);
+              assert.equal(listeningOptions.filter(value => value === normalizeTerm(item.answer)).length, 1, `${sourceLang}→${targetLang} listening must contain exactly one correct option`);
             } else if (exercise.type === "typing") {
               assert.equal(item.prompt, sourceTermByConcept.get(item.concept), `${sourceLang}→${targetLang} typing prompt`);
               assert.equal(item.answer, targetTermByConcept.get(item.concept), `${sourceLang}→${targetLang} typing answer`);
@@ -308,6 +316,8 @@ test("integra los 13 paquetes reales en las 156 parejas dirigidas", t => {
               assert.equal(item.audioLang, targetLang);
             } else if (exercise.type === "matching") {
               assert.ok(item.pairs.length >= 2);
+              assert.equal(new Set(item.pairs.map(pair => normalizeTerm(pair.left))).size, item.pairs.length, `${sourceLang}→${targetLang} matching source terms must be unique`);
+              assert.equal(new Set(item.pairs.map(pair => normalizeTerm(pair.right))).size, item.pairs.length, `${sourceLang}→${targetLang} matching target terms must be unique`);
               for (const pair of item.pairs) {
                 assert.ok(sourceTermSet.has(pair.left), `${sourceLang}→${targetLang} matching source`);
                 assert.ok(targetTermSet.has(pair.right), `${sourceLang}→${targetLang} matching target`);
