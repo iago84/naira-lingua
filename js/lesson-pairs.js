@@ -37,6 +37,8 @@ export function adaptLessonExercises(exercises = [], {
     if (english) sourceGlossIndex.set(norm(english), conceptId);
     const source = sourceIndex.get(conceptId)?.term;
     if (source) sourceGlossIndex.set(norm(source), conceptId);
+    const target = targetIndex.get(conceptId)?.term;
+    if (target) sourceGlossIndex.set(norm(target), conceptId);
   }
 
   const sourceMeaning = value => {
